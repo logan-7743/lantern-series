@@ -1,0 +1,165 @@
+[
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep02/scene3/gen/hall_stop.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep02/scene3/prompts/hall_stop.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep02/ref/logan_ep02_outfit.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep02/scene3/gen/hall_walk.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep02/scene3/gen/cap_touch.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep02/scene3/prompts/cap_touch.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep02/ref/logan_ep02_outfit.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep02/scene3/gen/hall_walk.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep02/scene3/gen/rex_keys.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep02/scene3/prompts/rex_keys.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene6/gen/rex_face.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep02/scene3/gen/rex_arms.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep02/scene3/gen/rex_point.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep02/scene3/prompts/rex_point.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene6/gen/rex_face.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep02/scene3/gen/rex_arms.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep02/scene3/gen/puck_tap.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep02/scene3/prompts/puck_tap.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/gen/prop_lantern.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep02/scene3/gen/puck_set.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep02/scene3/gen/cheque_slide.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep02/scene3/prompts/cheque_slide.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep02/scene3/gen/puck_set.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep02/scene3/gen/rex_thumb.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep02/scene3/prompts/rex_thumb.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene6/gen/rex_face.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep02/scene3/gen/rex_sit.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep02/scene3/gen/rex_blank.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep02/scene3/prompts/rex_blank.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene6/gen/rex_face.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep02/scene3/gen/rex_sit.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep02/scene3/gen/rex_and.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep02/scene3/prompts/rex_and.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene6/gen/rex_face.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep02/scene3/gen/rex_sit.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep02/scene3/gen/rex_cold.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep02/scene3/prompts/rex_cold.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene6/gen/rex_face.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep02/scene3/gen/rex_sit.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep02/scene3/gen/logan_correct.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep02/scene3/prompts/logan_correct.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep02/ref/logan_ep02_outfit.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep02/scene3/gen/logan_flat.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep02/scene3/gen/logan_cheque.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep02/scene3/prompts/logan_cheque.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep02/ref/logan_ep02_outfit.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep02/scene3/gen/logan_flat.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep02/scene3/gen/logan_point.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep02/scene3/prompts/logan_point.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep02/ref/logan_ep02_outfit.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep02/scene3/gen/logan_flat.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep02/scene3/gen/logan_capoff.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep02/scene3/prompts/logan_capoff.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep02/ref/logan_ep02_outfit.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep02/scene3/gen/logan_flat.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep02/scene3/gen/phone_desk.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep02/scene3/prompts/phone_desk.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep02/scene3/gen/puck_set.png"
+  ],
+  "fidelity": "high"
+ }
+]

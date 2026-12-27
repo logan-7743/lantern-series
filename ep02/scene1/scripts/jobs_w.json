@@ -1,0 +1,13 @@
+[
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep02/scene1/gen/street_wide.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep02/scene1/prompts/street_wide.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep02/ref/logan_ep02_outfit.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep02/scene1/gen/old_outfit/street_wide.png"
+  ],
+  "fidelity": "high"
+ }
+]

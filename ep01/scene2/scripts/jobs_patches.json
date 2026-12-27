@@ -1,0 +1,101 @@
+[
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/gen/crops/owner_open.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/prompts/owner_open.txt",
+  "size": "1024x1024",
+  "quality": "low",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/gen/crops/owner_open_base.png"
+  ],
+  "mask": "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/gen/crops/owner_open_mask.png",
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/gen/crops/siyu_open.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/prompts/siyu_open.txt",
+  "size": "1024x1024",
+  "quality": "low",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/gen/crops/siyu_open_base.png"
+  ],
+  "mask": "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/gen/crops/siyu_open_mask.png",
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/gen/crops/siyu2_open.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/prompts/siyu2_open.txt",
+  "size": "1024x1024",
+  "quality": "low",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/gen/crops/siyu2_open_base.png"
+  ],
+  "mask": "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/gen/crops/siyu2_open_mask.png",
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/gen/crops/nerd_open.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/prompts/nerd_open.txt",
+  "size": "1024x1024",
+  "quality": "low",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/gen/crops/nerd_open_base.png"
+  ],
+  "mask": "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/gen/crops/nerd_open_mask.png",
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/gen/crops/tired_open.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/prompts/tired_open.txt",
+  "size": "1024x1024",
+  "quality": "low",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/gen/crops/tired_open_base.png"
+  ],
+  "mask": "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/gen/crops/tired_open_mask.png",
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/gen/crops/pull_open.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/prompts/pull_open.txt",
+  "size": "1024x1024",
+  "quality": "low",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/gen/crops/pull_open_base.png"
+  ],
+  "mask": "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/gen/crops/pull_open_mask.png",
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/gen/crops/panic_open.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/prompts/panic_open.txt",
+  "size": "1024x1024",
+  "quality": "low",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/gen/crops/panic_open_base.png"
+  ],
+  "mask": "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/gen/crops/panic_open_mask.png",
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/gen/crops/siyu_blink.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/prompts/siyu_blink.txt",
+  "size": "1024x1024",
+  "quality": "low",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/gen/crops/siyu_blink_base.png"
+  ],
+  "mask": "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/gen/crops/siyu_blink_mask.png",
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/gen/crops/nerd_empty.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/prompts/nerd_empty.txt",
+  "size": "1024x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/gen/crops/nerd_empty_base.png"
+  ],
+  "mask": "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/gen/crops/nerd_empty_mask.png",
+  "fidelity": "high"
+ }
+]

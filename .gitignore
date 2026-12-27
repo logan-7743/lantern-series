@@ -1,0 +1,22 @@
+# Source only: scripts, story docs, build code, prompts and captions.
+# Drawings, audio, video and QC sheets stay local.
+*
+!*/
+!.gitignore
+!*.md
+!*.py
+!*.mjs
+!*.js
+!*.json
+!*.txt
+!*.sh
+ep-alpaca/
+node_modules/
+venv/
+qc/
+gen/
+renders/
+blend/
+v1_unused/
+old_*/
+.env*

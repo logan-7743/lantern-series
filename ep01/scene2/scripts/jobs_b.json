@@ -1,0 +1,127 @@
+[
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/gen/n_owner.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/prompts/n_owner.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/gen/n_wide.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/gen/n_siyu.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/prompts/n_siyu.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/gen/n_wide.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/gen/key_airport.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene1/gen/siyu_ring.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/gen/n_siyu2.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/prompts/n_siyu2.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/gen/n_wide.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/gen/key_airport.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene1/gen/siyu_ring.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/gen/n_tired.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/prompts/n_tired.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/gen/sheet_logan2.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene1/gen/logan_cash.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/gen/n_wide.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/gen/n_sink.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/prompts/n_sink.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/gen/sheet_logan2.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene1/gen/logan_cash.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/gen/n_wide.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/gen/n_nerd.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/prompts/n_nerd.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/gen/sheet_logan2.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene1/gen/logan_cash.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/gen/n_wide.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/gen/n_device.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/prompts/n_device.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/gen/prop_lantern.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/gen/n_wide.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/gen/n_phone.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/prompts/n_phone.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/gen/n_wide.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/gen/n_napkin.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/prompts/n_napkin.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/gen/n_wide.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/gen/n_faceplant.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/prompts/n_faceplant.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/gen/sheet_logan2.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene1/gen/logan_cash.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/gen/n_wide.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/gen/n_asleep.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/prompts/n_asleep.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/gen/sheet_logan2.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/gen/key_airport.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/gen/n_wide.png"
+  ],
+  "fidelity": "low"
+ }
+]

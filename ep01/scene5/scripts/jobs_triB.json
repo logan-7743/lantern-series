@@ -1,0 +1,104 @@
+[
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene5/gen/trihero_top_pn.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene5/prompts/trihero_top_pn.txt",
+  "size": "1536x1024",
+  "quality": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene5/gen/trihero_top_ps.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene5/prompts/trihero_top_ps.txt",
+  "size": "1536x1024",
+  "quality": "high",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/gen/sheet_logan2.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/gen/sheet_biao.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene5/gen/trihero_top_jn.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene5/prompts/trihero_top_jn.txt",
+  "size": "1536x1024",
+  "quality": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene5/gen/trihero_top_js.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene5/prompts/trihero_top_js.txt",
+  "size": "1536x1024",
+  "quality": "high",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/gen/sheet_logan2.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/gen/sheet_biao.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene5/gen/trihero_side_pn.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene5/prompts/trihero_side_pn.txt",
+  "size": "1536x1024",
+  "quality": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene5/gen/trihero_side_ps.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene5/prompts/trihero_side_ps.txt",
+  "size": "1536x1024",
+  "quality": "high",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/gen/sheet_logan2.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/gen/sheet_biao.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene5/gen/trihero_side_jn.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene5/prompts/trihero_side_jn.txt",
+  "size": "1536x1024",
+  "quality": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene5/gen/trihero_side_js.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene5/prompts/trihero_side_js.txt",
+  "size": "1536x1024",
+  "quality": "high",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/gen/sheet_logan2.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/gen/sheet_biao.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene5/gen/trihero_back_pn.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene5/prompts/trihero_back_pn.txt",
+  "size": "1536x1024",
+  "quality": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene5/gen/trihero_back_ps.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene5/prompts/trihero_back_ps.txt",
+  "size": "1536x1024",
+  "quality": "high",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/gen/sheet_logan2.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/gen/sheet_biao.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene5/gen/trihero_back_jn.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene5/prompts/trihero_back_jn.txt",
+  "size": "1536x1024",
+  "quality": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene5/gen/trihero_back_js.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene5/prompts/trihero_back_js.txt",
+  "size": "1536x1024",
+  "quality": "high",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/gen/sheet_logan2.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/gen/sheet_biao.png"
+  ],
+  "fidelity": "high"
+ }
+]

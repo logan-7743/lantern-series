@@ -1,0 +1,13 @@
+[
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep02/ref/logan_ep02_outfit.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep02/ref/logan_ep02_outfit.prompt.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/gen/sheet_logan2.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep02/scene1/gen/logan_phone.png"
+  ],
+  "fidelity": "high"
+ }
+]

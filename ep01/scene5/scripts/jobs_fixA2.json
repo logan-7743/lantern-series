@@ -1,0 +1,26 @@
+[
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene5/gen/kick_chamber_v2.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene5/prompts/kick_chamber_v2.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene5/gen/kick_impact_v4.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/gen/sheet_biao.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/gen/sheet_logan2.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene5/gen/kick_buckle_v2.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene5/prompts/kick_buckle_v2.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene5/gen/kick_impact_v4.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/gen/sheet_biao.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/gen/sheet_logan2.png"
+  ],
+  "fidelity": "high"
+ }
+]

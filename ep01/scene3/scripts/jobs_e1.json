@@ -1,0 +1,58 @@
+[
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene3/gen/asst_walk.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene3/prompts/asst_walk.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/gen/key_pitch2.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene3/gen/logan_rise.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene3/prompts/logan_rise.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/gen/sheet_logan2.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene1/gen/logan_cash.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/gen/key_pitch2.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene3/gen/logan_finger.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene3/prompts/logan_finger.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/gen/sheet_logan2.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene1/gen/logan_cash.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/gen/key_pitch2.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene3/gen/lei_frown.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene3/prompts/lei_frown.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene3/gen/lei_stare.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/gen/sheet_lei.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene3/gen/lei_wow.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene3/prompts/lei_wow.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene3/gen/lei_stare.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/gen/sheet_lei.png"
+  ],
+  "fidelity": "high"
+ }
+]

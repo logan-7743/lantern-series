@@ -1,0 +1,23 @@
+[
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep02/scene3/gen/rex_point.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep02/scene3/prompts/rex_point.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene6/gen/rex_face.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep02/scene3/gen/rex_arms.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep02/scene3/gen/cap_pov.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep02/scene3/prompts/cap_pov.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep02/scene3/gen/logan_capoff.png"
+  ],
+  "fidelity": "high"
+ }
+]

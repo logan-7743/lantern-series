@@ -1,0 +1,757 @@
+{
+ "id": "ep01-scene6",
+ "kind": "theater-video",
+ "title": "玉米地来的老外 · 第1集 · 第六场 (scene 6)",
+ "duration": 74.23,
+ "targets": [
+  "冰",
+  "合同"
+ ],
+ "cues": [
+  {
+   "i": 0,
+   "s": "雷总",
+   "zh": "哈哈哈哈！我喜欢这个美国人！",
+   "py": "Hāhāhāhā! Wǒ xǐhuan zhège Měiguó rén!",
+   "en": "HAHAHA! I like this American!",
+   "tokens": [
+    {
+     "t": "哈哈哈哈",
+     "p": "hāhāhāhā",
+     "e": "hahaha"
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "喜欢",
+     "p": "xǐhuan",
+     "e": "like"
+    },
+    {
+     "t": "这个",
+     "p": "zhège",
+     "e": "this"
+    },
+    {
+     "t": "美国人",
+     "p": "Měiguó rén",
+     "e": "American"
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 0.25,
+   "end": 3.09,
+   "en_audio": false
+  },
+  {
+   "i": 1,
+   "s": "雷总",
+   "zh": "合同，我签。先在十家店试试你的AI。",
+   "py": "Hétong, wǒ qiān. Xiān zài shí jiā diàn shìshi nǐ de AI.",
+   "en": "The contract, I'll sign. We'll try your AI in ten gyms first.",
+   "tokens": [
+    {
+     "t": "合同",
+     "p": "hétong",
+     "e": "contract",
+     "target": true
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "签",
+     "p": "qiān",
+     "e": "sign"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "先",
+     "p": "xiān",
+     "e": "first"
+    },
+    {
+     "t": "在",
+     "p": "zài",
+     "e": "in"
+    },
+    {
+     "t": "十家店",
+     "p": "shí jiā diàn",
+     "e": "ten gyms"
+    },
+    {
+     "t": "试试",
+     "p": "shìshi",
+     "e": "try out"
+    },
+    {
+     "t": "你的",
+     "p": "nǐ de",
+     "e": "your"
+    },
+    {
+     "t": "AI"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 4.39,
+   "end": 8.601,
+   "en_audio": false
+  },
+  {
+   "i": 2,
+   "s": "安守仁",
+   "zh": "雷总，谢谢！我……我爱你！",
+   "py": "Léi zǒng, xièxie! Wǒ… wǒ ài nǐ!",
+   "en": "Boss Lei, thank you! I… I love you!",
+   "tokens": [
+    {
+     "t": "雷总",
+     "p": "Léi zǒng",
+     "e": "Boss Lei"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "谢谢",
+     "p": "xièxie",
+     "e": "thank you"
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "……"
+    },
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "爱",
+     "p": "ài",
+     "e": "love"
+    },
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "you"
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 8.65,
+   "end": 12.221,
+   "en_audio": false
+  },
+  {
+   "i": 3,
+   "s": "刘丝雨",
+   "zh": "他的意思是\"非常感谢您\"。美国人比较热情。",
+   "py": "Tā de yìsi shì \"fēicháng gǎnxiè nín\". Měiguó rén bǐjiào rèqíng.",
+   "en": "He means \"thank you very much.\" Americans are… warm.",
+   "tokens": [
+    {
+     "t": "他的",
+     "p": "tā de",
+     "e": "his"
+    },
+    {
+     "t": "意思",
+     "p": "yìsi",
+     "e": "meaning"
+    },
+    {
+     "t": "是",
+     "p": "shì",
+     "e": "is"
+    },
+    {
+     "t": "\""
+    },
+    {
+     "t": "非常",
+     "p": "fēicháng",
+     "e": "very much"
+    },
+    {
+     "t": "感谢",
+     "p": "gǎnxiè",
+     "e": "thank"
+    },
+    {
+     "t": "您",
+     "p": "nín",
+     "e": "you (polite)"
+    },
+    {
+     "t": "。\""
+    },
+    {
+     "t": "美国人",
+     "p": "Měiguó rén",
+     "e": "Americans"
+    },
+    {
+     "t": "比较",
+     "p": "bǐjiào",
+     "e": "rather"
+    },
+    {
+     "t": "热情",
+     "p": "rèqíng",
+     "e": "warm, enthusiastic"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 13.82,
+   "end": 17.959,
+   "en_audio": false
+  },
+  {
+   "i": 4,
+   "s": "安守仁",
+   "zh": "丝雨……我们拿到客户了？",
+   "py": "Sīyǔ… wǒmen ná dào kèhù le?",
+   "en": "Siyu… did we land a client?",
+   "tokens": [
+    {
+     "t": "丝雨",
+     "p": "Sīyǔ",
+     "e": "Siyu"
+    },
+    {
+     "t": "……"
+    },
+    {
+     "t": "我们",
+     "p": "wǒmen",
+     "e": "we"
+    },
+    {
+     "t": "拿到",
+     "p": "ná dào",
+     "e": "got"
+    },
+    {
+     "t": "客户",
+     "p": "kèhù",
+     "e": "client"
+    },
+    {
+     "t": "了",
+     "p": "le",
+     "e": "(done)"
+    },
+    {
+     "t": "？"
+    }
+   ],
+   "start": 19.12,
+   "end": 21.79,
+   "en_audio": false
+  },
+  {
+   "i": 5,
+   "s": "刘丝雨",
+   "zh": "拿到了。十家店。还有你的视频。",
+   "py": "Ná dào le. Shí jiā diàn. Hái yǒu nǐ de shìpín.",
+   "en": "We did. Ten gyms. And your video.",
+   "tokens": [
+    {
+     "t": "拿到了",
+     "p": "ná dào le",
+     "e": "got it"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "十家店",
+     "p": "shí jiā diàn",
+     "e": "ten gyms"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "还有",
+     "p": "hái yǒu",
+     "e": "and also"
+    },
+    {
+     "t": "你的",
+     "p": "nǐ de",
+     "e": "your"
+    },
+    {
+     "t": "视频",
+     "p": "shìpín",
+     "e": "video"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 21.81,
+   "end": 25.101,
+   "en_audio": false
+  },
+  {
+   "i": 6,
+   "s": "刘丝雨",
+   "zh": "营销部门，很满意。",
+   "py": "Yíngxiāo bùmén, hěn mǎnyì.",
+   "en": "The marketing department is very satisfied.",
+   "tokens": [
+    {
+     "t": "营销",
+     "p": "yíngxiāo",
+     "e": "marketing"
+    },
+    {
+     "t": "部门",
+     "p": "bùmén",
+     "e": "department"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "很",
+     "p": "hěn",
+     "e": "very"
+    },
+    {
+     "t": "满意",
+     "p": "mǎnyì",
+     "e": "satisfied"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 25.32,
+   "end": 27.657,
+   "en_audio": false
+  },
+  {
+   "i": 7,
+   "s": "安守仁",
+   "zh": "你好！我要病！很多很多病！",
+   "py": "Nǐ hǎo! Wǒ yào bìng! Hěn duō hěn duō bìng!",
+   "en": "Hello! I want illness! Lots and lots of illness!",
+   "tokens": [
+    {
+     "t": "你好",
+     "p": "nǐ hǎo",
+     "e": "hello"
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "要",
+     "p": "yào",
+     "e": "want"
+    },
+    {
+     "t": "病",
+     "p": "bìng",
+     "e": "illness (4th tone)"
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "很多",
+     "p": "hěn duō",
+     "e": "lots"
+    },
+    {
+     "t": "很多",
+     "p": "hěn duō",
+     "e": "lots"
+    },
+    {
+     "t": "病",
+     "p": "bìng",
+     "e": "illness"
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 28.64,
+   "end": 31.803,
+   "en_audio": false
+  },
+  {
+   "i": 8,
+   "s": "药店阿姨",
+   "zh": "你要冰吧？冰，一声。",
+   "py": "Nǐ yào bīng ba? Bīng, yī shēng.",
+   "en": "You want ICE, right? Bīng. First tone.",
+   "tokens": [
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "you"
+    },
+    {
+     "t": "要",
+     "p": "yào",
+     "e": "want"
+    },
+    {
+     "t": "冰",
+     "p": "bīng",
+     "e": "ice (1st tone)",
+     "target": true
+    },
+    {
+     "t": "吧",
+     "p": "ba",
+     "e": "right?"
+    },
+    {
+     "t": "？"
+    },
+    {
+     "t": "冰",
+     "p": "bīng",
+     "e": "ice",
+     "target": true
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "一声",
+     "p": "yī shēng",
+     "e": "first tone"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 31.96,
+   "end": 34.179,
+   "en_audio": false
+  },
+  {
+   "i": 9,
+   "s": "安守仁",
+   "zh": "听懂了！",
+   "py": "Tīng dǒng le!",
+   "en": "Totally got it!",
+   "tokens": [
+    {
+     "t": "听懂了",
+     "p": "tīng dǒng le",
+     "e": "got it (understood)"
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 34.4,
+   "end": 35.704,
+   "en_audio": false
+  },
+  {
+   "i": 10,
+   "s": "胖哥",
+   "zh": "弱点一：小腿。弱点二：中文。",
+   "py": "Ruòdiǎn yī: xiǎotuǐ. Ruòdiǎn èr: Zhōngwén.",
+   "en": "Weakness one: his calf. Weakness two: Chinese.",
+   "tokens": [
+    {
+     "t": "弱点",
+     "p": "ruòdiǎn",
+     "e": "weakness"
+    },
+    {
+     "t": "一",
+     "p": "yī",
+     "e": "one"
+    },
+    {
+     "t": "："
+    },
+    {
+     "t": "小腿",
+     "p": "xiǎotuǐ",
+     "e": "calf"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "弱点",
+     "p": "ruòdiǎn",
+     "e": "weakness"
+    },
+    {
+     "t": "二",
+     "p": "èr",
+     "e": "two"
+    },
+    {
+     "t": "："
+    },
+    {
+     "t": "中文",
+     "p": "Zhōngwén",
+     "e": "Chinese"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 37.95,
+   "end": 41.478,
+   "en_audio": false
+  },
+  {
+   "i": 11,
+   "s": "瘦哥",
+   "zh": "老板要的weights呢？",
+   "py": "Lǎobǎn yào de weights ne?",
+   "en": "And the weights the boss wanted?",
+   "tokens": [
+    {
+     "t": "老板",
+     "p": "lǎobǎn",
+     "e": "the boss"
+    },
+    {
+     "t": "要的",
+     "p": "yào de",
+     "e": "wanted"
+    },
+    {
+     "t": "weights",
+     "p": "权重",
+     "e": "model weights"
+    },
+    {
+     "t": "呢",
+     "p": "ne",
+     "e": "(and…?)"
+    },
+    {
+     "t": "？"
+    }
+   ],
+   "start": 41.65,
+   "end": 42.919999999999995,
+   "en_audio": false
+  },
+  {
+   "i": 12,
+   "s": "胖哥",
+   "zh": "记好了：七十八公斤。今天打完瘦了两公斤。",
+   "py": "Jì hǎo le: qīshíbā gōngjīn. Jīntiān dǎ wán shòu le liǎng gōngjīn.",
+   "en": "Got it: seventy-eight kilos. Dropped two kilos in today's fight.",
+   "tokens": [
+    {
+     "t": "记好了",
+     "p": "jì hǎo le",
+     "e": "noted"
+    },
+    {
+     "t": "："
+    },
+    {
+     "t": "七十八",
+     "p": "qīshíbā",
+     "e": "seventy-eight"
+    },
+    {
+     "t": "公斤",
+     "p": "gōngjīn",
+     "e": "kilograms"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "今天",
+     "p": "jīntiān",
+     "e": "today"
+    },
+    {
+     "t": "打完",
+     "p": "dǎ wán",
+     "e": "after fighting"
+    },
+    {
+     "t": "瘦了",
+     "p": "shòu le",
+     "e": "got thinner"
+    },
+    {
+     "t": "两",
+     "p": "liǎng",
+     "e": "two"
+    },
+    {
+     "t": "公斤",
+     "p": "gōngjīn",
+     "e": "kilograms"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 42.94,
+   "end": 47.251,
+   "en_audio": false
+  },
+  {
+   "i": 13,
+   "s": "Rex Calloway",
+   "zh": "能预测格斗的AI……把他的地址给我。",
+   "py": "Néng yùcè gédòu de AI… bǎ tā de dìzhǐ gěi wǒ.",
+   "en": "\"An AI that predicts fights… Get me his address.\"",
+   "tokens": [
+    {
+     "t": "能",
+     "p": "néng",
+     "e": "can"
+    },
+    {
+     "t": "预测",
+     "p": "yùcè",
+     "e": "predict"
+    },
+    {
+     "t": "格斗",
+     "p": "gédòu",
+     "e": "fights"
+    },
+    {
+     "t": "的",
+     "p": "de",
+     "e": "(that)"
+    },
+    {
+     "t": "AI"
+    },
+    {
+     "t": "……"
+    },
+    {
+     "t": "把",
+     "p": "bǎ",
+     "e": "(take)"
+    },
+    {
+     "t": "他的",
+     "p": "tā de",
+     "e": "his"
+    },
+    {
+     "t": "地址",
+     "p": "dìzhǐ",
+     "e": "address"
+    },
+    {
+     "t": "给我",
+     "p": "gěi wǒ",
+     "e": "give me"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 51.14,
+   "end": 55.567,
+   "en_audio": true
+  },
+  {
+   "i": 14,
+   "s": "Rex Calloway",
+   "zh": "是时候让他听听我的报价了。",
+   "py": "Shì shíhou ràng tā tīngting wǒ de bàojià le.",
+   "en": "\"Time he heard my offer.\"",
+   "tokens": [
+    {
+     "t": "是时候",
+     "p": "shì shíhou",
+     "e": "it's time"
+    },
+    {
+     "t": "让",
+     "p": "ràng",
+     "e": "let"
+    },
+    {
+     "t": "他",
+     "p": "tā",
+     "e": "him"
+    },
+    {
+     "t": "听听",
+     "p": "tīngting",
+     "e": "hear"
+    },
+    {
+     "t": "我的",
+     "p": "wǒ de",
+     "e": "my"
+    },
+    {
+     "t": "报价",
+     "p": "bàojià",
+     "e": "offer"
+    },
+    {
+     "t": "了",
+     "p": "le",
+     "e": "(now)"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 55.617,
+   "end": 57.686,
+   "en_audio": true
+  }
+ ]
+}

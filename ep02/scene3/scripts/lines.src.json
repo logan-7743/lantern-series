@@ -1,0 +1,170 @@
+[
+ [
+  "03",
+  "rex",
+  "Logan!|350|Big fan.|300|BIG fan.",
+  {
+   "en": true,
+   "rate": "-8%"
+  }
+ ],
+ [
+  "04",
+  "an",
+  "How did you get in my building?",
+  {
+   "en": true
+  }
+ ],
+ [
+  "05",
+  "rex",
+  "I own the building.|350|Bought it this morning.",
+  {
+   "en": true,
+   "rate": "-10%"
+  }
+ ],
+ [
+  "06",
+  "rex",
+  "You're wearing my hat.|450|But you didn't open my envelope.",
+  {
+   "en": true,
+   "rate": "-10%"
+  }
+ ],
+ [
+  "07",
+  "an",
+  "This is YOUR hat?",
+  {
+   "en": true
+  }
+ ],
+ [
+  "09",
+  "rex",
+  "Here's what I'm gonna do for you.",
+  {
+   "en": true,
+   "rate": "-12%"
+  }
+ ],
+ [
+  "10",
+  "rex",
+  "I buy Lantern.|300|All of it.|350|The model,|150|the weights,|200|the little lamp.",
+  {
+   "en": true,
+   "rate": "-10%"
+  }
+ ],
+ [
+  "12",
+  "rex",
+  "Bah chee-en bah!|350|Very...|400|jee-lee!",
+  {
+   "en": true,
+   "rate": "-8%"
+  }
+ ],
+ [
+  "13",
+  "an",
+  "是“八千八”。"
+ ],
+ [
+  "13b",
+  "an",
+  "八千八八。",
+  {
+   "rate": "-30%"
+  }
+ ],
+ [
+  "14",
+  "an",
+  "Eight thousand eight?|450|That's like twelve hundred dollars.",
+  {
+   "en": true
+  }
+ ],
+ [
+  "15",
+  "rex",
+  "AND a hat.",
+  {
+   "en": true,
+   "rate": "-10%"
+  }
+ ],
+ [
+  "18",
+  "si",
+  "你打开了吗？|200|里面是什么？",
+  {
+   "rate": "+6%"
+  }
+ ],
+ [
+  "19",
+  "an",
+  "他想买我们的公司。"
+ ],
+ [
+  "19b",
+  "an",
+  "我|400|我不买。",
+  {
+   "rate": "-18%"
+  }
+ ],
+ [
+  "20",
+  "si",
+  "是“不卖”！|250|四声！",
+  {
+   "rate": "+4%"
+  }
+ ],
+ [
+  "21",
+  "an",
+  "不卖！",
+  {
+   "rate": "+0%"
+  }
+ ],
+ [
+  "22",
+  "rex",
+  "Everybody sells, kid.|500|You've got till Friday.",
+  {
+   "en": true,
+   "rate": "-14%"
+  }
+ ],
+ [
+  "23",
+  "rex",
+  "Keep the hat.",
+  {
+   "en": true,
+   "rate": "-12%"
+  }
+ ],
+ [
+  "24",
+  "si",
+  "守仁？|300|谁在你家？",
+  {
+   "rate": "+4%"
+  }
+ ],
+ [
+  "25",
+  "an",
+  "丝雨|400|我觉得|450|我们有麻烦了。"
+ ]
+]

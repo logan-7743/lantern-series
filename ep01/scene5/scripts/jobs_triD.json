@@ -1,0 +1,12 @@
+[
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene5/gen/trihero_A3.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene5/prompts/trihero_A3.txt",
+  "size": "1536x1024",
+  "quality": "high",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene5/gen/trihero_A2.png"
+  ],
+  "fidelity": "high"
+ }
+]

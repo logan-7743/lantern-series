@@ -1,0 +1,12 @@
+[
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep01/gen/sheet_logan2.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep01/prompts/sheet_logan2.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-illustrated/cast/logan/sheet_logan.png"
+  ],
+  "fidelity": "high"
+ }
+]

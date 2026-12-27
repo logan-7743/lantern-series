@@ -1,0 +1,60 @@
+[
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene3/gen/v_ext.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene3/prompts/v_ext.txt",
+  "size": "1536x1024",
+  "quality": "medium"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene3/gen/z_palm.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene3/prompts/z_palm.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene3/gen/z_phone.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene3/gen/lei_reach.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene3/prompts/lei_reach.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene3/gen/lei_a.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene3/gen/lei_feint.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene3/prompts/lei_feint.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene3/gen/lei_a.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/gen/sheet_lei.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene3/gen/lei_cup.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene3/prompts/lei_cup.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene3/gen/lei_a.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/gen/sheet_lei.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene3/gen/guard_floor.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene3/prompts/guard_floor.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene3/gen/guard.png"
+  ],
+  "fidelity": "high"
+ }
+]

@@ -1,0 +1,13 @@
+[
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene1/gen/crops/hugt_open.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene1/prompts/hugt_open.txt",
+  "size": "1024x1024",
+  "quality": "low",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene1/gen/crops/hugt_open_base.png"
+  ],
+  "mask": "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene1/gen/crops/hugt_open_mask.png",
+  "fidelity": "high"
+ }
+]

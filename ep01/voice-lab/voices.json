@@ -1,0 +1,21 @@
+{
+  "_about": "Drop-in voice cast from the Dec 25 voice-lab. Chosen by measurement (pitch range, pauses, STT round trip, timing events) and not yet by ear: listen to compare.mp3 first. All voices here return word timings AND visemes on the F0 resource in eastus. Nothing here costs money on F0.",
+  "_defaults": {
+    "silence": { "Sentenceboundary-exact": 0, "Tailing-exact": 80 },
+    "note": "With Sentenceboundary-exact=0 a |200| break is about 0.25 s of real silence. Without it, '！|200|' comes out as 0.75-0.9 s on standard voices."
+  },
+  "an":   { "name": "安守仁", "voice": "en-US-BrianMultilingualNeural", "kind": "multilingual", "zhRate": "-7%", "lineRecipes": { "gag_word": "break 250 ms before the wrong word; zhRate -10%", "fake_confident": "rate +8% pitch +8%", "drained": "rate -24% pitch -10% volume -15%" },
+            "forced": { "听懂了": "ting 1 dong 3 le 4", "头子": "tou 2 zi 5", "病": "bing 4", "退": "tui 4" }, "alt": "en-US-AndrewMultilingualNeural (wider pitch range, different timbre: a recast)" },
+  "si":   { "name": "丝雨", "voice": "zh-CN-XiaochenNeural", "kind": "standard", "styles": { "vlog": { "style": "livecommercial", "deg": 1.8, "rate": "+8%", "pitch": "+4%" }, "deadpan": { "rate": "+2%" }, "deadpan_tag": { "rate": "-14%", "pitch": "-6%", "volume": "-10%" } },
+            "whisper": { "voice": "zh-CN-XiaoxiaoNeural", "style": "whispering", "deg": 1.5, "pitch": "-4%" }, "forced": { "投资": "tou 2 zi 1", "头子": "tou 2 zi 5" }, "alt": "zh-CN-XiaoyuMultilingualNeural (about twice the pitch range, a recast)" },
+  "siEN": { "name": "丝雨", "voice": "zh-CN-XiaochenMultilingualNeural", "kind": "multilingual" },
+  "lei":  { "name": "雷总", "voice": "zh-CN-YunjianNeural", "kind": "standard", "pitch": "-6%", "styles": { "cold": { "style": "serious", "deg": 1.5, "rate": "-6%", "pitch": "-6%" }, "scorn": { "style": "disgruntled", "deg": 2, "rate": "+2%", "pitch": "-2%" }, "angry": { "style": "angry", "deg": 1.6, "rate": "-4%", "pitch": "-4%" },
+            "shout": { "style": "angry", "deg": 2, "rate": "+12%", "pitch": "+4%", "volume": "+20%" }, "laugh": { "style": "cheerful", "deg": 2, "rate": "+6%", "pitch": "-12%" }, "warm": { "style": "cheerful", "deg": 1.2, "pitch": "-14%" } } },
+  "biao": { "name": "阿彪", "voice": "zh-CN-YunfengNeural", "kind": "standard", "pitch": "-3%", "styles": { "confused_question": { "rate": "-6%", "note": "needs 吗 at the end of the line to rise; see REPORT" } } },
+  "pang": { "name": "胖哥", "voice": "zh-CN-Yunfan:DragonHDLatestNeural", "kind": "dragonhd", "rate": "-6%", "params": "temperature=0.6", "takes": 3, "note": "HD output differs every call and sometimes drops or swaps a word: make 3 takes, keep the one whose STT matches. No pitch control on HD." },
+  "shou": { "name": "瘦哥", "voice": "zh-CN-YunxiaoMultilingualNeural", "kind": "multilingual", "pitch": "+4%", "note": "replaces both zh-CN-YunhaoNeural and the one-line zh-CN-YunyiMultilingualNeural (line 098), so he is one voice", "alt": "zh-CN-YunjieNeural" },
+  "rex":  { "name": "神秘老板", "voice": "en-US-Davis:DragonHDLatestNeural", "kind": "dragonhd", "rate": "-12%", "takes": 3, "note": "unchanged. Do not use inline [whispering] tags: one take dropped a whole sentence." },
+  "boss": { "name": "面馆老板", "voice": "zh-CN-liaoning-YunbiaoNeural", "kind": "standard", "pitch": "-2%", "note": "unchanged; no styles exist for dialect voices" },
+  "ayi":  { "name": "药店阿姨", "voice": "zh-CN-XiaomoNeural", "kind": "standard", "role": "OlderAdultFemale", "pitch": "-4%", "note": "not tested" },
+  "taxi": { "name": "无人出租车", "voice": "zh-CN-XiaoxiaoNeural", "kind": "standard", "pitch": "+12%", "note": "not tested" }
+}

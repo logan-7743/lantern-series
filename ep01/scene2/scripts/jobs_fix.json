@@ -1,0 +1,91 @@
+[
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/gen/crops/tired_wave.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/prompts/tired_wave.txt",
+  "size": "1024x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/gen/crops/tired_wave_base.png"
+  ],
+  "mask": "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/gen/crops/tired_wave_mask.png",
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/gen/crops/fork_stab.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/prompts/fork_stab.txt",
+  "size": "1024x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/gen/crops/fork_stab_base.png"
+  ],
+  "mask": "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/gen/crops/fork_stab_mask.png",
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/gen/crops/nerd_wave.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/prompts/nerd_wave.txt",
+  "size": "1024x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/gen/crops/nerd_wave_base.png"
+  ],
+  "mask": "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/gen/crops/nerd_wave_mask.png",
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/gen/crops/spoon_in.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/prompts/spoon_in.txt",
+  "size": "1024x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/gen/crops/spoon_in_base.png"
+  ],
+  "mask": "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/gen/crops/spoon_in_mask.png",
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/gen/crops/egg_clean.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/prompts/egg_clean.txt",
+  "size": "1024x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/gen/crops/egg_clean_base.png"
+  ],
+  "mask": "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/gen/crops/egg_clean_mask.png",
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/gen/crops/sink_flick.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/prompts/sink_flick.txt",
+  "size": "1024x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/gen/crops/sink_flick_base.png"
+  ],
+  "mask": "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/gen/crops/sink_flick_mask.png",
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/gen/crops/scis_nn.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/prompts/scis_nn.txt",
+  "size": "1024x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/gen/crops/scis_nn_base.png"
+  ],
+  "mask": "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/gen/crops/scis_nn_mask.png",
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/gen/n_wipe.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/prompts/n_wipe.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/gen/sheet_logan2.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene1/gen/logan_cash.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/gen/n_wide.png"
+  ],
+  "fidelity": "high"
+ }
+]

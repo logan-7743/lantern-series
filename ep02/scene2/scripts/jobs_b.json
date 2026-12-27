@@ -1,0 +1,87 @@
+[
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep02/scene2/gen/l_slump.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep02/scene2/prompts/l_slump.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep02/ref/logan_ep02_outfit.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/gen/n_tired.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep02/scene2/gen/l_trophy.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep02/scene2/gen/l_rich.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep02/scene2/prompts/l_rich.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep02/ref/logan_ep02_outfit.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/gen/n_tired.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep02/scene2/gen/l_trophy.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep02/scene2/gen/l_rect.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep02/scene2/prompts/l_rect.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep02/ref/logan_ep02_outfit.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/gen/n_tired.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep02/scene2/gen/l_trophy.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep02/scene2/gen/l_yes.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep02/scene2/prompts/l_yes.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep02/ref/logan_ep02_outfit.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/gen/n_tired.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep02/scene2/gen/l_trophy.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep02/scene2/gen/l_small.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep02/scene2/prompts/l_small.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep02/ref/logan_ep02_outfit.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/gen/n_tired.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep02/scene2/gen/l_trophy.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep02/scene2/gen/l_nod.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep02/scene2/prompts/l_nod.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep02/ref/logan_ep02_outfit.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/gen/n_tired.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep02/scene2/gen/l_trophy.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep02/scene2/gen/l_plant.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep02/scene2/prompts/l_plant.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep02/ref/logan_ep02_outfit.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/gen/n_tired.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep02/scene2/gen/l_trophy.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/gen/n_faceplant.png"
+  ],
+  "fidelity": "high"
+ }
+]

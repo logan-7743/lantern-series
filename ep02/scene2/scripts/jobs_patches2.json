@@ -1,0 +1,13 @@
+[
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep02/scene2/gen/crops/rect_open.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep02/scene2/prompts/rect_open.txt",
+  "size": "1024x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep02/scene2/gen/crops/rect_open_base.png"
+  ],
+  "mask": "/Users/loganbishop/Documents/Personal/lantern-series/ep02/scene2/gen/crops/rect_open_mask.png",
+  "fidelity": "high"
+ }
+]

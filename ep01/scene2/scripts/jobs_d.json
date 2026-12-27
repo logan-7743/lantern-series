@@ -1,0 +1,60 @@
+[
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/gen/n_fork.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/prompts/n_fork.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/gen/sheet_logan2.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene1/gen/logan_cash.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/gen/n_wide.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/gen/n_offend.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/prompts/n_offend.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/gen/n_owner.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/gen/n_wide.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/gen/n_fist.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/prompts/n_fist.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/gen/sheet_logan2.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene1/gen/logan_cash.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/gen/n_wide.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/gen/n_scissor.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/prompts/n_scissor.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/gen/sheet_logan2.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene1/gen/logan_cash.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/gen/n_wide.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/gen/n_spoon.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/prompts/n_spoon.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/gen/n_wide.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/gen/n_owner.png"
+  ],
+  "fidelity": "high"
+ }
+]

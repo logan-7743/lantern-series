@@ -1,0 +1,49 @@
+[
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/gen/n_yawn.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/prompts/n_yawn.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/gen/sheet_logan2.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene1/gen/logan_cash.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/gen/n_wide_empty.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/gen/n_jet.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/prompts/n_jet.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/gen/sheet_logan2.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene1/gen/logan_cash.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/gen/n_wide_empty.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/gen/n_thank.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/prompts/n_thank.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/gen/sheet_logan2.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene1/gen/logan_cash.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/gen/n_wide.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/gen/n_pokeplant.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/prompts/n_pokeplant.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/gen/n_faceplant.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/gen/n_siyu2.png"
+  ],
+  "fidelity": "high"
+ }
+]

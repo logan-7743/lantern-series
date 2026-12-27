@@ -1,0 +1,57 @@
+[
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/gen/crops/tired_eyes.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/prompts/tired_eyes.txt",
+  "size": "1024x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/gen/crops/tired_eyes_base.png"
+  ],
+  "mask": "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/gen/crops/tired_eyes_mask.png",
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/gen/crops/fork_eyes.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/prompts/fork_eyes.txt",
+  "size": "1024x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/gen/crops/fork_eyes_base.png"
+  ],
+  "mask": "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/gen/crops/fork_eyes_mask.png",
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/gen/crops/fist_eyes.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/prompts/fist_eyes.txt",
+  "size": "1024x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/gen/crops/fist_eyes_base.png"
+  ],
+  "mask": "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/gen/crops/fist_eyes_mask.png",
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/gen/crops/nerd_eyes.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/prompts/nerd_eyes.txt",
+  "size": "1024x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/gen/crops/nerd_eyes_base.png"
+  ],
+  "mask": "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/gen/crops/nerd_eyes_mask.png",
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/gen/crops/wipe_eyes.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/prompts/wipe_eyes.txt",
+  "size": "1024x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/gen/crops/wipe_eyes_base.png"
+  ],
+  "mask": "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/gen/crops/wipe_eyes_mask.png",
+  "fidelity": "high"
+ }
+]

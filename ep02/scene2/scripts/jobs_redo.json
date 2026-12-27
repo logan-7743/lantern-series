@@ -1,0 +1,25 @@
+[
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep02/scene2/gen/s_yell.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep02/scene2/prompts/s_yell.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/gen/n_siyu.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep02/scene2/gen/l_plant.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep02/scene2/gen/o_towel.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep02/scene2/prompts/o_towel.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/gen/n_owner.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep02/scene2/gen/l_plant.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep02/ref/logan_ep02_outfit.png"
+  ],
+  "fidelity": "high"
+ }
+]

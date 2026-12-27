@@ -1,0 +1,62 @@
+# 《玉米地来的老外》: Season 1 arc, "The Gym Ladder"
+
+**DRAFT for Logan.** Builds on ep01-script.md.
+
+## The goal
+灯笼AI needs money and proof that 灯 (Lantern) works. The biggest prize in fighting is the **全球格斗冠军赛 Global Fighting Championship (GFC)**, the dream contract every fighter wants. Logan has two goals:
+1. Sign Lantern as the GFC's official AI scouting system, which would save the company.
+2. Secretly, get an GFC tryout himself.
+
+To get there, he and 丝雨 work their way up a ladder of grungy local gyms. Every gym is a new client, a new fight style and a new language disaster.
+
+## Recurring characters (fictional, inspired by real archetypes)
+
+| Character | Inspired by (type) | Who they are on the show |
+|---|---|---|
+| **Rex Calloway** | The billionaire fight promoter | Bald, black suit, sunglasses indoors, runs the GFC and a ridiculous slap-fighting side league. Catchphrase: "Here's what I'm gonna do for you." **Season villain:** he offers to buy 灯笼AI for ¥8,888 and a free hat, and when Logan refuses, he quietly funds Mirror Tech and the spies. |
+| **铁兰 Tiě Lán, "the Iron Orchid"** | A Chinese women's strawweight world champ | Small-town girl turned unstoppable champion. Explosive striker, calm and deadpan, terrifying. Treats Logan like a lost puppy, then tests him for real. Mentor, and eventually an ally against Rex. |
+| **陆野 Lù Yě** | A young, flashy Chinese bantamweight star | Cocky, quick hands, a kickboxing background, millions of followers. First a rival who embarrasses Logan in a sparring session, then a frenemy. 丝雨 wants a collab video with him. |
+| **白师父 Bái shīfu** | The 1980s kung-fu movie legend | A retired action star who did all his own stunts. Slightly offended that kung fu doesn't win cage fights. Becomes Logan's oddball coach, mixing movie moves with modern MMA: "A flying kick is a flying knee if you believe hard enough." |
+| **雷总** | (from Ep 1) | Iron Fist gym chain. The first client, with connections to the GFC. |
+| **周子豪 + 胖哥 & 瘦哥** | (from Ep 1) | The rival startup and its spies. They're secretly bankrolled by Rex. |
+
+## Season 1: 10 episodes, about 5 min each
+
+| # | Title | Gym and setting | MMA focus | Language gag (core) |
+|---|---|---|---|---|
+| 1 | 听懂了 Totally Got It | Iron Fist HQ (corporate cage) | calf kicks, Philly shell, double leg, flying triangle | 投资/头子, 认输/认识 |
+| 2 | 我请客 My Treat | A wrestling gym in an underground parking garage | single legs, cage-wall wrestling | fighting over the bill: 我请客 vs 请我客 |
+| 3 | 泰拳面馆 Muay Thai Noodles | A Muay Thai gym above a noodle shop | teeps, clinch knees, checking kicks | 面 miàn vs 免 miǎn ("noodles" vs "free") |
+| 4 | 老年柔道 Senior Judo | A judo club of 70-year-olds who throw Logan around | grips, hip throws, breakfalls | respect forms 您 vs 你, age and politeness |
+| 5 | 八千八 ¥8,888 | Rex Calloway's yacht party | (no fight: Logan "fights" a lowball offer) | numbers, lucky 8, negotiating; Logan meets 白师父 at the party, washing dishes |
+| 6 | 偷权重 Steal the Weights | The spies weigh Logan in his sleep | leg-lock entries vs a sneaky submission guy | 权重/体重 returns; measure words |
+| 7 | 陆野 | 陆野's influencer gym (ring lights everywhere) | speed, feints, Logan gets humbled | internet slang: 绝绝子, 破防了 |
+| 8 | 白师父 | 白师父's rooftop with wooden dummies | training montage: movie kung fu becomes real MMA | idioms (成语) taught as "secret techniques" |
+| 9 | 铁兰 | The national team training centre | getting "tested" by the champ | tones under pressure: she makes him spar and speak |
+| 10 | 巅峰 Summit | The GFC tryout and pitch on the same night | the full Logan toolbox | Logan pitches in Chinese with almost no mistakes, then says ONE wrong word at the worst moment. Reveal: Rex funded Mirror Tech. Cliffhanger. |
+
+## Running gags across the season
+- **Glasses off, handed to 丝雨 without looking** before every fight. The one time she isn't there, he hands them to a stranger.
+- **The 假装听懂 counter** ("times faked understanding") goes up every episode.
+- **丝雨 eggs him into stupid things for content,** and the REC dot appears in the corner whenever she's filming.
+- **Lantern can't predict Logan:** not in fights, not when he speaks Chinese.
+- **The spies keep misunderstanding tech words** and record Logan's weight, his shoe size, his favourite noodles.
+- **"No, I didn't grow up on a farm" … "My uncle has a farm."**
+- **Every gym boss challenges him** before they'll sign.
+
+## Rules for the real-inspired characters
+- Different name, different look. They're archetypes, not portraits.
+- The fighters stay heroic and likeable. Only the cartoon promoter is a villain, and his schemes are absurd (a slap-fighting league, the ¥8,888 offer), so it reads as parody.
+- No real league or brand logos. In dialogue, "the big leagues" is fine.
+- If Logan ever meets a real fighter, a consented cameo is the upgrade.
+
+---
+
+## Logan's direction notes (Dec 25)
+
+- **Spies:** Rex Calloway (the promoter, a stand-in based on a real promoter) is the one sending 胖哥 and 瘦哥 from Ep 1. In Ep 1 he's a shadow until the cliffhanger reveal. 周子豪 and Mirror Tech are no longer in Ep 1; bring them in later as a separate rival (possibly also bankrolled by Rex) if we still want them.
+- **Clients aren't villains.** 雷总 is a real client 丝雨 tracked down. The early episodes are about actually getting business: gym by gym, client by client.
+- **Big arc beat (later in the season):** Rex offers to buy 灯笼AI for a lowball price and Logan turns him down. Rex sends goons to steal the tech, and Logan uses Lantern's motion prediction to defend himself (Lantern predicting the goons' attacks in a real fight). It's the payoff of the "Lantern as security" hook.
+- **Side-track episodes**, anime filler style: 丝雨 takes Logan exploring China, with pandas, monkeys stealing his phone, mountains and food. One of these is where he meets 白师父 (the stand-in for an 80s kung-fu film star).
+- **Pacing:** win business first; the Rex conflict escalates slowly.
+- **Open question:** the Ep 1 cliffhanger currently leaves Rex's gold GFC envelope (the offer) at Logan's door, with Ep 2 as 《八千八》. That moves the ¥8,888 offer from Ep 5 to Ep 2. The alternative: the envelope is an invite to the yacht party, the offer happens in Ep 5, and Ep 2 stays 《我请客》.

@@ -1,0 +1,13 @@
+[
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene1/gen/crops/umm_face.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene1/prompts/umm_face.txt",
+  "size": "1024x1024",
+  "quality": "low",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene1/gen/crops/umm_face_base.png"
+  ],
+  "mask": "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene1/gen/crops/umm_face_mask.png",
+  "fidelity": "high"
+ }
+]

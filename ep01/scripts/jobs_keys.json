@@ -1,0 +1,34 @@
+[
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep01/gen/key_pitch.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep01/prompts/key_pitch.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/gen/sheet_lei.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/gen/sheet_logan2.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep01/gen/key_triangle.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep01/prompts/key_triangle.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/gen/sheet_logan2.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/gen/sheet_biao.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep01/gen/key_airport.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep01/prompts/key_airport.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-illustrated/gen/sheet_siyu.png"
+  ],
+  "fidelity": "high"
+ }
+]

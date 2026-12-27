@@ -1,0 +1,35 @@
+[
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene1/gen/crops/lcage_open2.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene1/prompts/lcage_open2.txt",
+  "size": "1024x1024",
+  "quality": "low",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene1/gen/crops/lcage_open2_base.png"
+  ],
+  "mask": "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene1/gen/crops/lcage_open2_mask.png",
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene1/gen/crops/plead_open2.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene1/prompts/plead_open2.txt",
+  "size": "1024x1024",
+  "quality": "low",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene1/gen/crops/plead_open2_base.png"
+  ],
+  "mask": "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene1/gen/crops/plead_open2_mask.png",
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene1/gen/crops/hug_open2.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene1/prompts/hug_open2.txt",
+  "size": "1024x1024",
+  "quality": "low",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene1/gen/crops/hug_open2_base.png"
+  ],
+  "mask": "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene1/gen/crops/hug_open2_mask.png",
+  "fidelity": "high"
+ }
+]

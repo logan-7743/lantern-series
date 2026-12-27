@@ -1,0 +1,14 @@
+[
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene5/gen/tri_locked3.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene5/prompts/tri_locked3.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene5/gen/tri_locked2.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/gen/sheet_biao.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/gen/sheet_logan2.png"
+  ],
+  "fidelity": "high"
+ }
+]

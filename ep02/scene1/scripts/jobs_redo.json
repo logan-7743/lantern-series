@@ -1,0 +1,13 @@
+[
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep02/scene1/gen/logan_ok.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep02/scene1/prompts/logan_ok.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep02/scene1/gen/logan_phone.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep02/scene1/gen/logan_grin.png"
+  ],
+  "fidelity": "high"
+ }
+]

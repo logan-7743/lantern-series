@@ -1,0 +1,13 @@
+[
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/gen/n_pluck.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/prompts/n_pluck.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/gen/n_nerd.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/gen/n_siyu2.png"
+  ],
+  "fidelity": "high"
+ }
+]

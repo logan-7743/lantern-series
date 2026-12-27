@@ -1,0 +1,31 @@
+[
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene6/gen/apt_desk.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene6/prompts/apt_desk.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/gen/sheet_logan2.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene1/gen/logan_cash.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/gen/prop_lantern.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene6/gen/apt_door.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene6/prompts/apt_door.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/gen/sheet_logan2.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene1/gen/logan_cash.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene6/gen/mat_insert.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene6/prompts/mat_insert.txt",
+  "size": "1536x1024",
+  "quality": "medium"
+ }
+]

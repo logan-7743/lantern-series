@@ -1,0 +1,42 @@
+[
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep01/gen/sheet_lei.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep01/prompts/sheet_lei.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-illustrated/gen/sheet_siyu.png"
+  ],
+  "fidelity": "low"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep01/gen/sheet_zhou.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep01/prompts/sheet_zhou.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-illustrated/gen/sheet_siyu.png"
+  ],
+  "fidelity": "low"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep01/gen/sheet_biao.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep01/prompts/sheet_biao.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-illustrated/gen/sheet_siyu.png"
+  ],
+  "fidelity": "low"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep01/gen/sheet_spies.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep01/prompts/sheet_spies.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-illustrated/gen/sheet_siyu.png"
+  ],
+  "fidelity": "low"
+ }
+]

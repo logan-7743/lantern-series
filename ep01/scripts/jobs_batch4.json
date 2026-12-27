@@ -1,0 +1,30 @@
+[
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep01/gen/prop_lantern.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep01/prompts/prop_lantern.txt",
+  "size": "1024x1024",
+  "quality": "medium"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep01/gen/key_tri_entry.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep01/prompts/key_tri_entry.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/gen/sheet_logan2.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/gen/sheet_biao.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep01/gen/key_tri_locked.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep01/prompts/key_tri_locked.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/gen/sheet_logan2.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/gen/sheet_biao.png"
+  ],
+  "fidelity": "high"
+ }
+]

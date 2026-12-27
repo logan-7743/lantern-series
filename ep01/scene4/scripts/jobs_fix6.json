@@ -1,0 +1,13 @@
+[
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene4/gen/biao_confused_v2.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene4/prompts/biao_confused_v2.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene4/gen/biao_confused.png"
+  ],
+  "fidelity": "high",
+  "mask": "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene4/gen/masks/bconf_door.png"
+ }
+]

@@ -1,0 +1,46 @@
+[
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep02/scene1/gen/logan_grin.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep02/scene1/prompts/logan_grin.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene6/gen/apt_desk.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene1/gen/logan_cash.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep02/scene1/gen/kid_point.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep02/scene1/prompts/kid_point.txt",
+  "size": "1536x1024",
+  "quality": "medium"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep02/scene1/gen/auntie.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep02/scene1/prompts/auntie.txt",
+  "size": "1536x1024",
+  "quality": "medium"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep02/scene1/gen/siyu_desk.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep02/scene1/prompts/siyu_desk.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene1/gen/siyu_ring.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene4/gen/siyu_cage.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep02/scene1/gen/cap_cover.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep02/scene1/prompts/cap_cover.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep02/scene1/gen/env_cu.png"
+  ],
+  "fidelity": "high"
+ }
+]

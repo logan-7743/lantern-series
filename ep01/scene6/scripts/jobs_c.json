@@ -1,0 +1,22 @@
+[
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene6/gen/rex_screens.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene6/prompts/rex_screens.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene3/gen/boss_sky.png"
+  ],
+  "fidelity": "low"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene6/gen/rex_face.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene6/prompts/rex_face.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene3/gen/boss_sky.png"
+  ],
+  "fidelity": "low"
+ }
+]

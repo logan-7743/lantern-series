@@ -1,0 +1,24 @@
+[
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene4/gen/glasses_hand_v2.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene4/prompts/glasses_hand_v2.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene4/gen/glasses_hand.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene4/gen/ext_out.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene4/prompts/ext_out.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene3/gen/ext_steps.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/gen/sheet_logan2.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene4/gen/siyu_steps.png"
+  ],
+  "fidelity": "high"
+ }
+]

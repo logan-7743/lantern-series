@@ -1,0 +1,859 @@
+{
+ "id": "ep02-scene2",
+ "kind": "theater-video",
+ "title": "玉米地来的老外 · 第2集 · 第二场 (scene 2)",
+ "duration": 87.98,
+ "targets": [
+  "一样",
+  "信封",
+  "又",
+  "够",
+  "害怕",
+  "忘不了",
+  "打开",
+  "记得"
+ ],
+ "cues": [
+  {
+   "i": 0,
+   "s": "安守仁",
+   "zh": "老板！你记得我！",
+   "py": "Lǎobǎn! Nǐ jìde wǒ!",
+   "en": "Boss! You remember me!",
+   "tokens": [
+    {
+     "t": "老板",
+     "p": "lǎobǎn",
+     "e": "boss"
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "you"
+    },
+    {
+     "t": "记得",
+     "p": "jìde",
+     "e": "remember",
+     "target": true
+    },
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "me"
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 18.1,
+   "end": 20.024,
+   "en_audio": false
+  },
+  {
+   "i": 1,
+   "s": "面馆老板",
+   "zh": "忘不了。",
+   "py": "Wàng bu liǎo.",
+   "en": "Couldn't forget.",
+   "tokens": [
+    {
+     "t": "忘不了",
+     "p": "wàng bu liǎo",
+     "e": "can't forget",
+     "target": true
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 20.63,
+   "end": 22.449,
+   "en_audio": false
+  },
+  {
+   "i": 2,
+   "s": "刘丝雨",
+   "zh": "十家店，一天。我们做到了。",
+   "py": "Shí jiā diàn, yì tiān. Wǒmen zuò dào le.",
+   "en": "Ten gyms, one day. We did it.",
+   "tokens": [
+    {
+     "t": "十家店",
+     "p": "shí jiā diàn",
+     "e": "ten gyms"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "一天",
+     "p": "yì tiān",
+     "e": "one day"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "我们",
+     "p": "wǒmen",
+     "e": "we"
+    },
+    {
+     "t": "做到",
+     "p": "zuò dào",
+     "e": "did it, managed"
+    },
+    {
+     "t": "了",
+     "p": "le",
+     "e": "(done)"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 23.63,
+   "end": 26.557,
+   "en_audio": false
+  },
+  {
+   "i": 3,
+   "s": "安守仁",
+   "zh": "我的腿……我的眼睛……我的全部……都疼。",
+   "py": "Wǒ de tuǐ… wǒ de yǎnjing… wǒ de quánbù… dōu téng.",
+   "en": "My leg… my eye… my everything… hurts.",
+   "tokens": [
+    {
+     "t": "我的",
+     "p": "wǒ de",
+     "e": "my"
+    },
+    {
+     "t": "腿",
+     "p": "tuǐ",
+     "e": "leg"
+    },
+    {
+     "t": "……"
+    },
+    {
+     "t": "我的",
+     "p": "wǒ de",
+     "e": "my"
+    },
+    {
+     "t": "眼睛",
+     "p": "yǎnjing",
+     "e": "eye"
+    },
+    {
+     "t": "……"
+    },
+    {
+     "t": "我的",
+     "p": "wǒ de",
+     "e": "my"
+    },
+    {
+     "t": "全部",
+     "p": "quánbù",
+     "e": "everything"
+    },
+    {
+     "t": "……"
+    },
+    {
+     "t": "都",
+     "p": "dōu",
+     "e": "all"
+    },
+    {
+     "t": "疼",
+     "p": "téng",
+     "e": "hurts"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 27.143,
+   "end": 31.535,
+   "en_audio": false
+  },
+  {
+   "i": 4,
+   "s": "刘丝雨",
+   "zh": "雷总很满意。现在我们的钱够两个月了。",
+   "py": "Léi zǒng hěn mǎnyì. Xiànzài wǒmen de qián gòu liǎng ge yuè le.",
+   "en": "Boss Lei is very happy. Now we have enough money for two months.",
+   "tokens": [
+    {
+     "t": "雷总",
+     "p": "Léi zǒng",
+     "e": "Boss Lei"
+    },
+    {
+     "t": "很",
+     "p": "hěn",
+     "e": "very"
+    },
+    {
+     "t": "满意",
+     "p": "mǎnyì",
+     "e": "satisfied"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "现在",
+     "p": "xiànzài",
+     "e": "now"
+    },
+    {
+     "t": "我们的",
+     "p": "wǒmen de",
+     "e": "our"
+    },
+    {
+     "t": "钱",
+     "p": "qián",
+     "e": "money"
+    },
+    {
+     "t": "够",
+     "p": "gòu",
+     "e": "enough",
+     "target": true
+    },
+    {
+     "t": "两个月",
+     "p": "liǎng ge yuè",
+     "e": "two months"
+    },
+    {
+     "t": "了",
+     "p": "le",
+     "e": "(now)"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 31.973,
+   "end": 35.854,
+   "en_audio": false
+  },
+  {
+   "i": 5,
+   "s": "安守仁",
+   "zh": "六十天。我们发财了。",
+   "py": "Liùshí tiān. Wǒmen fācái le.",
+   "en": "Sixty days. We're rich.",
+   "tokens": [
+    {
+     "t": "六十天",
+     "p": "liùshí tiān",
+     "e": "sixty days"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "我们",
+     "p": "wǒmen",
+     "e": "we"
+    },
+    {
+     "t": "发财",
+     "p": "fācái",
+     "e": "get rich"
+    },
+    {
+     "t": "了",
+     "p": "le",
+     "e": "(now)"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 37.099,
+   "end": 39.513,
+   "en_audio": true
+  },
+  {
+   "i": 6,
+   "s": "安守仁",
+   "zh": "丝雨……昨天晚上，有人在我门口……",
+   "py": "Sīyǔ… zuótiān wǎnshang, yǒu rén zài wǒ ménkǒu…",
+   "en": "Siyu… last night, at my door, someone…",
+   "tokens": [
+    {
+     "t": "丝雨",
+     "p": "Sīyǔ",
+     "e": "Siyu"
+    },
+    {
+     "t": "……"
+    },
+    {
+     "t": "昨天",
+     "p": "zuótiān",
+     "e": "yesterday"
+    },
+    {
+     "t": "晚上",
+     "p": "wǎnshang",
+     "e": "night"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "有人",
+     "p": "yǒu rén",
+     "e": "someone"
+    },
+    {
+     "t": "在",
+     "p": "zài",
+     "e": "at"
+    },
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "my"
+    },
+    {
+     "t": "门口",
+     "p": "ménkǒu",
+     "e": "door"
+    },
+    {
+     "t": "……"
+    }
+   ],
+   "start": 39.859,
+   "end": 43.382999999999996,
+   "en_audio": false
+  },
+  {
+   "i": 7,
+   "s": "安守仁",
+   "zh": "……放了一个……Ummm……信……袋子？",
+   "py": "…fàng le yí ge… Ummm… xìn… dàizi?",
+   "en": "…left a… ummm… letter… bag?",
+   "tokens": [
+    {
+     "t": "……"
+    },
+    {
+     "t": "放了",
+     "p": "fàng le",
+     "e": "put, left"
+    },
+    {
+     "t": "一个",
+     "p": "yí ge",
+     "e": "a"
+    },
+    {
+     "t": "……"
+    },
+    {
+     "t": "Ummm"
+    },
+    {
+     "t": "……"
+    },
+    {
+     "t": "信",
+     "p": "xìn",
+     "e": "letter"
+    },
+    {
+     "t": "……"
+    },
+    {
+     "t": "袋子",
+     "p": "dàizi",
+     "e": "bag"
+    },
+    {
+     "t": "？"
+    }
+   ],
+   "start": 43.403,
+   "end": 46.783,
+   "en_audio": false
+  },
+  {
+   "i": 8,
+   "s": "刘丝雨",
+   "zh": "信封。",
+   "py": "Xìnfēng.",
+   "en": "An envelope.",
+   "tokens": [
+    {
+     "t": "信封",
+     "p": "xìnfēng",
+     "e": "envelope",
+     "target": true
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 47.369,
+   "end": 48.322,
+   "en_audio": false
+  },
+  {
+   "i": 9,
+   "s": "安守仁",
+   "zh": "对！信封。金色的。上面写着 GFC。",
+   "py": "Duì! Xìnfēng. Jīnsè de. Shàngmiàn xiězhe GFC.",
+   "en": "Yes! An envelope. Gold. It says GFC on it.",
+   "tokens": [
+    {
+     "t": "对",
+     "p": "duì",
+     "e": "right"
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "信封",
+     "p": "xìnfēng",
+     "e": "envelope",
+     "target": true
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "金色的",
+     "p": "jīnsè de",
+     "e": "gold-coloured"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "上面",
+     "p": "shàngmiàn",
+     "e": "on it"
+    },
+    {
+     "t": "写着",
+     "p": "xiězhe",
+     "e": "is written"
+    },
+    {
+     "t": " GFC"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 48.779,
+   "end": 53.191,
+   "en_audio": false
+  },
+  {
+   "i": 10,
+   "s": "刘丝雨",
+   "zh": "GFC？！全球格斗冠军赛？！你打开了吗？！",
+   "py": "GFC?! Quánqiú Gédòu Guànjūnsài?! Nǐ dǎkāi le ma?!",
+   "en": "GFC?! The Global Fighting Championship?! Did you OPEN it?!",
+   "tokens": [
+    {
+     "t": "GFC"
+    },
+    {
+     "t": "？！"
+    },
+    {
+     "t": "全球",
+     "p": "quánqiú",
+     "e": "global"
+    },
+    {
+     "t": "格斗",
+     "p": "gédòu",
+     "e": "fighting"
+    },
+    {
+     "t": "冠军赛",
+     "p": "guànjūnsài",
+     "e": "championship"
+    },
+    {
+     "t": "？！"
+    },
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "you"
+    },
+    {
+     "t": "打开",
+     "p": "dǎkāi",
+     "e": "open",
+     "target": true
+    },
+    {
+     "t": "了",
+     "p": "le",
+     "e": "(did)"
+    },
+    {
+     "t": "吗",
+     "p": "ma",
+     "e": "?"
+    },
+    {
+     "t": "？！"
+    }
+   ],
+   "start": 54.129,
+   "end": 58.003,
+   "en_audio": false
+  },
+  {
+   "i": 11,
+   "s": "安守仁",
+   "zh": "没有。我……害怕。",
+   "py": "Méiyǒu. Wǒ… hàipà.",
+   "en": "No. I'm… scared.",
+   "tokens": [
+    {
+     "t": "没有",
+     "p": "méiyǒu",
+     "e": "no, did not"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "……"
+    },
+    {
+     "t": "害怕",
+     "p": "hàipà",
+     "e": "scared",
+     "target": true
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 58.615,
+   "end": 61.83,
+   "en_audio": false
+  },
+  {
+   "i": 12,
+   "s": "刘丝雨",
+   "zh": "你飞身三角都不怕，怕一个信封？！",
+   "py": "Nǐ fēishēn sānjiǎo dōu bú pà, pà yí ge xìnfēng?!",
+   "en": "You're not scared of a flying triangle, but you're scared of an ENVELOPE?!",
+   "tokens": [
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "you"
+    },
+    {
+     "t": "飞身三角",
+     "p": "fēishēn sānjiǎo",
+     "e": "flying triangle"
+    },
+    {
+     "t": "都",
+     "p": "dōu",
+     "e": "even"
+    },
+    {
+     "t": "不怕",
+     "p": "bú pà",
+     "e": "not afraid"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "怕",
+     "p": "pà",
+     "e": "afraid of"
+    },
+    {
+     "t": "一个",
+     "p": "yí ge",
+     "e": "an"
+    },
+    {
+     "t": "信封",
+     "p": "xìnfēng",
+     "e": "envelope",
+     "target": true
+    },
+    {
+     "t": "？！"
+    }
+   ],
+   "start": 62.315,
+   "end": 65.013,
+   "en_audio": false
+  },
+  {
+   "i": 13,
+   "s": "安守仁",
+   "zh": "……对。",
+   "py": "…Duì.",
+   "en": "…Yes.",
+   "tokens": [
+    {
+     "t": "……"
+    },
+    {
+     "t": "对",
+     "p": "duì",
+     "e": "right, yes"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 65.528,
+   "end": 66.661,
+   "en_audio": false
+  },
+  {
+   "i": 14,
+   "s": "刘丝雨",
+   "zh": "回家马上打开！然后给我打电话！听懂了吗？",
+   "py": "Huí jiā mǎshàng dǎkāi! Ránhòu gěi wǒ dǎ diànhuà! Tīng dǒng le ma?",
+   "en": "Go home and open it right away! Then call me! Got it?",
+   "tokens": [
+    {
+     "t": "回家",
+     "p": "huí jiā",
+     "e": "go home"
+    },
+    {
+     "t": "马上",
+     "p": "mǎshàng",
+     "e": "right away"
+    },
+    {
+     "t": "打开",
+     "p": "dǎkāi",
+     "e": "open",
+     "target": true
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "然后",
+     "p": "ránhòu",
+     "e": "then"
+    },
+    {
+     "t": "给我",
+     "p": "gěi wǒ",
+     "e": "(to) me"
+    },
+    {
+     "t": "打电话",
+     "p": "dǎ diànhuà",
+     "e": "phone"
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "听懂",
+     "p": "tīng dǒng",
+     "e": "understand"
+    },
+    {
+     "t": "了",
+     "p": "le",
+     "e": "(did)"
+    },
+    {
+     "t": "吗",
+     "p": "ma",
+     "e": "?"
+    },
+    {
+     "t": "？"
+    }
+   ],
+   "start": 67.038,
+   "end": 70.712,
+   "en_audio": false
+  },
+  {
+   "i": 15,
+   "s": "安守仁",
+   "zh": "听……懂……",
+   "py": "Tīng… dǒng…",
+   "en": "Got… it…",
+   "tokens": [
+    {
+     "t": "听",
+     "p": "tīng",
+     "e": "hear"
+    },
+    {
+     "t": "……"
+    },
+    {
+     "t": "懂",
+     "p": "dǒng",
+     "e": "understand"
+    },
+    {
+     "t": "……"
+    }
+   ],
+   "start": 71.356,
+   "end": 73.316,
+   "en_audio": false
+  },
+  {
+   "i": 16,
+   "s": "刘丝雨",
+   "zh": "你又在面里睡觉了！",
+   "py": "Nǐ yòu zài miàn lǐ shuìjiào le!",
+   "en": "You're asleep in the noodles AGAIN!",
+   "tokens": [
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "you"
+    },
+    {
+     "t": "又",
+     "p": "yòu",
+     "e": "again (already happened)",
+     "target": true
+    },
+    {
+     "t": "在",
+     "p": "zài",
+     "e": "in"
+    },
+    {
+     "t": "面",
+     "p": "miàn",
+     "e": "noodles"
+    },
+    {
+     "t": "里",
+     "p": "lǐ",
+     "e": "inside"
+    },
+    {
+     "t": "睡觉",
+     "p": "shuìjiào",
+     "e": "sleep"
+    },
+    {
+     "t": "了",
+     "p": "le",
+     "e": "(again)"
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 77.136,
+   "end": 79.446,
+   "en_audio": false
+  },
+  {
+   "i": 17,
+   "s": "面馆老板",
+   "zh": "要不要叫救护车？",
+   "py": "Yào bu yào jiào jiùhùchē?",
+   "en": "Should I call an ambulance?",
+   "tokens": [
+    {
+     "t": "要不要",
+     "p": "yào bu yào",
+     "e": "should (I) or not"
+    },
+    {
+     "t": "叫",
+     "p": "jiào",
+     "e": "call"
+    },
+    {
+     "t": "救护车",
+     "p": "jiùhùchē",
+     "e": "ambulance"
+    },
+    {
+     "t": "？"
+    }
+   ],
+   "start": 80.386,
+   "end": 81.964,
+   "en_audio": false
+  },
+  {
+   "i": 18,
+   "s": "刘丝雨",
+   "zh": "不用。跟上次一样。",
+   "py": "Búyòng. Gēn shàng cì yíyàng.",
+   "en": "No need. Same as last time.",
+   "tokens": [
+    {
+     "t": "不用",
+     "p": "búyòng",
+     "e": "no need"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "跟",
+     "p": "gēn",
+     "e": "with, as"
+    },
+    {
+     "t": "上次",
+     "p": "shàng cì",
+     "e": "last time"
+    },
+    {
+     "t": "一样",
+     "p": "yíyàng",
+     "e": "the same",
+     "target": true
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 82.446,
+   "end": 84.487,
+   "en_audio": false
+  }
+ ]
+}
