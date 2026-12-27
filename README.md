@@ -18,6 +18,16 @@ This repo is the source for the series: scripts, story notes, and the code that 
 - `ep01/poseref/`: headless Blender mannequin poses used as grappling references.
 - `ep01/voice-lab/`: text-to-speech experiments and findings.
 
+## Skills
+
+`skills/` holds three Claude skills that capture the method, so the same pipeline can be used for another series:
+
+- `anime-script`: write a shootable script for stills-plus-code animation.
+- `anime-scene`: build one scene from a script, or apply review notes to one.
+- `anime-review`: check a rendered scene before anyone watches it.
+
+Copy a folder into `~/.claude/skills/` to install it.
+
 ## How it's made
 
 Still keyframes plus code: limited animation in Python (NumPy and OpenCV) with holds, push-ins, hard cuts, mouth and blink patches, code-drawn cards and HUD, synthesized sound effects, text-to-speech voices, and ffmpeg for the final 1080p render. No AI video.
