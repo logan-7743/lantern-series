@@ -262,10 +262,28 @@ def S_auntie(t, t0):
     img = steam(img, t, *pt(M, 1200, 560), 110, 300, 0.3, 4)
     if int(twos(t) * 6) % 2 == 0 and t < end('05'): img = emph_marks(img, *pt(M, 430, 70), 90, t, 1.0, col=(1, 1, 1))
     return img
+# Speed lines that trail off the runner's body: each line ends just behind his silhouette (traced trailing edge, drawing coords) and tapers to a
+# point away from him, so there is no straight cut-off column and no empty block beside his head.  Redrawn on twos.
+EDGE_SIDE = [(0, 870), (15, 860), (60, 835), (110, 822), (135, 825), (160, 850), (200, 862), (240, 800), (280, 775), (320, 760), (360, 715), (400, 690),
+             (450, 640), (500, 590), (540, 555), (580, 548), (620, 560), (680, 580), (740, 610), (780, 690), (860, 698), (900, 690), (960, 660), (1024, 620)]
+EDGE_BAO = [(0, 760), (40, 740), (100, 682), (150, 700), (200, 698), (235, 725), (260, 640), (300, 600), (350, 570), (400, 540), (450, 522), (500, 540),
+            (525, 580), (560, 765), (600, 770), (700, 778), (800, 778), (900, 768), (1000, 740), (1024, 735)]
+def trail_lines(t, M, edge, n=26, alpha=0.45, seed=5):
+    r = np.random.default_rng(seed * 31 + fr(twos(t)))
+    ys = np.array([e[0] for e in edge], np.float32); xs = np.array([e[1] for e in edge], np.float32)
+    k = M[0, 0]; y_lo = (0 - M[1, 2]) / k; y_hi = (H - M[1, 2]) / k                    # drawing rows visible on screen
+    m = np.zeros((H, W), np.float32)
+    for _ in range(n):
+        ysrc = r.uniform(max(0, y_lo), min(1024, y_hi))
+        gap = r.uniform(8, 40) if r.uniform() < 0.75 else r.uniform(40, 150)             # most start right at the body, a few hang further back
+        x1, y1 = pt(M, float(np.interp(ysrc, ys, xs)) - gap, ysrc)
+        ln = r.uniform(180, 720); th = r.uniform(1.5, 4.5)
+        cv2.fillConvexPoly(m, np.array([[x1, y1 - th], [x1, y1 + th], [x1 - ln, y1]], np.int32), 1.0, cv2.LINE_AA)
+    return cv2.GaussianBlur(m, (0, 0), 0.8) * alpha, np.array((1, 1, 1), np.float32)
 def S_side(t, t0):
     tt = t - t0; u = (t - t0) / (KID0 - t0)
     img, M = view(IM['run_side'], lerp(700, 860, u), 395, 1.12, sh=(0, math.sin(twos(t) * 16) * 7))       # camera runs alongside (pan + step bob)
-    m_, c_ = speed_lines_h(t, n=40, alpha=0.4, seed=5); m_[:, 720:] *= 0.0
+    m_, c_ = trail_lines(t, M, EDGE_SIDE, n=26, alpha=0.45, seed=5)
     return over(img, c_, m_)
 def S_kid(t, t0):
     tt = t - t0; u = U('kid', t)
@@ -367,7 +385,7 @@ def S_pay(t, t0):
 def S_bao(t, t0):
     tt = t - t0; u = (t - t0) / (T_END - t0)
     img, M = view(IM['baozi_run'], 768, lerp(436, 548, smooth((tt - 0.4) / 1.2)) + math.sin(twos(t) * 18) * 4, 1.0)   # full-body key: tilt from the bun down to the tucked socks
-    m_, c_ = speed_lines_h(t, n=50, alpha=0.5, seed=9); m_[:, 520:] *= 0.0
+    m_, c_ = trail_lines(t, M, EDGE_BAO, n=26, alpha=0.5, seed=9)
     img = over(img, c_, m_)
     img = sparkle_glint(img, *pt(M, 900, 130), t, t0 + 0.25, 70)
     return img

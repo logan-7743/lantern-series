@@ -80,6 +80,10 @@ Contents: Motion · Compositing · Pose and body · Mouth patches · Faces and i
 - **State which way each fighter faces** in every prompt and check it; for follow-up drawings say who is hurt and who is not, by outfit and screen side.
 - **Check the technique itself** with the owner if they know the sport: which leg crosses, which arm is in.
 
+## Code effects
+
+- **Speed lines come off the body.** Trace the trailing edge of the figure in the drawing's own coordinates, end each line just behind that edge, and taper it to a point away from the figure. Map the edge through the same camera transform as the drawing so the lines follow pans and tilts. Never crop a full-frame field of lines at one straight column: it reads as a box, and leaves an empty block beside narrow parts of the figure such as the head.
+
 ## Audio
 
 - **Generated voices read sound words as text.** Laughs, sighs, yawns and gasps come out as syllables or spelled words. Keep them out of voice input; synthesize them and confirm with speech-to-text that they come back as a vocalisation, not a word. If the result still sounds bad to the owner, leave the sound out and offer a few options to choose from.
@@ -88,6 +92,7 @@ Contents: Motion · Compositing · Pose and body · Mouth patches · Faces and i
 - **Mixed-language lines:** make sure a foreign name is pronounced in its own language; phoneme tags can fail when two languages share one voice element.
 - **A character's shout in another language** may need a different voice that still matches in pitch; test it.
 - **Trim the silence voices add after sentence punctuation.**
+- **Sound from an outside generator:** read its licence for the plan in use before anything is published; a free tier is often for listening only. Test by swapping the effects into a copy of the mix with dialogue, music and loudness unchanged, so the owner compares one thing.
 
 ## Story
 
