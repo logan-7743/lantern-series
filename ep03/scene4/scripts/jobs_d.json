@@ -1,0 +1,14 @@
+[
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep03/scene4/gen/back_take_t3.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep03/scene4/prompts/back_take_t3.txt",
+  "size": "1536x1024",
+  "quality": "high",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep03/scene4/gen/back_take_t2.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep03/ref/dashan.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep03/ref/logan_ep03_hurt.png"
+  ],
+  "fidelity": "high"
+ }
+]

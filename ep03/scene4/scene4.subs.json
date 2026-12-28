@@ -1,0 +1,206 @@
+{
+ "id": "ep03-scene4",
+ "kind": "theater-video",
+ "title": "玉米地来的老外 · 第3集 · 第四场 (scene 4)",
+ "duration": 49.12,
+ "targets": [
+  "听懂",
+  "拿背",
+  "摔跤",
+  "眼镜",
+  "裸绞",
+  "认输"
+ ],
+ "cues": [
+  {
+   "i": 0,
+   "s": "安守仁",
+   "zh": "没有灯。没有丝雨。没有眼镜。",
+   "py": "Méiyǒu dēng. Méiyǒu Sīyǔ. Méiyǒu yǎnjìng.",
+   "en": "(thinking) \"No lamp. No Siyu. No glasses.\"",
+   "tokens": [
+    {
+     "t": "没有",
+     "p": "méiyǒu",
+     "e": "there is no"
+    },
+    {
+     "t": "灯",
+     "p": "dēng",
+     "e": "lamp"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "没有",
+     "p": "méiyǒu",
+     "e": "there is no"
+    },
+    {
+     "t": "丝雨",
+     "p": "Sīyǔ",
+     "e": "Siyu"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "没有",
+     "p": "méiyǒu",
+     "e": "there is no"
+    },
+    {
+     "t": "眼镜",
+     "p": "yǎnjìng",
+     "e": "glasses",
+     "target": true
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 0.85,
+   "end": 5.434,
+   "en_audio": true
+  },
+  {
+   "i": 1,
+   "s": "安守仁",
+   "zh": "……行。那就只剩摔跤了。",
+   "py": "…Xíng. Nà jiù zhǐ shèng shuāijiāo le.",
+   "en": "(thinking) \"…Okay. Just wrestling, then.\"",
+   "tokens": [
+    {
+     "t": "……"
+    },
+    {
+     "t": "行",
+     "p": "xíng",
+     "e": "okay"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "那",
+     "p": "nà",
+     "e": "then"
+    },
+    {
+     "t": "就",
+     "p": "jiù",
+     "e": "just"
+    },
+    {
+     "t": "只",
+     "p": "zhǐ",
+     "e": "only"
+    },
+    {
+     "t": "剩",
+     "p": "shèng",
+     "e": "be left"
+    },
+    {
+     "t": "摔跤",
+     "p": "shuāijiāo",
+     "e": "wrestling",
+     "target": true
+    },
+    {
+     "t": "了",
+     "p": "le",
+     "e": "(now)"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 5.634,
+   "end": 8.843,
+   "en_audio": true
+  },
+  {
+   "i": 2,
+   "s": "大山",
+   "zh": "我……不……认……",
+   "py": "Wǒ… bú… rèn…",
+   "en": "I… don't… ta—",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "……"
+    },
+    {
+     "t": "不",
+     "p": "bú",
+     "e": "not"
+    },
+    {
+     "t": "……"
+    },
+    {
+     "t": "认",
+     "p": "rèn",
+     "e": "(the start of 认输 rènshū, to tap out)"
+    },
+    {
+     "t": "……"
+    }
+   ],
+   "start": 28.88,
+   "end": 31.654,
+   "en_audio": false
+  },
+  {
+   "i": 3,
+   "s": "安守仁",
+   "zh": "认输？这次我听懂了。",
+   "py": "Rènshū? Zhè cì wǒ tīng dǒng le.",
+   "en": "Tap out? This time I actually got it.",
+   "tokens": [
+    {
+     "t": "认输",
+     "p": "rènshū",
+     "e": "to tap out, admit defeat",
+     "target": true
+    },
+    {
+     "t": "？"
+    },
+    {
+     "t": "这次",
+     "p": "zhè cì",
+     "e": "this time"
+    },
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "听懂",
+     "p": "tīng dǒng",
+     "e": "understand (by hearing)",
+     "target": true
+    },
+    {
+     "t": "了",
+     "p": "le",
+     "e": "(done)"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 32.433,
+   "end": 35.77,
+   "en_audio": false
+  }
+ ]
+}

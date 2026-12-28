@@ -55,6 +55,9 @@ When a moment needs real movement (running, a throw, a fall), show it as two or 
 ## Drawings
 
 - Spell out bodies in the prompt for any shot with two people or a visible hand: how many arms, where each one is, which hand holds what.
+- For grappling and other tangled holds, describe each grip by picture side as well as by the character's own side ("on the left of the picture, his forearm goes under the armpit"). Models mirror holds otherwise.
+- When a hold comes back with one limb wrong, edit the previous try to fix that limb instead of drawing again from nothing; a fresh draw usually breaks a different limb.
+- To force an arm to pass under or over something, move what is in the way: lifting the opponent's arm overhead leaves only one path for an underhook.
 - State injuries by the character's own left or right, then check the result by working out which way the figure faces. Models get this wrong in profile and three-quarter views.
 - Restate fixed features (eye colour, glasses on or off, cap colour) in every prompt.
 - If the model draws a logo-like detail, a real brand's look, or readable text, remove it or redraw. Signs get their text mapped in perspective by code.

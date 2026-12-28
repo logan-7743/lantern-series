@@ -1,0 +1,13 @@
+[
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep03/scene4/gen/logan_close_t2.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep03/scene4/prompts/logan_close_t2.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep03/ref/logan_ep03_hurt.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep03/ref/dashan.png"
+  ],
+  "fidelity": "high"
+ }
+]

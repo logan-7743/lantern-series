@@ -122,3 +122,6 @@ Any "yes", or a "no" to the background or hands questions, is a FAIL.
 - **After reordering lines, re-check every insert shot.** A drawing can show a pose left over from a line that has moved (Episode 2 scene 3: "all ten fingers" used to play over Logan pointing, before he had pointed at anyone in the new order).
 
 - **Open on the prop when the caption would cover it.** If the caption band sits over the object a shot is about (Episode 3 scene 2: the folded glasses in 瘦哥's hand), start the shot on the prop before the line begins.
+
+- **Check the caption band against chins on close-ups.** A tight face shot can put the caption or its speaker label across the chin (Episode 3 scene 4, row 8); frame the face higher or lower before rendering.
+- **Keep a destroyed prop to one drawing.** The crushed lamp was drawn separately in Episode 3 scenes 3, 4 and 5 and looks different each time; draw it once and reuse it as a cutout.

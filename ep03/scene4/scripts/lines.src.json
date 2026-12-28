@@ -1,0 +1,26 @@
+[
+ [
+  "01",
+  "an",
+  "No lamp.|500|No Siyu.|500|No glasses.|1100|Okay.|450|Just wrestling, then.",
+  {
+   "en": true,
+   "rate": "-6%"
+  }
+ ],
+ [
+  "07",
+  "dashan",
+  "我|900|不|900|认",
+  {
+   "rate": "-35%",
+   "style": "calm",
+   "deg": 1.2
+  }
+ ],
+ [
+  "08",
+  "an",
+  "认输？|450|这次我听懂了。"
+ ]
+]
