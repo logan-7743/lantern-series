@@ -1,0 +1,115 @@
+[
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep03/scene2/gen/setup.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep03/scene2/prompts/setup.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep03/ref/garage.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/gen/prop_lantern.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep03/scene2/gen/four.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep03/scene2/prompts/four.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/gen/sheet_spies.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep03/ref/agun.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep03/ref/dashan.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep03/ref/garage.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep03/scene2/gen/siyu_back.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep03/scene2/prompts/siyu_back.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene1/gen/siyu_ring.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep03/scene2/gen/siyu_rec.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep03/scene2/prompts/siyu_rec.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene1/gen/siyu_ring.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene6/gen/siyu_smile.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep03/scene2/gen/pang_charge.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep03/scene2/prompts/pang_charge.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/gen/sheet_spies.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep02/scene3/gen/spies.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep03/ref/garage.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep03/scene2/gen/pang_down.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep03/scene2/prompts/pang_down.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep03/ref/logan_ep03.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/gen/sheet_spies.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep03/ref/garage.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep03/scene2/gen/shou_note.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep03/scene2/prompts/shou_note.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/gen/sheet_spies.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep02/scene3/gen/spies.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep03/scene2/gen/gun_step.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep03/scene2/prompts/gun_step.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep03/ref/agun.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/gen/sheet_spies.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep03/ref/garage.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep03/scene2/gen/gun_swing.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep03/scene2/prompts/gun_swing.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep03/ref/agun.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep03/scene2/gen/siyu_shout.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep03/scene2/prompts/siyu_shout.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene1/gen/siyu_ring.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene6/gen/siyu_smile.png"
+  ],
+  "fidelity": "high"
+ }
+]

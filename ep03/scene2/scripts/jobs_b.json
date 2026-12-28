@@ -1,0 +1,103 @@
+[
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep03/scene2/gen/logan_phone.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep03/scene2/prompts/logan_phone.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep03/ref/logan_ep03.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep03/ref/garage.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep03/scene2/gen/logan_knee.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep03/scene2/prompts/logan_knee.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep03/ref/logan_ep03.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep03/ref/agun.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep03/ref/garage.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep03/scene2/gen/logan_shut.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep03/scene2/prompts/logan_shut.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep03/ref/logan_ep03.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep03/scene2/gen/dl_entry.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep03/scene2/prompts/dl_entry.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep03/ref/logan_ep03.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep03/ref/agun.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep03/ref/garage.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep03/scene2/gen/gun_hood.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep03/scene2/prompts/gun_hood.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep03/ref/agun.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep03/ref/garage.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/gen/prop_lantern.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep03/scene2/gen/logan_stand.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep03/scene2/prompts/logan_stand.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep03/ref/logan_ep03.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep03/ref/garage.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep03/scene2/gen/siyu_count.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep03/scene2/prompts/siyu_count.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene1/gen/siyu_ring.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene6/gen/siyu_smile.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep03/scene2/gen/dashan_wide.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep03/scene2/prompts/dashan_wide.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep03/ref/dashan.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep03/ref/dashan_size.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep03/ref/garage.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep03/scene2/gen/dashan_low.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep03/scene2/prompts/dashan_low.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep03/ref/dashan.png"
+  ],
+  "fidelity": "high"
+ }
+]

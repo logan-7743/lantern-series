@@ -120,3 +120,5 @@ Any "yes", or a "no" to the background or hands questions, is a FAIL.
 - **Third-tone jokes on the learner voice (Ep 1 v4 pass, Dec 27).** For a joke that needs a clear dipping third tone (请吻 against 请问), have the voice say the syllable on its own after a short gap and end it with 。. Said together with the syllable before it, every take fell like a fourth tone. Check the pitch contour; a forced phoneme tag made no difference.
 
 - **After reordering lines, re-check every insert shot.** A drawing can show a pose left over from a line that has moved (Episode 2 scene 3: "all ten fingers" used to play over Logan pointing, before he had pointed at anyone in the new order).
+
+- **Open on the prop when the caption would cover it.** If the caption band sits over the object a shot is about (Episode 3 scene 2: the folded glasses in 瘦哥's hand), start the shot on the prop before the line begins.

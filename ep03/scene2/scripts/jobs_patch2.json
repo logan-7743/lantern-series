@@ -1,0 +1,13 @@
+[
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep03/scene2/gen/crops/note_open.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep03/scene2/prompts/note_open.txt",
+  "size": "1024x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep03/scene2/gen/crops/note_open_base.png"
+  ],
+  "mask": "/Users/loganbishop/Documents/Personal/lantern-series/ep03/scene2/gen/crops/note_open_mask.png",
+  "fidelity": "high"
+ }
+]
