@@ -109,6 +109,23 @@ def ui_call(t):
             d.ellipse([cx_ - 92, 1130, cx_ + 92, 1314], fill=col)
             hs = _handset(70, (255, 255, 255, 255), rot); im.paste(hs, (int(cx_ - 70), 1222 - 78), hs)
     return _ui(dr, (30, 32, 46))
+def ui_dial(t):
+    """v5: HE calls HER.  刘丝雨 (dot) 呼叫中 with the three dots counting, speaker already on, hang-up button."""
+    def dr(im, d):
+        _avatar(im, d, t)
+        f = font('hei', 60); wa = d.textlength('呼叫中', font=f); x0 = UW / 2 - (wa + 100) / 2
+        d.text((x0, 800), '呼叫中', font=f, fill=(200, 205, 220), anchor='lm')
+        for i in range(3):
+            if i <= int(twos(t) * 3) % 3: d.ellipse([x0 + wa + 26 + i * 28 - 7, 806, x0 + wa + 26 + i * 28 + 7, 820], fill=(200, 205, 220))
+        cx_, cy_ = UW / 2 - 150, 1250
+        d.ellipse([cx_ - 92, cy_ - 92, cx_ + 92, cy_ + 92], fill=(255, 205, 90))
+        d.polygon([(cx_ - 46, cy_ - 16), (cx_ - 20, cy_ - 16), (cx_ + 8, cy_ - 42), (cx_ + 8, cy_ + 42), (cx_ - 20, cy_ + 16), (cx_ - 46, cy_ + 16)], fill=(40, 34, 30))
+        for k in (0, 1): d.arc([cx_ - 6 - 22 * k, cy_ - 30 - 22 * k, cx_ + 34 + 22 * k, cy_ + 30 + 22 * k], -50, 50, fill=(40, 34, 30), width=8)
+        cx2 = UW / 2 + 150
+        d.ellipse([cx2 - 92, cy_ - 92, cx2 + 92, cy_ + 92], fill=(225, 70, 70)); hs = _handset(70, (255, 255, 255, 255), 135); im.paste(hs, (int(cx2 - 70), int(cy_ - 78)), hs)
+        d.text((cx_, cy_ + 132), '免提', font=font('hei', 40), fill=(255, 205, 90), anchor='mm')
+        d.text((cx2, cy_ + 132), '挂断', font=font('hei', 40), fill=(200, 205, 220), anchor='mm')
+    return _ui(dr, (30, 32, 46))
 def ui_speaker(t, level, t0):
     """in call, on speaker: 刘丝雨 (dot) 免提, a call timer, a lit speaker button and a voice-level meter that moves only while she talks."""
     def dr(im, d):
@@ -519,15 +536,14 @@ def S_scan(t, t0):
     if tt > 1.0:
         x0, y0 = pt(M, 560, 110); x1, y1 = pt(M, 950, 720); img = brackets(img, x0, y0, x1, y1, min(1, (tt - 1.0) / 0.2))
     return card_in(img, HUD_PRED, t, HUD1, HUD1_XY)
-def S_ring(t, t0):
-    tt = t - t0
-    buzz = (math.sin(twos(t) * 60) * 5, 0) if (tt % 0.95) < 0.55 else (0, 0)
-    img, M = view(phone_src(ui_call(t)), PH_C[0], PH_C[1], PH_C[2], sh=buzz)
-    if (tt % 0.95) < 0.55: img = emph_marks(img, *pt(M, PHQ[1][0] + 60, PHQ[1][1] + 40), 80, t, 1.0, col=(1, 1, 1))
+def S_ns(t, t0):
+    # v5 17: "It's not for sale."  Logan looking up at Rex (the drawing used under the laptop line), hard cut from the scan
+    img, M = cam('ns', t, 'logan_flat', (610, 390, 1.3), (604, 380, 1.37), lid='17')
     return img
-def S_ans(t, t0):
-    img, M = cam('ans', t, 'logan_flat', (575, 300, 1.55), (570, 295, 1.62))
-    return img
+def S_alone(t, t0):
+    # v5 23a: Rex is gone.  Logan alone, looking down at the desk (hands and cheque out of frame); the next shot is what he is looking at
+    img, M = cam('alone', t, 'logan_cheque', AL_A, AL_B)
+    return vig(img, 0.3)
 def _lvl(lid, t):
     if lid not in L: return 0.0
     tl = t - L[lid]
@@ -535,15 +551,30 @@ def _lvl(lid, t):
 def S_ph(name, lid):
     def f(t, t0):
         u = U(name, t)
-        img, M = view(phone_src(ui_speaker(t, _lvl(lid, t), ANS0 + 0.75)), PH_C[0] + (30 if name == 'ph24' else 0) + 10 * u, PH_C[1], PH_C[2] + 0.03 * u,
+        img, M = view(phone_src(ui_speaker(t, _lvl(lid, t), PICK)), PH_C[0] + (30 if name == 'ph24' else 0) + 10 * u, PH_C[1], PH_C[2] + 0.03 * u,
                       sh=shake(t, L[lid], 6, 0.25, 3)) if name != 'ph25a' else view(
-            phone_src(ui_speaker(t, _lvl(lid, t), ANS0 + 0.75)), PH_C[0] + 45 - 10 * u, PH_C[1], PH_C[2] + 0.05 + 0.03 * u, sh=shake(t, L[lid], 6, 0.25, 3))
+            phone_src(ui_speaker(t, _lvl(lid, t), PICK)), PH_C[0] + 45 - 10 * u, PH_C[1], PH_C[2] + 0.05 + 0.03 * u, sh=shake(t, L[lid], 6, 0.25, 3))
         if name == 'ph20': img = card_in(img, CARD_MAI, t, CARDM, (1490, 198))
         if name == 'ph25a': img = card_in(img, CARD_WANDAN, t, CARDW, (1450, 150))
         return img
     return f
-def S_l19(t, t0):
-    img, M = cam('l19', t, 'logan_flat', (620, 430, 1.1), (610, 410, 1.16), lid='19')
+def S_ph18(t, t0):
+    # v5 23a + 18: he has dialled her: 呼叫中 (ringback tone), she picks up on the first ring (the screen changes to 通话中 · 免提), then her line
+    u = U('ph18', t)
+    ui = ui_dial(t) if t < PICK else ui_speaker(t, _lvl('18', t), PICK)
+    img, M = view(phone_src(ui), PH_C[0] + 10 * u, PH_C[1], PH_C[2] + 0.03 * u, sh=shake(t, L['18'], 6, 0.25, 3))
+    return img
+def S_wait(t, t0):
+    # v5: "...What's inside?" lands on Logan; he answers in the same shot: 19 "Rex Calloway was just in my apartment."
+    img, M = cam('wait', t, 'logan_flat', (620, 430, 1.1), (608, 405, 1.18), lid='19a')
+    return img
+def S_cq(t, t0):
+    # v5 19: "He wants to buy our company."  the cheque on the desk (the call still open on the phone beside it)
+    img, M = cam('cq', t, 'phone_desk', CQ_A, CQ_B, img=phone_src(ui_speaker(t, 0.0, PICK)))
+    return quad_paste(img, _CHQ_F, [pt(M, *q) for q in CHQQ])     # the cheque printed again at screen resolution into the same quad, so its text stays sharp this close
+def S_fine(t, t0):
+    # v5 21: "...It's fine, I said it to him in English."  finger up, pleased with himself (the drawing from his correction of Rex)
+    img, M = cam('fine', t, 'logan_correct', FN_A, FN_B, lid='21b')
     return img
 def S_pt(t, t0):
     tw = L['19b'] + wt('19b', '不')
@@ -566,8 +597,9 @@ def _cold(t):
     img = vig(img, 0.45 + 0.05 * u)
     return comp(img, HUD_TICK, 1.0) if HUD2 <= t < HUD2_END else img
 def S_fing(t, t0):
-    # the pointing hand (and the face behind it) while Rex, off-screen, counts fingers; the HUD tick lands on "fingers"
-    img, M = cam('fing', t, 'logan_point', FI_A, FI_B)
+    # Logan's hands while Rex, off-screen, counts fingers; the HUD tick lands on "fingers"
+    # v5: his two hands on Rex's cheque (he has not stood up or pointed at anyone in the new order; the pointing drawing is now only his re-enactment for 丝雨)
+    img, M = cam('fing', t, 'logan_cheque', FI_A, FI_B)
     img = vig(img, 0.4)
     return card_in(img, HUD_TICK, t, HUD2, HUD2_XY) if t < HUD2_END else img
 def S_cold(t, t0):
@@ -606,9 +638,12 @@ IN_A, IN_B = (768, 512, 1.0), (740, 500, 1.08)
 TAP_A, TAP_B = (800, 700, 1.08), (800, 700, 1.16); TAP_PT = (1075, 398)
 BL_A, BL_B = (700, 440, 1.04), (700, 430, 1.1)
 CO_A, CO_B = (800, 432, 1.0), (800, 390, 1.12); CO2_A, CO2_B = (590, 300, 1.4), (590, 290, 1.47)   # v3: his whole head stays in frame
-FI_A, FI_B = (480, 340, 1.55), (470, 335, 1.62)
+FI_A, FI_B = (560, 770, 1.7), (560, 770, 1.78)     # v5 (was the pointing hand: (480, 340, 1.55), (470, 335, 1.62) on logan_point)
 SP2_A, SP2_B = (768, 512, 1.0), (640, 440, 1.16); SP2_PT = (610, 440)
 POV_A, POV_B = (768, 540, 1.0), (768, 560, 1.1)
+AL_A, AL_B = (590, 296, 1.6), (590, 290, 1.66)
+CQ_A, CQ_B = (1140, 600, 1.96), (1140, 596, 2.03)
+FN_A, FN_B = (570, 410, 1.12), (575, 395, 1.19)
 PH_C = (700, 640, 1.0)     # cy is clamped by view(): the desk shots sit at the bottom of the drawing so the phone clears the caption band
 CARD8_XY, CARDJ_XY, HUD1_XY = (340, 380), (340, 555), (390, 695)
 _cp = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'cams.py')
@@ -616,7 +651,7 @@ if os.path.exists(_cp): exec(open(_cp).read())
 
 FN = {'hall': S_hall, 'stop': S_stop, 'sil': S_sil, 'arms': S_arms, 'lq': S_lq, 'keys': S_keys, 'point': S_point, 'capt': S_capt, 'in': S_in, 'tear': S_tear,
       'sit': S_sit, 'pset': S_pset, 'buy': S_buy, 'tap': S_tap, 'slide': S_slide, 'chq': S_chq, 'thumb': S_thumb, 'react': S_react, 'corr': S_corr,
-      'blank': S_blank, 'chk': S_chk, 'and': S_and, 'scan': S_scan, 'ring': S_ring, 'ans': S_ans, 'ph18': S_ph('ph18', '18'), 'l19': S_l19, 'pt': S_pt,
+      'blank': S_blank, 'chk': S_chk, 'and': S_and, 'scan': S_scan, 'ns': S_ns, 'alone': S_alone, 'ph18': S_ph18, 'wait': S_wait, 'cq': S_cq, 'fine': S_fine, 'pt': S_pt,
       'ph20': S_ph('ph20', '20'), 'pt21': S_pt21, 'cold': S_cold, 'cold2': S_cold2, 'door': S_door, 'spy': S_spy, 'spy2': S_spy2, 'capc': S_capc, 'mat': S_mat, 'point2': S_point2, 'free': S_free, 'kreact': S_kreact, 'keys2': S_keys2, 'lap': S_lap,
       'sit2': S_sit2, 'hurt': S_hurt, 'fing': S_fing, 'ph25a': S_ph('ph25a', '25a'), 'ph24': S_ph('ph24', '24'), 'off': S_off, 'pov': S_pov}
 

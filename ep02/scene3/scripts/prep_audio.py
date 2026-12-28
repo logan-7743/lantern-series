@@ -5,7 +5,7 @@ import numpy as np
 E = '/Users/loganbishop/Documents/Personal/lantern-series/ep02/'
 AU = E + 'scene3/audio/'; OUT = E + 'scene3/audio/'
 SR = 48000
-IDS = ['03', '04', '05', '06', '07', '07a', '09', '10', '12', '13', '13b', '14', '15', '15a', '18', '19', '19b', '20', '21', '22', '23', '24', '25', '25a']
+IDS = ['03', '04', '05', '06', '07', '07a', '09', '10', '12', '13', '13b', '14', '15', '15a', '17', '18', '19a', '19', '19b', '20', '21', '21b', '22', '23', '24', '25', '25a']
 MAXGAP = {'12': 0.4, '14': 0.4, '19b': 0.4, '22': 0.5, '25': 0.42, '06': 0.32, '07a': 0.35, '10': 0.3, '05': 0.45, '15a': 0.32, '25a': 0.35}   # comic beats keep a longer pause
 FIRSTGAP = {'06': 1.5}   # v4: the beat after "That hat?" is kept whole (the close shot of the cap sits in it)
 DEF_GAP = 0.26; TEMPO = 1.0; LEAD = 0.04; TAIL = 0.12

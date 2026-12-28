@@ -2,7 +2,7 @@
  "id": "ep02-scene3",
  "kind": "theater-video",
  "title": "玉米地来的老外 · 第2集 · 第三场 (scene 3)",
- "duration": 124.67,
+ "duration": 133.77,
  "targets": [
   "买",
   "信封",
@@ -997,210 +997,32 @@
   },
   {
    "i": 19,
-   "s": "刘丝雨",
-   "zh": "你打开了吗？里面是什么？",
-   "py": "Nǐ dǎkāi le ma? Lǐmiàn shì shénme?",
-   "en": "Did you open it? What's inside?",
-   "tokens": [
-    {
-     "t": "你",
-     "p": "nǐ",
-     "e": "you"
-    },
-    {
-     "t": "打开",
-     "p": "dǎkāi",
-     "e": "open"
-    },
-    {
-     "t": "了",
-     "p": "le",
-     "e": "(done)"
-    },
-    {
-     "t": "吗",
-     "p": "ma",
-     "e": "(question)"
-    },
-    {
-     "t": "？"
-    },
-    {
-     "t": "里面",
-     "p": "lǐmiàn",
-     "e": "inside"
-    },
-    {
-     "t": "是",
-     "p": "shì",
-     "e": "is"
-    },
-    {
-     "t": "什么",
-     "p": "shénme",
-     "e": "what"
-    },
-    {
-     "t": "？"
-    }
-   ],
-   "start": 85.536,
-   "end": 87.758,
-   "en_audio": false
-  },
-  {
-   "i": 20,
    "s": "安守仁",
-   "zh": "他想买我们的公司。",
-   "py": "Tā xiǎng mǎi wǒmen de gōngsī.",
-   "en": "He wants to buy our company.",
+   "zh": "不卖。",
+   "py": "Bú mài.",
+   "en": "\"It's not for sale.\"",
    "tokens": [
     {
-     "t": "他",
-     "p": "tā",
-     "e": "he"
+     "t": "不",
+     "p": "bú",
+     "e": "not"
     },
     {
-     "t": "想",
-     "p": "xiǎng",
-     "e": "wants to"
-    },
-    {
-     "t": "买",
-     "p": "mǎi",
-     "e": "buy",
+     "t": "卖",
+     "p": "mài",
+     "e": "sell",
      "target": true
-    },
-    {
-     "t": "我们的",
-     "p": "wǒmen de",
-     "e": "our"
-    },
-    {
-     "t": "公司",
-     "p": "gōngsī",
-     "e": "company"
     },
     {
      "t": "。"
     }
    ],
-   "start": 88.081,
-   "end": 89.912,
-   "en_audio": false
+   "start": 82.336,
+   "end": 83.969,
+   "en_audio": true
   },
   {
-   "i": 21,
-   "s": "安守仁",
-   "zh": "我……我不买！",
-   "py": "Wǒ… wǒ bù mǎi!",
-   "en": "I… I'm not BUYING!",
-   "tokens": [
-    {
-     "t": "我",
-     "p": "wǒ",
-     "e": "I"
-    },
-    {
-     "t": "……"
-    },
-    {
-     "t": "我",
-     "p": "wǒ",
-     "e": "I"
-    },
-    {
-     "t": "不",
-     "p": "bù",
-     "e": "not"
-    },
-    {
-     "t": "买",
-     "p": "mǎi",
-     "e": "buy (wrong tone!)",
-     "target": true
-    },
-    {
-     "t": "！"
-    }
-   ],
-   "start": 90.281,
-   "end": 92.125,
-   "en_audio": false
-  },
-  {
-   "i": 22,
-   "s": "刘丝雨",
-   "zh": "是“不卖”！四声！",
-   "py": "Shì \"bú mài\"! Sì shēng!",
-   "en": "It's \"bú MÀI\"! Fourth tone!",
-   "tokens": [
-    {
-     "t": "是",
-     "p": "shì",
-     "e": "it is"
-    },
-    {
-     "t": "“"
-    },
-    {
-     "t": "不",
-     "p": "bú",
-     "e": "not"
-    },
-    {
-     "t": "卖",
-     "p": "mài",
-     "e": "sell",
-     "target": true
-    },
-    {
-     "t": "”"
-    },
-    {
-     "t": "！"
-    },
-    {
-     "t": "四声",
-     "p": "sì shēng",
-     "e": "fourth tone"
-    },
-    {
-     "t": "！"
-    }
-   ],
-   "start": 92.381,
-   "end": 94.666,
-   "en_audio": false
-  },
-  {
-   "i": 23,
-   "s": "安守仁",
-   "zh": "不卖！",
-   "py": "Bú mài!",
-   "en": "Not for sale!",
-   "tokens": [
-    {
-     "t": "不",
-     "p": "bú",
-     "e": "not"
-    },
-    {
-     "t": "卖",
-     "p": "mài",
-     "e": "sell",
-     "target": true
-    },
-    {
-     "t": "！"
-    }
-   ],
-   "start": 95.65,
-   "end": 96.923,
-   "en_audio": false
-  },
-  {
-   "i": 24,
+   "i": 20,
    "s": "Rex Calloway",
    "zh": "每个人都会卖的，小子。",
    "py": "Měi ge rén dōu huì mài de, xiǎozi.",
@@ -1244,12 +1066,12 @@
      "t": "。"
     }
    ],
-   "start": 97.74,
-   "end": 99.37,
+   "start": 84.819,
+   "end": 86.449,
    "en_audio": true
   },
   {
-   "i": 25,
+   "i": 21,
    "s": "Rex Calloway",
    "zh": "聪明人趁十根手指都还在的时候卖。",
    "py": "Cōngmíng rén chèn shí gēn shǒuzhǐ dōu hái zài de shíhou mài.",
@@ -1310,12 +1132,12 @@
      "t": "。"
     }
    ],
-   "start": 99.52,
-   "end": 103.1,
+   "start": 86.599,
+   "end": 90.179,
    "en_audio": true
   },
   {
-   "i": 26,
+   "i": 22,
    "s": "Rex Calloway",
    "zh": "你有时间，到星期五。",
    "py": "Nǐ yǒu shíjiān, dào xīngqīwǔ.",
@@ -1353,12 +1175,12 @@
      "t": "。"
     }
    ],
-   "start": 103.25,
-   "end": 105.0,
+   "start": 90.329,
+   "end": 92.079,
    "en_audio": true
   },
   {
-   "i": 27,
+   "i": 23,
    "s": "Rex Calloway",
    "zh": "帽子你留着。",
    "py": "Màozi nǐ liúzhe.",
@@ -1384,34 +1206,340 @@
      "t": "。"
     }
    ],
-   "start": 105.946,
-   "end": 107.484,
+   "start": 93.025,
+   "end": 94.563,
    "en_audio": true
   },
   {
-   "i": 28,
+   "i": 24,
    "s": "刘丝雨",
-   "zh": "守仁？谁在你家？！",
-   "py": "Shǒurén? Shéi zài nǐ jiā?!",
-   "en": "Shouren? Who's in your apartment?!",
+   "zh": "你打开了吗？里面是什么？",
+   "py": "Nǐ dǎkāi le ma? Lǐmiàn shì shénme?",
+   "en": "Did you open it? What's inside?",
    "tokens": [
     {
-     "t": "守仁",
-     "p": "Shǒurén",
-     "e": "Shouren"
+     "t": "你",
+     "p": "nǐ",
+     "e": "you"
+    },
+    {
+     "t": "打开",
+     "p": "dǎkāi",
+     "e": "open"
+    },
+    {
+     "t": "了",
+     "p": "le",
+     "e": "(done)"
+    },
+    {
+     "t": "吗",
+     "p": "ma",
+     "e": "(question)"
     },
     {
      "t": "？"
     },
     {
-     "t": "谁",
-     "p": "shéi",
-     "e": "who"
+     "t": "里面",
+     "p": "lǐmiàn",
+     "e": "inside"
+    },
+    {
+     "t": "是",
+     "p": "shì",
+     "e": "is"
+    },
+    {
+     "t": "什么",
+     "p": "shénme",
+     "e": "what"
+    },
+    {
+     "t": "？"
+    }
+   ],
+   "start": 103.383,
+   "end": 105.455,
+   "en_audio": false
+  },
+  {
+   "i": 25,
+   "s": "安守仁",
+   "zh": "Rex Calloway刚才在我家。",
+   "py": "Rex Calloway gāngcái zài wǒ jiā.",
+   "en": "Rex Calloway was just in my apartment.",
+   "tokens": [
+    {
+     "t": "Rex Calloway"
+    },
+    {
+     "t": "刚才",
+     "p": "gāngcái",
+     "e": "just now"
     },
     {
      "t": "在",
      "p": "zài",
-     "e": "is at"
+     "e": "was at"
+    },
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "my"
+    },
+    {
+     "t": "家",
+     "p": "jiā",
+     "e": "home"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 105.678,
+   "end": 108.116,
+   "en_audio": false
+  },
+  {
+   "i": 26,
+   "s": "安守仁",
+   "zh": "他想买我们的公司。",
+   "py": "Tā xiǎng mǎi wǒmen de gōngsī.",
+   "en": "He wants to buy our company.",
+   "tokens": [
+    {
+     "t": "他",
+     "p": "tā",
+     "e": "he"
+    },
+    {
+     "t": "想",
+     "p": "xiǎng",
+     "e": "wants to"
+    },
+    {
+     "t": "买",
+     "p": "mǎi",
+     "e": "buy",
+     "target": true
+    },
+    {
+     "t": "我们的",
+     "p": "wǒmen de",
+     "e": "our"
+    },
+    {
+     "t": "公司",
+     "p": "gōngsī",
+     "e": "company"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 108.336,
+   "end": 110.167,
+   "en_audio": false
+  },
+  {
+   "i": 27,
+   "s": "安守仁",
+   "zh": "我说：我不买！",
+   "py": "Wǒ shuō: wǒ bù mǎi!",
+   "en": "I said: I'm not BUYING!",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "说",
+     "p": "shuō",
+     "e": "said"
+    },
+    {
+     "t": "："
+    },
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "不",
+     "p": "bù",
+     "e": "not"
+    },
+    {
+     "t": "买",
+     "p": "mǎi",
+     "e": "buy (wrong tone!)",
+     "target": true
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 110.486,
+   "end": 112.543,
+   "en_audio": false
+  },
+  {
+   "i": 28,
+   "s": "刘丝雨",
+   "zh": "是“不卖”！四声！",
+   "py": "Shì \"bú mài\"! Sì shēng!",
+   "en": "It's \"bú MÀI\"! Fourth tone!",
+   "tokens": [
+    {
+     "t": "是",
+     "p": "shì",
+     "e": "it is"
+    },
+    {
+     "t": "“"
+    },
+    {
+     "t": "不",
+     "p": "bú",
+     "e": "not"
+    },
+    {
+     "t": "卖",
+     "p": "mài",
+     "e": "sell",
+     "target": true
+    },
+    {
+     "t": "”"
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "四声",
+     "p": "sì shēng",
+     "e": "fourth tone"
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 112.786,
+   "end": 115.071,
+   "en_audio": false
+  },
+  {
+   "i": 29,
+   "s": "安守仁",
+   "zh": "不卖！",
+   "py": "Bú mài!",
+   "en": "Not for sale!",
+   "tokens": [
+    {
+     "t": "不",
+     "p": "bú",
+     "e": "not"
+    },
+    {
+     "t": "卖",
+     "p": "mài",
+     "e": "sell",
+     "target": true
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 116.055,
+   "end": 117.128,
+   "en_audio": false
+  },
+  {
+   "i": 30,
+   "s": "安守仁",
+   "zh": "……没事，我跟他说的是英文。",
+   "py": "…Méi shì, wǒ gēn tā shuō de shì Yīngwén.",
+   "en": "…It's fine, I said it to him in English.",
+   "tokens": [
+    {
+     "t": "……"
+    },
+    {
+     "t": "没事",
+     "p": "méi shì",
+     "e": "it's fine"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "跟",
+     "p": "gēn",
+     "e": "to"
+    },
+    {
+     "t": "他",
+     "p": "tā",
+     "e": "him"
+    },
+    {
+     "t": "说",
+     "p": "shuō",
+     "e": "said"
+    },
+    {
+     "t": "的",
+     "p": "de",
+     "e": "(what I)"
+    },
+    {
+     "t": "是",
+     "p": "shì",
+     "e": "was"
+    },
+    {
+     "t": "英文",
+     "p": "Yīngwén",
+     "e": "English"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 117.695,
+   "end": 120.64,
+   "en_audio": false
+  },
+  {
+   "i": 31,
+   "s": "刘丝雨",
+   "zh": "等一下。Rex Calloway去你家了？！",
+   "py": "Děng yíxià. Rex Calloway qù nǐ jiā le?!",
+   "en": "Wait. Rex Calloway came to your APARTMENT?!",
+   "tokens": [
+    {
+     "t": "等一下",
+     "p": "děng yíxià",
+     "e": "wait a moment"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "Rex Calloway"
+    },
+    {
+     "t": "去",
+     "p": "qù",
+     "e": "went to"
     },
     {
      "t": "你",
@@ -1424,15 +1552,20 @@
      "e": "home"
     },
     {
+     "t": "了",
+     "p": "le",
+     "e": "(did)"
+    },
+    {
      "t": "？！"
     }
    ],
-   "start": 112.454,
-   "end": 114.612,
+   "start": 120.99,
+   "end": 123.771,
    "en_audio": false
   },
   {
-   "i": 29,
+   "i": 32,
    "s": "安守仁",
    "zh": "丝雨……我觉得……我们有麻烦了。",
    "py": "Sīyǔ… wǒ juéde… wǒmen yǒu máfan le.",
@@ -1484,12 +1617,12 @@
      "t": "。"
     }
    ],
-   "start": 115.274,
-   "end": 119.306,
+   "start": 124.376,
+   "end": 128.408,
    "en_audio": false
   },
   {
-   "i": 30,
+   "i": 33,
    "s": "刘丝雨",
    "zh": "那不叫麻烦。那叫完蛋了。",
    "py": "Nà bú jiào máfan. Nà jiào wándàn le.",
@@ -1544,8 +1677,8 @@
      "t": "。"
     }
    ],
-   "start": 120.79,
-   "end": 124.225,
+   "start": 129.892,
+   "end": 133.327,
    "en_audio": false
   }
  ]

@@ -324,3 +324,118 @@ No image call. $0.00 of the $0.50 allowance; scene total still $3.633.
 `tts.mjs 06 07 07a` → `prep_audio.py` → `audio.py audio/scene3.wav` → `subs.py scene3.subs.json` → `render.py <video>` → mux `audio/scene3.wav` into the clean file → `captions.py`. The render was run under the shared `ep02/.render.lock`; log in `qc/render_v4.log`. If `gen/mat_insert_ep01.png` is missing, `render.py` stops at load.
 
 Not done: no rule added to `ep01/qc-lessons.md` (outside this scene's folder). Suggested rule: when a prop arrives in one episode and pays off in the next, the payoff line names where it came from and a short flashback insert shows it.
+
+---
+
+## v5 call after Rex leaves (Dec 27)
+
+Owner's note: "siyu calling while he is still there is too much going on. can you make it so that logan calls siyu after he leaves then they talk". Script rows 16 to 25a were reordered ([v5] rows) and are now built in that order: the scan, Logan turns Rex down himself in English, Rex threatens and leaves, the hallway shots, and only then Logan calls 丝雨. Nobody has listened to it or watched it at speed; everything below is from extracted frames (`qc/v5_0.jpg` … `v5_7.jpg`, 87 frames of 74.4-133.7 s: in, middle and out of every shot plus cards, HUD and screen states; `qc/v5_whole_0.jpg` … `_2.jpg`, 48 frames across the scene; all looked at), speech-to-text and level measurement.
+
+- `scene3.mp4` / `scene3.clean.mp4`: 133.75 s (was 124.67 s), 1920x1080, 24 fps, audio 133.74 s. `scene3.subs.json`: 34 cues.
+- Previous version kept as `scene3.v4.mp4`, `scene3.v4.clean.mp4`, `scene3.v4.subs.json` (the `.v2` and `.v3` files are untouched). Replaced voice files, both lines files and the v4 mix are in `audio/v4_replaced/`; takes tried and not used are in `audio/v5_tries/`. Edited scripts have `*.bak_v4` copies (`times.py`, `render.py`, `audio.py`, `subs.py`, `prep_audio.py`, `lines.src.json`; `qc_frames.py`, `captions.py`, `tts.mjs` were copied too but not edited).
+- Nothing before 78.1 s changed: same drawings, voices, cards, sound and timing as v4.
+- Mix: -16.1 LUFS, true peak -2.9 dBFS (mp4; -3.4 dBFS in the wav). Music at least 18.0 dB under every line that has music under it.
+
+### What changed (times in the new file)
+
+| Time (s) | Row | Line | Picture |
+|---|---|---|---|
+| 78.14-81.89 | 16 | (scan) | as built; HUD 预测：先笑 · 然后威胁 · 97% up from 79.29 to the cut (2.6 s) |
+| 81.89-84.22 | 17 NEW | Logan (EN): "It's not for sale." (82.34-83.37), caption 不卖。 | `logan_flat`, the drawing used under the laptop line, same framing, existing mouth patch |
+| 84.22-92.48 | 22 | Rex: "Everybody sells, kid. The smart ones do it while they've still got all ten fingers. You've got till Friday." (84.82-91.58) | three shots as before: `rex_cold` push-in → insert at 87.88 → `rex_cold` closer at 90.23. HUD 威胁 ✓ 88.86-91.56 (2.7 s). The insert is now Logan's two hands on the cheque (`logan_cheque`, close), not his pointing hand; see departures |
+| 92.48-94.58 | 23 | Rex: "Keep the hat." (93.03-93.66) | `rex_door`, as built |
+| 94.58-99.28 | 23 | (hallway) | `spies` peek, then `spies_gesture` with the slap at 97.78, as built. Last frames with Rex in them |
+| 99.28-101.28 | 23a NEW | no voice | Logan alone: `logan_cheque`, close on his face looking down, hands and cheque out of frame. Door shuts (sound), paper set down |
+| 101.28-104.39 | 23a NEW + 18 | 丝雨: 你打开了吗？里面是什么？ (103.38-105.31, existing audio) | the phone next to the cheque. Screen 刘丝雨 · 呼叫中 with counting dots 101.28-103.08 (one ringback tone 101.68-102.73), then 通话中 · 免提 with the call timer and voice meter from 103.08 when she picks up |
+| 104.39-108.14 | 18 end, 19 | Logan: Rex Calloway刚才在我家。 (105.68-108.02, new audio) | `logan_flat`, wider framing; the second half of her question lands on his face, then he answers in the same shot |
+| 108.14-110.29 | 19 | 他想买我们的公司。 (108.34-110.02, existing audio) | close on the ¥8,888 cheque on the desk (the `phone_desk` drawing, cheque printed again at screen size so the text is sharp) |
+| 110.29-112.69 | 19 | 我说：我不买！ (110.49-112.29, new take) | `logan_point`, standing tall, arm out to the left of frame toward the door. Rex is not in this drawing. Buzzer after the wrong tone |
+| 112.69-115.71 | 20 | 丝雨: 是"不卖"！四声！ (112.79-114.47, existing audio) | phone; CARD 卖 / 买 from 113.01, carried onto the next shot until 116.61 (3.6 s) |
+| 115.71-117.40 | 21 | Logan: 不卖！ (116.06-116.53, existing audio) | `logan_point` close with focus lines, as built |
+| 117.40-120.74 | 21 NEW | ……没事，我跟他说的是英文。 (117.70-120.29, new audio) | `logan_correct` (finger up, small smile; the drawing from his correction of Rex), existing mouth patch |
+| 120.74-123.88 | 24 CHANGED | 丝雨: 等一下。Rex Calloway去你家了？！ (120.99-123.37, new audio) | phone next to the cheque |
+| 123.88-129.59 | 25 | Logan: 丝雨……我觉得……我们有麻烦了。 (124.38-127.71) | cap off, then the cap in his hands; HUD 预测：麻烦 · 100% from 126.46, CARD 麻烦 from 126.89, both to 129.59; as built |
+| 129.59-133.77 | 25a | 丝雨: 那不叫麻烦。那叫完蛋了。 (129.89-132.13) | phone; CARD 完蛋 131.17 to the hard cut (2.6 s); as built |
+
+The old shots of the phone ringing while Rex sat there (incoming-call screen, Logan answering without looking away) are gone; `ui_call` is still in `render.py` but unused. Longest held framings in the changed stretch: last phone shot 4.18 s (as in v4), Logan's answer shot 3.75 s, the scan 3.75 s, `rex_cold` 3.66 s, the "没事" shot 3.34 s.
+
+### Voices
+
+Same cast entries and settings: Rex `en-US-Davis:DragonHDLatestNeural` with the same pitch-down, Logan `en-US-BrianMultilingualNeural` (Chinese at -7 %, the wrong-tone line at -18 % as before), 丝雨 `zh-CN-XiaochenNeural` at +4 % through the speaker filter. Not regenerated: 18, 19 (他想买我们的公司), 20, 21 (不卖！), 22, 23, 25, 25a. New: 17, 19a, 19b, 21b, 24.
+
+- "Rex Calloway" inside Chinese lines: in Logan's line the name is its own English span (`[en]Rex Calloway[/en]刚才在我家。`). For 丝雨 two takes were made, with and without the English span; both read back as "Rex Calloway". The take with the span is used; the other is `audio/v5_tries/24_plain_no_en_span.mp3`.
+- The wrong tone (row 19, 我说：我不买): one new take, `我说，<350 ms>我不买。` at -18 %, the same construction as the v2 take (`我<400 ms>我不买。`). Pitch of 买, 10 ms steps: 188 → 150 → 103 → 83 Hz, flat near 82 Hz for about 0.2 s, ending 90 Hz. The old take: 188 → 149 → 101 → 83, then 85-90. So the new 买 falls to the bottom of his range and stays low with a small rise at the end (a low third tone), as before. For comparison his correct 卖 in row 21 rises to 197 Hz and falls to 90 Hz in 0.3 s. Speech-to-text writes 买 for the first and 卖 (賣) for the second.
+- No voice text contains a sound word.
+
+Read-back of every line from row 17 on, cut from the music-free stem of the new mix (whisper large-v3-turbo; line 17 also by Azure):
+
+| Row | Heard as | Verdict |
+|---|---|---|
+| 17 | It's not for sale. | ok (whisper drops "It's" if the clip starts right on the word; with half a second of lead-in both recognisers hear the whole line) |
+| 22 | Everybody sells, kid. The smart ones do it while they've still got all ten fingers. You've got till Friday. | ok |
+| 23 | Keep the hat. | ok |
+| 18 | 你打开了吗里面是什么 | ok |
+| 19 | Rex Calloway 刚才在我家 / 他想买我们的公司 / 我说我不买 | ok |
+| 20 | 是不卖刺生 | "四声" misheard as before (v2: "次生"); unchanged audio |
+| 21 | 不賣 / 没事,我跟他说的是英文 | ok |
+| 24 | 等一下 Rex Calloway 去你家了 | ok |
+| 25 | 思雨我觉得我们有麻烦了 | name written with another character, same sound; unchanged audio |
+| 25a | 那不叫麻烦那叫完蛋了 | ok |
+
+### Sound and music
+
+- Tense material sits with Rex: the ticking pulse runs under the scan and "It's not for sale" (78.1-84.1), the dark version of Rex's riff under the threat and out of the door (84.3 to about 96.6, ringing out under the hallway shots), heartbeats at 91.5-92.7 (between "till Friday" and "Keep the hat") and 94.8-96.0 (the goons). The two heartbeats that used to sit before 25a and before the final cut are removed.
+- From 99.28 the call is quieter: no music at all from the hallway shots until 丝雨 works out who was there (99.3-120.7), only room tone, the door shutting, a paper set-down, three key taps, one 450 Hz ringback tone, a click when she picks up, the open-line hiss, and the joke effects that were already there (buzzer, card pop, ding). From 120.74 a low pulse comes in under rows 24-25a and runs to the hard cut, 5 dB lower than the v4 ending cue and without its hit.
+- Measured levels (RMS of the stems, same gain as the mix): music -38.5 dB under the threat and -35.8 dB under the exit; silent (no music stem) from 99.3 to 120.7; -46 dB under row 24, -39 dB under 25, -38 dB under 25a. Dialogue plus effects about -18 dB through the call.
+- The incoming ringtone and answer click were removed with the old shots. No Rex voice after 93.66.
+
+### Checks on the frames
+
+- Rex on screen: last seen in the hallway drawings (his back in the foreground of the peek shot, small and far down the corridor in the gesture shot, to 99.28). Not in any frame after that; the pointing drawing shows only Logan and his room.
+- Phone screen: 呼叫中 with one, two, three dots; speaker button already lit; at 103.08 the screen changes to 通话中 · 免提, timer 00:00, meter flat until she speaks. Timer reads 00:30 at the final cut, which matches 103.08 → 133.7. Small punctuation on the screens is drawn as shapes.
+- Cheque state: on the desk in every shot after Rex leaves; the "alone" shot is framed above his hands so the cheque he was holding is not seen (the first preview showed its top edge; reframed). ¥8,888 and 捌仟捌佰捌拾捌元整 unchanged.
+- Cap, glasses, black eye and bandage on his left in every reused Logan shot; cap on until row 25.
+- Mouths: every speaking shot uses a patch that already existed (flat_open, lpoint_open, corr_open); one mouth in each open frame looked at.
+- Captions clear of the phone, the cheque (it sits in the upper half of its close shot) and the cards.
+- Cards and HUD panels: 97 % panel 2.6 s, 威胁 ✓ 2.7 s, 卖/买 3.6 s, 麻烦 2.7 s, 麻烦 100 % 3.1 s, 完蛋 2.6 s.
+
+### Departures from the script (v5)
+
+1. Row 22's middle shot ("while they've still got all ten fingers") was Logan's pointing hand. In the new order he has not stood up or pointed at anyone when Rex says it, so the insert is now his two hands holding the cheque (existing drawing, close). The pointing drawing is used only for his re-enactment on the phone.
+2. Row 23a: "Logan alone at the desk" is a close shot of his face looking down (existing drawing), not a wide shot of him at the desk; no such drawing exists and no new drawing was made. He is not shown dialling; three key taps are heard and the next shot is the phone already calling.
+3. Row 18: the second half of 丝雨's line ("里面是什么？") plays over Logan's face, so the phone shot stays near 3 s.
+4. Row 19 is three shots: his face (Rex Calloway刚才在我家), the cheque (他想买我们的公司), the pointing drawing (我说：我不买). The script asks for the acting-out drawing only. Voice text has a comma and a 350 ms pause where the script has a colon.
+5. Row 21: there is no shrug drawing. "没事，我跟他说的是英文" is on the finger-up drawing from his correction of Rex.
+6. Row 24: voice text ends with one question mark; the caption has the script's ？！.
+7. The ending music is quieter than "as built" (see Sound), following the note that the call should feel quieter.
+
+### Weak spots
+
+- 99.28-101.28: the "alone" beat is one held close-up with a slow push-in and three small sounds. It does not show the empty room or the door.
+- 101.28-103.08: he is never seen picking up the phone or dialling.
+- 87.88-90.23: the cheque in his hands is the blank back of the slip (as in the existing shot of him reading it); a sliver of his chin is at the top edge of the frame.
+- 104.39-108.14 and 81.89-84.22 are the same drawing of Logan at two framings, as are the "alone" shot and the insult shot at 74.4; other shots sit between them each time.
+- 117.40-120.74: the finger-up pose reads as pleased with himself, not as a shrug.
+- 110.29-112.69: he points out of the left of frame; the doorway itself is not in the drawing.
+- 108.14-110.29: the cheque close shot is a 2.4x enlargement of the desk drawing; the wood grain is soft, the cheque text is sharp.
+- The caption for row 17 shows 不卖 before the 买/卖 joke is made.
+- 129.59-133.77: last phone shot 4.18 s (unchanged).
+
+### Lines to listen to
+
+- 82.3 "It's not for sale." (new; short).
+- 105.7 "Rex Calloway刚才在我家" and 121.9 "Rex Calloway去你家了": how each voice says the English name inside a Chinese line.
+- 111.6-112.3 "我不买": the wrong tone must sound like 买 (low), and 116.1 "不卖！" like the correction.
+- 117.7 "没事，我跟他说的是英文" (new).
+- 101.7-103.1: the ringback tone and pick-up click, for level and whether it reads as an outgoing call.
+- 99.3-120.7 as a whole: there is no music here; check it does not feel empty after the riff.
+
+### Image spend (v5)
+
+No image call. $0.00 of the $0.50 allowance; scene total still $3.633.
+
+### Rebuild
+
+`tts.mjs 17 19a 19b 21b 24` → `prep_audio.py` → `audio.py audio/scene3.wav` → `subs.py scene3.subs.json` → `render.py <video>` → mux `audio/scene3.wav` into the clean file → `captions.py`. Both full renders of this pass ran under the shared `ep02/.render.lock`; log in `qc/render_v5.log`.
+
+Not done: no rule added to `ep01/qc-lessons.md` (outside this scene's folder). Suggested rule: when lines are reordered, check every insert that showed a pose left over from a line that has now moved (the pointing hand under Rex's threat).

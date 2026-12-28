@@ -1,38 +1,38 @@
 {
  "lufs_target": -16,
- "gain_db": 6.9,
+ "gain_db": 6.57,
  "margin_db_per_line": [
   [
    "03",
-   20.0
+   19.8
   ],
   [
    "04",
-   25.3
+   25.0
   ],
   [
    "05",
-   22.0
+   21.8
   ],
   [
    "06",
-   19.2
+   18.9
   ],
   [
    "07",
-   24.9
+   24.6
   ],
   [
    "07a",
-   21.0
+   20.7
   ],
   [
    "09",
-   20.2
+   20.0
   ],
   [
    "10",
-   20.7
+   20.4
   ],
   [
    "12",
@@ -40,11 +40,11 @@
   ],
   [
    "13",
-   33.2
+   32.9
   ],
   [
    "13b",
-   32.5
+   32.2
   ],
   [
    "14",
@@ -52,52 +52,64 @@
   ],
   [
    "15",
-   94.8
+   94.7
   ],
   [
    "15a",
    96.7
   ],
   [
-   "18",
-   25.3
-  ],
-  [
-   "19",
-   27.3
-  ],
-  [
-   "19b",
-   28.2
-  ],
-  [
-   "20",
-   30.2
-  ],
-  [
-   "21",
-   31.6
+   "17",
+   29.4
   ],
   [
    "22",
-   18.9
+   18.7
   ],
   [
    "23",
-   18.2
+   18.0
+  ],
+  [
+   "18",
+   98.1
+  ],
+  [
+   "19a",
+   99.9
+  ],
+  [
+   "19",
+   98.6
+  ],
+  [
+   "19b",
+   100.5
+  ],
+  [
+   "20",
+   99.5
+  ],
+  [
+   "21",
+   102.6
+  ],
+  [
+   "21b",
+   99.0
   ],
   [
    "24",
-   27.7
+   31.0
   ],
   [
    "25",
-   24.4
+   28.0
   ],
   [
    "25a",
-   22.1
+   28.6
   ]
  ],
- "summary": "Summary:\n\n  Integrated loudness:\n    I:         -16.1 LUFS\n    Threshold: -28.0 LUFS\n\n  Loudness range:\n    LRA:        13.1 LU\n    Threshold: -37.9 LUFS\n    LRA low:   -27.8 LUFS\n    LRA high:  -14.6 LUFS\n\n  True peak:\n    Peak:       -3.6 dBFS\n[out#0/null @ 0xbd2834180] video:0KiB audio:23375KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown\nsize=N/A time=00:02:04.66 bitrate=N/A speed=39.6x elapsed=0:00:03.14    \n"
+ "summary": "Summary:\n\n  Integrated loudness:\n    I:         -16.1 LUFS\n    Threshold: -28.0 LUFS\n\n  Loudness range:\n    LRA:        14.1 LU\n    Threshold: -38.0 LUFS\n    LRA low:   -28.7 LUFS\n    LRA high:  -14.6 LUFS\n\n  True peak:\n    Peak:       -3.4 dBFS\n[out#0/null @ 0x856c40180] video:0KiB audio:25082KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown\nsize=N/A time=00:02:13.77 bitrate=N/A speed=21.6x elapsed=0:00:06.18    \n"
 }

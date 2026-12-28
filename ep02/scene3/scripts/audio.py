@@ -257,8 +257,8 @@ for lid in L:
 
 # ---------------------------------------------------------------- ambience (hard-cut with the picture)
 def win(a, b, f=0.03): return ramp_(a - f, a + f, tt) * (1 - ramp_(b - f, b + f, tt))
-HALL_W = win(-1, IN0) + win(SPY0, PH24_0) - 0.75 * win(MAT0, PT2_0)     # v4: the corridor drops back during the flashback insert
-APT_W = win(IN0, SPY0) + win(PH24_0, T_END + 1)
+HALL_W = win(-1, IN0) + win(SPY0, ALONE0) - 0.75 * win(MAT0, PT2_0)     # v4: the corridor drops back during the flashback insert
+APT_W = win(IN0, SPY0) + win(ALONE0, T_END + 1)
 # the corridor's dying fluorescent tube: mains buzz (100 Hz + harmonics) that sputters with the picture's flicker
 FLICK = [0.55, 0.62, 1.7, 2.45, 2.52, 3.3, 4.6, 5.9, 6.0, 6.9, 8.6, 10.2, 12.1, 12.2, 14.9, 16.6, 18.1, 19.9, 20.0, 21.4, 22.9, 24.2, 24.3, 25.6, 27.3, 28.9, 29.0, 30.4, 32.2, 33.6, 33.7]
 FLICK = [f for f in FLICK if not (MAT0 - 0.15 <= f < PT2_0 + 0.1)]     # v4: same list as render.py
@@ -270,7 +270,7 @@ add((hall * HALL_W).astype(np.float32), 0, 1, 0)
 for f in FLICK: tube_tink(f, 0.02 + 0.01 * rng.uniform(), 0.15)
 room = onepole(noise(N), 110) * 0.012 + bp(noise(N), 300, 1500) * 0.0014 + np.sin(2 * np.pi * 50 * tt) * 0.0012 + onepole(noise(N), 60) * 0.02   # room + far city
 add((room * APT_W).astype(np.float32), 0, 1, 0)
-spk = bp(noise(N), 500, 3000) * 0.0012 * (win(ANS0 + 0.75, SPY0) + win(PH24_0, T_END + 1))        # open speakerphone line hiss
+spk = bp(noise(N), 500, 3000) * 0.0012 * win(PICK, T_END + 1)        # open speakerphone line hiss
 add(spk.astype(np.float32), 0, 1, 0.1)
 # ---------------------------------------------------------------- cue sheet
 for i in range(6): step(HALL0 + 0.3 + i * 0.56, 0.035 + 0.004 * i, -0.2, 150); rustle(HALL0 + 0.45 + i * 0.56, 0.15, 0.012, -0.2)   # trudging up
@@ -306,8 +306,15 @@ pop(CARD8, 0.08, 0.3); boing(BLANK0 + 0.05, 0.03, -0.2, 180)
 rustle(CHK0 + 0.1, 0.3, 0.035, 0.2)
 whoosh(AND0 - 0.04, 0.18, 0.07, 500, 6000, -0.2); hit(L['15'] + 0.02, 0.12, 120)
 scan_sweep(SCAN0 + 0.2, 0.95, 0.035); pop(HUD1, 0.08, -0.3); blip(HUD1 + 0.06, 1200, 1700, 0.09, 0.05, -0.3); blip(HUD1 + 0.75, 500, 380, 0.16, 0.04, -0.3)
-ringtone(RING0 + 0.1, 0.05); ringtone(RING0 + 1.05, 0.05)
-click(ANS0 + 0.7, 0.12, 0.1); blip(ANS0 + 0.76, 900, 1300, 0.06, 0.03, 0.1)                       # answered, on speaker
+# v5 23a: Rex has gone.  The door shuts, a quiet room; Logan puts the cheque down and calls 丝雨 (ringback tone from the phone's speaker, she picks up on the first ring)
+def ringback(t0, d=1.0, g=0.03):
+    n, t = tq(d); y = (np.sin(2 * np.pi * 450 * t) + 0.25 * np.sin(2 * np.pi * 900 * t)) * np.clip(np.minimum(t, d - t) / 0.02, 0, 1)
+    add(bp(y.astype(np.float32), 350, 3300) * g, t0, 1, 0.1)
+click(ALONE0 + 0.08, 0.07, 0.5); tok(ALONE0 + 0.1, 0.06, 120, 0.5)
+rustle(ALONE0 + 1.15, 0.3, 0.03, 0.1); tok(ALONE0 + 1.5, 0.05, 300, 0.1)
+for i in range(3): keytick(DIAL0 - 0.32 + i * 0.11, 0.03, 0.1)
+ringback(DIAL0 + 0.4, 1.05, 0.03)
+click(PICK - 0.03, 0.1, 0.1); blip(PICK + 0.03, 900, 1300, 0.06, 0.03, 0.1)                       # she picks up
 whoosh(PT0 - 0.04, 0.2, 0.07, 500, 6000, 0.2); hit(L['19b'] + wt('19b', '不') - 0.02, 0.12, 130)
 buzz(L['19b'] + speech_end('19b') + 0.06, 0.04, 0.24)                                           # wrong tone
 pop(CARDM, 0.08, 0.3); chime(CARDM + 0.05, 0.022, notes=(1568.0, 2093.0), pan=0.3)
@@ -325,7 +332,7 @@ rustle(OFF0 + 0.1, 0.35, 0.035, 0.0)
 pop(HUD3, 0.08, -0.3); blip(HUD3 + 0.06, 700, 420, 0.2, 0.05, -0.3)
 pop(CARDT, 0.08, 0.3)
 pop(CARDW, 0.08, 0.3); buzz(CARDW + 0.08, 0.025, 0.2)                                           # v3 25a: CARD 完蛋
-heartbeat(PH25A_0 - 1.9, 2, 0.1); heartbeat(T_END - 1.3, 1, 0.1)
+heartbeat(end('22') - 0.25, 2, 0.1); heartbeat(SPY0 + 0.25, 2, 0.08)     # v5: the heartbeats belong to Rex's threat and exit, not to the call
 
 # ---------------------------------------------------------------- premix: limit FX vs speech
 def rms_win(x, w=0.4):
@@ -396,12 +403,12 @@ for j_, m in enumerate(('G4', 'B4', 'D5', 'G5')):
     B.add(SC.brass(SY.P(m), 0.22 if j_ < 3 else 0.9, 0.8), 0.02 + 0.11 * j_, 0.22, pan=-0.1)
     B.add(SY.bell(SY.hz(SY.P(m) + 12), 1.4, 0.15), 0.02 + 0.11 * j_, 0.25, pan=0.25)
 place(SY.reverb(B.x, 1.2, 0.2), PROUD - 0.05, 1.9, D_LVL - 7.0, fade_in=0.005, end='ring', tail=0.4)
-# 4) the scan + the call: quiet ticking sneak pulse
+# 4) the scan and Logan's "not for sale": quiet ticking sneak pulse (v5: the call is no longer here)
 place(SC.st_sneak(COLD0 - 0.1 - SCAN0, {'bpm': 104}, {}), SCAN0, COLD0 - 0.1 - SCAN0, D_LVL - 14.0, fade_in=0.4, end='cut')
 # 5) the threat: Rex's riff again, darker (taiko, no plucks), under "Everybody sells"; it walks out of the door with him
 place(rex_cue(SPY0 + 1.2 - COLD0, 72, dark=True), COLD0 + 0.1, SPY0 + 1.2 - COLD0, D_LVL - 10.0, fade_in=0.2, end='ring', tail=0.8)
-# 6) the end: tension that builds to the hard cut
-place(SC.st_tension(T_END - PH24_0, {'bpm': 96, 'build': 1.0, 'root': 'D2'}, {'hits': [T_END - PH24_0 - 2.6]}), PH24_0, T_END - PH24_0, D_LVL - 9.0, fade_in=0.6, end='cut')
+# 6) v5: no music under the call (door shut, room tone, the open line) until 丝雨 works out who was in the apartment; then a low pulse, 5 dB quieter than before, to the hard cut
+place(SC.st_tension(T_END - PH24_0, {'bpm': 96, 'build': 0.6, 'root': 'D2'}, {}), PH24_0, T_END - PH24_0, D_LVL - 14.0, fade_in=1.5, end='cut')
 music = SY.shelf(music, 2500.0, -3.0, 1.0)
 raw_music = music.copy()
 # ducking: 10 dB under every spoken line (0.25 s in, 0.45 s out), then a hard guarantee of >= 13 dB under the dialogue+SFX stem in each line

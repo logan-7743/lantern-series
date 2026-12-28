@@ -70,20 +70,10 @@ SIT2_0 = L['15a'] + wt('15a', 'you') - 0.12   # ...you beat a guy named A-Biao i
 HURT0 = L['15a'] + wt('15a', 'Twelve') - 0.3  # Twelve hundred bucks is more than your ass is worth.  (Logan's face)
 SCAN0 = end('15a') + 0.75                      # 16: the Lantern scans Rex.  HUD 预测：先笑 · 然后威胁 · 97%
 HUD1 = SCAN0 + 1.15
-RING0 = SCAN0 + 4.0                           # 17: phone rings: 丝雨
-ANS0 = RING0 + 1.9                            # he answers on speaker without looking away
-PH18_0 = ANS0 + 1.25                          # 18: Did you open it? What's inside?  (phone on the desk, 免提)
-L['18'] = PH18_0 + 0.25
-L19_0 = end('18') + 0.3                       # 19: He wants to buy our company.
-L['19'] = L19_0 + 0.2
-PT0 = end('19') + 0.2                         # I... I'm not BUYING!  (wrong tone)
-L['19b'] = PT0 + 0.2
-PH20_0 = end('19b') + 0.3                     # 20: It's "bu MAI"! Fourth tone!   CARD 卖 / 买
-L['20'] = PH20_0 + 0.1
-CARDM = L['20'] + wt('20', '不') - 0.05
-PT21_0 = max(end('20') + 0.9, CARDM + 2.7)    # 21: Not for sale!
-L['21'] = PT21_0 + 0.35
-COLD0 = end('21') + 0.9                       # 22 (EN): Everybody sells, kid.  (the grin is gone; he stands, the chair squeaks)
+# ---- v5 (Dec 27): Logan turns Rex down himself, Rex threatens and leaves, and only THEN Logan calls 丝雨 (nobody phones while Rex is in the room)
+NS0 = SCAN0 + 3.75                            # 17 (EN) v5: It's not for sale.  (Logan looking up at Rex)
+L['17'] = NS0 + 0.45
+COLD0 = L['17'] + speech_end('17') + 0.85     # 22 (EN): Everybody sells, kid.  (the grin is gone; he stands, the chair squeaks)
 L['22'] = COLD0 + 0.6
 FING0 = L['22'] + wt('22', 'while') - 0.1     # v3: ...while they've still got all ten fingers.  (Logan's pointing hand)
 COLD2_0 = L['22'] + wt('22', "You've") - 0.2 # You've got till Friday.
@@ -96,7 +86,25 @@ import os as _os
 GESTURE = _os.path.exists(G + 'spies_gesture.png')   # v3 optional: fat bro's thumb across the throat, thin bro slaps it down (a separate complete drawing)
 SPY2_0 = SPY0 + 2.3
 SLAP = SPY2_0 + 0.9
-PH24_0 = SPY2_0 + 2.4 if GESTURE else SPY0 + 2.6                           # 24: Shouren? Who's in your apartment?!
+ALONE0 = SPY2_0 + 2.4 if GESTURE else SPY0 + 2.6     # 23a v5: Rex is gone.  Logan alone, looking down at the desk
+DIAL0 = ALONE0 + 2.0                          # 23a: the phone next to the cheque: 刘丝雨 · 呼叫中 (HE calls HER; ringback tone)
+PICK = DIAL0 + 1.8                            # she picks up on the first ring: 通话中 · 免提
+PH18_0 = DIAL0                                # 18: Did you open it? What's inside?  (same shot: the phone on the desk)
+L['18'] = PICK + 0.3
+WAIT0 = L['18'] + wt('18', '里面') - 0.08      # ...What's inside?  over Logan's face; he carries straight on:
+L['19a'] = end('18') + 0.25                   # 19 v5: Rex Calloway was just in my apartment.
+CQ0 = L['19a'] + speech_end('19a') + 0.12     # He wants to buy our company.  (the cheque on the desk, the phone beside it)
+L['19'] = CQ0 + 0.2
+PT0 = end('19') + 0.15                        # I said: I'm not BUYING!  (wrong tone; standing tall, pointing at the empty doorway)
+L['19b'] = PT0 + 0.2
+PH20_0 = end('19b') + 0.3                     # 20: It's "bu MAI"! Fourth tone!   CARD 卖 / 买
+L['20'] = PH20_0 + 0.1
+CARDM = L['20'] + wt('20', '不') - 0.05
+PT21_0 = max(end('20') + 0.9, CARDM + 2.7)    # 21: Not for sale!
+L['21'] = PT21_0 + 0.35
+FINE0 = end('21') + 0.75                      # 21 v5: ...It's fine, I said it to him in English.  (finger up, pleased with himself)
+L['21b'] = FINE0 + 0.3
+PH24_0 = L['21b'] + speech_end('21b') + 0.45  # 24 v5: Wait. Rex Calloway came to your APARTMENT?!
 L['24'] = PH24_0 + 0.25
 OFF0 = end('24') + 0.45                       # 25: Siyu... I think...  (cap off, looks at it)
 L['25'] = OFF0 + 0.5
@@ -110,9 +118,10 @@ T_END = max(end('25a') + 0.9, CARDW + 2.6)   # hard cut
 
 SHOTS = [('hall', HALL0), ('stop', STOP0), ('sil', SIL0), ('arms', ARMS0), ('lq', LQ0), ('keys', KEYS0), ('kreact', KREACT0), ('keys2', KEYS2_0), ('point', POINT0), ('capc', CAPC0), ('mat', MAT0), ('point2', PT2_0), ('capt', CAPT0), ('free', FREE0),
          ('in', IN0), ('tear', TEAR0), ('sit', SIT0), ('pset', PSET0), ('buy', BUY0), ('tap', TAP0), ('slide', SLIDE0), ('chq', CHQ0),
-         ('thumb', THUMB0), ('react', REACT0), ('corr', CORR0), ('blank', BLANK0), ('chk', CHK0), ('lap', LAP0), ('and', AND0), ('sit2', SIT2_0), ('hurt', HURT0), ('scan', SCAN0), ('ring', RING0),
-         ('ans', ANS0), ('ph18', PH18_0), ('l19', L19_0), ('pt', PT0), ('ph20', PH20_0), ('pt21', PT21_0), ('cold', COLD0), ('fing', FING0), ('cold2', COLD2_0),
-         ('door', DOOR0), ('spy', SPY0)] + ([('spy2', SPY2_0)] if GESTURE else []) + [('ph24', PH24_0), ('off', OFF0), ('pov', POV0), ('ph25a', PH25A_0)]
+         ('thumb', THUMB0), ('react', REACT0), ('corr', CORR0), ('blank', BLANK0), ('chk', CHK0), ('lap', LAP0), ('and', AND0), ('sit2', SIT2_0), ('hurt', HURT0), ('scan', SCAN0), ('ns', NS0),
+         ('cold', COLD0), ('fing', FING0), ('cold2', COLD2_0), ('door', DOOR0), ('spy', SPY0)] + ([('spy2', SPY2_0)] if GESTURE else []) + [
+         ('alone', ALONE0), ('ph18', PH18_0), ('wait', WAIT0), ('cq', CQ0), ('pt', PT0), ('ph20', PH20_0), ('pt21', PT21_0), ('fine', FINE0),
+         ('ph24', PH24_0), ('off', OFF0), ('pov', POV0), ('ph25a', PH25A_0)]
 def shot_at(t):
     cur = SHOTS[0]
     for s in SHOTS:
