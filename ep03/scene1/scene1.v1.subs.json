@@ -1,0 +1,857 @@
+{
+ "id": "ep03-scene1",
+ "kind": "theater-video",
+ "title": "玉米地来的老外 · 第3集 · 第一场 (scene 1)",
+ "duration": 65.75,
+ "targets": [
+  "不客气",
+  "卖",
+  "帽子",
+  "拿",
+  "星期五",
+  "秤"
+ ],
+ "cues": [
+  {
+   "i": 0,
+   "s": "刘丝雨",
+   "zh": "今天星期五。他要是来了，你就说两个字。",
+   "py": "Jīntiān xīngqīwǔ. Tā yàoshi lái le, nǐ jiù shuō liǎng ge zì.",
+   "en": "It's Friday. If he shows up, you say two words.",
+   "tokens": [
+    {
+     "t": "今天",
+     "p": "jīntiān",
+     "e": "today"
+    },
+    {
+     "t": "星期五",
+     "p": "xīngqīwǔ",
+     "e": "Friday",
+     "target": true
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "他",
+     "p": "tā",
+     "e": "he"
+    },
+    {
+     "t": "要是",
+     "p": "yàoshi",
+     "e": "if"
+    },
+    {
+     "t": "来",
+     "p": "lái",
+     "e": "come"
+    },
+    {
+     "t": "了",
+     "p": "le",
+     "e": "(happens)"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "you"
+    },
+    {
+     "t": "就",
+     "p": "jiù",
+     "e": "then just"
+    },
+    {
+     "t": "说",
+     "p": "shuō",
+     "e": "say"
+    },
+    {
+     "t": "两个",
+     "p": "liǎng ge",
+     "e": "two"
+    },
+    {
+     "t": "字",
+     "p": "zì",
+     "e": "characters, words"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 2.35,
+   "end": 5.936,
+   "en_audio": false
+  },
+  {
+   "i": 1,
+   "s": "安守仁",
+   "zh": "不卖。四声。",
+   "py": "Bú mài. Sì shēng.",
+   "en": "Not for sale. Fourth tone.",
+   "tokens": [
+    {
+     "t": "不",
+     "p": "bú",
+     "e": "not"
+    },
+    {
+     "t": "卖",
+     "p": "mài",
+     "e": "sell",
+     "target": true
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "四声",
+     "p": "sì shēng",
+     "e": "fourth tone"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 6.467,
+   "end": 8.378,
+   "en_audio": false
+  },
+  {
+   "i": 2,
+   "s": "刘丝雨",
+   "zh": "对。别说“不买”。",
+   "py": "Duì. Bié shuō \"bù mǎi\".",
+   "en": "Right. Don't say \"not buying\".",
+   "tokens": [
+    {
+     "t": "对",
+     "p": "duì",
+     "e": "right"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "别",
+     "p": "bié",
+     "e": "don't"
+    },
+    {
+     "t": "说",
+     "p": "shuō",
+     "e": "say"
+    },
+    {
+     "t": "“"
+    },
+    {
+     "t": "不",
+     "p": "bù",
+     "e": "not"
+    },
+    {
+     "t": "买",
+     "p": "mǎi",
+     "e": "buy"
+    },
+    {
+     "t": "”"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 8.757,
+   "end": 10.562,
+   "en_audio": false
+  },
+  {
+   "i": 3,
+   "s": "刘丝雨",
+   "zh": "也别说“我爱你”。",
+   "py": "Yě bié shuō \"wǒ ài nǐ\".",
+   "en": "And don't say \"I love you\".",
+   "tokens": [
+    {
+     "t": "也",
+     "p": "yě",
+     "e": "also"
+    },
+    {
+     "t": "别",
+     "p": "bié",
+     "e": "don't"
+    },
+    {
+     "t": "说",
+     "p": "shuō",
+     "e": "say"
+    },
+    {
+     "t": "“"
+    },
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "爱",
+     "p": "ài",
+     "e": "love"
+    },
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "you"
+    },
+    {
+     "t": "”"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 10.662,
+   "end": 12.637,
+   "en_audio": false
+  },
+  {
+   "i": 4,
+   "s": "Rex Calloway",
+   "zh": "星期五了，小子。",
+   "py": "Xīngqīwǔ le, xiǎozi.",
+   "en": "\"Friday, kid.\"",
+   "tokens": [
+    {
+     "t": "星期五",
+     "p": "xīngqīwǔ",
+     "e": "Friday",
+     "target": true
+    },
+    {
+     "t": "了",
+     "p": "le",
+     "e": "(it is now)"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "小子",
+     "p": "xiǎozi",
+     "e": "kid"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 16.514,
+   "end": 17.8,
+   "en_audio": true
+  },
+  {
+   "i": 5,
+   "s": "Rex Calloway",
+   "zh": "我来告诉你，我要为你做什么。",
+   "py": "Wǒ lái gàosu nǐ, wǒ yào wèi nǐ zuò shénme.",
+   "en": "\"Here's what I'm gonna do for you.\"",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "来",
+     "p": "lái",
+     "e": "(let me)"
+    },
+    {
+     "t": "告诉",
+     "p": "gàosu",
+     "e": "tell"
+    },
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "you"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "要",
+     "p": "yào",
+     "e": "am going to"
+    },
+    {
+     "t": "为",
+     "p": "wèi",
+     "e": "for"
+    },
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "you"
+    },
+    {
+     "t": "做",
+     "p": "zuò",
+     "e": "do"
+    },
+    {
+     "t": "什么",
+     "p": "shénme",
+     "e": "what"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 17.9,
+   "end": 19.455,
+   "en_audio": true
+  },
+  {
+   "i": 6,
+   "s": "Rex Calloway",
+   "zh": "九千九百九十九。",
+   "py": "Jiǔ qiān jiǔ bǎi jiǔ shí jiǔ.",
+   "en": "\"Nine thousand nine hundred ninety-nine.\"",
+   "tokens": [
+    {
+     "t": "九千",
+     "p": "jiǔ qiān",
+     "e": "nine thousand"
+    },
+    {
+     "t": "九百",
+     "p": "jiǔ bǎi",
+     "e": "nine hundred"
+    },
+    {
+     "t": "九十九",
+     "p": "jiǔ shí jiǔ",
+     "e": "ninety-nine"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 19.655,
+   "end": 22.441,
+   "en_audio": true
+  },
+  {
+   "i": 7,
+   "s": "Rex Calloway",
+   "zh": "我涨价了。",
+   "py": "Wǒ zhǎng jià le.",
+   "en": "\"I went up.\"",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "涨价",
+     "p": "zhǎng jià",
+     "e": "raise the price"
+    },
+    {
+     "t": "了",
+     "p": "le",
+     "e": "(did)"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 22.641,
+   "end": 23.741,
+   "en_audio": true
+  },
+  {
+   "i": 8,
+   "s": "安守仁",
+   "zh": "不卖。",
+   "py": "Bú mài.",
+   "en": "Not for sale.",
+   "tokens": [
+    {
+     "t": "不",
+     "p": "bú",
+     "e": "not"
+    },
+    {
+     "t": "卖",
+     "p": "mài",
+     "e": "sell",
+     "target": true
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 24.474,
+   "end": 25.895,
+   "en_audio": false
+  },
+  {
+   "i": 9,
+   "s": "安守仁",
+   "zh": "还有，你的免费帽子还给你。",
+   "py": "Hái yǒu, nǐ de miǎnfèi màozi huán gěi nǐ.",
+   "en": "\"And here's your free hat back.\"",
+   "tokens": [
+    {
+     "t": "还有",
+     "p": "hái yǒu",
+     "e": "and also"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "你的",
+     "p": "nǐ de",
+     "e": "your"
+    },
+    {
+     "t": "免费",
+     "p": "miǎnfèi",
+     "e": "free (no charge)"
+    },
+    {
+     "t": "帽子",
+     "p": "màozi",
+     "e": "hat",
+     "target": true
+    },
+    {
+     "t": "还给",
+     "p": "huán gěi",
+     "e": "give back to"
+    },
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "you"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 26.354,
+   "end": 28.455,
+   "en_audio": true
+  },
+  {
+   "i": 10,
+   "s": "Rex Calloway",
+   "zh": "……从来没人把帽子还回来。",
+   "py": "…Cónglái méi rén bǎ màozi huán huílai.",
+   "en": "\"…Nobody gives the hat back.\"",
+   "tokens": [
+    {
+     "t": "……"
+    },
+    {
+     "t": "从来",
+     "p": "cónglái",
+     "e": "ever (never, with a negative)"
+    },
+    {
+     "t": "没人",
+     "p": "méi rén",
+     "e": "nobody"
+    },
+    {
+     "t": "把",
+     "p": "bǎ",
+     "e": "(takes the object)"
+    },
+    {
+     "t": "帽子",
+     "p": "màozi",
+     "e": "hat",
+     "target": true
+    },
+    {
+     "t": "还",
+     "p": "huán",
+     "e": "return"
+    },
+    {
+     "t": "回来",
+     "p": "huílai",
+     "e": "back"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 31.384,
+   "end": 33.266,
+   "en_audio": true
+  },
+  {
+   "i": 11,
+   "s": "Rex Calloway",
+   "zh": "好吧。兄弟们，",
+   "py": "Hǎo ba. Xiōngdìmen,",
+   "en": "\"Okay. Boys?\"",
+   "tokens": [
+    {
+     "t": "好吧",
+     "p": "hǎo ba",
+     "e": "okay then"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "兄弟们",
+     "p": "xiōngdìmen",
+     "e": "boys, brothers"
+    },
+    {
+     "t": "，"
+    }
+   ],
+   "start": 33.554,
+   "end": 35.242,
+   "en_audio": true
+  },
+  {
+   "i": 12,
+   "s": "Rex Calloway",
+   "zh": "把那个灯给我拿来。",
+   "py": "bǎ nàge dēng gěi wǒ ná lái.",
+   "en": "\"Get me the lamp.\"",
+   "tokens": [
+    {
+     "t": "把",
+     "p": "bǎ",
+     "e": "(takes the object)"
+    },
+    {
+     "t": "那个",
+     "p": "nàge",
+     "e": "that"
+    },
+    {
+     "t": "灯",
+     "p": "dēng",
+     "e": "lamp"
+    },
+    {
+     "t": "给",
+     "p": "gěi",
+     "e": "for"
+    },
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "me"
+    },
+    {
+     "t": "拿",
+     "p": "ná",
+     "e": "take, bring",
+     "target": true
+    },
+    {
+     "t": "来",
+     "p": "lái",
+     "e": "here"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 35.342,
+   "end": 36.517,
+   "en_audio": true
+  },
+  {
+   "i": 13,
+   "s": "Rex Calloway",
+   "zh": "再打断一样他用得着的东西。",
+   "py": "Zài dǎduàn yí yàng tā yòng de zháo de dōngxi.",
+   "en": "\"And break something he needs.\"",
+   "tokens": [
+    {
+     "t": "再",
+     "p": "zài",
+     "e": "and then"
+    },
+    {
+     "t": "打断",
+     "p": "dǎduàn",
+     "e": "break (snap)"
+    },
+    {
+     "t": "一样",
+     "p": "yí yàng",
+     "e": "one (item)"
+    },
+    {
+     "t": "他",
+     "p": "tā",
+     "e": "he"
+    },
+    {
+     "t": "用得着",
+     "p": "yòng de zháo",
+     "e": "has a use for"
+    },
+    {
+     "t": "的",
+     "p": "de",
+     "e": "(that)"
+    },
+    {
+     "t": "东西",
+     "p": "dōngxi",
+     "e": "thing"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 36.667,
+   "end": 39.148,
+   "en_audio": true
+  },
+  {
+   "i": 14,
+   "s": "刘丝雨",
+   "zh": "守仁？他们是谁？",
+   "py": "Shǒurén? Tāmen shì shéi?",
+   "en": "Shouren? Who are they?",
+   "tokens": [
+    {
+     "t": "守仁",
+     "p": "Shǒurén",
+     "e": "Shouren"
+    },
+    {
+     "t": "？"
+    },
+    {
+     "t": "他们",
+     "p": "tāmen",
+     "e": "they"
+    },
+    {
+     "t": "是",
+     "p": "shì",
+     "e": "are"
+    },
+    {
+     "t": "谁",
+     "p": "shéi",
+     "e": "who"
+    },
+    {
+     "t": "？"
+    }
+   ],
+   "start": 44.498,
+   "end": 46.471,
+   "en_audio": false
+  },
+  {
+   "i": 15,
+   "s": "刘丝雨",
+   "zh": "……那个人为什么拿着秤？",
+   "py": "…Nàge rén wèishénme názhe chèng?",
+   "en": "…Why is that man holding a scale?",
+   "tokens": [
+    {
+     "t": "……"
+    },
+    {
+     "t": "那个",
+     "p": "nàge",
+     "e": "that"
+    },
+    {
+     "t": "人",
+     "p": "rén",
+     "e": "person"
+    },
+    {
+     "t": "为什么",
+     "p": "wèishénme",
+     "e": "why"
+    },
+    {
+     "t": "拿",
+     "p": "ná",
+     "e": "hold",
+     "target": true
+    },
+    {
+     "t": "着",
+     "p": "zhe",
+     "e": "(is doing)"
+    },
+    {
+     "t": "秤",
+     "p": "chèng",
+     "e": "scale",
+     "target": true
+    },
+    {
+     "t": "？"
+    }
+   ],
+   "start": 46.621,
+   "end": 48.584,
+   "en_audio": false
+  },
+  {
+   "i": 16,
+   "s": "胖哥",
+   "zh": "老板要你的 weights。上秤。",
+   "py": "Lǎobǎn yào nǐ de weights. Shàng chèng.",
+   "en": "The boss wants your weights. Get on the scale.",
+   "tokens": [
+    {
+     "t": "老板",
+     "p": "lǎobǎn",
+     "e": "the boss"
+    },
+    {
+     "t": "要",
+     "p": "yào",
+     "e": "wants"
+    },
+    {
+     "t": "你的",
+     "p": "nǐ de",
+     "e": "your"
+    },
+    {
+     "t": " weights "
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "上",
+     "p": "shàng",
+     "e": "get on"
+    },
+    {
+     "t": "秤",
+     "p": "chèng",
+     "e": "scale",
+     "target": true
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 49.821,
+   "end": 52.724,
+   "en_audio": false
+  },
+  {
+   "i": 17,
+   "s": "瘦哥",
+   "zh": "我帮你拿。",
+   "py": "Wǒ bāng nǐ ná.",
+   "en": "I'll hold those for you.",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "帮",
+     "p": "bāng",
+     "e": "help"
+    },
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "you"
+    },
+    {
+     "t": "拿",
+     "p": "ná",
+     "e": "hold",
+     "target": true
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 57.261,
+   "end": 58.516,
+   "en_audio": false
+  },
+  {
+   "i": 18,
+   "s": "安守仁",
+   "zh": "……谢谢。",
+   "py": "…Xièxie.",
+   "en": "…Thanks.",
+   "tokens": [
+    {
+     "t": "……"
+    },
+    {
+     "t": "谢谢",
+     "p": "xièxie",
+     "e": "thanks"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 59.461,
+   "end": 60.7,
+   "en_audio": false
+  },
+  {
+   "i": 19,
+   "s": "瘦哥",
+   "zh": "不客气。",
+   "py": "Bú kèqi.",
+   "en": "You're welcome.",
+   "tokens": [
+    {
+     "t": "不客气",
+     "p": "bú kèqi",
+     "e": "you're welcome",
+     "target": true
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 61.101,
+   "end": 62.252,
+   "en_audio": false
+  }
+ ]
+}

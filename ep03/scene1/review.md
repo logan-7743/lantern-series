@@ -110,3 +110,15 @@ From `scripts/`, with the project Python:
 4. `audio.py`, `subs.py`
 5. `render.py <video.mp4>` under the render lock, then `captions.py ../scene1.subs.json <video.mp4> ../audio/scene1.wav ../scene1.mp4`, and mux the audio into `scene1.clean.mp4`
 6. `qc_frames.py ../scene1.mp4 fin`
+
+## v2 (Dec 28): Logan's glasses are the same pair in 瘦哥's hands
+
+Follow-up to the owner's note on Episode 3 scene 5 ("bad picture of glasses and different colors than the ones he put on"): the pair must be the thin dark-grey rectangular frame with clear lenses wherever it changes hands.
+
+- **56.76-58.66 s, `gen/thin_take.png` (the hand-over):** the glasses on 瘦哥's cupped palms were a thick black frame with rounded lenses. Now a thin gunmetal frame with two rectangular clear lenses (the palm shows through), arms folded behind, the right end still pinched by Logan's thumb and forefinger. Hands unchanged outside the edit.
+- **60.75-62.55 s, `gen/thin_hold.png` (不客气):** the pair he holds up at his chest was a heavier solid-black rectangular frame. Now the same thin gunmetal frame, clear lenses with the collar showing through, nose pads, arms folded behind, held at its right end by the same fingers.
+- `glasses_hold` (53.06 s, Logan holding them out) already matched and was not touched.
+- How: one masked edit each (medium, 1024x1024) of a 512 px crop, with the new scene 5 `shou_give` glasses as the second reference; only the masked area was pasted back with a hard edge. Both first attempts accepted. Working files in `gen/crops/glasses_v2_*`, prompts in `prompts/glasses_v2_*.txt`. US$0.18 (two calls, `gen/spend.log`).
+- Nothing else changed: same timeline, audio, captions and length (65.75 s); `scene1.subs.json` is identical to v1. The mouth patch on `thin_hold` is far from the edit and still lines up.
+- Looked at frames of the new `scene1.mp4` at 55.8, 57.0, 58.3, 61.0 and 62.2 s next to v1 frames at 57.0 and 61.0 s, and at both drawings at 3x zoom, also brightened: no seam. Nobody has watched it at speed.
+- v1 kept as `scene1.v1.mp4`, `scene1.v1.clean.mp4`, `scene1.v1.subs.json`, `gen/v1_replaced/thin_take.png`, `gen/v1_replaced/thin_hold.png`. No script changed.

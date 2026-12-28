@@ -165,3 +165,14 @@ Owner's note: "make the fat guy weight closer to 150 when he falls on it."
 - **Other mentions of 112:** none on screen. The clipboard has no readable writing, and no HUD or card carries the number. `ep03-script.md` scene 2 rows 5 and 6 are updated and marked [v2]. The tables above this section describe v1.
 - Checked from frames of the new `scene2.mp4` at 21.5, 22.0, 22.6, 24.0, 24.5, 26.6, 27.6 and 28.6 s (count-up, settled display, caption). Nobody has listened to the new take: is 四十九 natural and 半 clear.
 - v1 kept as `scene2.v1.mp4`, `scene2.v1.clean.mp4`, `scene2.v1.subs.json`, `audio/v1_replaced/` (the old take, line timing files and mixes), `scripts/*.bak_v1` (render.py, times.py, subs.py, lines.src.json). No image calls.
+
+## v2b (Dec 28): the glasses in 瘦哥's clipboard hand
+
+Same follow-up as scenes 1 and 5: Logan's glasses are the thin dark-grey rectangular pair wherever 瘦哥 holds them.
+
+- **24.23-28.96 s, `gen/shou_note.png` (the shot opens close on the hand):** the thick black pair that hung from his left hand is now the thin gunmetal frame with two rectangular clear lenses, folded, hanging below the clipboard edge from the fingers of the same hand. Four fingers show under the board as before.
+- How: one masked edit (medium) of a 512 px crop, scene 5's new glasses as second reference. The model drew the pair slightly longer than the mask, so the paste area was widened downward into its own output (`gen/crops/glasses_v2_note_paste_mask.png`); no second call. US$0.09 (`gen/spend.log`).
+- **Weak spot:** the new pair is thinner and smaller than the old one and sits against the dark overalls, so it is dim in the opening close-up (24.2-25.2 s) and small once the camera pulls back. It hangs straight down, hooked by one temple arm over a finger, which is a slightly odd way to hold glasses "safely".
+- **Not changed: `gen/four.png` (3.30 s group shot).** The glasses in his raised hand there still look round-lensed. They are small in frame, and a fourth edit did not fit the remaining image budget.
+- Re-rendered with the 149.5 kg change above; timing, audio and captions are as in v2 (72.12 s). Frames checked from the new `scene2.mp4` at 22.8, 24.4, 25.2 and 26.8 s against the v1 frame at 24.4 s.
+- Replaced drawing kept in `gen/v1_replaced/shou_note.png`.
