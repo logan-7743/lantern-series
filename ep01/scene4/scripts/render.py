@@ -59,24 +59,33 @@ def card_layer(lines, x, y, w, h, accent=(255, 150, 180)):
 CARD_BIAO = card_layer([('阿彪', 'heavy', 76, DARK, 0, 14), ('Ā Biāo', 'song', 34, MID, 190, 40),
                         ('铁拳 · 雷总的徒弟', 'hira', 44, (200, 60, 50, 255), 0, 112), ("Iron Fist · Boss Lei's student", 'song', 28, MID, 0, 170)],
                        80, 70, 560, 222, accent=(200, 50, 45))
-def mk_dabai_card():
+def mk_gandiao_card():   # v4: replaces the 打败 / 打开 card
     def dr(im, d):
         x, y, w, h = 60, 50, 800, 270
         d.rounded_rectangle([x + 6, y + 8, x + w + 6, y + h + 8], 24, fill=(10, 5, 5, 110))
         d.rounded_rectangle([x, y, x + w, y + h], 24, fill=(255, 250, 242, 240), outline=(196, 140, 20, 255), width=5)
-        d.text((x + 34, y + 20), '打败', font=font('hira', 70), fill=(212, 150, 20, 255))
-        d.text((x + 210, y + 22), 'dǎbài', font=font('song', 40), fill=(110, 70, 45, 255))
-        d.text((x + 210, y + 74), '= to defeat', font=font('song', 30), fill=(110, 80, 60, 255))
+        d.text((x + 34, y + 20), '干掉', font=font('hira', 70), fill=(212, 150, 20, 255))
+        d.text((x + 210, y + 22), 'gàndiào', font=font('song', 40), fill=(110, 70, 45, 255))
+        d.text((x + 210, y + 74), '= to take out, to beat', font=font('song', 30), fill=(110, 80, 60, 255))
         d.line([(x + 700, y + 56), (x + 722, y + 84), (x + 760, y + 32)], fill=(50, 160, 70, 255), width=10, joint='curve')
         d.line([(x + 30, y + 136), (x + w - 30, y + 136)], fill=(210, 180, 150, 255), width=3)
-        d.text((x + 34, y + 154), '打开', font=font('hira', 70), fill=(200, 70, 60, 255))
-        d.text((x + 210, y + 156), 'dǎkāi', font=font('song', 40), fill=(110, 70, 45, 255))
-        d.text((x + 210, y + 208), '= to open (a door)', font=font('song', 30), fill=(110, 80, 60, 255))
-        # a little door icon
-        d.rounded_rectangle([x + 560, y + 156, x + 610, y + 240], 4, outline=(110, 80, 60, 255), width=4); d.ellipse([x + 596, y + 196, x + 604, y + 204], fill=(110, 80, 60, 255))
+        d.text((x + 34, y + 154), '干', font=font('hira', 70), fill=(200, 70, 60, 255))
+        d.text((x + 210, y + 156), 'gàn', font=font('song', 40), fill=(110, 70, 45, 255))
+        d.text((x + 210, y + 208), '= "to do" (very rude)', font=font('song', 30), fill=(110, 80, 60, 255))
         d.line([(x + 710, y + 160), (x + 755, y + 215)], fill=(210, 50, 45, 255), width=10); d.line([(x + 755, y + 160), (x + 710, y + 215)], fill=(210, 50, 45, 255), width=10)
     return rgba_layer(dr)
-CARD_DABAI = mk_dabai_card()
+CARD_GANDIAO = mk_gandiao_card()
+ZP_X, ZP_Y, ZP_W, ZP_H = 50, 50, 745, 150
+def mk_zuipao_card():    # v4: 嘴炮 = "mouth cannon"
+    def dr(im, d):
+        x, y, w, h = ZP_X, ZP_Y, ZP_W, ZP_H
+        d.rounded_rectangle([x + 6, y + 8, x + w + 6, y + h + 8], 24, fill=(10, 5, 5, 110))
+        d.rounded_rectangle([x, y, x + w, y + h], 24, fill=(255, 250, 242, 240), outline=(196, 140, 20, 255), width=5)
+        d.text((x + 34, y + 30), '嘴炮', font=font('hira', 70), fill=(212, 150, 20, 255))
+        d.text((x + 210, y + 26), 'zuǐpào', font=font('song', 40), fill=(110, 70, 45, 255))
+        d.text((x + 210, y + 82), '= "mouth cannon": trash talk, all talk', font=font('song', 30), fill=(110, 80, 60, 255))
+    return rgba_layer(dr)
+CARD_ZUIPAO = mk_zuipao_card()
 DAY3 = shadowed([('第三天', 'kai', 120, (W * 0.16, H * 0.13), CREAM), ('the next day', 'song', 44, (W * 0.16, H * 0.24), (245, 240, 230, 240))])
 DAY3_BG = rgba_layer(lambda im, d: d.rounded_rectangle([90, 50, 540, 300], 26, fill=(15, 15, 25, 160)))
 REC_TXT = rgba_layer(lambda im, d: d.text((1742, 44), 'REC', font=font('hira', 40), fill=(255, 255, 255, 240), stroke_width=3, stroke_fill=(0, 0, 0, 150)))
@@ -285,6 +294,10 @@ def S_pov2(t, t0):
         k = clamp01((t - ts) / 0.12)
         img = comp(img, STAMP_NERD, 1.0, scale=1.6 - 0.6 * k, cx=1300, cy=420)
     return img
+def S_gran(t, t0):
+    # v4: "look at you. my grandmother could make you cry" -- Lei's voice over the nerd being looked at (Logan, closed mouth)
+    u = U('gran', t)
+    return view(IM['logan_calm'], lerp(800, 815, u), lerp(455, 430, u), lerp(1.14, 1.24, u))[0]
 def S_foldq(t, t0):
     u = U('foldq', t)
     return view(talk('lei_fold', '049', t), lerp(790, 795, u), lerp(330, 315, u), lerp(1.55, 1.68, u))[0]
@@ -294,9 +307,9 @@ def S_laugh(t, t0):
     img, M = view(IM['coaches_laugh'], lerp(760, 770, u), lerp(470, 450, u) + bob / 2, lerp(1.04, 1.1, u))
     img = laugh_marks(img, *pt(M, 570, 230), t, 70); img = laugh_marks(img, *pt(M, 1010, 200), t, 80)
     return img
-def S_ecu(t, t0, z=(1.0, 1.06), cy=(520, 490)):
+def S_ecu(t, t0, z=(1.0, 1.06), cy=(520, 490), lid='049a'):
     u = (t - t0) / max(0.1, shot_end(shot_at(t)[0]) - t0)
-    return view(talk('lei_ecu', '049a', t), 780, lerp(*cy, ease_io(u)), lerp(*z, ease_io(u)))[0]
+    return view(talk('lei_ecu', lid, t), 780, lerp(*cy, ease_io(u)), lerp(*z, ease_io(u)))[0]
 # Logan + the inside-ashi diagram drawing itself beside him
 DX, DY, DS = 1430, 480, 0.8
 def S_calm(t, t0, tight=False, panel=True):
@@ -331,9 +344,13 @@ def S_jaw(t, t0):
 def S_calm2(t, t0):
     img = S_calm(t, t0, tight=True, panel=False)
     return pop_in(img, HUD_ILLEGAL, t, L['049b'] + wt('049b', 'Illegal') + 0.2, 1440, 132)
-def S_fold(t, t0, lid='049c', z=(1.08, 1.15), cy=(420, 400)):
+def S_fold(t, t0, lid='049c', z=(1.08, 1.15), cy=(420, 400), dx=0):
     u = (t - t0) / max(0.1, shot_end(shot_at(t)[0]) - t0)
-    return view(talk('lei_fold', lid, t), lerp(800, 790, ease_io(u)), lerp(*cy, ease_io(u)), lerp(*z, ease_io(u)))[0]
+    return view(talk('lei_fold', lid, t), lerp(800, 790, ease_io(u)) + dx, lerp(*cy, ease_io(u)), lerp(*z, ease_io(u)))[0]
+def S_foldb(t, t0):
+    # v4: punch-in on "可是嘴炮谁都会打" + the 嘴炮 vocab card (held to the end of the shot, >= 2.5 s)
+    img = S_fold(t, t0, '049c', z=(1.34, 1.42), cy=(372, 362), dx=-70)
+    return pop_in(img, CARD_ZUIPAO, t, ZUIPAO_T, ZP_X + ZP_W / 2, ZP_Y + ZP_H / 2)
 def S_calm3(t, t0, tight=False):
     u = (t - t0) / max(0.1, shot_end(shot_at(t)[0]) - t0)
     if not tight: img, M = view(talk('logan_calm', '050', t), lerp(820, 830, ease_io(u)), lerp(450, 440, ease_io(u)), lerp(1.1, 1.16, ease_io(u)))
@@ -351,7 +368,7 @@ def S_slook(t, t0):
 def S_point(t, t0):
     tt = t - t0; u = U('point', t)
     img, M = view(IM['lei_point'], lerp(820, 1100, u), lerp(470, 470, u), lerp(1.02, 1.5, u))
-    for b in (0.5, 1.15, 1.8, 2.45):   # Biao keeps hammering the bag (impact marks on each hit)
+    for b in [b for b in (0.5, 1.15, 1.8, 2.45) if b < BSTARE0 - POINT0 - 0.2]:   # Biao keeps hammering the bag (impact marks on each hit)
         if 0 <= tt - b < 0.18: img = emph_marks(img, *pt(M, 1370, 500), 46 * M[0, 0] / 1.2, t, 1.0 - (tt - b) / 0.18, col=(1, 1, 1))
     return img
 def S_bstare(t, t0):
@@ -359,7 +376,10 @@ def S_bstare(t, t0):
     img, M = view(IM['biao_stare'], lerp(760, 720, u), lerp(440, 400, u), lerp(1.05, 1.18, u), sh=shake(t, t0, 6, 0.2, 9))
     if tt < 0.4:
         m, c = focus_lines(t, 80, (0.6, 0.55), (1, 1, 1), 0.4 * (1 - tt / 0.4), seed=8); img = over(img, c, m)
-    return pop_in(img, CARD_BIAO, t, t0 + 0.45, 360, 180)
+    return pop_in(img, CARD_BIAO, t, t0 + 0.2, 360, 180)
+def S_threat(t, t0):
+    # v4: "if you don't, call your own ambulance" -- back on Lei's ECU, speaking
+    return S_ecu(t, t0, z=(1.12, 1.2), cy=(505, 485), lid='053')
 # ------------------------------------------------------------------ shots: the steps
 SIYU_EYES = [(925, 290), (1003, 284)]
 def S_sst(t, t0, lid='055', z=(1.55, 1.62), cy=(400, 390), stars=True):
@@ -375,6 +395,12 @@ def S_lst(t, t0):
     u = U('lst', t)
     img, M = view(talk('logan_steps', '056', t), lerp(770, 765, u), lerp(400, 390, u), lerp(1.3, 1.36, u))
     return gloom_lines(img, t, t0, seed=12, col=(0.25, 0.3, 0.5), a=0.25, avoid=(500, 1400))
+def S_lst2(t, t0):
+    # v4: Logan's face as "...even more people watch" lands (closed mouth)
+    tt = t - t0; u = U('lst2', t)
+    img, M = view(IM['logan_steps'], lerp(758, 756, u), lerp(300, 292, u), lerp(1.72, 1.8, u))
+    img = gloom_lines(img, t, t0, seed=14, col=(0.25, 0.3, 0.5), a=0.3, avoid=(560, 1360))
+    return sweat_drop(img, *pt(M, 878, 172), 44 * back_out(clamp01((tt - 0.35) / 0.18)))
 # ------------------------------------------------------------------ shots: the cage
 def S_packed(t, t0):
     tt = t - t0; u = U('packed', t)
@@ -461,19 +487,19 @@ def S_scage(t, t0, tight=False):
     u = (t - t0) / max(0.1, shot_end(shot_at(t)[0]) - t0)
     if not tight: img, M = view(talk('siyu_cage', '058c', t), lerp(830, 840, ease_io(u)), lerp(470, 460, ease_io(u)), lerp(1.08, 1.13, ease_io(u)))
     else: img, M = view(talk('siyu_cage', '058c', t), lerp(925, 930, ease_io(u)), lerp(340, 330, ease_io(u)), lerp(1.7, 1.8, ease_io(u)))
-    tc = L['058c'] + wt('058c', '打败') + 0.1
-    if t >= tc: img = pop_in(img, CARD_DABAI, t, tc, 470, 185)
+    tc = L['058c'] + wt('058c', '干') + 0.1
+    if t >= tc: img = pop_in(img, CARD_GANDIAO, t, tc, 470, 185)
     if tight:
         tt = t - t0; n = min(3, int(max(0, tt - 0.9) / 0.2))
         img = sweat_drop(img, *pt(M, 1010, 205), 40 * back_out(clamp01((tt - 0.3) / 0.18)))
     return img
 
-FN = {'up': S_up, 'circ': S_circ, 'pov': S_pov, 'pov2': S_pov2, 'foldq': S_foldq, 'laugh': S_laugh,
+FN = {'up': S_up, 'circ': S_circ, 'pov': S_pov, 'pov2': S_pov2, 'gran': S_gran, 'foldq': S_foldq, 'laugh': S_laugh,
       'ecu': S_ecu, 'ecu2': lambda t, t0: S_ecu(t, t0, z=(1.28, 1.34), cy=(470, 460)),
       'calm': S_calm, 'calmb': lambda t, t0: S_calm(t, t0, tight=True), 'diag': S_diag, 'jaw': S_jaw, 'calm2': S_calm2,
-      'fold': S_fold, 'calm3': S_calm3, 'slook': S_slook, 'calm4': lambda t, t0: S_calm3(t, t0, tight=True),
-      'fold2': lambda t, t0: S_fold(t, t0, '051', z=(1.3, 1.38), cy=(380, 370)), 'point': S_point, 'bstare': S_bstare,
-      'ext': S_ext, 'sst': S_sst, 'lst': S_lst, 'sst2': lambda t, t0: S_sst(t, t0, '057', z=(1.8, 1.86), cy=(370, 360), stars=False),
+      'fold': S_fold, 'foldb': S_foldb, 'calm3': S_calm3, 'slook': S_slook, 'calm4': lambda t, t0: S_calm3(t, t0, tight=True),
+      'fold2': lambda t, t0: S_fold(t, t0, '051', z=(1.3, 1.38), cy=(380, 370)), 'point': S_point, 'bstare': S_bstare, 'threat': S_threat,
+      'ext': S_ext, 'sst': S_sst, 'lst': S_lst, 'lst2': S_lst2, 'sst2': lambda t, t0: S_sst(t, t0, '057b' if t >= L['057b'] - 0.02 else '057', z=(1.8, 1.86), cy=(370, 360), stars=False),
       'packed': S_packed, 'cnerd': S_cnerd, 'hand': S_hand, 'toss': S_toss, 'fair': S_fair, 'reveal': S_reveal, 'lbrow': S_lbrow,
       'bfreeze': S_bfreeze, 'lpoint': S_lpoint, 'lpoint2': lambda t, t0: S_lpoint(t, t0, tight=True), 'bconf': S_bconf,
       'scage': S_scage, 'scage2': lambda t, t0: S_scage(t, t0, tight=True)}

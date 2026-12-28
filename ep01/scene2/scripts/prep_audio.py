@@ -9,6 +9,15 @@ IDS = ['016x', '016y1', '016y2', '016z', '017a', '017b', '017b1', '017b2', '017b
 MAXGAP = {'017c': 0.55, '026': 0.62, '017b3': 0.55, '016y2': 0.5, '017b1': 0.4, '017d2': 0.34}      # sleepy line + the dramatic beat keep longer pauses
 DEF_GAP = 0.24; TEMPO = 1.04; LEAD = 0.04; TAIL = 0.12
 J = json.load(open(AU + 'lines.json'))
+# v4 script pass (Dec 27): 17b1 / 17b2 re-recorded.  Their source takes live in scene2/audio/src_v4/ (made by tts_v4.mjs), not in ep01/audio/.
+SRC_V4 = {'017b1': '017b1_sep2', '017b2': '017b2_a'}
+SRCF = {lid: AU + lid + '.mp3' for lid in IDS}
+for _lid, _n in SRC_V4.items():
+    J[_lid] = json.load(open(OUT + 'src_v4/' + _n + '.json')); SRCF[_lid] = OUT + 'src_v4/' + _n + '.mp3'
+# pauses that carry a beat: the silence just before this word keeps the given length (seconds, after tempo)
+GAP_BEFORE = {'017b1': {'你': 0.5}}      # "请… 吻…" (beat) "你有叉子吗？"
+PAD_BEFORE = {'017b2': ('你', 0.95)}     # "叉子也没有！" (the customer slurps, 0.85 s) "你怎么不要个奶瓶？"
+
 LEAD_CUT = {'018': '我们'}   # 18 now starts at 我们的钱 ("我算过了" moved to the end of 17d2)
 SNIP = {'022': ('It', 'plus', 0.06, 0.32)}   # script beat 22 is just: "Technically it's a motion foundation model... plus a little bit of-"
 
@@ -17,7 +26,7 @@ def load(p):
                                         capture_output=True).stdout, np.float32).copy()
 out = {}; rep = []
 for lid in IDS:
-    x = load(AU + lid + '.mp3'); hop = int(0.01 * SR)
+    x = load(SRCF[lid]); hop = int(0.01 * SR)
     src = {'words': [[w[0] / TEMPO, w[1] / TEMPO, w[2]] for w in J[lid]['words']], 'visemes': [[v[0] / TEMPO, v[1]] for v in J[lid]['visemes']]}
     if lid in LEAD_CUT:
         tb = [w[0] for w in src['words'] if w[2].startswith(LEAD_CUT[lid])][0] - 0.05
@@ -52,7 +61,11 @@ for lid in IDS:
         t0, t1 = a * 0.01, b * 0.01
         if a == 0: keep = LEAD
         elif b >= len(sil): keep = TAIL
-        else: keep = mg
+        else:
+            keep = mg
+            for _w, _g in GAP_BEFORE.get(lid, {}).items():   # word timings run ~0.08 s ahead of the audio
+                _tw = [w[0] for w in src['words'] if w[2].startswith(_w)][0]
+                if abs(t1 - _tw) < 0.22: keep = _g
         if t1 - t0 > keep + 0.03:
             m = (t0 + t1) / 2 if 0 < a and b < len(sil) else (t1 - keep if a == 0 else t0 + keep)
             if 0 < a and b < len(sil): c0, c1 = m - (t1 - t0 - keep) / 2, m + (t1 - t0 - keep) / 2
@@ -75,6 +88,22 @@ for lid in IDS:
         if len(p) < 2 * fx: continue
         p[:fx] *= np.linspace(0, 1, fx); p[-fx:] *= np.linspace(1, 0, fx)
         y = np.concatenate([y, p])
+    pad_at = pad_d = 0.0
+    if lid in PAD_BEFORE:    # v4: lengthen (not shorten) the pause before a word, by inserting silence at the middle of the existing pause
+        _w, _g = PAD_BEFORE[lid]
+        tw = remap([w[0] for w in src['words'] if w[2].startswith(_w)][0]) + 0.08
+        ry = np.sqrt(np.convolve(y ** 2, np.ones(hop) / hop, 'same'))[::hop] < thr
+        k1 = int(tw / 0.01)
+        while k1 > 0 and not ry[k1]: k1 -= 1
+        while k1 + 1 < len(ry) and ry[k1 + 1] and (k1 + 1) * 0.01 < tw + 0.1: k1 += 1
+        k0 = k1
+        while k0 > 0 and ry[k0 - 1]: k0 -= 1
+        g0 = (k1 + 1 - k0) * 0.01; pad_d = max(0.0, _g - g0); pad_at = (k0 + k1 + 1) / 2 * 0.01
+        ki = int(pad_at * SR); y = np.concatenate([y[:ki], np.zeros(int(pad_d * SR), np.float32), y[ki:]])
+        print(f'  pad {lid}: pause before {_w} {g0:.2f} -> {g0 + pad_d:.2f} s (inserted at {pad_at:.2f})')
+    _remap0 = remap
+    def remap(t, _r=_remap0, _a=pad_at, _d=pad_d):
+        u = _r(t); return u + _d if (_d and u >= _a) else u
     with wave.open(OUT + lid + '.wav', 'wb') as w:
         w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR)
         w.writeframes((np.clip(y, -1, 1) * 32767).astype('<i2').tobytes())

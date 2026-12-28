@@ -21,7 +21,8 @@ const NAME = { an: '安守仁', si: '丝雨', siEN: '丝雨', lei: '雷总', zho
 const L = [   // v2 story (Dec 25): beats 28-45a; Zhou cut; spies work for the shadow boss (Rex); 胖哥 recast (old Yunye was too robotic)
   ['029', 'shou', '目标说：|200|“它能看见未来。”', { rate: '+2%' }],
   ['030', 'pang', '记下来：|200|美国人能看见未来。|400|很危险。', { rate: '-6%' }],
-  ['031', 'rex', "I don't care about the American.|350|I want the MODEL.|400|Get me its weights.", { en: true, rate: '-12%' }],
+  ['031', 'rex', "I don't give a damn about the American.|350|I want the MODEL.|400|Get me its weights.", { en: true, rate: '-12%' }],   // v4 (Dec 27)
+  ['031c', 'rex', "I am surrounded by goddamn idiots.", { en: true, rate: '-12%' }],   // v4 new row: speakerphone, after the sigh
   ['031a', 'pang', '|150|weights？|250|权重？|300|还是|350|体重？', { rate: '-6%' }],
   ['031b', 'shou', '体重吧。|300|我看|400|八十公斤左右。'],
   ['032a', 'si', '雷总很难约。|300|我找了他三个月，|250|今天只有五分钟。'],
@@ -40,10 +41,15 @@ const L = [   // v2 story (Dec 25): beats 28-45a; Zhou cut; spies work for the s
   ['043', 'an', '好！|250|灯，|200|看看您的助理。'],
   ['044a', 'lei', '|200|这是什么意思？', { style: 'serious', rate: '-10%' }],
   ['044b', 'an', '等一下……', { rate: '-12%' }],
+  // v4 new row 45c: three takes of the same word on Lei's voice; the chosen one is copied to 045c by pick045c.py
+  ['045c_s', 'lei', '{卧槽:wo 4 cao 4}。', { style: 'serious', rate: '-10%' }],
+  ['045c_n', 'lei', '{卧槽:wo 4 cao 4}。', { rate: '-10%' }],
+  ['045c_c', 'lei', '{卧槽:wo 4 cao 4}！', { style: 'cheerful', deg: 1.2, rate: '-8%' }],
   ['045a', 'si', '家人们|350|他好像有兴趣了。', { rate: '-8%', vol: '-40%' }],
 ]
 const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
-const brk = s => esc(s).replace(/\|(\d+)\|/g, '<break time="$1ms"/>')
+const ph = s => s.replace(/\{([^:}]+):([^}]+)\}/g, '<phoneme alphabet="sapi" ph="$2">$1</phoneme>')   // v4: {字:pin 1 yin 1} forced reading
+const brk = s => ph(esc(s)).replace(/\|(\d+)\|/g, '<break time="$1ms"/>')
 const HDR = lang => `<speak version="1.0" xmlns="http://www.w3.org/2001/10/synthesis" xmlns:mstts="https://www.w3.org/2001/mstts" xml:lang="${lang}">`
 const ssml = ([, who, text, o = {}]) => {
   const [voice, role, pitch0] = V[who]
@@ -77,7 +83,7 @@ mkdirSync(OUT, { recursive: true })
 const JF = OUT + 'lines.json'
 const prev = existsSync(JF) ? JSON.parse(readFileSync(JF, 'utf8')) : {}
 const sleep = ms => new Promise(r => setTimeout(r, ms))
-const plain = t => t.replace(/\|\d+\|/g, '').replace(/\[\/?en\]/g, ' ').replace(/\s+/g, ' ').trim()
+const plain = t => t.replace(/\{([^:}]+):[^}]+\}/g, '$1').replace(/\|\d+\|/g, '').replace(/\[\/?en\]/g, ' ').replace(/\s+/g, ' ').trim()
 for (const l of L) {
   const [id, who, text] = l, x = ssml(l)
   if (ONLY.length && !ONLY.includes(id)) continue
@@ -90,7 +96,7 @@ for (const l of L) {
       writeFileSync(OUT + id + '.mp3', r.audio)
       prev[id] = { file: id + '.mp3', speaker: NAME[who], voice: V[who][0], text: plain(text), ssml: x, dur: r.dur, visemes: r.visemes, words: r.words }
       console.log('ok', id, who, r.dur, 'vis', r.visemes.length); ok = true
-    } catch (e) { console.error('retry', id, e.message.slice(0, 200)); await sleep(5000 * 2 ** a) }
+    } catch (e) { console.error('retry', id, e.message.slice(0, 200)); await sleep(/429|Too Many/i.test(e.message) ? 30000 : 5000 * 2 ** a) }
   }
   if (!ok) console.error('FAILED', id)
   writeFileSync(JF, JSON.stringify(prev, null, 1))

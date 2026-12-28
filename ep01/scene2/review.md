@@ -236,3 +236,38 @@ Round 4b (user note: "at 1:57 it didn't make the sighing sound, it spelled out t
 - Lantern-light spots on his face: these were the chili-oil specks I drew on his lens and cheek in the thank shot. Removed. No other face overlays in the noodle-shop shots (checked: yawn, jet, tired, fork, offend, fist, scis, thank, sink, wipe, nerd, grin, drain, play).
 - Wake-up: 守仁！你醒醒！你记得我们只有三十天吗？ re-recorded. 丝雨's face on 守仁！, then the face-down poke shot with pokes on 醒 / 醒 / 三十天 (SFX on each), then the jolt + wipe. Captions split into two cues.
 - QC: 96.7 s, −16.0 LUFS, previews of yawn/thank/siyu6/flick2/wipe; whisper on the first 4 s hears only 你还好吗 / 我 (no yawn word). No image spend.
+
+## v4 pass (Dec 27): TV-14 script revision, rows 17b1 and 17b2
+Only the two [v4] rows in this scene were applied. Rows 28–31c (spy van) are not in this scene (it ends at row 27). No new drawings, no image spend. Length 96.67 s → 98.96 s.
+
+**What changed**
+- **17b1 (17.90–22.07 s)** Logan: "Ummm……老板，请吻……你有叉子吗？" Same voice and settings (Brian Multilingual, zh rate −6%). Source take `audio/src_v4/017b1_sep2.mp3` (`scripts/tts_v4.mjs`; ep01/audio/ was not touched).
+  - 吻 is said as its own syllable after a short gap ("请 … 吻。"), slowed 28%. Measured contour of 吻 in the final wav: 117 Hz → 97 Hz → 120 Hz (down 3.2 semitones, back up 3.6): a dipping third tone. For comparison, a reference take of the correct 请问 (not in the cut) has 问 peaking at 187 Hz and falling to 95 Hz with no rise.
+  - Whisper writes the take as "请,吻" from the line alone and "请稳" from the final mix (稳 is also wěn, third tone). Takes rejected: 请吻 said together (plain, phoneme `qing 2 wen 3`, and slowed) came out as a rise on 请 then a 200 → 90 Hz fall through 吻 with no rise, and Whisper wrote 请问; two "请，吻" takes rose 6 semitones at the end and Whisper wrote 请闻 (wén).
+  - A forced `wen 3` phoneme tag gave audio identical to the plain text, so the take used has no phoneme tag.
+- **New card** (code-drawn, `mk_kiss_card` in render.py): 请问 qǐng wèn = excuse me, may I ask ✓ / 请吻 qǐng wěn = please kiss ✗. Pops on 吻 at 19.93 s, top-left, up 2.6 s to the end of the fork shot (through the existing punch-in on 叉子). The fork shot is 0.54 s longer (4.29 → 4.83 s), 0.36 s of that a hold after the line so the card gets its 2.6 s.
+- **17b2 (22.68–27.05 s)** owner: "吻？！不吻！叉子也没有！你怎么不要个奶瓶？" Same voice and settings (liaoning Yunbiao, +4% / +3%). The forehead vein now pops on 不吻. The customer's slurp sits in a 0.95 s pause after 叉子也没有！ (pause lengthened in prep_audio.py), still on the offend drawing.
+- **New shot "react" (25.69–27.35 s, 1.66 s)**: the baby-bottle half plays over Logan's face: the existing fork drawing (n_fork with its eye patch), mouth closed, tight framing (zoom 1.62 → 1.70), one code-drawn sweat drop and a quiet falling tone. No lip movement is needed (the owner is off screen), so no new mouth patch.
+- Captions: 17b1 rewritten; 17b2 split into two cues at the cut so the punchline is not shown early.
+- Everything from the fist-grip shot on is unchanged and starts 2.28 s later.
+
+**Shot boundaries that moved (v3 → v4)**: offend 21.99 → 22.53; react new at 25.69; fist 25.07 → 27.35; every later boundary +2.28 s (scis 28.60, score 30.20, spoon 32.80, thank 33.85, sink 37.76, plant17 41.68, siyu6 43.13, flick2 43.94, wipe 47.11, nap 49.78, siyu2 52.96, phone 54.86, mag 57.41, nerd 61.53, dev 62.67, pull 65.51, nerd2 70.66, pluck 73.33, siyu3 74.00, empty 74.99, flare 76.17, play 77.02, siyu4 80.98, grin 85.00, drain 87.39, panic 88.94, siyu5 90.95, plant 92.16, asleep 94.16, robot 96.26, end 98.96). Nothing before 22 s moved.
+
+**Review (anime-review checklist)**: `qc/v4_sheet_all.jpg` (36 frames over the scene) and `qc/v4_fix.jpg` (20 labelled frames, 17.75–30.5 s) looked at. Video and audio streams both 98.95 s. Card text matches the script; tick and cross are drawn shapes; the card clears his face in both framings and the captions. One mouth in the talking frames (same patches as before). Chopsticks/bowl state unchanged across the new cut (the react shot is the fork drawing: fist still raised, chopsticks not yet picked up; the next shot is the fist grip as before). Audio: −16.0 LUFS, −1.5 dBFS peak; the scene has no music of its own. Whisper on the final mix returns every line (`qc/v4_whisper.txt`; 吻 comes back as the homophone 稳; the English line 22 is skipped in Chinese mode and was confirmed separately). The mix outside 17.5–27.4 s correlates 0.996 with the v3 mix after the 2.28 s shift. Audio was checked by transcription and measurement only.
+
+**Departures from the script**
+- Script order is "customer slurps, then cut to Logan for the baby-bottle half"; built that way, which means the slurp now falls inside the owner's line (in a pause) instead of after it.
+- 请吻 is spoken as two separated syllables (请 stays low; no tone sandhi) because the joined reading did not measure as a dip.
+
+**Weak spots**
+- Logan's face in the react shot is the sheepish half-smile of the fork drawing, not a new crushed expression; the sweat drop carries the reaction.
+- The react shot is a tighter framing of the drawing used two shots earlier (the offend shot sits between them).
+- The fork shot is 4.83 s on one drawing, broken only by the existing 1.1 s punch-in; the longest unbroken framing is 3.1 s.
+- The owner's dialect voice says 吻 with its own tones; Whisper hears wěn.
+- The slurp pause makes the owner stop for almost a second mid-rant.
+
+**Listen to**: 19.5–20.5 s (does 请…吻 sound like "kiss", third tone, and not 问 or 闻?); 22.7–27.1 s (owner's new line, the pause for the slurp, and the baby-bottle line over Logan's face).
+
+**Kept**: `scene2.v3.mp4`, `scene2.v3.clean.mp4`, `scene2.v3.subs.json`, `scripts/subs.v3.json`, `audio/scene2.v3.wav`, `audio/v3_replaced/` (017b1.wav, 017b2.wav, lines2.json, scene2.wav), `scripts/*.bak_v3`. All takes are in `audio/src_v4/`. New scripts: `tts_v4.mjs`, `qc_pitch.py`. captions.py now writes its temp files to this pass's own scratch folder.
+
+Spend: images $0.00. Azure TTS: 11 short requests on the free key.

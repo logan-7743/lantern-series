@@ -136,7 +136,7 @@ def load_deep(p, k=0.93):             # the shadow boss: same timing, pitch lowe
     return np.frombuffer(subprocess.run(['ffmpeg', '-v', 'error', '-i', p, '-af', f'asetrate={int(SR * k)},aresample={SR},atempo={1 / k:.5f}',
                                          '-ac', '1', '-ar', str(SR), '-f', 'f32le', '-'], capture_output=True).stdout, np.float32).copy()
 for lid in L:
-    if lid == '031': vadd(phone_eq(load_deep(AU + lid + '.wav')), L[lid], 1.15); continue
+    if lid in ('031', '031c'): vadd(phone_eq(load_deep(AU + lid + '.wav')), L[lid], 1.15); continue
     vadd(load(AU + lid + '.wav'), L[lid], 1.0)
 # outside is open air; the HQ is a big room: a light early reflection on HQ lines only
 rv = np.zeros_like(voice); k0 = int(HQ0 * SR)
@@ -147,12 +147,12 @@ voice = voice + onepole(rv, 3500)
 n, t = tq(1.5); e = np.minimum(t / 0.25, 1) * np.exp(-np.maximum(t - 0.5, 0) * 2.2)
 sig = bp(noise(n), 250, 2200) * e * 0.09 + bp(noise(n), 90, 400) * e * 0.05
 vadd(phone_eq(sig.astype(np.float32)), SIGH0 + 0.25, 1.0)
-click(SIGH0 + 1.95, 0.12, 0.0)
+click(HANG0, 0.12, 0.0)   # v4: the click and the dead-line beeps now come after row 31c ("I am surrounded by goddamn idiots.")
 for i in range(2):   # two short beeps of the dead line, done before the cut to the next day
-    n, t = tq(0.16); add((np.sin(2 * np.pi * 480 * t) + np.sin(2 * np.pi * 620 * t)).astype(np.float32) * 0.012 * np.minimum(t / 0.01, 1), SIGH0 + 2.05 + i * 0.24, 1, 0)
+    n, t = tq(0.16); add((np.sin(2 * np.pi * 480 * t) + np.sin(2 * np.pi * 620 * t)).astype(np.float32) * 0.012 * np.minimum(t / 0.01, 1), HANG0 + 0.1 + i * 0.24, 1, 0)
 
 # ---- ambience: night street -> van hum (skybox = big empty arena air) -> sunny street -> HQ room tone
-sky_on = np.maximum(ramp_(SKY0 - 0.05, SKY0 + 0.05, tt) * (1 - ramp_(VINT2_0 - 0.05, VINT2_0 + 0.05, tt)), ramp_(SIGH0 - 0.05, SIGH0 + 0.05, tt) * (1 - ramp_(EXT0 - 0.1, EXT0 + 0.1, tt)))
+sky_on = np.maximum(ramp_(SKY0 - 0.05, SKY0 + 0.05, tt) * (1 - ramp_(VINT2_0 - 0.05, VINT2_0 + 0.05, tt)), ramp_(SIGH0 - 0.05, SIGH0 + 0.05, tt) * (1 - ramp_(VINT3_0 - 0.05, VINT3_0 + 0.05, tt)))   # v4: back in the van for row 31c
 in_van = ramp_(VINT0 - 0.1, VINT0 + 0.1, tt) * (1 - ramp_(EXT0 - 0.1, EXT0 + 0.1, tt)) * (1 - sky_on)
 city = onepole(noise(N), 120) * 0.03 * (1 - ramp_(VINT0 - 0.1, VINT0 + 0.1, tt))
 vanhum = (onepole(noise(N), 200) * 0.02 + np.sin(2 * np.pi * 60 * tt) * 0.004 + bp(noise(N), 3000, 6000) * 0.0015) * in_van
@@ -254,6 +254,8 @@ tok(SLIP2_0 + 0.08, 0.06, 320, 0.1); tok(SLIP2_0 + 0.2, 0.04, 380, 0.0); tok(SLI
 blip(SBS0 + 0.05, 900, 1500, 0.09, 0.04, -0.3); blip(SBS0 + 0.25, 1500, 1500, 0.06, 0.03, 0.3); chime(SBS0 + 0.45, 0.02, notes=(2093.0, 2637.0, 3136.0))
 # 45b: Lei's anime gasp: sparkle burst + room gasp
 gasp_room(WOW0 + 0.02, 0.08); twinkle(WOW0 + 0.05, 0.03, 8); chime(WOW0 + 0.1, 0.03)
+# v4 row 45c: 卧槽。 punch-in thump + the card
+hit(WOWC0, 0.05, 98.0); pop(WOWC0 + 0.04, 0.07, -0.4); chime(WOWC0 + 0.09, 0.02, notes=(1568.0, 2093.0), pan=-0.4)
 # end of scene: hold on Lei, the hum swells, an unresolved "he's interested" motif
 motif(FINAL0 + 0.3, (220.0, 277.2, 329.6, 415.3), 0.32, 0.04)
 n, t = tq(T_END - FINAL0); add(onepole((np.sin(2 * np.pi * 110 * t) + np.sin(2 * np.pi * 164.8 * t)).astype(np.float32), 500) * np.minimum(t / 1.0, 1) * 0.025, FINAL0, 1, 0)

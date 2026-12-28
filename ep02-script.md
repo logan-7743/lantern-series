@@ -84,8 +84,9 @@ Rex Calloway speaks English, and his few Chinese words are terrible. For once Lo
 | 3 | Rex (EN) | 洛根！我是你的粉丝。大粉丝。 | — | "Logan! Big fan. BIG fan." | Huge grin, arms open. CARD: Rex Calloway · 全球格斗冠军赛 GFC · 老板. |
 | 4 | 安守仁 (EN) | ……你怎么进我的楼的？ | — | "…How the hell did you get in my building?" | |
 | 5 | Rex (EN) | 这栋楼是我的。今天早上买的。你房东哭了。我挺喜欢的。 | — | "I own the building. Bought it this morning. Your landlord cried. I liked that." | He jingles a ring of keys. |
-| 6 | Rex (EN) | 你戴着我的帽子，却没打开我的信封。 | — | "You're wearing my hat. But you didn't open my envelope." | Close on the grey cap. Logan's hand goes up to it slowly. |
-| 7 | 安守仁 (EN) | 这是你的帽子？ | — | "…This is YOUR hat?" | |
+| 6 | Rex (EN) | 那顶帽子，是我跟信封一起放在你门口的。免费的帽子你戴了，信你不看。 | — | "That hat? I left it on your doormat. With the envelope. You wore the free hat and skipped the letter." | **[v4]** Close on the grey cap, then a 1.5 s flash insert reusing the Ep 1 doormat drawing (gold envelope and cap on the mat) with the card 昨晚 ("last night"), then Logan's hand going up to the cap. |
+| 7 | 安守仁 (EN) | ……我以为是送的。 | — | "…I thought it was a free hat." | **[v4]** |
+| 7a | Rex (EN) | 小子，世上没有免费的帽子。 | — | "Kid. There's no such thing as a free hat." | **[v4 voice]** On an existing Rex hallway drawing. |
 | 8 | SFX | (开门) | — | (door) | Inside the apartment. Rex walks in first, uninvited, picks the sealed gold envelope off the desk and tears it open himself. Logan in the doorway. |
 | 9 | Rex (EN) | 我来告诉你，我要为你做什么。 | — | "Here's what I'm gonna do for you." | His catchphrase. He sits in Logan's desk chair. It squeaks. |
 | 10 | Rex (EN) | 我买下灯笼。全部。模型、权重、还有这个小灯。 | — | "I buy Lantern. All of it. The model, the weights, the little lamp." | He taps the Lantern puck (Logan has set it back on the desk). |

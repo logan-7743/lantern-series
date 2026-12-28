@@ -21,7 +21,7 @@ def at(lid, word, nth=0): return L[lid] + wt(lid, word, nth)
 
 C = [
  (LEI, '开始！', 'Kāishǐ!', 'Begin!', toks('开始|kāishǐ|begin ; ！'), L['060'], end_('060', 0.4), False),
- (AN, '踢小腿。现代打法。我讨厌现代打法。', 'Tī xiǎotuǐ. Xiàndài dǎfǎ. Wǒ tǎoyàn xiàndài dǎfǎ.', '(thinking) "Calf kicks. The modern game. I hate the modern game."',
+ (AN, '踢小腿。现代打法。我讨厌现代打法。', 'Tī xiǎotuǐ. Xiàndài dǎfǎ. Wǒ tǎoyàn xiàndài dǎfǎ.', '(thinking) "Calf kicks. Goddamn calf kicks. I hate the modern game."',
   toks('踢|tī|kick ; 小腿|xiǎotuǐ|calf ; 。 ; 现代|xiàndài|modern ; 打法|dǎfǎ|way of fighting ; 。 ; 我|wǒ|I ; 讨厌|tǎoyàn|hate ; 现代|xiàndài|modern ; 打法|dǎfǎ|game ; 。'),
   L['063'], end_('063'), True),
  (SI, '灯，看阿彪！安守仁！他要出右拳！', 'Dēng, kàn Ā Biāo! Ān Shǒurén! Tā yào chū yòuquán!', 'Lantern, watch Biao! Logan! He\'s throwing the right!',
@@ -36,7 +36,7 @@ C = [
   toks('灯|dēng|Lantern ; 说|shuō|says ; ： ; 抱腿|bào tuǐ|grab the legs (double leg) ; ！ ; 抱腿|bào tuǐ|double leg ; ！'), L['072'], end_('072'), False),
  (AN, '抱……退？', 'Bào… tuì?', 'Hug… and back up?', toks('抱|bào|hug ; …… ; 退|tuì|retreat ✗ ; ？'), L['073'], end_('073'), False),
  (LEI, '……他们在跳舞吗？', '…Tāmen zài tiàowǔ ma?', '…Are they DANCING?', toks('…… ; 他们|tāmen|they ; 在|zài|(are -ing) ; 跳舞|tiàowǔ|dance ; 吗|ma|? ; ？'), L['074'], end_('074'), False),
- (SI, '抱腿啊，你个傻子！', 'Bào tuǐ a, nǐ ge shǎzi!', 'DOUBLE LEG, YOU IDIOT!', toks('抱腿|bào tuǐ|double leg ; 啊|a|(!) ; ， ; 你个|nǐ ge|you ; 傻子|shǎzi|idiot ; ！'), L['075'], end_('075'), True),
+ (SI, '双腿抱摔！你这个蠢货！', 'Shuāngtuǐ bàoshuāi! Nǐ zhège chǔnhuò!', 'DOUBLE LEG, YOU DUMBASS!', toks('双腿|shuāngtuǐ|both legs ; 抱摔|bàoshuāi|takedown ; ！ ; 你|nǐ|you ; 这个|zhège|this ; 蠢货|chǔnhuò|dumbass ; ！'), L['075'], end_('075'), True),
  (AN, '你会说英语？！', 'Nǐ huì shuō Yīngyǔ?!', '"You speak ENGLISH?!"', toks('你|nǐ|you ; 会|huì|can ; 说|shuō|speak ; 英语|Yīngyǔ|English ; ？！'), L['076'], end_('076'), True),
  (SI, '我是做营销的。', 'Wǒ shì zuò yíngxiāo de.', 'I\'m in marketing.', toks('我|wǒ|I ; 是|shì|am ; 做营销的|zuò yíngxiāo de|in marketing ; 。'),
   L['077'], at('077', '我', 1) - 0.05, False),
@@ -44,7 +44,7 @@ C = [
   at('077', '我', 1), end_('077'), False),
  (AN, '这招叫"爱荷华大丰收"！', 'Zhè zhāo jiào "Àihéhuá dà fēngshōu"!', '"This one\'s called the IOWA HARVEST!"',
   toks('这招|zhè zhāo|this move ; 叫|jiào|is called ; " ; 爱荷华|Àihéhuá|Iowa ; 大丰收|dà fēngshōu|big harvest ; "！'), L['079'], end_('079'), True),
- (LEI, '阿彪！起来！膝盖！', 'Ā Biāo! Qǐlái! Xīgài!', 'Biao! Get up! The KNEE!', toks('阿彪|Ā Biāo|Biao ; ！ ; 起来|qǐlái|get up ; ！ ; 膝盖|xīgài|knee ; ！'), L['080'], end_('080'), False),
+ (LEI, '阿彪！他妈的起来！膝盖！', 'Ā Biāo! Tā mā de qǐlái! Xīgài!', 'Biao! Get the hell UP! KNEE!', toks('阿彪|Ā Biāo|Biao ; ！ ; 他妈的|tā mā de|damn it (rude) ; 起来|qǐlái|get up ; ！ ; 膝盖|xīgài|knee ; ！'), L['080'], end_('080'), False),
  (LEI, '飞身三角！连AI都猜不到他！', 'Fēishēn sānjiǎo! Lián AI dōu cāi bú dào tā!', 'Flying triangle! Even the AI can\'t read him!',
   toks('飞身|fēishēn|flying ; 三角|sānjiǎo|triangle ; ！ ; 连|lián|even ; AI ; 都|dōu|(even) ; 猜不到|cāi bú dào|can\'t guess ; 他|tā|him ; ！'), L['082'], end_('082'), False),
  (BIAO, '我认输！我认输！', 'Wǒ rènshū! Wǒ rènshū!', 'I give up! I GIVE UP!', toks('我|wǒ|I ; 认输|rènshū|give up (tap) ; ！ ; 我|wǒ|I ; 认输|rènshū|give up ; ！'), L['084'], end_('084'), False),

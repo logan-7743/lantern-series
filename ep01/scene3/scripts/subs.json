@@ -1,8 +1,8 @@
 {
  "id": "ep01-scene3",
  "kind": "theater-video",
- "title": "玉米地来的老外 · 第1集 · 第三场 (scene 3, v3)",
- "duration": 95.5,
+ "title": "玉米地来的老外 · 第1集 · 第三场 (scene 3, v4)",
+ "duration": 101.83,
  "targets": [
   "投资"
  ],
@@ -114,9 +114,9 @@
   {
    "i": 2,
    "s": "神秘老板",
-   "zh": "我不在乎那个美国人。我要那个模型。把它的weights给我弄来。",
-   "py": "Wǒ bú zàihu nàge Měiguó rén. Wǒ yào nàge móxíng. Bǎ tā de weights gěi wǒ nòng lái.",
-   "en": "\"I don't care about the American. I want the MODEL. Get me its weights.\"",
+   "zh": "我才不管那个美国人。我要那个模型。把它的weights给我弄来。",
+   "py": "Wǒ cái bù guǎn nàge Měiguó rén. Wǒ yào nàge móxíng. Bǎ tā de weights gěi wǒ nòng lái.",
+   "en": "\"I don't give a damn about the American. I want the MODEL. Get me its weights.\"",
    "tokens": [
     {
      "t": "我",
@@ -124,9 +124,9 @@
      "e": "I"
     },
     {
-     "t": "不在乎",
-     "p": "bú zàihu",
-     "e": "don't care about"
+     "t": "才不管",
+     "p": "cái bù guǎn",
+     "e": "don't give a damn about"
     },
     {
      "t": "那个",
@@ -194,7 +194,7 @@
     }
    ],
    "start": 9.77,
-   "end": 14.584,
+   "end": 14.886,
    "en_audio": true
   },
   {
@@ -238,8 +238,8 @@
      "t": "？"
     }
    ],
-   "start": 14.721,
-   "end": 18.716,
+   "start": 15.2,
+   "end": 19.195,
    "en_audio": false
   },
   {
@@ -289,12 +289,52 @@
      "t": "。"
     }
    ],
-   "start": 18.736,
-   "end": 22.094,
+   "start": 19.215,
+   "end": 22.573,
    "en_audio": false
   },
   {
    "i": 5,
+   "s": "神秘老板",
+   "zh": "我身边全是他妈的白痴。",
+   "py": "Wǒ shēnbiān quán shì tā mā de báichī.",
+   "en": "\"I am surrounded by goddamn idiots.\"",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "身边",
+     "p": "shēnbiān",
+     "e": "around me"
+    },
+    {
+     "t": "全是",
+     "p": "quán shì",
+     "e": "are all"
+    },
+    {
+     "t": "他妈的",
+     "p": "tā mā de",
+     "e": "goddamn (rude)"
+    },
+    {
+     "t": "白痴",
+     "p": "báichī",
+     "e": "idiots"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 25.285,
+   "end": 27.767,
+   "en_audio": true
+  },
+  {
+   "i": 6,
    "s": "刘丝雨",
    "zh": "雷总很难约。我找了他三个月，今天只有五分钟。",
    "py": "Léi zǒng hěn nán yuē. Wǒ zhǎo le tā sān ge yuè, jīntiān zhǐ yǒu wǔ fēnzhōng.",
@@ -365,12 +405,12 @@
      "t": "。"
     }
    ],
-   "start": 26.656,
-   "end": 30.707,
+   "start": 30.965,
+   "end": 35.016,
    "en_audio": false
   },
   {
-   "i": 6,
+   "i": 7,
    "s": "刘丝雨",
    "zh": "慢慢说。别说错话。",
    "py": "Mànmàn shuō. Bié shuō cuò huà.",
@@ -403,12 +443,12 @@
      "t": "。"
     }
    ],
-   "start": 30.866,
-   "end": 33.037,
+   "start": 35.175,
+   "end": 37.346,
    "en_audio": false
   },
   {
-   "i": 7,
+   "i": 8,
    "s": "安守仁",
    "zh": "听懂了！",
    "py": "Tīng dǒng le!",
@@ -423,12 +463,12 @@
      "t": "！"
     }
    ],
-   "start": 33.086,
-   "end": 34.338,
+   "start": 37.395,
+   "end": 38.647,
    "en_audio": false
   },
   {
-   "i": 8,
+   "i": 9,
    "s": "雷总",
    "zh": "坐。你们有五分钟。",
    "py": "Zuò. Nǐmen yǒu wǔ fēnzhōng.",
@@ -461,12 +501,12 @@
      "t": "。"
     }
    ],
-   "start": 36.536,
-   "end": 38.321,
+   "start": 40.845,
+   "end": 42.63,
    "en_audio": false
   },
   {
-   "i": 9,
+   "i": 10,
    "s": "安守仁",
    "zh": "好，我们开始吧。",
    "py": "Hǎo, wǒmen kāishǐ ba.",
@@ -499,12 +539,12 @@
      "t": "。"
     }
    ],
-   "start": 38.656,
-   "end": 40.548,
+   "start": 42.965,
+   "end": 44.857,
    "en_audio": false
   },
   {
-   "i": 10,
+   "i": 11,
    "s": "安守仁",
    "zh": "Ummm……雷总您好，我们是灯笼AI。",
    "py": "Ummm… Léi zǒng nín hǎo, wǒmen shì Dēnglong AI.",
@@ -548,12 +588,12 @@
      "t": "。"
     }
    ],
-   "start": 41.496,
-   "end": 45.261,
+   "start": 45.805,
+   "end": 49.57,
    "en_audio": false
   },
   {
-   "i": 11,
+   "i": 12,
    "s": "安守仁",
    "zh": "我们……需要头子！",
    "py": "Wǒmen… xūyào tóuzi!",
@@ -581,12 +621,12 @@
      "t": "！"
     }
    ],
-   "start": 45.311,
-   "end": 47.623,
+   "start": 49.62,
+   "end": 51.932,
    "en_audio": false
   },
   {
-   "i": 12,
+   "i": 13,
    "s": "雷总",
    "zh": "……你需要什么？",
    "py": "…Nǐ xūyào shénme?",
@@ -614,12 +654,12 @@
      "t": "？"
     }
    ],
-   "start": 48.376,
-   "end": 49.556,
+   "start": 52.685,
+   "end": 53.864999999999995,
    "en_audio": false
   },
   {
-   "i": 13,
+   "i": 14,
    "s": "安守仁",
    "zh": "头子！很多很多头子！您可以当我们的头子吗？",
    "py": "Tóuzi! Hěn duō hěn duō tóuzi! Nín kěyǐ dāng wǒmen de tóuzi ma?",
@@ -680,12 +720,12 @@
      "t": "？"
     }
    ],
-   "start": 49.576,
-   "end": 54.465999999999994,
+   "start": 53.885,
+   "end": 58.775,
    "en_audio": false
   },
   {
-   "i": 14,
+   "i": 15,
    "s": "刘丝雨",
    "zh": "他想说\"投资\"，tóuzī。不是\"头子\"。",
    "py": "Tā xiǎng shuō \"tóuzī\", tóuzī. Bú shì \"tóuzi\".",
@@ -744,12 +784,12 @@
      "t": "\"。"
     }
    ],
-   "start": 54.486,
-   "end": 57.778,
+   "start": 58.795,
+   "end": 62.087,
    "en_audio": false
   },
   {
-   "i": 15,
+   "i": 16,
    "s": "安守仁",
    "zh": "对对对！投资！我们的技术……是一块蛋糕！",
    "py": "Duì duì duì! Tóuzī! Wǒmen de jìshù… shì yí kuài dàngāo!",
@@ -804,12 +844,12 @@
      "t": "！"
     }
    ],
-   "start": 57.846,
-   "end": 62.465,
+   "start": 62.155,
+   "end": 66.774,
    "en_audio": false
   },
   {
-   "i": 16,
+   "i": 17,
    "s": "雷总",
    "zh": "……蛋糕？",
    "py": "…Dàngāo?",
@@ -827,12 +867,12 @@
      "t": "？"
     }
    ],
-   "start": 62.806,
-   "end": 63.923,
+   "start": 67.115,
+   "end": 68.232,
    "en_audio": false
   },
   {
-   "i": 17,
+   "i": 18,
    "s": "刘丝雨",
    "zh": "他的意思是，这个技术对我们来说，小菜一碟。",
    "py": "Tā de yìsi shì, zhège jìshù duì wǒmen lái shuō, xiǎocài yì dié.",
@@ -883,12 +923,12 @@
      "t": "。"
     }
    ],
-   "start": 64.356,
-   "end": 68.258,
+   "start": 68.665,
+   "end": 72.567,
    "en_audio": false
   },
   {
-   "i": 18,
+   "i": 19,
    "s": "雷总",
    "zh": "我没时间听蛋糕。给我看。",
    "py": "Wǒ méi shíjiān tīng dàngāo. Gěi wǒ kàn.",
@@ -926,12 +966,12 @@
      "t": "。"
     }
    ],
-   "start": 68.346,
-   "end": 70.508,
+   "start": 72.655,
+   "end": 74.817,
    "en_audio": false
   },
   {
-   "i": 19,
+   "i": 20,
    "s": "安守仁",
    "zh": "好！灯，看看您的助理。",
    "py": "Hǎo! Dēng, kànkan nín de zhùlǐ.",
@@ -972,12 +1012,12 @@
      "t": "。"
     }
    ],
-   "start": 70.536,
-   "end": 73.141,
+   "start": 74.845,
+   "end": 77.45,
    "en_audio": false
   },
   {
-   "i": 20,
+   "i": 21,
    "s": "雷总",
    "zh": "……这是什么意思？",
    "py": "…Zhè shì shénme yìsi?",
@@ -1010,12 +1050,12 @@
      "t": "？"
     }
    ],
-   "start": 79.382,
-   "end": 80.72200000000001,
+   "start": 83.691,
+   "end": 85.031,
    "en_audio": false
   },
   {
-   "i": 21,
+   "i": 22,
    "s": "安守仁",
    "zh": "等一下……",
    "py": "Děng yíxià…",
@@ -1030,12 +1070,32 @@
      "t": "……"
     }
    ],
-   "start": 80.742,
-   "end": 81.911,
+   "start": 85.051,
+   "end": 86.22,
    "en_audio": false
   },
   {
-   "i": 22,
+   "i": 23,
+   "s": "雷总",
+   "zh": "卧槽。",
+   "py": "Wòcào.",
+   "en": "Holy sh—.",
+   "tokens": [
+    {
+     "t": "卧槽",
+     "p": "wòcào",
+     "e": "holy sh— (rude)"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 94.034,
+   "end": 95.634,
+   "en_audio": false
+  },
+  {
+   "i": 24,
    "s": "刘丝雨",
    "zh": "家人们……他好像有兴趣了。",
    "py": "Jiārénmen… tā hǎoxiàng yǒu xìngqù le.",
@@ -1068,8 +1128,8 @@
      "t": "。"
     }
    ],
-   "start": 90.475,
-   "end": 92.981,
+   "start": 96.804,
+   "end": 99.31,
    "en_audio": false
   }
  ]

@@ -157,6 +157,7 @@ voice = voice + onepole(rv, 3500)
 room = (onepole(noise(N), 180) * 0.022 + bp(noise(N), 200, 900) * 0.002) * (1 - ramp_(EXT0 - 0.1, EXT0 + 0.1, tt))
 day = (bp(noise(N), 150, 1200) * 0.012 + onepole(noise(N), 90) * 0.02) * ramp_(EXT0 - 0.1, EXT0 + 0.1, tt) * (1 - ramp_(PACKED0 - 0.1, PACKED0 + 0.1, tt))
 gym = crowd(N, 0.05) * ramp_(PACKED0 - 0.1, PACKED0 + 0.3, tt) * (1 - 0.45 * ramp_(CNERD0, CNERD0 + 0.5, tt))
+gym = gym * (1 - ramp_(QUIET0, QUIET0 + 0.12, tt) * (1 - 0.6 * ramp_(SCAGE0 + 0.1, SCAGE0 + 0.9, tt)))   # v4: the whole gym goes quiet after 干你; the murmur creeps back under Siyu
 add((room + day + gym).astype(np.float32) * np.clip(tt / 0.3, 0, 1), 0, 1, 0)
 for c in np.arange(EXT0 + 0.5, PACKED0 - 0.3, 1.7): chime(c, 0.006, notes=(rng.choice([3520.0, 3951.0, 4186.0]),), pan=rng.uniform(-.7, .7))   # birds
 # ---- the meeting room
@@ -165,6 +166,7 @@ thud(UP0 + 0.08, 0.7, 0); tok(UP0 + 0.1, 0.05, 1900, -0.3)                      
 whoosh(UP0, 0.3, 0.06, 400, 5000); twinkle(UP0 + 0.25, 0.015, 5)
 for c in np.arange(CIRC0 + 0.2, POV0, 0.55): tok(c, 0.03, 380, 0.2)                                 # slow footsteps around him
 pop(POV0 + 0.2, 0.06, 0.4); pop(POV2_0 + 0.15, 0.06, 0.4)
+plip(GRAN0 + 0.08, 700, 0.04, -0.2)                                                                # v4: cut to the nerd being sized up
 tok(POV2_0 + 0.75, 0.12, 180, 0.2); hit(POV2_0 + 0.75, 0.05, 90)                                    # NERD stamp
 n, t = tq(LAUGH0 - FOLDQ0 + 0.1); add(onepole(np.sin(2 * np.pi * 55 * t).astype(np.float32), 300) * np.sin(np.pi * t / t[-1]) * 0.03, FOLDQ0, 1, 0)
 n, t = tq(shot_end('ecu2') - ECU0); add(onepole((np.sin(2 * np.pi * 49 * t) + 0.5 * np.sin(2 * np.pi * 73.4 * t)).astype(np.float32), 300) * np.sin(np.pi * t / t[-1]) * 0.035, ECU0, 1, 0)
@@ -180,12 +182,14 @@ whoosh(L['049b'] + wt('049b', 'crosses') - 0.1, 0.5, 0.05, 600, 4000, 0.4)
 buzz(L['049b'] + wt('049b', 'reaping'), 0.04, 0.3)
 gasp_room(JAW0 + 0.05, 0.06); boing(JAW0 + 0.1, 0.03, 0, 180)
 pop(L['049b'] + wt('049b', 'Illegal') + 0.2, 0.06, 0.4)
+pop(ZUIPAO_T, 0.06, -0.4); tok(ZUIPAO_T + 0.06, 0.06, 240, -0.3)                                    # v4: 嘴炮 card
 twinkle(L['050'] + wt('050', '练') + 0.1, 0.02, 4); chime(L['050'] + wt('050', '练') + 0.15, 0.025, notes=(2093.0, 2637.0, 3136.0))
 plip(SLOOK0 + 0.05, 1700, 0.05, -0.3); twinkle(CALM4_0 + 0.2, 0.012, 3)
 # he points through the glass; Biao hammering the bag beyond it; the slow turn
 whoosh(POINT0, 0.3, 0.05, 400, 3000, 0.3)
-for b in (0.5, 1.15, 1.8, 2.45): thud(POINT0 + b, 0.45, 0.5)
-boom(BSTARE0, 0.12, 52); hit(BSTARE0, 0.05, 82); pop(BSTARE0 + 0.45, 0.06, -0.4)
+for b in [b for b in (0.5, 1.15, 1.8, 2.45) if b < BSTARE0 - POINT0 - 0.2]: thud(POINT0 + b, 0.45, 0.5)
+boom(BSTARE0, 0.12, 52); hit(BSTARE0, 0.05, 82); pop(BSTARE0 + 0.2, 0.06, -0.4)
+hit(THREAT0, 0.04, 70)                                                                              # v4: the ambulance threat (ECU)
 n, t = tq(EXT0 - BSTARE0); add(onepole((np.sin(2 * np.pi * 41 * t) + np.sin(2 * np.pi * 43.5 * t)).astype(np.float32), 300) * np.minimum(t / 0.3, 1) * np.minimum((t[-1] - t) / 0.3, 1) * 0.04, BSTARE0, 1, 0)
 # ---- out the door (establishing beat), then the steps
 whoosh(EXT0 - 0.15, 0.35, 0.05, 300, 4000)
@@ -194,6 +198,7 @@ tok(EXT0 + 0.3, 0.05, 2400, 0.4); tok(EXT0 + 0.32, 0.03, 1700, 0.4)             
 for k, c in enumerate(np.arange(EXT0 + 0.35, SST0 - 0.1, 0.42)): tok(c, 0.035 + 0.01 * (k % 2), 330 + 40 * (k % 2), -0.15 + 0.3 * (k % 2))   # footsteps on the stone steps
 twinkle(SST0 + 0.2, 0.02, 6); chime(SST0 + 0.3, 0.02, notes=(2637.0, 3136.0, 3520.0))
 plip(LST0 + 0.1, 900, 0.04, 0.3)
+plip(LST2_0 + 0.35, 600, 0.05, 0.2); gloom(LST2_0 + 0.1, 0.12)                                       # v4: Logan's face, sweat drop
 # ---- 第三天: the packed cage
 whoosh(PACKED0 - 0.15, 0.4, 0.07, 300, 4000); gym_bell(PACKED0 + 0.15, 0.05); cheer(PACKED0 + 0.3, 1.6, 0.06)
 n, t = tq(HAND0 - CNERD0 + 0.2); add(onepole((np.sin(2 * np.pi * 65.4 * t) + 0.5 * np.sin(2 * np.pi * 98 * t)).astype(np.float32), 400) * np.minimum(t / 0.5, 1) * 0.03, CNERD0, 1, 0)   # closer drone
@@ -204,9 +209,10 @@ shutter(FAIR0 + 0.02, 0.1); motif(FAIR0 + 0.15, (523.3, 659.3, 784.0, 1046.5), 0
 brass(REVEAL0, g=0.07); boom(REVEAL0, 0.1, 58); twinkle(REVEAL0 + 0.2, 0.02, 6); cheer(REVEAL0 + 0.15, 1.6, 0.07)
 boing(LBROW0 + 0.35, 0.03, 0, 300)
 n, t = tq(0.05); add(np.sin(2 * np.pi * 2400 * t).astype(np.float32) * np.exp(-t * 60) * 0.04, BFREEZE0 + 0.45, 1, 0.3)
-whoosh(LPOINT0, 0.25, 0.06, 600, 5000, 0.4); hit(LPOINT2_0 + 0.05, 0.08, 120); cheer(LPOINT2_0 + 0.15, 1.0, 0.04)
+whoosh(LPOINT0, 0.25, 0.06, 600, 5000, 0.4); hit(LPOINT2_0 + 0.05, 0.08, 120)                                                # v4: no cheer, the gym goes quiet
+cricket(QUIET0 + 0.25, 0.6, 0.008)
 pop(BCONF0 + 0.3, 0.05, -0.2); pop(BCONF0 + 0.5, 0.05, 0.2)
-pop(L['058c'] + wt('058c', '打败') + 0.1, 0.06, -0.4)
+pop(L['058c'] + wt('058c', '干') + 0.1, 0.06, -0.4)
 n, t = tq(0.8); add(onepole(noise(n), 2000) * np.sin(np.pi * t / 0.8) * 0.0, SCAGE2_0, 1, 0)
 motif(SCAGE2_0 + 0.6, (392.0, 349.2, 311.1), 0.3, 0.03)                                                                       # "...probably" (unresolved)
 

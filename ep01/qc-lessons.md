@@ -116,3 +116,5 @@ Any "yes", or a "no" to the background or hands questions, is a FAIL.
 - **Patch alpha can be grown downward per key** (`GROW` in scene1 prep_patches.py) when the model draws the lower lip a few px past the edit mask: the area just outside the mask is still the model's own drawing, aligned and gain-matched. That's cheaper than regenerating.
 
 - **Inserted rows change what follows (Ep 2 v3 pass, Dec 27).** When a new shot is inserted before an existing drawing, check the prop state of the drawing that now follows it (a fork with noodles cutting to a clean fork, a phone in hand cutting to a phone on the table).
+
+- **Third-tone jokes on the learner voice (Ep 1 v4 pass, Dec 27).** For a joke that needs a clear dipping third tone (请吻 against 请问), have the voice say the syllable on its own after a short gap and end it with 。. Said together with the syllable before it, every take fell like a fourth tone. Check the pitch contour; a forced phoneme tag made no difference.

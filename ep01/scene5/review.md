@@ -243,3 +243,89 @@ Under the strict checklist none passes cleanly, so the cut keeps the hologram pl
 - **Runtime:** 70.33 s / 1688 frames (was 68.63). The clean version, the mix and the SFX/dialogue stem are all 70.33 s.
 - **QC:** first-frame luma 28.6. Luma jumps happen only at the planned impacts, slam, freeze, crash and tap cuts; none at crash→hero or hero→holo.
 - **Spend:** s5 at $11.13 of $15.03.
+
+
+## v4 pass (Dec 27): TV-14 script revision, rows 63 / 71 / 75 / 80
+
+Applied the four [v4] rows of ep01-script.md that fall in beats 59-89. Row 90 (雷总's laugh, 有种) is also [v4] but belongs to scene 6, not this scene. No drawing was made or changed; image spend $0.00.
+
+**What changed**
+- **063 (6.33-10.48), Logan inner voice:** "Calf kicks. Goddamn calf kicks. I hate the modern game." Same voice and settings (Brian Multilingual, rate -6%, thought filter and echo). 3.83 s -> 4.16 s. The Chinese caption line is unchanged, as in the v4 script (踢小腿。现代打法。我讨厌现代打法。), so the zh caption no longer mirrors the middle English sentence.
+- **071 jab (21.67):** `blood()` in render.py. Six rigid opaque teardrops (dark outline, red body, small highlight) leave the glove/eye contact point and fan up and up-right over the dark background, on twos, each alive 8-12 frames and shrinking over its last 3 frames. All are gone by about 22.1, well before the cut at 22.42. Drawn after the 2-frame inverted impact frame so they stay red on it. No drawing touched, nothing carries into scan2.
+- **075 (31.04-32.63), 丝雨:** "Double leg! You dumbass!" Same voice and settings (Xiaoyu Multilingual, en-US, rate +10%, pitch +6%, volume +30%). 1.39 s -> 1.59 s. Caption now 双腿抱摔！你这个蠢货！ / Shuāngtuǐ bàoshuāi! Nǐ zhège chǔnhuò! / DOUBLE LEG, YOU DUMBASS! (was 抱腿啊，你个傻子！, which carried the gold target word 抱腿; the new script caption has no target word).
+- **080 (41.52-43.58), 雷总:** 阿彪！他妈的起来！膝盖！ Same voice and settings (Yunjian angry 1.6, rate +8%, pitch -6%), pauses tightened by prep_audio.py as before. 1.76 s -> 2.06 s; inner gaps about 0.16 s and 0.2 s. Caption gloss: 他妈的 = damn it (rude). No "rude" card was added: the script row lists none.
+- captions.py temp folder moved to this session's scratchpad; stt5.mjs takes optional ids. Backups: scripts/*.bak_v3, scene5.v3.mp4, scene5.v3.clean.mp4, scene5.v3.subs.json, audio/scene5.v3.wav, audio/scene5.v3.sfx_dialogue.wav, audio/v3_replaced/ (063/075/080 mp3+wav, lines.json, lines2.json), qc/v3/ (old sheets).
+- New output: scene5.clean.noaudio.mp4 (the video-only render, which used to live only in a scratchpad).
+
+**Timing.** Runtime 70.33 -> 71.12 s (1688 -> 1707 frames). Nothing was re-ordered or re-paced; every shift is the extra length of a changed line: +0.33 at limp2, +0.29 from siyu1 to yell, +0.50 from dclose to leiknee, +0.79 from knee to the end. Shot names and the anchors the score uses (K1-K3, HK, JB, DN, LF, FM, SLM, SL, FZ, CR, TH, HO) are unchanged in times.py. Longest holds among changed shots: limp 2.67 s, leiknee 2.21 s, yell 1.71 s.
+
+| shot (starts at) | v3 | v4 | shift |
+|---|---|---|---|
+| limp2 | 8.46 | 8.79 | +0.33 |
+| siyu1 | 10.38 | 10.67 | +0.29 |
+| siyu2 | 11.79 | 12.08 | +0.29 |
+| scan | 12.71 | 13.00 | +0.29 |
+| shell | 13.92 | 14.21 | +0.29 |
+| roll | 15.46 | 15.75 | +0.29 |
+| pivot | 16.00 | 16.29 | +0.29 |
+| hook | 16.33 | 16.62 | +0.29 |
+| leiyes | 17.17 | 17.46 | +0.29 |
+| leipop | 18.33 | 18.62 | +0.29 |
+| siyu3 | 19.71 | 20.00 | +0.29 |
+| ltalk | 20.88 | 21.17 | +0.29 |
+| jab | 21.38 | 21.67 | +0.29 |
+| scan2 | 22.12 | 22.42 | +0.30 |
+| siyu4 | 22.83 | 23.12 | +0.29 |
+| lconf | 24.58 | 24.88 | +0.30 |
+| dance | 26.17 | 26.46 | +0.29 |
+| leidance | 28.46 | 28.75 | +0.29 |
+| danceb | 29.92 | 30.21 | +0.29 |
+| yell | 30.67 | 30.96 | +0.29 |
+| dclose | 32.17 | 32.67 | +0.50 |
+| siyu5 | 33.71 | 34.21 | +0.50 |
+| siyu5b | 35.08 | 35.58 | +0.50 |
+| shoot | 36.83 | 37.33 | +0.50 |
+| farm | 37.62 | 38.12 | +0.50 |
+| slam | 37.79 | 38.29 | +0.50 |
+| top | 37.96 | 38.46 | +0.50 |
+| top2 | 39.50 | 40.00 | +0.50 |
+| leiknee | 40.92 | 41.42 | +0.50 |
+| knee | 42.83 | 43.62 | +0.79 |
+| step | 43.54 | 44.33 | +0.79 |
+| freeze | 44.29 | 45.08 | +0.79 |
+| glitch | 46.50 | 47.29 | +0.79 |
+| leifly | 47.92 | 48.71 | +0.79 |
+| crash | 50.29 | 51.08 | +0.79 |
+| trihero | 50.71 | 51.50 | +0.79 |
+| holo | 52.42 | 53.21 | +0.79 |
+| tapc | 54.00 | 54.79 | +0.79 |
+| shake | 54.96 | 55.75 | +0.79 |
+| shake2 | 56.88 | 57.67 | +0.79 |
+| becu2 | 59.25 | 60.04 | +0.79 |
+| tapc2 | 60.08 | 60.88 | +0.80 |
+| becu3 | 61.04 | 61.83 | +0.79 |
+| tapc3 | 61.62 | 62.42 | +0.80 |
+| siyu6 | 62.38 | 63.17 | +0.79 |
+| release | 64.33 | 65.12 | +0.79 |
+| hug | 66.62 | 67.42 | +0.80 |
+| hug2 | 67.88 | 68.67 | +0.79 |
+| T_END | 70.33 | 71.12 | +0.79 |
+| T_END | 70.33 | 71.12 | +0.79 |
+
+**Review (anime-review checklist)**
+- Files: scene5.mp4 and scene5.clean.mp4 both h264 + aac, 71.125 s, 1707 frames; mix and stem 71.125 s.
+- Frames looked at: qc/sheet_1fps_0-1.jpg (all 72), qc/v4_changed.jpg (28 frames across the four changed spots, incl. mid-speech), and 100% crops of 9 consecutive jab frames. Cut sheets regenerated (qc/sheet_cuts_*.jpg). Old sheets are in qc/v3/.
+- Jab: drops are opaque, small, read as blood against the dark background, do not cross Logan's face (the first two frames overlap his hairline next to the glove), and none remain at the cut. Luma jumps occur only at the same planned impact frames as before (now at their shifted times).
+- Mouths: 丝雨 (yell key / half-open patch) flaps on 075 and 雷总 (lei_pop) on 080 from the new visemes; one mouth each. 063 is inner voice, no flap, as before.
+- Only 063.wav, 075.wav and 080.wav changed (md5 of the other 18 line files identical after prep_audio.py).
+- Loudness: mix -16.0 LUFS, peak -1.5 dBFS (same as v3). Line levels within 1 LU of the old takes (063 -21.4 vs -20.4, 075 -17.6 vs -17.4, 080 -22.3 vs -22.2 LUFS). Median pitch within 3 Hz of the old takes for all three (123 / 276 / 219 Hz).
+- Transcription (I cannot hear; these are measurements only):
+  - 063: whisper "Calf kicks. Goddamn calf kicks. I hate the modern game." Azure the same with the swear masked.
+  - 075: isolated line, whisper "Double leg. You dumbass."; Azure masks it. **In the full mix whisper heard "You don't ask"**, so the word may be smeared under the crowd: listen.
+  - 080: both recognisers return 阿彪，他骂的/得起来，膝盖 (骂 mà for 妈 mā). Pitch on 妈 is high and level (about 255-260 Hz, then falling on 的), which fits first tone, so this is probably the recogniser's word choice, but it needs an ear.
+
+**Weak spots not fixed**
+- 063's Chinese caption does not carry "goddamn" (script text kept).
+- 075's caption lost the highlighted target word 抱腿 (script caption used).
+- The blood is a small code effect on one 0.75 s shot; there is still no blood in any drawing, and the next shots show the black eye only.
+- Drops shrink out in mid-air rather than landing anywhere.

@@ -1,4 +1,4 @@
-# Scene 3 v3 (ep01 beats 28-45a: spy van cutaway + Iron Fist HQ pitch) shared timeline for render.py / audio.py / subs.py.  All times in seconds.
+# Scene 3 v4 (Dec 27: rows 31 / 31c / 45c of ep01-script.md DRAFT v4; v3 timeline kept as times.py.bak_v3).  Was: Scene 3 v3 (ep01 beats 28-45a: spy van cutaway + Iron Fist HQ pitch) shared timeline for render.py / audio.py / subs.py.  All times in seconds.
 # Dialogue timings come from scene3/audio/lines2.json (TTS with long pauses tightened by prep_audio.py).
 import json
 E = '/Users/loganbishop/Documents/Personal/lantern-series/ep01/'
@@ -41,7 +41,15 @@ FILE0 = L['031b'] + wt('031b', '我') - 0.1    # insert: he writes 80kg
 WRITE0 = L['031b'] + wt('031b', '八十') - 0.05
 SIGH0 = end('031b') + 0.1                    # back to the skybox: long tired sigh, click + 权重/体重 card
 # ---------------- act 2: outside Iron Fist, then the pitch
-EXT0 = SIGH0 + 2.6                           # card 第二天 over the steps outside Iron Fist
+# v4 (Dec 27), new row 31c: after the sigh, cut back to the two spies (the existing look-at-each-other two-shot) while the boss says
+# "I am surrounded by goddamn idiots." down the speakerphone; THEN the click, shown on the existing phone insert (screen flips to 通话结束),
+# and the dead-line beeps (click + beeps used to sit on the sigh shot).
+WCARD0 = SIGH0 + 0.12                        # 权重/体重 card: now pops right after the cut (was +0.6) so it is up 2.5 s on the skybox shot alone
+VINT3_0 = SIGH0 + 2.65                       # sigh audio runs SIGH0+0.25 .. +1.75
+L['031c'] = VINT3_0 + 0.3
+HANGSHOT0 = end('031c') + 0.15               # insert: the phone on the console
+HANG0 = HANGSHOT0 + 0.22                     # click: he hangs up
+EXT0 = HANGSHOT0 + 1.05                      # card 第二天 over the steps outside Iron Fist
 L['032a'] = EXT0 + 2.2
 SIYU_ST0 = L['032a'] - 0.12
 LCARD0 = L['032a'] + wt('032a', '我') - 0.1   # her photo card of Boss Lei (readable insert)
@@ -95,19 +103,22 @@ SMEAR0 = SLIP1_0 + 0.5                         # smear (2 frames)
 SLIP2_0 = SMEAR0 + 2 / 24                      # splash: lands upside down inside the ring
 SBS0 = SLIP2_0 + 1.4                           # side by side: ghost vs real, matching
 WOW0 = SBS0 + 2.9                              # Lei: anime happy-surprised gasp, sparkle burst
-L['045a'] = WOW0 + 1.7
+# v4 (Dec 27), new row 45c: after the gasp he says 卧槽。 on the same sparkly-eyed drawing (punch-in on the word) + CARD 卧槽 (up 2.6 s)
+L['045c'] = WOW0 + 0.95
+WOWC0 = L['045c'] - 0.08
+L['045a'] = WOWC0 + 2.7 + 0.15
 SIYU45_0 = L['045a'] - 0.15                   # Siyu whispers to her phone
 FINAL0 = end('045a') + 0.1                    # hold: Lei staring at the hologram, gold light on his face
 T_END = FINAL0 + 2.6
 
 SHOTS = [('van', VAN0), ('vint', VINT0), ('feed', FEED0), ('shou', SHOU0), ('pang', PANG0), ('phone', PHONE0), ('sky', SKY0),
-         ('vint2', VINT2_0), ('pang2', PANG2_0), ('shou2', SHOU2_0), ('file', FILE0), ('sigh', SIGH0),
+         ('vint2', VINT2_0), ('pang2', PANG2_0), ('shou2', SHOU2_0), ('file', FILE0), ('sigh', SIGH0), ('vint3', VINT3_0), ('hang', HANGSHOT0),
          ('ext', EXT0), ('siyust', SIYU_ST0), ('lcard', LCARD0), ('siyust2', SIYU_ST2_0), ('thumbs', THUMBS0), ('unsure', UNSURE0),
          ('hq', HQ0), ('lei', LEI0), ('rise', RISE0), ('pitch', PITCH0), ('slide1', SLIDE1_0), ('pitchb', PITCH0b), ('pitchc', PITCH0c),
          ('lecu', LECU0), ('shady', SHADY0), ('boss', BOSS0), ('siyu41', SIYU41_0), ('pitch2', PITCH2_0), ('lecu2', LECU2_0),
          ('cake', CAKE0), ('siyu41c', SIYU41c_0), ('watch', WATCH0), ('pitch3', PITCH3_0), ('dev', DEV0), ('asst', ASST0),
          ('frown', FROWN0), ('finger', FINGER0), ('real', REAL0), ('slip1', SLIP1_0), ('smear', SMEAR0), ('slip2', SLIP2_0),
-         ('sbs', SBS0), ('wow', WOW0),
+         ('sbs', SBS0), ('wow', WOW0), ('wowc', WOWC0),
          ('siyu45', SIYU45_0), ('final', FINAL0)]
 
 def shot_at(t):

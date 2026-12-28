@@ -379,6 +379,28 @@ def S_lei(t, t0, key, lid, z=(1.2, 1.3), cy=(420, 400), cx=820, burst=None, shak
     if burst is not None:
         img = popcorn(img, t, t0 + burst[0], pt(M, *burst[1]), n=burst[2], seed=int(t0 * 10), spread=burst[3], up=burst[4])
     return img
+def blood(img, t, t0, origin, n=6, seed=71):
+    """v4: a few stylised blood droplets flying off the jab's impact point.  Rigid opaque teardrops (dark outline + red body + small highlight) on
+    short ballistic arcs, on twos, each alive 8-12 frames and shrinking (still opaque) over its last 3 frames; all gone before the shot's cut."""
+    u = twos(t) - t0
+    if u < 0: return img
+    r = np.random.default_rng(seed); mo = np.zeros((H, W), np.float32); mb = np.zeros((H, W), np.float32); mh = np.zeros((H, W), np.float32)
+    for i in range(n):     # fan up and up-right: over the dark background, never across his face
+        a = math.radians(-102 + 64 * (i + r.uniform(0.15, 0.85)) / n); sp = r.uniform(620, 1150); s = r.uniform(8, 14); life = r.integers(4, 7) * 2 / FPS
+        if u >= life: continue
+        s *= min(1.0, (life - u) * FPS / 6 + 0.34)
+        vx, vy = math.cos(a) * sp, math.sin(a) * sp
+        x = origin[0] + math.cos(a) * 34 + vx * u; y = origin[1] + math.sin(a) * 34 + vy * u + 900 * u * u
+        dx, dy = vx, vy + 1800 * u; d = math.hypot(dx, dy) or 1; dx, dy = dx / d, dy / d; nx, ny = -dy, dx
+        for m, k in ((mo, 1.0), (mb, 0.68)):
+            rr = s * k
+            cv2.circle(m, (int(round(x)), int(round(y))), max(1, int(round(rr))), 1.0, -1, cv2.LINE_AA)
+            tail = np.array([[x + nx * rr * 0.9, y + ny * rr * 0.9], [x - nx * rr * 0.9, y - ny * rr * 0.9], [x - dx * rr * 2.6, y - dy * rr * 2.6]], np.int32)
+            cv2.fillConvexPoly(m, tail, 1.0, cv2.LINE_AA)
+        cv2.circle(mh, (int(round(x + dx * s * 0.15 - nx * s * 0.22)), int(round(y + dy * s * 0.15 - ny * s * 0.22))), max(1, int(round(s * 0.2))), 1.0, -1, cv2.LINE_AA)
+    img = over(img, np.array([0.30, 0.0, 0.03], np.float32), mo)
+    img = over(img, np.array([0.86, 0.07, 0.10], np.float32), mb)
+    return over(img, np.array([1.0, 0.62, 0.60], np.float32), mh * mb)
 def S_ltalk(t, t0):
     u = U('ltalk', t)
     return view(IM['logan_talk'], 760, lerp(420, 410, u), lerp(1.12, 1.16, u))[0]
@@ -387,7 +409,8 @@ def S_jab(t, t0):
     m, c = focus_lines(t, 120, (0.38, 0.34), (1, 1, 1), 0.8, seed=14, cx=pt(M, 900, 300)[0], cy=pt(M, 900, 300)[1]); img = over(img, c, m)
     img = spray(img, t, t0, pt(M, 820, 300), 180, 60, 23)
     if t - t0 > 0.2: img = star_ring(img, t, *pt(M, 830, 180))
-    return impact(img, t, t0, 2)
+    img = impact(img, t, t0, 2)
+    return blood(img, t, t0, pt(M, 512, 196))      # v4 row 71: drawn after the inverted impact frame so the drops stay red on it
 def star_ring(img, t, x, y, n=5, r=95):
     m = np.zeros((H, W), np.float32)
     for i in range(n):

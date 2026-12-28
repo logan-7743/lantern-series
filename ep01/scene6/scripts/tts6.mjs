@@ -19,7 +19,7 @@ const V = {
 const NAME = { an: '安守仁', si: '丝雨', siEN: '丝雨', lei: '雷总', zhou: '周子豪', biao: '阿彪', pang: '胖哥', shou: '瘦哥', shouML: '瘦哥', rex: '神秘老板', taxi: '无人出租车', ayi: '药店阿姨', boss: '面馆老板' }
 // id, speaker, spoken text (markup), opts {en: true for all-English line, style, deg, rate, pitch, vol}
 const L = [   // scene 6 (Dec 25): beats 90-99b
-  ['090', 'lei', '我喜欢这个美国人！', { rate: '+4%', pitch: '-2%' }],
+  ['090', 'lei', '这个美国人，有种！', { rate: '+4%', pitch: '-2%' }],   // v4 (the laugh itself is synthesised in audio.py, unchanged)
   ['091', 'lei', '合同，|250|我签。|400|先在十家店|150|试试你的AI。', { style: 'serious', deg: 1.0, rate: '-4%' }],
   ['091a', 'an', '雷总，|150|谢谢！|450|我|350|我爱你！'],
   ['091c', 'si', '他的意思是“非常感谢您”。|350|美国人比较|400|热情。'],
@@ -29,10 +29,10 @@ const L = [   // scene 6 (Dec 25): beats 90-99b
   ['100', 'an', '你好！|200|我要病！|300|很多很多病！'],
   ['101', 'ayi', '|200|你要冰吧？|300|冰，|200|一声。', { rate: '-6%' }],
   ['102', 'an', '听懂了！'],
-  ['097', 'pang', '弱点一：|250|小腿。|400|弱点二：|300|中文。', { rate: '-6%' }],
+  ['097', 'pang', '弱点一：|250|小腿。|400|弱点二：|300|中文。|400|弱点三：|300|脑子。', { rate: '-6%' }],   // v4
   ['098', 'shouML', '老板要的[en]weights[/en]呢？', { rate: '+2%' }],
   ['099', 'pang', '记好了：|250|七十八公斤。|400|今天打完|150|瘦了两公斤。', { rate: '-4%' }],
-  ['099b', 'rex', "An AI that predicts fights...|500|Get me his address.|450|Time he heard my offer.", { en: true, rate: '-12%' }],
+  ['099b', 'rex', "An AI that predicts fights...|500|Get me his address.|500|And send him a hat.|550|People will take anything if it's free.", { en: true, rate: '-12%' }],   // v4: plants the cap
 ]
 const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
 const brk = s => esc(s).replace(/\|(\d+)\|/g, '<break time="$1ms"/>')

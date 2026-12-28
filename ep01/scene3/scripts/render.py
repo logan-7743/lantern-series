@@ -687,10 +687,11 @@ def S_sbs(t, t0):
     kk = back_out(clamp01((tt - 0.6) / 0.25))
     return comp(img, SBS_OK, min(1, kk * 1.5), scale=1.3 - 0.3 * kk, cx=960, cy=985)
 WOW_FG = cv2.GaussianBlur((cv2.imread(G + 'layers/fg_lei_wow.png', 0) > 127).astype(np.float32), (0, 0), 2)
-def S_wow(t, t0):
+def S_wow(t, t0, vw=None):
     """45b anime happy-surprised: hard cut, sparkle burst + rays behind him (masked to the background), shimmering star eyes."""
-    tt = t - t0; u = U('wow', t)
-    img, M = view(IM['lei_wow'], 770, lerp(430, 410, u), lerp(1.08, 1.14, u), sh=shake(t, t0, 8, 0.25, 3))
+    tt = t - shot_start('wow'); u = U('wow', t)
+    if vw is None: img, M = view(IM['lei_wow'], 770, lerp(430, 410, u), lerp(1.08, 1.14, u), sh=shake(t, t0, 8, 0.25, 3))
+    else: img, M = vw
     fgm = cv2.warpAffine(WOW_FG, M, (W, H))
     cx_, cy_ = pt(M, 840, 230)
     rays = np.zeros((H, W), np.float32); r = np.random.default_rng(fr(twos(t)) + 5)
@@ -705,6 +706,32 @@ def S_wow(t, t0):
         img = sparkle_glint(img, *pt(M, ex, ey), t, t0 + 0.05 + 0.5 * ((fr(t) // 10) % 3), 40)
     if tt < 0.12: img = flash(img, 0.3, (1, 0.95, 0.8))
     return np.clip(img, 0, 1)
+def _card_wc():
+    """v4 row 45c CARD: 卧槽 wòcào = "holy sh—" + a red 'rude' tag (same design as the ep02 scene 2 card; the dash is drawn as a shape)."""
+    x, y, w, h = WC_XY[0], WC_XY[1], 620, 190
+    def dr(im, d):
+        d.rounded_rectangle([x + 6, y + 8, x + w + 6, y + h + 8], 24, fill=(10, 5, 5, 110))
+        d.rounded_rectangle([x, y, x + w, y + h], 24, fill=(255, 250, 242, 244), outline=(230, 180, 70, 255), width=5)
+        d.text((x + 34, y + h / 2 - 4), '卧槽', font=font('heavy', 104), fill=(220, 160, 30, 255), anchor='lm')
+        tx = x + 34 + d.textlength('卧槽', font=font('heavy', 104)) + 28
+        d.text((tx, y + h / 2 - 34), 'wòcào', font=font('song', 50), fill=DARK, anchor='lm')
+        f = font('song', 34); yy = y + h / 2 + 34
+        d.text((tx, yy), '"holy sh', font=f, fill=MID, anchor='lm'); x2 = tx + d.textlength('"holy sh', font=f)
+        d.line([(x2 + 3, yy + 3), (x2 + 31, yy + 3)], fill=MID, width=3)
+        d.text((x2 + 35, yy), '"', font=f, fill=MID, anchor='lm'); x3 = x2 + 35 + d.textlength('"', font=f) + 14
+        d.rounded_rectangle([x3, yy - 20, x3 + 92, yy + 22], 12, fill=(215, 60, 50, 255))
+        d.text((x3 + 46, yy), 'rude', font=font('song', 30), fill=(255, 250, 242, 255), anchor='mm')
+    return rgba_layer(dr)
+WC_XY = (70, 70); WC_VIEW = (800, 330, 345, (1.42, 1.5))
+CARD_WC = _card_wc()
+def S_wowc(t, t0):
+    """v4 row 45c: 卧槽。  Same sparkly-eyed drawing; hard punch-in on the word (emphasis), then a slow push.  His mouth is already wide open in
+    the drawing, so it is held (no flap).  CARD 卧槽 from the cut to the end of the shot."""
+    tt = t - t0; u = U('wowc', t)
+    vw = view(IM['lei_wow'], WC_VIEW[0], lerp(WC_VIEW[1], WC_VIEW[2], u), lerp(*WC_VIEW[3], u), sh=shake(t, t0, 7, 0.22, 5))
+    img = S_wow(t, t0, vw)
+    k = back_out(clamp01((tt - 0.04) / 0.22))
+    return comp(img, CARD_WC, min(1, k * 1.5), scale=0.9 + 0.1 * k, cx=WC_XY[0] + 310, cy=WC_XY[1] + 95)
 def S_rise(t, t0):
     tt = t - t0; u = U('rise', t)
     img, M = view(talk('logan_rise', '033a', t), 760, lerp(470, 420, ease_out(u)), lerp(1.12, 1.2, u), sh=shake(t, t0 + 0.05, 5, 0.2, 2))
@@ -752,19 +779,20 @@ def S_feed(t, t0):
         img = comp(img, rgba_layer(lambda im, d: d.text((bx - 230, by + 175), '目标 TARGET', font=font('hira', 34), fill=(255, 90, 80, 255), stroke_width=2, stroke_fill=(0, 0, 0, 160))), 1.0)
     return img
 PHONE_Q = np.float32([(700, 198), (962, 252), (735, 768), (426, 668)])    # the blank screen of van_phone (source px)
-def phone_ui(t, t0):
+def phone_ui(t, t0, ended=False):
     """call screen for the speakerphone: unknown caller, speaker on, live voice bars (screen-only change)."""
     sw, sh_ = 540, 1080
     im = Image.new('RGBA', (sw, sh_), (16, 18, 24, 255)); d = ImageDraw.Draw(im)
     d.ellipse([170, 170, 370, 370], fill=(40, 42, 52, 255)); d.text((270, 270), '?', font=font('heavy', 140), fill=(200, 160, 60, 255), anchor='mm')
     d.text((270, 450), '未知号码', font=font('hira', 64), fill=(240, 240, 245, 255), anchor='mm')
     d.text((270, 520), 'UNKNOWN', font=font('hei', 34), fill=(160, 165, 180, 255), anchor='mm')
-    d.text((270, 590), '通话中  00:' + f'{int(max(0, t - t0)):02d}', font=font('hira', 34), fill=(120, 220, 140, 255), anchor='mm')
-    r = np.random.default_rng(fr(twos(t))); live = L['031'] <= t <= end('031') + 0.05
+    if ended: d.text((270, 590), '通话结束  00:' + f'{int(max(0, HANG0 - t0)):02d}', font=font('hira', 34), fill=(235, 90, 80, 255), anchor='mm')   # v4
+    else: d.text((270, 590), '通话中  00:' + f'{int(max(0, t - t0)):02d}', font=font('hira', 34), fill=(120, 220, 140, 255), anchor='mm')
+    r = np.random.default_rng(fr(twos(t))); live = (L['031'] <= t <= end('031') + 0.05) and not ended
     for i in range(11):
         hb = (r.uniform(20, 120) if live else 8); x = 120 + i * 30
-        d.rounded_rectangle([x, 720 - hb / 2, x + 16, 720 + hb / 2], 6, fill=(120, 220, 140, 255))
-    d.ellipse([200, 860, 340, 1000], fill=(70, 200, 110, 255)); d.text((270, 930), '免提', font=font('hira', 40), fill=(255, 255, 255, 255), anchor='mm')
+        d.rounded_rectangle([x, 720 - hb / 2, x + 16, 720 + hb / 2], 6, fill=(110, 112, 122, 255) if ended else (120, 220, 140, 255))
+    d.ellipse([200, 860, 340, 1000], fill=(90, 92, 102, 255) if ended else (70, 200, 110, 255)); d.text((270, 930), '免提', font=font('hira', 40), fill=(255, 255, 255, 255), anchor='mm')
     a = np.array(im).astype(np.float32) / 255
     Mp = cv2.getPerspectiveTransform(np.float32([(0, 0), (sw, 0), (sw, sh_), (0, sh_)]), PHONE_Q)
     return a, Mp
@@ -810,9 +838,24 @@ def S_sigh(t, t0):
     tt = t - t0; u = U('sigh', t)
     img, M = view(IM['boss_sky'], lerp(560, 575, u), lerp(300, 310, u), lerp(1.45, 1.55, u))
     if tt > 0.25: img = gloom_lines(img, t, t0, seed=31, col=(0.6, 0.65, 0.9), a=0.4 * smooth((tt - 0.25) / 0.4), avoid=(0, 0))   # tired-sigh lines
-    if tt > 1.9: img = emph_marks(img, *pt(M, 740, 220), 60, t, 1.0, col=(1, 1, 1))     # click
-    k = back_out(clamp01((tt - 0.6) / 0.22))
+    k = back_out(clamp01((t - WCARD0) / 0.22))    # v4: the click moved to after row 31c (S_hang); the card now pops at WCARD0
     return comp(img, CARD_WEIGHT, min(1, k * 1.5), scale=0.9 + 0.1 * k, cx=440, cy=175)
+def S_vint3(t, t0):
+    """v4 row 31c: the two spies while the boss insults them down the speakerphone.  Existing two-shot drawing (they look at each other), held,
+    slow push-in; nobody in frame speaks so no mouth moves."""
+    return S_vint(t, t0, cx=760, cy=450, z=(1.12, 1.2), look=True)[0]
+def S_hang(t, t0):
+    """v4: 'then the click', shown on the existing phone insert: the call screen flips from 通话中 to 通话结束 on the click (screen-only change)."""
+    u = U('hang', t); ended = t >= HANG0
+    a, Mp = phone_ui(t, PHONE0, ended=ended)
+    src = IM['van_phone'].copy()
+    wa = cv2.warpPerspective(a, Mp, (1536, 1024), flags=cv2.INTER_LINEAR)
+    src = src * (1 - wa[..., 3:4]) + wa[..., :3] * wa[..., 3:4]
+    glow = cv2.GaussianBlur(wa[..., 3], (0, 0), 40)[..., None] * np.array([0.25, 0.3, 0.35], np.float32) * (0.45 if ended else 1.0)
+    src = np.clip(src + glow * 0.5, 0, 1)
+    img, M = view(src, 690, lerp(480, 474, u), lerp(1.2, 1.25, u), sh=shake(t, HANG0, 3, 0.15, 13) if ended else (0.0, 0.0))
+    if 0 <= t - HANG0 < 0.3: img = emph_marks(img, *pt(M, 980, 300), 70, t, 1.0 - (t - HANG0) / 0.3, col=(1, 0.8, 0.75))   # click
+    return img
 def S_ext(t, t0):
     tt = t - t0; u = U('ext', t)
     sh = shake(t, t0 + 0.9, 3, 0.15, 7)
@@ -870,7 +913,7 @@ def S_final(t, t0):
     return sparkles(img, t, 8, 23, (int(x - 500), int(y - 520), int(x + 500), int(y - 60)), 4, 10, (1, 0.85, 0.45))
 
 FN = {'van': S_van, 'vint': S_vint_wide, 'feed': S_feed, 'shou': S_shou, 'pang': S_pang, 'phone': S_phone, 'sky': S_sky,
-      'vint2': S_vint2, 'pang2': S_pang2, 'shou2': S_shou2, 'file': S_file, 'sigh': S_sigh,
+      'vint2': S_vint2, 'pang2': S_pang2, 'shou2': S_shou2, 'file': S_file, 'sigh': S_sigh, 'vint3': S_vint3, 'hang': S_hang,
       'ext': S_ext, 'siyust': lambda t, t0: S_siyust(t, t0, '032a'), 'lcard': S_lcard,
       'siyust2': lambda t, t0: S_siyust(t, t0, '032b', z=(1.8, 1.86), cy=(370, 360)), 'thumbs': S_thumbs, 'unsure': S_unsure,
       'hq': S_hq, 'lei': S_lei, 'rise': S_rise, 'pitch': S_pitch33a,
@@ -880,10 +923,10 @@ FN = {'van': S_van, 'vint': S_vint_wide, 'feed': S_feed, 'shou': S_shou, 'pang':
       'lecu2': lambda t, t0: S_lecu(t, t0, '041b'), 'cake': S_cake, 'siyu41c': lambda t, t0: S_siyu(t, t0, '041c', card=CARD_CAKE, card_xy=(500, 185)),
       'watch': S_watch, 'pitch3': lambda t, t0: S_pitch(t, t0, '043', z=(1.15, 1.2))[0],
       'dev': S_dev, 'asst': S_asst, 'frown': S_frown, 'finger': S_finger, 'real': S_real, 'slip1': S_slip1, 'smear': S_smear, 'slip2': S_slip2,
-      'sbs': S_sbs, 'wow': S_wow,
+      'sbs': S_sbs, 'wow': S_wow, 'wowc': S_wowc,
       'siyu45': S_siyu45, 'final': S_final}
 # REC = Siyu is filming: on outside Iron Fist and in the HQ; off in the van / skybox, the fantasies, slides and cards
-NO_REC = {'van', 'vint', 'feed', 'shou', 'pang', 'phone', 'sky', 'vint2', 'pang2', 'shou2', 'file', 'sigh', 'ext', 'lcard', 'hq', 'slide1', 'boss', 'cake', 'sbs'}
+NO_REC = {'van', 'vint', 'feed', 'shou', 'pang', 'phone', 'sky', 'vint2', 'pang2', 'shou2', 'file', 'sigh', 'vint3', 'hang', 'ext', 'lcard', 'hq', 'slide1', 'boss', 'cake', 'sbs'}
 
 def frame(t):
     name, t0 = shot_at(t)

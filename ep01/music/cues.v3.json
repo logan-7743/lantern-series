@@ -1,0 +1,839 @@
+{
+ "_doc": "Cue sheet for the ep01 score. Times are never absolute: every start/end/mark is a list of anchors tried in order. Anchor forms: var:NAME (a timing variable from sceneN/scripts/times.py, L.<id> for line starts), shot:name (start of a shot in times.py SHOTS), sub:TEXT@start|end|<fraction> (a caption cue in sceneN.subs.json whose zh contains TEXT), scene:start|end. Any anchor may end in +seconds or -seconds. See README.md.",
+ "defaults": {
+  "level": -22,
+  "music_trim_db": 2.0,
+  "duck_db": 10,
+  "margin_db": 12,
+  "end_mode": "cut",
+  "fade_in": 0.01
+ },
+ "scenes": {
+  "1": [
+   {
+    "id": "s1_coldopen",
+    "style": "tension",
+    "start": [
+     "scene:start+0.2"
+    ],
+    "end": [
+     "var:SCRATCH",
+     "sub:强壮@end+0.1"
+    ],
+    "desc": "Cold open in the cage: low D pulse, taiko hits, string tremolo building. Hard stop on the freeze-frame record scratch.",
+    "params": {
+     "build": 1.0,
+     "bpm": 92
+    },
+    "marks": {
+     "hits": [
+      [
+       "var:SPOT",
+       "sub:三！二！一@end-0.4"
+      ]
+     ]
+    },
+    "fade_in": 0.4,
+    "level": -21
+   },
+   {
+    "id": "s1_farm",
+    "style": "banjo",
+    "start": [
+     "var:FARM0",
+     "sub:我叔叔有个农场@start-0.2"
+    ],
+    "end": [
+     "var:APT0",
+     "sub:我叔叔有个农场@end+0.02"
+    ],
+    "desc": "Farm gag: a 2-second banjo roll and strum.",
+    "level": -19,
+    "duck_db": 6,
+    "end_mode": "ring",
+    "ring": 0.5
+   },
+   {
+    "id": "s1_montage",
+    "style": "hopeful",
+    "start": [
+     "var:APT0",
+     "sub:我叔叔有个农场@end+0.02"
+    ],
+    "end": [
+     "var:TITLE0",
+     "sub:钱只够三十天@end+0.28"
+    ],
+    "desc": "Backstory montage: warm pad and e-piano build (G major), drums and a snare roll lifting into the title.",
+    "level": -21,
+    "duck_db": 10,
+    "fade_in": 0.3
+   },
+   {
+    "id": "s1_title",
+    "style": "theme",
+    "start": [
+     "var:TITLE0",
+     "sub:钱只够三十天@end+0.28"
+    ],
+    "end": [
+     "var:AIR0",
+     "sub:我在App上学了两年中文@start-2.95"
+    ],
+    "desc": "Title sting: MAIN THEME, brass + timpani + bells (G major).",
+    "params": {
+     "variant": "title"
+    },
+    "level": -17,
+    "end_mode": "ring",
+    "ring": 0.8
+   },
+   {
+    "id": "s1_airport_a",
+    "style": "citypop",
+    "start": [
+     "var:AIR0",
+     "sub:我在App上学了两年中文@start-2.95"
+    ],
+    "end": [
+     "var:HUGT0",
+     "sub:合伙人。你说错了@start-0.45"
+    ],
+    "desc": "Airport arrival: bright bouncy city-pop. Cuts dead for the deadpan \"partner, you said it wrong\".",
+    "level": -21
+   },
+   {
+    "id": "s1_airport_b",
+    "style": "citypop",
+    "start": [
+     "var:SIYU2",
+     "sub:算了。走吧@start-0.15"
+    ],
+    "end": [
+     "var:FAIL0",
+     "sub:请扫码支付@end+3.05"
+    ],
+    "desc": "City-pop returns lighter for the walk to the taxi; tape-stops when the payment fails.",
+    "params": {
+     "intensity": 0.6
+    },
+    "level": -22,
+    "end_mode": "tapestop",
+    "tape": 0.5
+   },
+   {
+    "id": "s1_taxi_out",
+    "style": "theme",
+    "start": [
+     "var:SCAN",
+     "sub:别担心，我帮你@end+0.26"
+    ],
+    "end": [
+     "scene:end"
+    ],
+    "desc": "Siyu pays: main theme, soft e-piano version, as a scene button.",
+    "params": {
+     "variant": "soft"
+    },
+    "level": -22,
+    "end_mode": "fade",
+    "fade_out": 0.8
+   }
+  ],
+  "2": [
+   {
+    "id": "s2_lofi_a",
+    "style": "lofi",
+    "start": [
+     "scene:start+0.3"
+    ],
+    "end": [
+     "var:OFF0",
+     "sub:叉子？！没有@start-0.15"
+    ],
+    "desc": "Noodle shop: lo-fi night groove (dusty e-piano, lazy drums). Tape-stops on \"A fork?!\".",
+    "fade_in": 1.2,
+    "end_mode": "tapestop",
+    "tape": 0.35
+   },
+   {
+    "id": "s2_chopsticks",
+    "style": "comedy",
+    "start": [
+     "var:FIST0",
+     "sub:叉子？！没有@end+0.6"
+    ],
+    "end": [
+     "var:SCORE0",
+     "sub:叉子？！没有@end+3.45"
+    ],
+    "desc": "Chopstick struggle montage: light pizzicato bounce, cut on the 0:1 buzzer.",
+    "params": {
+     "bpm": 120
+    },
+    "level": -21
+   },
+   {
+    "id": "s2_lofi_sleepy",
+    "style": "lofi",
+    "start": [
+     "var:THANK0",
+     "sub:勺子@start-0.2"
+    ],
+    "end": [
+     "var:SPL17",
+     "sub:马上……睡觉@end-0.08"
+    ],
+    "desc": "Lo-fi comes back slower and duller as he fades; tape slows to a stop into the faceplant.",
+    "params": {
+     "sleepy": 0.7
+    },
+    "end_mode": "tapestop",
+    "tape": 1.5
+   },
+   {
+    "id": "s2_plant1",
+    "style": "fall",
+    "start": [
+     "var:SPL17",
+     "sub:马上……睡觉@end-0.08"
+    ],
+    "end": [
+     "var:SPL17+1.1",
+     "sub:马上……睡觉@end+1.02"
+    ],
+    "desc": "Faceplant 1: thud and a two-note trombone droop.",
+    "level": -19,
+    "duck_db": 6,
+    "end_mode": "ring",
+    "ring": 0.4
+   },
+   {
+    "id": "s2_lofi_b",
+    "style": "lofi",
+    "start": [
+     "var:NAP0",
+     "sub:只够烧三十天@start-0.1"
+    ],
+    "end": [
+     "var:SIYU3_0",
+     "sub:说人话@start-0.12"
+    ],
+    "desc": "Lo-fi bed, very low, under the business talk. Cuts for \"say it in plain words\".",
+    "params": {
+     "melody": false
+    },
+    "level": -23,
+    "fade_in": 0.6
+   },
+   {
+    "id": "s2_lofi_c",
+    "style": "lofi",
+    "start": [
+     "var:PLAY0",
+     "sub:家人们一定会喜欢@start-0.35"
+    ],
+    "end": [
+     "var:DRAIN0",
+     "sub:我现在要死了@0.58"
+    ],
+    "desc": "Brighter lo-fi (major) for \"this will trend\"; tape-stops when Logan powers down.",
+    "params": {
+     "up": true
+    },
+    "end_mode": "tapestop",
+    "tape": 0.8
+   },
+   {
+    "id": "s2_plant2",
+    "style": "fall",
+    "start": [
+     "var:SPLASH",
+     "sub:累死了@end-1.44"
+    ],
+    "end": [
+     "var:SPLASH+1.75",
+     "sub:累死了@end+0.31"
+    ],
+    "desc": "Faceplant 2: the full four-note sad trombone.",
+    "params": {
+     "full": true
+    },
+    "level": -19,
+    "duck_db": 6,
+    "end_mode": "ring",
+    "ring": 0.3
+   },
+   {
+    "id": "s2_lullaby",
+    "style": "theme",
+    "start": [
+     "var:ASLEEP0",
+     "sub:累死了@end+0.45"
+    ],
+    "end": [
+     "var:ROBOT0",
+     "scene:end-2.7"
+    ],
+    "desc": "Asleep in the noodles: main theme opening on a music box. Stops when the robot turns.",
+    "params": {
+     "variant": "musicbox"
+    },
+    "level": -23,
+    "end_mode": "fade",
+    "fade_out": 0.25
+   }
+  ],
+  "3": [
+   {
+    "id": "s3_sneak_a",
+    "style": "sneak",
+    "start": [
+     "var:FEED0",
+     "sub:目标说@start-1.1"
+    ],
+    "end": [
+     "var:SKY0",
+     "sub:我不在乎那个美国人@start+1.89"
+    ],
+    "desc": "Spy van: tiptoe pizzicato bass and plucks (G minor). Starts after the scene's own 1.5 s pizzicato SFX motif.",
+    "level": -22
+   },
+   {
+    "id": "s3_boss",
+    "style": "drone",
+    "start": [
+     "var:SKY0",
+     "sub:我不在乎那个美国人@start+1.89"
+    ],
+    "end": [
+     "var:VINT2_0",
+     "sub:我不在乎那个美国人@end-0.16"
+    ],
+    "desc": "Mystery boss: dark low drone with a beating high cluster (sits with the scene's own 49 Hz drone).",
+    "level": -24,
+    "end_mode": "fade",
+    "fade_out": 0.3
+   },
+   {
+    "id": "s3_sneak_b",
+    "style": "sneak",
+    "start": [
+     "var:VINT2_0",
+     "sub:我不在乎那个美国人@end-0.16"
+    ],
+    "end": [
+     "var:SIGH0",
+     "sub:八十公斤@end-0.23"
+    ],
+    "desc": "Sneak theme again for the weights / body-weight mix-up, ending on a two-note button.",
+    "params": {
+     "button": true
+    },
+    "level": -22
+   },
+   {
+    "id": "s3_arrive",
+    "style": "comedy",
+    "start": [
+     "var:EXT0",
+     "sub:雷总很难约@start-2.2"
+    ],
+    "end": [
+     "var:HQ0",
+     "sub:听懂了@end+0.95"
+    ],
+    "desc": "Outside Iron Fist: light comedic underscore with a button. Silence for \"Sit. Five minutes.\"",
+    "params": {
+     "button": true,
+     "sparse": true
+    },
+    "level": -22
+   },
+   {
+    "id": "s3_pitch_a",
+    "style": "comedy",
+    "start": [
+     "var:PITCH0",
+     "sub:好，我们开始吧@start-0.2"
+    ],
+    "end": [
+     "sub:需要头子@start"
+    ],
+    "desc": "Pitch begins: underscore. STOPS as the 头子 line starts.",
+    "level": -22
+   },
+   {
+    "id": "s3_pitch_b",
+    "style": "comedy",
+    "start": [
+     "var:SIYU41_0",
+     "sub:他想说@start-0.12"
+    ],
+    "end": [
+     "sub:是一块蛋糕@0.5"
+    ],
+    "desc": "Underscore restarts on Siyu's rescue. STOPS mid-line before 蛋糕.",
+    "level": -22
+   },
+   {
+    "id": "s3_pitch_c",
+    "style": "comedy",
+    "start": [
+     "var:SIYU41c_0",
+     "sub:小菜一碟@start-0.1"
+    ],
+    "end": [
+     "var:WATCH0",
+     "sub:我没时间听蛋糕@start-0.15"
+    ],
+    "desc": "Underscore restarts on the second rescue. Stops for \"I don't have time for cake\".",
+    "params": {
+     "sparse": true
+    },
+    "level": -22
+   },
+   {
+    "id": "s3_demo",
+    "style": "wonder",
+    "start": [
+     "var:DEV0",
+     "sub:看看您的助理@start+0.63"
+    ],
+    "end": [
+     "var:FROWN0",
+     "sub:这是什么意思@start-0.15"
+    ],
+    "desc": "Lantern demo: wonder shimmer (pad + bell arpeggio).",
+    "level": -21,
+    "end_mode": "fade",
+    "fade_out": 0.4
+   },
+   {
+    "id": "s3_payoff",
+    "style": "wonder",
+    "start": [
+     "var:SBS0",
+     "sub:等一下@end+2.49"
+    ],
+    "end": [
+     "scene:end"
+    ],
+    "desc": "Prediction comes true: bigger shimmer quoting the theme's opening figure.",
+    "params": {
+     "big": true
+    },
+    "level": -20,
+    "end_mode": "fade",
+    "fade_out": 1.0
+   }
+  ],
+  "4": [
+   {
+    "id": "s4_doubt",
+    "style": "tension",
+    "start": [
+     "var:CIRC0",
+     "sub:我不跟不练的人@start-0.35"
+    ],
+    "end": [
+     "var:CALM0",
+     "sub:我的腿在你两腿之间@start-0.45"
+    ],
+    "desc": "The MMA test: soft tension, quarter-note pulse and a heartbeat.",
+    "params": {
+     "soft": true,
+     "bpm": 84
+    },
+    "level": -23,
+    "fade_in": 0.4
+   },
+   {
+    "id": "s4_swagger",
+    "style": "swagger",
+    "start": [
+     "var:CALM0",
+     "sub:我的腿在你两腿之间@start-0.45"
+    ],
+    "end": [
+     "var:FOLD0",
+     "sub:说得挺好@start-0.3"
+    ],
+    "desc": "Logan answers: funk swagger groove (D dorian bass riff, clav stabs, snaps) with a button.",
+    "params": {
+     "button": true
+    },
+    "level": -21,
+    "duck_db": 10
+   },
+   {
+    "id": "s4_proveit",
+    "style": "tension",
+    "start": [
+     "var:FOLD2_0",
+     "sub:我不看PPT@start-0.25"
+    ],
+    "end": [
+     "var:SST0",
+     "sub:一定要打@start-0.25"
+    ],
+    "desc": "\"Prove it. Tomorrow, in the cage\": taiko tension.",
+    "params": {
+     "build": 0.6,
+     "bpm": 92
+    },
+    "level": -22
+   },
+   {
+    "id": "s4_siyu",
+    "style": "comedy",
+    "start": [
+     "var:SST0",
+     "sub:一定要打@start-0.25"
+    ],
+    "end": [
+     "var:PACKED0",
+     "sub:打架有人看@end+0.28"
+    ],
+    "desc": "Siyu wants the fight video: comedic underscore with a button.",
+    "params": {
+     "button": true,
+     "bpm": 116
+    },
+    "level": -22
+   },
+   {
+    "id": "s4_walkout",
+    "style": "tension",
+    "start": [
+     "var:PACKED0",
+     "sub:打架有人看@end+0.28"
+    ],
+    "end": [
+     "var:REVEAL0",
+     "sub:集市上摔跤@end+0.18"
+    ],
+    "desc": "Cage walkout: taiko march building to the reveal.",
+    "params": {
+     "build": 1.0,
+     "bpm": 100
+    },
+    "level": -21
+   },
+   {
+    "id": "s4_reveal",
+    "style": "theme",
+    "start": [
+     "var:REVEAL0",
+     "sub:集市上摔跤@end+0.18"
+    ],
+    "end": [
+     "var:LPOINT0",
+     "sub:我今天要把你@start-0.3"
+    ],
+    "desc": "Reveal: HERO version of the main theme (D major, matches the scene's own D brass hit). Cuts for the 打开 gag; silence to the end of the scene.",
+    "params": {
+     "variant": "hero",
+     "key": -5
+    },
+    "level": -17
+   }
+  ],
+  "5": [
+   {
+    "id": "s5_fight_a",
+    "style": "fight",
+    "start": [
+     "shot:kch",
+     "sub:开始！@end-0.19"
+    ],
+    "end": [
+     "shot:chibi",
+     "sub:踢小腿@start-1.53"
+    ],
+    "desc": "Fight: driving drums, bass and brass stabs (D minor, 160 bpm), accents on the three calf kicks.",
+    "marks": {
+     "hits": [
+      "var:K1",
+      "var:K2",
+      "var:K3"
+     ]
+    },
+    "level": -19
+   },
+   {
+    "id": "s5_limp",
+    "style": "fight",
+    "start": [
+     "shot:chibi",
+     "sub:踢小腿@start-1.53"
+    ],
+    "end": [
+     "shot:siyu1",
+     "sub:灯，看阿彪@start-0.15"
+    ],
+    "desc": "Inner monologue about calf kicks: the groove drops to pizzicato bass and hats.",
+    "params": {
+     "half": true
+    },
+    "level": -24
+   },
+   {
+    "id": "s5_fight_b",
+    "style": "fight",
+    "start": [
+     "shot:siyu1",
+     "sub:灯，看阿彪@start-0.15"
+    ],
+    "end": [
+     "var:DN",
+     "shot:dance",
+     "sub:抱……退@end-0.07"
+    ],
+    "desc": "Fight groove back in full; accents on the hook and the jab. Hard cut into the dance.",
+    "marks": {
+     "hits": [
+      "var:HK",
+      "var:JB"
+     ]
+    },
+    "level": -20,
+    "duck_db": 10
+   },
+   {
+    "id": "s5_waltz",
+    "style": "waltz",
+    "start": [
+     "var:DN",
+     "shot:dance",
+     "sub:抱……退@end-0.07"
+    ],
+    "end": [
+     "shot:yell",
+     "sub:抱腿啊@start-0.08"
+    ],
+    "desc": "Slow dance: a waltz (strings + music box). Only used with the scene 5 stem, so it never doubles the waltz baked into the scene mix.",
+    "level": -19,
+    "needs_stem": true
+   },
+   {
+    "id": "s5_shoot",
+    "style": "riser",
+    "start": [
+     "shot:lvl",
+     "sub:我什么都会一点@end+0.21"
+    ],
+    "end": [
+     "var:LF",
+     "sub:爱荷华大丰收@start-1.32"
+    ],
+    "desc": "Level change: snare roll and riser into the double leg.",
+    "level": -20,
+    "duck_db": 6
+   },
+   {
+    "id": "s5_doubleleg",
+    "style": "triumph",
+    "start": [
+     "var:LF",
+     "sub:爱荷华大丰收@start-1.32"
+    ],
+    "end": [
+     "shot:leiknee",
+     "sub:阿彪！起来@start-0.1"
+    ],
+    "desc": "Double leg: triumphant brass and timpani hit on the lift, a second hit on the slam, fanfare under \"Iowa Harvest\".",
+    "marks": {
+     "slam": [
+      "var:SL"
+     ]
+    },
+    "level": -18,
+    "needs_stem": true
+   },
+   {
+    "id": "s5_fight_c",
+    "style": "fight",
+    "start": [
+     "shot:leiknee",
+     "sub:阿彪！起来@start-0.1"
+    ],
+    "end": [
+     "var:FZ",
+     "sub:飞身三角@start-3.72"
+    ],
+    "desc": "Fight groove again as Biao gets up and throws the knee.",
+    "level": -20
+   },
+   {
+    "id": "s5_triangle",
+    "style": "theme",
+    "start": [
+     "var:FZ",
+     "sub:飞身三角@start-3.72"
+    ],
+    "end": [
+     "var:CR",
+     "sub:飞身三角@end-0.04"
+    ],
+    "desc": "Flying triangle freeze: HERO main theme (D major). Cuts on the crash to the mat.",
+    "params": {
+     "variant": "hero",
+     "key": -5
+    },
+    "level": -17,
+    "needs_stem": true
+   },
+   {
+    "id": "s5_holo",
+    "style": "wonder",
+    "start": [
+     "var:HO",
+     "sub:我认输！我认输@start-0.8"
+    ],
+    "end": [
+     "shot:tapc",
+     "sub:我认输！我认输@start+0.79"
+    ],
+    "desc": "Lantern hologram of the locked triangle: short shimmer. Then silence for the whole 认输 / 认识 gag.",
+    "level": -23,
+    "end_mode": "fade",
+    "fade_out": 0.3
+   },
+   {
+    "id": "s5_release",
+    "style": "theme",
+    "start": [
+     "shot:release+0.3",
+     "sub:放开他@end+0.24"
+    ],
+    "end": [
+     "scene:end"
+    ],
+    "desc": "Release and hug: main theme, soft, starting the warm resolve.",
+    "params": {
+     "variant": "soft",
+     "bpm": 92
+    },
+    "level": -22,
+    "end_mode": "fade",
+    "fade_out": 0.6
+   }
+  ],
+  "6": [
+   {
+    "id": "s6_deal",
+    "style": "theme",
+    "start": [
+     "var:HAND0",
+     "sub:合同，我签@start-0.25"
+    ],
+    "end": [
+     "sub:我爱你@0.55"
+    ],
+    "desc": "Aftermath: warm main theme (soft e-piano + pad) as Lei signs. STOPS before \"I love you\".",
+    "params": {
+     "variant": "soft",
+     "bpm": 104
+    },
+    "level": -22,
+    "fade_in": 0.2
+   },
+   {
+    "id": "s6_walk",
+    "style": "theme",
+    "start": [
+     "var:LIMP0",
+     "sub:我们拿到客户了@start-1.0"
+    ],
+    "end": [
+     "var:PHARM0",
+     "sub:很满意@end+0.43"
+    ],
+    "desc": "Walking out with the client: second half of the theme, soft, resolving to G.",
+    "params": {
+     "variant": "soft",
+     "from_bar": 2,
+     "bpm": 84
+    },
+    "level": -22,
+    "end_mode": "fade",
+    "fade_out": 0.5
+   },
+   {
+    "id": "s6_pharmacy",
+    "style": "comedy",
+    "start": [
+     "var:PHARM0",
+     "sub:很满意@end+0.43"
+    ],
+    "end": [
+     "var:AYI0",
+     "sub:你要冰吧@start-0.15"
+    ],
+    "desc": "Pharmacy: small marimba bounce (F major). Stops for the pharmacist's correction.",
+    "params": {
+     "lead": "marimba",
+     "key": 5,
+     "bpm": 126
+    },
+    "level": -22
+   },
+   {
+    "id": "s6_van",
+    "style": "sneak",
+    "start": [
+     "var:VAN0",
+     "sub:听懂了@end+0.6"
+    ],
+    "end": [
+     "var:REX0",
+     "sub:瘦了两公斤@end+0.32"
+    ],
+    "desc": "Spy van reprise: sneak theme, low.",
+    "level": -23
+   },
+   {
+    "id": "s6_rex",
+    "style": "drone",
+    "start": [
+     "var:REX0",
+     "sub:瘦了两公斤@end+0.32"
+    ],
+    "end": [
+     "var:BLACK0",
+     "sub:听听我的报价@end+7.15",
+     "scene:end-9.4"
+    ],
+    "desc": "Rex reveal to doorbell: ominous drone, rising cluster and an accelerating heartbeat, dipping for the doorbell. Hard cut to SILENCE on black.",
+    "params": {
+     "build": 1
+    },
+    "marks": {
+     "bell": [
+      "var:BELL"
+     ]
+    },
+    "level": -21
+   },
+   {
+    "id": "s6_endcard",
+    "style": "theme",
+    "start": [
+     "var:TITLE0+0.15",
+     "scene:end-8.55"
+    ],
+    "end": [
+     "scene:end-0.25"
+    ],
+    "desc": "End card: main theme, short bells + e-piano version (G major), final chord rings out.",
+    "params": {
+     "variant": "end"
+    },
+    "level": -19,
+    "end_mode": "fade",
+    "fade_out": 1.2
+   }
+  ]
+ }
+}

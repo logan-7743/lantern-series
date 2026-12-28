@@ -2,7 +2,7 @@
  "id": "ep01-scene1",
  "kind": "theater-video",
  "title": "玉米地来的老外 · 第1集 · 第一场 (scene 1)",
- "duration": 118.37,
+ "duration": 124.22,
  "targets": [
   "合伙人",
   "客户"
@@ -106,9 +106,9 @@
   {
    "i": 2,
    "s": "阿彪",
-   "zh": "美国人，你会哭的。",
-   "py": "Měiguó rén, nǐ huì kū de.",
-   "en": "American, you're gonna cry.",
+   "zh": "美国人，你会哭着找妈妈的。",
+   "py": "Měiguó rén, nǐ huì kūzhe zhǎo māma de.",
+   "en": "American, you're gonna cry for your mommy.",
    "tokens": [
     {
      "t": "美国人",
@@ -129,9 +129,19 @@
      "e": "will"
     },
     {
-     "t": "哭",
-     "p": "kū",
-     "e": "cry"
+     "t": "哭着",
+     "p": "kūzhe",
+     "e": "crying"
+    },
+    {
+     "t": "找",
+     "p": "zhǎo",
+     "e": "look for"
+    },
+    {
+     "t": "妈妈",
+     "p": "māma",
+     "e": "mommy"
     },
     {
      "t": "的",
@@ -143,7 +153,7 @@
     }
    ],
    "start": 9.165,
-   "end": 11.474,
+   "end": 12.034,
    "en_audio": false
   },
   {
@@ -191,8 +201,8 @@
      "t": "。"
     }
    ],
-   "start": 12.38,
-   "end": 17.963,
+   "start": 12.945,
+   "end": 18.528,
    "en_audio": false
   },
   {
@@ -247,8 +257,8 @@
      "t": "。"
     }
    ],
-   "start": 18.612,
-   "end": 22.287,
+   "start": 19.177,
+   "end": 22.852,
    "en_audio": true
   },
   {
@@ -308,16 +318,16 @@
      "t": "。"
     }
    ],
-   "start": 22.337,
-   "end": 25.15,
+   "start": 22.902,
+   "end": 25.715,
    "en_audio": true
   },
   {
    "i": 6,
    "s": "安守仁",
-   "zh": "你可能想知道，一个程序员怎么会在中国的笼子里……",
-   "py": "Nǐ kěnéng xiǎng zhīdào, yí ge chéngxùyuán zěnme huì zài Zhōngguó de lóngzi lǐ…",
-   "en": "You're probably wondering how a software engineer ended up in a cage in China.",
+   "zh": "你可能想知道，一个程序员怎么会在中国的笼子里，",
+   "py": "Nǐ kěnéng xiǎng zhīdào, yí ge chéngxùyuán zěnme huì zài Zhōngguó de lóngzi lǐ,",
+   "en": "You're probably wondering how a software engineer ended up in a cage in China,",
    "tokens": [
     {
      "t": "你",
@@ -378,15 +388,55 @@
      "e": "inside"
     },
     {
-     "t": "……"
+     "t": "，"
     }
    ],
-   "start": 25.2,
-   "end": 30.787,
+   "start": 25.765,
+   "end": 30.84,
    "en_audio": true
   },
   {
    "i": 7,
+   "s": "安守仁",
+   "zh": "马上要被人揍扁……",
+   "py": "mǎshàng yào bèi rén zòu biǎn…",
+   "en": "about to get his ass kicked.",
+   "tokens": [
+    {
+     "t": "马上",
+     "p": "mǎshàng",
+     "e": "right away"
+    },
+    {
+     "t": "要",
+     "p": "yào",
+     "e": "about to"
+    },
+    {
+     "t": "被",
+     "p": "bèi",
+     "e": "(passive) by"
+    },
+    {
+     "t": "人",
+     "p": "rén",
+     "e": "someone"
+    },
+    {
+     "t": "揍扁",
+     "p": "zòu biǎn",
+     "e": "beaten flat"
+    },
+    {
+     "t": "……"
+    }
+   ],
+   "start": 30.86,
+   "end": 33.302,
+   "en_audio": true
+  },
+  {
+   "i": 8,
    "s": "安守仁",
    "zh": "……我们倒回去一点。",
    "py": "…Wǒmen dào huíqù yìdiǎn.",
@@ -414,12 +464,12 @@
      "t": "。"
     }
    ],
-   "start": 30.837,
-   "end": 32.05,
+   "start": 33.352,
+   "end": 34.565,
    "en_audio": true
   },
   {
-   "i": 8,
+   "i": 9,
    "s": "安守仁",
    "zh": "……好吧，我叔叔有个农场。",
    "py": "…Hǎo ba, wǒ shūshu yǒu ge nóngchǎng.",
@@ -465,12 +515,32 @@
      "t": "。"
     }
    ],
-   "start": 32.612,
-   "end": 34.919,
+   "start": 35.127,
+   "end": 38.123999999999995,
    "en_audio": true
   },
   {
-   "i": 9,
+   "i": 10,
+   "s": "安守仁",
+   "zh": "闭嘴。",
+   "py": "Bì zuǐ.",
+   "en": "Shut up.",
+   "tokens": [
+    {
+     "t": "闭嘴",
+     "p": "bì zuǐ",
+     "e": "shut up"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 38.144,
+   "end": 39.239,
+   "en_audio": true
+  },
+  {
+   "i": 11,
    "s": "安守仁",
    "zh": "但我是工程师，还有金融学位。",
    "py": "Dàn wǒ shì gōngchéngshī, hái yǒu jīnróng xuéwèi.",
@@ -518,12 +588,12 @@
      "t": "。"
     }
    ],
-   "start": 35.239,
-   "end": 38.939,
+   "start": 39.559,
+   "end": 43.259,
    "en_audio": true
   },
   {
-   "i": 10,
+   "i": 12,
    "s": "安守仁",
    "zh": "我做了一个能预测人怎么动的AI。我们叫它\"灯\"。",
    "py": "Wǒ zuò le yí ge néng yùcè rén zěnme dòng de AI. Wǒmen jiào tā \"Dēng\".",
@@ -607,12 +677,12 @@
      "t": "\"。"
     }
    ],
-   "start": 38.989,
-   "end": 43.939,
+   "start": 43.309,
+   "end": 48.259,
    "en_audio": true
   },
   {
-   "i": 11,
+   "i": 13,
    "s": "安守仁",
    "zh": "我的合伙人说，市场在中国。",
    "py": "Wǒ de héhuǒrén shuō, shìchǎng zài Zhōngguó.",
@@ -656,12 +726,12 @@
      "t": "。"
     }
    ],
-   "start": 44.252,
-   "end": 47.415,
+   "start": 48.572,
+   "end": 51.735,
    "en_audio": true
   },
   {
-   "i": 12,
+   "i": 14,
    "s": "安守仁",
    "zh": "所以我卖了皮卡，收拾了一个包……",
    "py": "Suǒyǐ wǒ mài le píkǎ, shōushi le yí ge bāo…",
@@ -709,12 +779,12 @@
      "t": "……"
     }
    ],
-   "start": 47.465,
-   "end": 50.64,
+   "start": 51.785,
+   "end": 54.96,
    "en_audio": true
   },
   {
-   "i": 13,
+   "i": 15,
    "s": "安守仁",
    "zh": "……落地的时候，钱只够三十天。",
    "py": "…Luòdì de shíhou, qián zhǐ gòu sānshí tiān.",
@@ -760,12 +830,12 @@
      "t": "。"
     }
    ],
-   "start": 50.952,
-   "end": 53.982,
+   "start": 55.272,
+   "end": 58.302,
    "en_audio": true
   },
   {
-   "i": 14,
+   "i": 16,
    "s": "安守仁",
    "zh": "我在App上学了两年中文。我准备好了。",
    "py": "Wǒ zài App shàng xué le liǎng nián Zhōngwén. Wǒ zhǔnbèi hǎo le.",
@@ -821,12 +891,12 @@
      "t": "。"
     }
    ],
-   "start": 61.458,
-   "end": 65.071,
+   "start": 65.778,
+   "end": 69.391,
    "en_audio": true
   },
   {
-   "i": 15,
+   "i": 17,
    "s": "刘丝雨",
    "zh": "家人们！我们的CEO到了！",
    "py": "Jiārénmen! Wǒmen de CEO dào le!",
@@ -857,12 +927,12 @@
      "t": "！"
     }
    ],
-   "start": 65.583,
-   "end": 68.967,
+   "start": 69.903,
+   "end": 73.287,
    "en_audio": false
   },
   {
-   "i": 16,
+   "i": 18,
    "s": "安守仁",
    "zh": "哇！丝雨！我的……我的火锅人！",
    "py": "Wā! Sīyǔ! Wǒ de… wǒ de huǒguō rén!",
@@ -906,12 +976,12 @@
      "t": "！"
     }
    ],
-   "start": 69.407,
-   "end": 75.387,
+   "start": 73.727,
+   "end": 79.707,
    "en_audio": false
   },
   {
-   "i": 17,
+   "i": 19,
    "s": "刘丝雨",
    "zh": "合伙人。你说错了。",
    "py": "Héhuǒrén. Nǐ shuō cuò le.",
@@ -940,12 +1010,12 @@
      "t": "。"
     }
    ],
-   "start": 75.826,
-   "end": 78.845,
+   "start": 80.146,
+   "end": 83.165,
    "en_audio": false
   },
   {
-   "i": 18,
+   "i": 20,
    "s": "刘丝雨",
    "zh": "还有，光线不好。再抱一次。",
    "py": "Hái yǒu, guāngxiàn bù hǎo. Zài bào yí cì.",
@@ -991,12 +1061,12 @@
      "t": "。"
     }
    ],
-   "start": 79.33,
-   "end": 82.955,
+   "start": 83.65,
+   "end": 87.275,
    "en_audio": false
   },
   {
-   "i": 19,
+   "i": 21,
    "s": "安守仁",
    "zh": "Ummm……",
    "py": "—",
@@ -1006,12 +1076,12 @@
      "t": "Ummm……"
     }
    ],
-   "start": 83.468,
-   "end": 85.33,
+   "start": 87.788,
+   "end": 89.65,
    "en_audio": true
   },
   {
-   "i": 20,
+   "i": 22,
    "s": "刘丝雨",
    "zh": "算了。走吧，先去吃饭。",
    "py": "Suàn le. Zǒu ba, xiān qù chī fàn.",
@@ -1052,12 +1122,12 @@
      "t": "。"
     }
    ],
-   "start": 85.74,
-   "end": 89.265,
+   "start": 90.06,
+   "end": 93.585,
    "en_audio": false
   },
   {
-   "i": 21,
+   "i": 23,
    "s": "无人出租车",
    "zh": "欢迎来到新海！请扫码支付。",
    "py": "Huānyíng lái dào Xīnhǎi! Qǐng sǎo mǎ zhīfù.",
@@ -1100,12 +1170,12 @@
      "t": "。"
     }
    ],
-   "start": 89.915,
-   "end": 92.975,
+   "start": 94.235,
+   "end": 97.295,
    "en_audio": false
   },
   {
-   "i": 22,
+   "i": 24,
    "s": "安守仁",
    "zh": "我可以用现金付！",
    "py": "Wǒ kěyǐ yòng xiànjīn fù!",
@@ -1140,16 +1210,16 @@
      "t": "！"
     }
    ],
-   "start": 93.721,
-   "end": 95.59,
+   "start": 98.041,
+   "end": 99.91,
    "en_audio": false
   },
   {
-   "i": 23,
+   "i": 25,
    "s": "无人出租车",
-   "zh": "不行。你应该扫一扫支付。",
-   "py": "Bù xíng. Nǐ yīnggāi sǎo yi sǎo zhīfù.",
-   "en": "No. You should scan to pay.",
+   "zh": "不行。现金？你是从哪个年代来的？",
+   "py": "Bù xíng. Xiànjīn? Nǐ shì cóng nǎge niándài lái de?",
+   "en": "No. Cash? What decade are you from?",
    "tokens": [
     {
      "t": "不行",
@@ -1160,35 +1230,83 @@
      "t": "。"
     },
     {
+     "t": "现金",
+     "p": "xiànjīn",
+     "e": "cash"
+    },
+    {
+     "t": "？"
+    },
+    {
      "t": "你",
      "p": "nǐ",
      "e": "you"
     },
     {
-     "t": "应该",
-     "p": "yīnggāi",
-     "e": "should"
+     "t": "是",
+     "p": "shì",
+     "e": "are"
     },
     {
-     "t": "扫一扫",
-     "p": "sǎo yi sǎo",
-     "e": "scan"
+     "t": "从",
+     "p": "cóng",
+     "e": "from"
     },
     {
-     "t": "支付",
-     "p": "zhīfù",
-     "e": "pay"
+     "t": "哪个",
+     "p": "nǎge",
+     "e": "which"
+    },
+    {
+     "t": "年代",
+     "p": "niándài",
+     "e": "decade, era"
+    },
+    {
+     "t": "来",
+     "p": "lái",
+     "e": "come"
+    },
+    {
+     "t": "的",
+     "p": "de",
+     "e": ""
+    },
+    {
+     "t": "？"
+    }
+   ],
+   "start": 101.214,
+   "end": 105.696,
+   "en_audio": false
+  },
+  {
+   "i": 26,
+   "s": "无人出租车",
+   "zh": "请扫码。",
+   "py": "Qǐng sǎo mǎ.",
+   "en": "Scan the code.",
+   "tokens": [
+    {
+     "t": "请",
+     "p": "qǐng",
+     "e": "please"
+    },
+    {
+     "t": "扫码",
+     "p": "sǎo mǎ",
+     "e": "scan the code"
     },
     {
      "t": "。"
     }
    ],
-   "start": 96.894,
-   "end": 100.969,
+   "start": 105.716,
+   "end": 106.836,
    "en_audio": false
   },
   {
-   "i": 24,
+   "i": 27,
    "s": "安守仁",
    "zh": "刘丝雨……我需要你帮我。",
    "py": "Liú Sīyǔ… wǒ xūyào nǐ bāng wǒ.",
@@ -1231,12 +1349,12 @@
      "t": "。"
     }
    ],
-   "start": 101.65,
-   "end": 105.343,
+   "start": 107.504,
+   "end": 111.197,
    "en_audio": false
   },
   {
-   "i": 25,
+   "i": 28,
    "s": "安守仁",
    "zh": "我不知道怎么给车付钱。",
    "py": "Wǒ bù zhīdào zěnme gěi chē fù qián.",
@@ -1276,12 +1394,12 @@
      "t": "。"
     }
    ],
-   "start": 105.393,
-   "end": 109.087,
+   "start": 111.247,
+   "end": 114.941,
    "en_audio": false
   },
   {
-   "i": 26,
+   "i": 29,
    "s": "刘丝雨",
    "zh": "别担心，我帮你。",
    "py": "Bié dānxīn, wǒ bāng nǐ.",
@@ -1319,12 +1437,12 @@
      "t": "。"
     }
    ],
-   "start": 109.294,
-   "end": 111.295,
+   "start": 115.148,
+   "end": 117.149,
    "en_audio": false
   },
   {
-   "i": 27,
+   "i": 30,
    "s": "刘丝雨",
    "zh": "我们只剩三十天了。边吃边说。",
    "py": "Wǒmen zhǐ shèng sānshí tiān le. Biān chī biān shuō.",
@@ -1367,8 +1485,8 @@
      "t": "。"
     }
    ],
-   "start": 112.757,
-   "end": 116.57,
+   "start": 118.611,
+   "end": 122.424,
    "en_audio": false
   }
  ]

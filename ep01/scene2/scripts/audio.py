@@ -160,7 +160,9 @@ tok(SLAM, 0.2, 260, -0.15); tok(SLAM + 0.03, 0.18, 300, 0.15); hit(SLAM, 0.1, 98
 for dt in (0.2, 0.9, 1.6, 2.3): pop(SIYU0 + dt, 0.05, -0.6)    # chat bubbles (render.CHATS)
 ts = L['017b1'] + wt('017b1', '叉子') - 0.3
 whoosh(ts, 0.14, 0.06, 1500, 7000, -0.3)   # punch-in cut
-hit(L['017b2'], 0.06, 130.8); pop(L['017b2'] + wt('017b2', '这是') - 0.05, 0.06, 0.3)
+pop(CARD_KISS, 0.05, -0.5)                 # v4: 请问 / 请吻 card
+hit(L['017b2'], 0.06, 130.8); pop(VEIN + 0.05, 0.06, 0.3)
+n, t = tq(0.35); add((np.sin(2 * np.pi * np.cumsum(900 - 1400 * t) / SR) * np.exp(-t * 9) * 0.035).astype(np.float32), REACT0 + 0.15, 1, 0.2)   # v4: sweat-drop slide whistle (quiet, under the owner's line)
 # background customer slurp: band-passed noise sweeping up with a wet tremolo
 n, t = tq(0.85); f = 500 + 2200 * (t / 0.85) ** 0.7
 sl = bp(noise(n), 400, 4000) * (0.6 + 0.4 * np.sin(2 * np.pi * 28 * t)) * np.sin(np.pi * t / 0.85) ** 0.6

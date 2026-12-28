@@ -168,3 +168,31 @@ Spend round 4 (s1): hug_open2 v2 $0.082. Scene 1 total: $2.225.
 - Sudden zoom at ~1:49: the heart shot cut from the scan framing (1.05x) to 1.25x of the same taxi drawing. It now continues from 1.05x and pushes in slowly to 1.32x. The plead punch-in (plead2) is gone: the long line is split by cutting to the taxi instead. The cash bill-flourish snap (2 frames) is now a 0.3 s ease. Kept on purpose: hug2 (the 火锅人 joke) and apt2 (cut-in on Lantern).
 - Weak spot: the taxi screen is on screen for ~8 s in total across fail + taxi2 (the red X barely moves).
 - QC: 118.4 s, −16.0 LUFS, contact sheet of the taxi sequence, subtitles checked against the audio. Spend round 5 (s1): cash_open2 $0.082. Scene 1 total: $2.307.
+
+## v4 pass (Dec 27): TV-14 script revision
+Applied the five [v4] rows of ep01-script.md that fall in this scene (3, 5, 6, 10, 13b). No new drawings, no image spend. Everything else is as built.
+
+- **Row 3** 阿彪: 美国人，你会哭着找妈妈的。 Same voice and settings (Yunfeng, disgruntled, -4%). Existing biao_open flap. Shot 3.21 s → 3.78 s.
+- **Row 5** V.O.: adds "…in China, about to get his ass kicked." Same voice (Brian). The added phrase plays over a new cut to the existing biao_cage drawing, frozen and desaturated like the rest of the freeze frame (no bounce, closed mouth, slow push-in, 2.38 s), then back to the wide for the rewind. Caption split in two (…笼子里， / 马上要被人揍扁……). One extra pluck in the V.O. bed.
+- **Row 6** V.O.: "…Okay, my uncle has a farm. Shut up." The cow turns on "farm" as before, the moo fills the pause, and "Shut up." lands on the cow's stare. Farm shot 2.53 s → 4.33 s (wide 1.9 s, cow close 2.4 s). New caption cue 闭嘴。
+- **Row 10**: third chat bubble 这老外能活几天？ added in code (third in the stream, on screen 2.5 s in the first 丝雨 shot and again in 算了). Bubble times and their pop sounds now come from one list in times.py.
+- **Row 13b** taxi: 不行。现金？你是从哪个年代来的？请扫码。 Same voice, pitch and rate (Xiaoxiao +12%, -8%, band-limited). Sentence-boundary silence set to exact so the three stops do not add about a second each (gaps measured 0.67 / 0.42 / 0.58 s). The line is 1.5 s longer, so the red-X hold is split: red X for 不行 (1.43 s) → Logan with the bills, same logan_cash drawing in a tighter framing, closed mouth, smile frozen, one sweat drop (3.18 s) → red X for 请扫码 (1.54 s).
+
+Audio for the four lines is in audio/v4/ (built by scripts/tts_v4.mjs; ep01/audio/ and ep01/scripts/ are shared and were not touched). times.py overlays those four onto the shared lines.json. v3 copies: audio/v3_replaced/, scene1.v3.mp4, scene1.v3.clean.mp4, scene1.v3.subs.json, audio/scene1.v3.wav, scripts/*.bak_v3. captions.py temp folder moved to a private scratch folder.
+
+Checks: speech-to-text on each new line and on the full mix (all words back; 现金 came back once as the homophone 现今); line loudness within 0.7 LU of the v3 takes; mix -16.0 LUFS, peak -1.3 dBFS; 124.2 s. Contact sheets qc/v4_sheet_0..2.jpg (start/mid/end of every changed or new shot, both sides of each new cut, every new caption, the bubble) looked at: one mouth on 阿彪, captions clear of faces, no card or prop change across the new cuts (bills stay in the same hand).
+
+| check | result |
+|---|---|
+| biao_f insert: see-through / ghost / background change? | no, whole-frame grade of the existing key |
+| cashr insert: hands and bills match cash and plead shots? | yes, same drawing as cash |
+| chat bubble readable ≥ 2.5 s | yes (2.52 s) |
+
+Weak spots:
+- The farm gag is now 4.3 s, over the script's "under 3 s"; the line itself is 3.9 s.
+- The wide pull-out before the 阿彪 insert is still 5.2 s (it was 4.9 s plus the rewind as built).
+- Logan's frozen smile during the taxi's insult is the confident cash drawing, not a new reaction; his face only drops in the next shot.
+- The red X is now on screen three times (不行, 请扫码, and under 我不知道怎么给车付钱).
+- Audio was checked by transcription and measurement only.
+
+Spend v4 pass: $0.00 images. Azure TTS: 4 requests.

@@ -6,7 +6,7 @@ E = '/Users/loganbishop/Documents/Personal/lantern-series/ep01/'
 AU = E + 'scene6/audio/'; OUT = E + 'scene6/audio/'
 SR = 48000
 IDS = ['090', '091', '091a', '091c', '093', '094', '095', '100', '101', '102', '097', '098', '099', '099b']
-MAXGAP = {'091a': 0.4, '091c': 0.36, '093': 0.36, '094': 0.3, '101': 0.32, '097': 0.34, '099b': 0.5}   # comic beats keep a longer pause
+MAXGAP = {'090': 0.3, '091a': 0.4, '091c': 0.36, '093': 0.36, '094': 0.3, '101': 0.32, '097': 0.34, '099b': 0.5}   # comic beats keep a longer pause
 DEF_GAP = 0.24; TEMPO = 1.04; LEAD = 0.04; TAIL = 0.12
 J = json.load(open(AU + 'lines.json'))
 LEAD_CUT = {}   # 18 now starts at 我们的钱 ("我算过了" moved to the end of 17d2)

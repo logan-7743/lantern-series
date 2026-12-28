@@ -286,17 +286,23 @@ EDGE_SIDE = [(0, 870), (15, 860), (60, 835), (110, 822), (135, 825), (160, 850),
 EDGE_BAO = [(0, 760), (40, 740), (100, 682), (150, 700), (200, 698), (235, 725), (260, 640), (300, 600), (350, 570), (400, 540), (450, 522), (500, 540),
             (525, 580), (560, 765), (600, 770), (700, 778), (800, 778), (900, 768), (1000, 740), (1024, 735)]
 def trail_lines(t, M, edge, n=26, alpha=0.45, seed=5):
-    r = np.random.default_rng(seed * 31 + fr(twos(t)))
+    # Each line is born at the runner's trailing edge and flows AWAY from him (screen-left, opposite to the way he runs), fading as it goes,
+    # so the air reads as rushing past him backwards.  (Before: lines were re-rolled at random every two frames, which had no direction.)
+    r = np.random.default_rng(seed * 31)
     ys = np.array([e[0] for e in edge], np.float32); xs = np.array([e[1] for e in edge], np.float32)
     k = M[0, 0]; y_lo = (0 - M[1, 2]) / k; y_hi = (H - M[1, 2]) / k                    # drawing rows visible on screen
-    m = np.zeros((H, W), np.float32)
+    m = np.zeros((H, W), np.float32); tq = twos(t)
     for _ in range(n):
         ysrc = r.uniform(max(0, y_lo), min(1024, y_hi))
-        gap = r.uniform(8, 40) if r.uniform() < 0.75 else r.uniform(40, 150)             # most start right at the body, a few hang further back
+        gap = r.uniform(8, 40) if r.uniform() < 0.75 else r.uniform(40, 150)
+        ln = r.uniform(180, 620); th = r.uniform(1.5, 4.5); per = r.uniform(0.32, 0.6); ph = r.uniform(); travel = r.uniform(520, 980)
+        age = (tq / per + ph) % 1.0
         x1, y1 = pt(M, float(np.interp(ysrc, ys, xs)) - gap, ysrc)
-        ln = r.uniform(180, 720); th = r.uniform(1.5, 4.5)
-        cv2.fillConvexPoly(m, np.array([[x1, y1 - th], [x1, y1 + th], [x1 - ln, y1]], np.int32), 1.0, cv2.LINE_AA)
-    return cv2.GaussianBlur(m, (0, 0), 0.8) * alpha, np.array((1, 1, 1), np.float32)
+        x1 -= age * travel                                                               # flows backwards
+        L = ln * min(1.0, 0.25 + age * 3)                                                # stretches out as it leaves the body
+        a = min(1.0, age * 8) * (1 - age) ** 0.8
+        cv2.fillConvexPoly(m, np.array([[x1, y1 - th], [x1, y1 + th], [x1 - L, y1]], np.int32), float(a), cv2.LINE_AA)
+    return cv2.GaussianBlur(m, (0, 0), 0.8) * alpha * 1.6, np.array((1, 1, 1), np.float32)
 def S_side(t, t0):
     # camera runs alongside (pan + step bob).  v3: the shot is used twice (before and during line 5a); the second continues the first pan.
     a, b = (700, 772) if t < AUNT2_0 else (772, 860)

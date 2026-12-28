@@ -121,6 +121,7 @@ def mk_hetong():
         d.text((x + 36, y + 190), '先在十家店试试 · a 10-gym trial', font=font('hira', 32), fill=MID)
     return rgba_layer(dr)
 CARD_HETONG = mk_hetong()
+CARD_YOUZHONG = gold_word_card('有种', 'yǒuzhǒng', 'to have guts ("balls")', 1110, 70, w=760, h=230)   # v4
 def mk_thanks():
     def dr(im, d):
         x, y, w, h = 1130, 90, 720, 300
@@ -181,13 +182,13 @@ def S_laugh(t, t0):
     u = U('laugh', t)
     lid = '090'; tl = t - L[lid]
     # HAHAHA on the open-mouth key; from 我喜欢 the mouth flaps (closed grin patch <-> open)
-    ws = wt(lid, '我')
+    ws = wt(lid, '这个')
     src = IM['lei_laugh']
     if tl >= ws - 0.05: src = IM['lei_laugh'] if flap(lid, t) else IM['lei_laugh_o']
     sh = shake(t, HA0, 5, HA_D + 0.05, 3) if tl < ws else (0, 0)
     img, M = view(src, lerp(760, 750, u), lerp(470, 440, u), lerp(1.0, 1.1, u), sh=sh)
     if t >= HA0 and tl < ws: img = emph_marks(img, *pt(M, 560, 140), 90, t, 1.0, col=(1, 0.9, 0.6))
-    return img
+    return card_in(img, CARD_YOUZHONG, t, CARD_YZ0, (1490, 185))
 def S_slap(t, t0):
     tt = t - t0
     sh = shake(t, t0 + 0.08, 26, 0.45, 5)
@@ -273,6 +274,9 @@ def phone_screen(t, t0):
         if tt > 0.5 + 0.35 * i:
             d.rounded_rectangle([24 + 250 * i, 950, 24 + 250 * i + 236, 1010], 22, fill=(40, 40, 52, 255))
             d.text((24 + 250 * i + 118, 980), tg, font=font('hira', 30), fill=(255, 215, 110, 255), anchor='mm')
+    if tt > 1.0:   # v4: third tag, on its own row under the first two
+        d.rounded_rectangle([24, 1026, 24 + 300, 1086], 22, fill=(40, 40, 52, 255))
+        d.text((24 + 150, 1056), '#老外差点勒死人', font=font('hira', 30), fill=(255, 215, 110, 255), anchor='mm')
     for i in range(3):   # hearts float up the right edge
         ph = (tt * 0.8 + i / 3) % 1.0
         if tt > 0.2:
@@ -331,12 +335,14 @@ def S_van(t, t0):
     u = U('van', t)
     img, M = view(IM['v_ext'], lerp(740, 760, u), lerp(560, 540, u), lerp(1.02, 1.1, u))
     return img
+WY = 512   # v4: the weight line moves down one ruled line to make room for weakness 3
 def file_ink(img, M, t):
     """handwriting on the dossier page (source-px positions on v_file), each line written on its word."""
     items = [(L['097'] - 0.6, (800, 262), '安守仁：弱点', 32),
              (L['097'] + wt('097', '小腿') - 0.25, (800, 400), '1. 小腿', 30),
              (L['097'] + wt('097', '中文') - 0.25, (800, 436), '2. 中文 (!)', 30),
-             (L['099'] - 0.1, (800, 480), '体重：', 30)]
+             (L['097'] + wt('097', '脑子') - 0.25, (800, 472), '3. 脑子', 30),      # v4
+             (L['099'] - 0.1, (800, WY), '体重：', 30)]
     lay = Image.new('RGBA', (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(lay)
     for ts, (x, y), s, sz in items:
         if t < ts: continue
@@ -347,7 +353,7 @@ def file_ink(img, M, t):
         lay = Image.alpha_composite(lay, Image.fromarray(a))
     t80 = L['099'] - 0.1
     if t > t80:
-        d = ImageDraw.Draw(lay); f = font('kai', int(30 * M[0, 0])); X, Y = pt(M, 880, 480)
+        d = ImageDraw.Draw(lay); f = font('kai', int(30 * M[0, 0])); X, Y = pt(M, 880, WY)
         d.text((X, Y), '80kg', font=f, fill=(25, 35, 90, 255))
         tw = L['099'] + wt('099', '七十八')
         if t > tw:   # strike out 80kg, write 78kg
@@ -375,6 +381,7 @@ def S_vint(t, t0, lidp=None, lids=None, cx=760, cy=440, z=(1.0, 1.04)):
     return monitors(img, M, t)
 def S_shou(t, t0): return S_vint(t, t0, lids='098', cx=1140, cy=330, z=(1.75, 1.82))
 def S_pang(t, t0): return S_vint(t, t0, lidp='099', cx=440, cy=320, z=(1.7, 1.78))
+def S_pang3(t, t0): return S_vint(t, t0, lidp='097', cx=440, cy=320, z=(1.7, 1.78))   # v4: 弱点三：脑子。
 def S_pang2(t, t0):
     img = S_vint(t, t0, lidp='099', cx=760, cy=430, z=(1.08, 1.14))
     return img
@@ -409,6 +416,20 @@ def S_rex(t, t0):
             cv2.line(m, (int(a[0]), int(a[1])), (int(b[0]), int(b[1])), 1.0, 5, cv2.LINE_AA)
         img = over(img, GOLDC, m * k)
     return img
+def S_rexw(t, t0):
+    """v4: cut back to the frozen wall (the hologram frame, gold lock-on brackets) for "Get me his address."; the camera carries on from where S_rex stopped."""
+    u = U('rexw', t)
+    src = IM['rex_screens'].copy(); fill = np.zeros_like(src)
+    x0, y0, x1, y1 = WALL
+    fill[y0:y1, x0:x1] = viral_frame(x1 - x0, y1 - y0, FREEZE, 'holo', True)
+    src = src * (1 - SCR_M[..., None]) + fill * SCR_M[..., None]
+    img, M = view(src, 770, lerp(380, 372, u), lerp(1.12, 1.17, u))
+    m = np.zeros((H, W), np.float32)
+    X0, Y0 = pt(M, 640, 120); X1, Y1 = pt(M, 900, 430)
+    for (a, b) in (((X0, Y0), (X0 + 60, Y0)), ((X0, Y0), (X0, Y0 + 60)), ((X1, Y1), (X1 - 60, Y1)), ((X1, Y1), (X1, Y1 - 60)),
+                   ((X1, Y0), (X1 - 60, Y0)), ((X1, Y0), (X1, Y0 + 60)), ((X0, Y1), (X0 + 60, Y1)), ((X0, Y1), (X0, Y1 - 60))):
+        cv2.line(m, (int(a[0]), int(a[1])), (int(b[0]), int(b[1])), 1.0, 5, cv2.LINE_AA)
+    return over(img, GOLDC, m)
 def S_rexf(t, t0):
     tt = t - REXF0; k = ease_io(clamp01(tt / (APT0 - REXF0)))
     img, M = view(talk('rex_face', '099b', t), 770, lerp(470, 420, k), lerp(1.0, 1.45, k))
@@ -467,8 +488,8 @@ def S_endc(t, t0):
 FN = {'laugh': S_laugh, 'slap': S_slap, 'hand': S_hand, 'shake': S_shake, 'blush': S_blush, 'siyu': S_siyu,
       'limp': S_limp, 'limpc': S_limpc, 'phone': S_phone, 'smile': S_smile,
       'pharm': S_pharm, 'ayi': S_ayi, 'ice': S_ice,
-      'van': S_van, 'file': S_file, 'vint': S_shou, 'pang': S_pang, 'file2': S_file2, 'pang2': S_pang2,
-      'rex': S_rex, 'rexf': S_rexf, 'rexf2': S_rexf, 'rexf3': S_rexf,
+      'van': S_van, 'file': S_file, 'vint': S_shou, 'pang': S_pang, 'file2': S_file2, 'pang2': S_pang2, 'pang3': S_pang3,
+      'rex': S_rex, 'rexf': S_rexf, 'rexw': S_rexw, 'rexf2': S_rexf,
       'apt': S_apt, 'mat': S_mat, 'door': S_door, 'black': lambda t, t0: BLACK, 'title': S_title, 'endc': S_endc}
 
 def frame(t):

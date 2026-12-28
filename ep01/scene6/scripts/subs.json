@@ -2,7 +2,7 @@
  "id": "ep01-scene6",
  "kind": "theater-video",
  "title": "玉米地来的老外 · 第1集 · 第六场 (scene 6)",
- "duration": 74.23,
+ "duration": 78.48,
  "targets": [
   "冰",
   "合同"
@@ -11,9 +11,9 @@
   {
    "i": 0,
    "s": "雷总",
-   "zh": "哈哈哈哈！我喜欢这个美国人！",
-   "py": "Hāhāhāhā! Wǒ xǐhuan zhège Měiguó rén!",
-   "en": "HAHAHA! I like this American!",
+   "zh": "哈哈哈哈！这个美国人，有种！",
+   "py": "Hāhāhāhā! Zhège Měiguó rén, yǒuzhǒng!",
+   "en": "HAHAHA! This American has balls!",
    "tokens": [
     {
      "t": "哈哈哈哈",
@@ -22,16 +22,6 @@
     },
     {
      "t": "！"
-    },
-    {
-     "t": "我",
-     "p": "wǒ",
-     "e": "I"
-    },
-    {
-     "t": "喜欢",
-     "p": "xǐhuan",
-     "e": "like"
     },
     {
      "t": "这个",
@@ -44,11 +34,19 @@
      "e": "American"
     },
     {
+     "t": "，"
+    },
+    {
+     "t": "有种",
+     "p": "yǒuzhǒng",
+     "e": "has guts (\"balls\")"
+    },
+    {
      "t": "！"
     }
    ],
    "start": 0.25,
-   "end": 3.09,
+   "end": 3.344,
    "en_audio": false
   },
   {
@@ -112,8 +110,8 @@
      "t": "。"
     }
    ],
-   "start": 4.39,
-   "end": 8.601,
+   "start": 4.85,
+   "end": 9.061,
    "en_audio": false
   },
   {
@@ -166,8 +164,8 @@
      "t": "！"
     }
    ],
-   "start": 8.65,
-   "end": 12.221,
+   "start": 9.11,
+   "end": 12.681,
    "en_audio": false
   },
   {
@@ -232,8 +230,8 @@
      "t": "。"
     }
    ],
-   "start": 13.82,
-   "end": 17.959,
+   "start": 14.28,
+   "end": 18.419,
    "en_audio": false
   },
   {
@@ -275,8 +273,8 @@
      "t": "？"
     }
    ],
-   "start": 19.12,
-   "end": 21.79,
+   "start": 19.58,
+   "end": 22.25,
    "en_audio": false
   },
   {
@@ -321,8 +319,8 @@
      "t": "。"
     }
    ],
-   "start": 21.81,
-   "end": 25.101,
+   "start": 22.27,
+   "end": 25.561,
    "en_audio": false
   },
   {
@@ -359,8 +357,8 @@
      "t": "。"
     }
    ],
-   "start": 25.32,
-   "end": 27.657,
+   "start": 26.08,
+   "end": 28.417,
    "en_audio": false
   },
   {
@@ -415,8 +413,8 @@
      "t": "！"
     }
    ],
-   "start": 28.64,
-   "end": 31.803,
+   "start": 29.4,
+   "end": 32.563,
    "en_audio": false
   },
   {
@@ -468,8 +466,8 @@
      "t": "。"
     }
    ],
-   "start": 31.96,
-   "end": 34.179,
+   "start": 32.72,
+   "end": 34.939,
    "en_audio": false
   },
   {
@@ -488,8 +486,8 @@
      "t": "！"
     }
    ],
-   "start": 34.4,
-   "end": 35.704,
+   "start": 35.16,
+   "end": 36.464,
    "en_audio": false
   },
   {
@@ -542,12 +540,45 @@
      "t": "。"
     }
    ],
-   "start": 37.95,
-   "end": 41.478,
+   "start": 38.71,
+   "end": 42.194,
    "en_audio": false
   },
   {
    "i": 11,
+   "s": "胖哥",
+   "zh": "弱点三：脑子。",
+   "py": "Ruòdiǎn sān: nǎozi.",
+   "en": "Weakness three: his brain.",
+   "tokens": [
+    {
+     "t": "弱点",
+     "p": "ruòdiǎn",
+     "e": "weakness"
+    },
+    {
+     "t": "三",
+     "p": "sān",
+     "e": "three"
+    },
+    {
+     "t": "："
+    },
+    {
+     "t": "脑子",
+     "p": "nǎozi",
+     "e": "brain"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 42.244,
+   "end": 44.247,
+   "en_audio": false
+  },
+  {
+   "i": 12,
    "s": "瘦哥",
    "zh": "老板要的weights呢？",
    "py": "Lǎobǎn yào de weights ne?",
@@ -577,12 +608,12 @@
      "t": "？"
     }
    ],
-   "start": 41.65,
-   "end": 42.919999999999995,
+   "start": 44.322,
+   "end": 45.592,
    "en_audio": false
   },
   {
-   "i": 12,
+   "i": 13,
    "s": "胖哥",
    "zh": "记好了：七十八公斤。今天打完瘦了两公斤。",
    "py": "Jì hǎo le: qīshíbā gōngjīn. Jīntiān dǎ wán shòu le liǎng gōngjīn.",
@@ -638,12 +669,12 @@
      "t": "。"
     }
    ],
-   "start": 42.94,
-   "end": 47.251,
+   "start": 45.612,
+   "end": 49.923,
    "en_audio": false
   },
   {
-   "i": 13,
+   "i": 14,
    "s": "Rex Calloway",
    "zh": "能预测格斗的AI……把他的地址给我。",
    "py": "Néng yùcè gédòu de AI… bǎ tā de dìzhǐ gěi wǒ.",
@@ -699,26 +730,26 @@
      "t": "。"
     }
    ],
-   "start": 51.14,
-   "end": 55.567,
+   "start": 53.812,
+   "end": 58.188,
    "en_audio": true
   },
   {
-   "i": 14,
+   "i": 15,
    "s": "Rex Calloway",
-   "zh": "是时候让他听听我的报价了。",
-   "py": "Shì shíhou ràng tā tīngting wǒ de bàojià le.",
-   "en": "\"Time he heard my offer.\"",
+   "zh": "再送他一顶帽子。",
+   "py": "Zài sòng tā yì dǐng màozi.",
+   "en": "\"And send him a hat.\"",
    "tokens": [
     {
-     "t": "是时候",
-     "p": "shì shíhou",
-     "e": "it's time"
+     "t": "再",
+     "p": "zài",
+     "e": "and also"
     },
     {
-     "t": "让",
-     "p": "ràng",
-     "e": "let"
+     "t": "送",
+     "p": "sòng",
+     "e": "send (as a gift)"
     },
     {
      "t": "他",
@@ -726,31 +757,74 @@
      "e": "him"
     },
     {
-     "t": "听听",
-     "p": "tīngting",
-     "e": "hear"
+     "t": "一顶",
+     "p": "yì dǐng",
+     "e": "one (measure word for hats)"
     },
     {
-     "t": "我的",
-     "p": "wǒ de",
-     "e": "my"
-    },
-    {
-     "t": "报价",
-     "p": "bàojià",
-     "e": "offer"
-    },
-    {
-     "t": "了",
-     "p": "le",
-     "e": "(now)"
+     "t": "帽子",
+     "p": "màozi",
+     "e": "hat"
     },
     {
      "t": "。"
     }
    ],
-   "start": 55.617,
-   "end": 57.686,
+   "start": 58.238,
+   "end": 59.695,
+   "en_audio": true
+  },
+  {
+   "i": 16,
+   "s": "Rex Calloway",
+   "zh": "只要是免费的，人什么都收。",
+   "py": "Zhǐyào shì miǎnfèi de, rén shénme dōu shōu.",
+   "en": "\"People will take anything if it's free.\"",
+   "tokens": [
+    {
+     "t": "只要",
+     "p": "zhǐyào",
+     "e": "as long as"
+    },
+    {
+     "t": "是",
+     "p": "shì",
+     "e": "is"
+    },
+    {
+     "t": "免费的",
+     "p": "miǎnfèi de",
+     "e": "free (no charge)"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "人",
+     "p": "rén",
+     "e": "people"
+    },
+    {
+     "t": "什么",
+     "p": "shénme",
+     "e": "anything"
+    },
+    {
+     "t": "都",
+     "p": "dōu",
+     "e": "all"
+    },
+    {
+     "t": "收",
+     "p": "shōu",
+     "e": "accept, take"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 59.745,
+   "end": 61.988,
    "en_audio": true
   }
  ]

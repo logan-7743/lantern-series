@@ -24,12 +24,14 @@ C = [
   toks('目标|mùbiāo|target ; 说|shuō|says ; ：" ; 它|tā|it ; 能|néng|can ; 看见|kànjiàn|see ; 未来|wèilái|the future ; 。"'), L['029'], end_('029'), False),
  (PANG, '记下来：美国人能看见未来。很危险。', 'Jì xiàlái: Měiguó rén néng kànjiàn wèilái. Hěn wēixiǎn.', 'Write it down: the American can see the future. Very dangerous.',
   toks('记下来|jì xiàlái|write it down ; ： ; 美国人|Měiguó rén|American ; 能|néng|can ; 看见|kànjiàn|see ; 未来|wèilái|the future ; 。 ; 很|hěn|very ; 危险|wēixiǎn|dangerous ; 。'), L['030'], end_('030'), False),
- (REX, '我不在乎那个美国人。我要那个模型。把它的weights给我弄来。', 'Wǒ bú zàihu nàge Měiguó rén. Wǒ yào nàge móxíng. Bǎ tā de weights gěi wǒ nòng lái.', '"I don\'t care about the American. I want the MODEL. Get me its weights."',
-  toks('我|wǒ|I ; 不在乎|bú zàihu|don\'t care about ; 那个|nàge|that ; 美国人|Měiguó rén|American ; 。 ; 我|wǒ|I ; 要|yào|want ; 那个|nàge|that ; 模型|móxíng|model ; 。 ; 把|bǎ|(take) ; 它的|tā de|its ; weights|权重|model weights ; 给我|gěi wǒ|for me ; 弄来|nòng lái|get ; 。'), L['031'], end_('031'), True),
+ (REX, '我才不管那个美国人。我要那个模型。把它的weights给我弄来。', 'Wǒ cái bù guǎn nàge Měiguó rén. Wǒ yào nàge móxíng. Bǎ tā de weights gěi wǒ nòng lái.', '"I don\'t give a damn about the American. I want the MODEL. Get me its weights."',
+  toks('我|wǒ|I ; 才不管|cái bù guǎn|don\'t give a damn about ; 那个|nàge|that ; 美国人|Měiguó rén|American ; 。 ; 我|wǒ|I ; 要|yào|want ; 那个|nàge|that ; 模型|móxíng|model ; 。 ; 把|bǎ|(take) ; 它的|tā de|its ; weights|权重|model weights ; 给我|gěi wǒ|for me ; 弄来|nòng lái|get ; 。'), L['031'], end_('031'), True),   # v4
  (PANG, '……weights？权重？还是……体重？', '…Weights? Quánzhòng? Háishi… tǐzhòng?', '…Weights? Model weights? Or… body weight?',
   toks('…… ; weights ; ？ ; 权重|quánzhòng|model weights ; ？ ; 还是|háishi|or ; …… ; 体重|tǐzhòng|body weight ; ？'), L['031a'], end_('031a', 0.4), False),
  (SHOU, '体重吧。我看……八十公斤左右。', 'Tǐzhòng ba. Wǒ kàn… bāshí gōngjīn zuǒyòu.', 'Body weight, probably. I\'d say… about eighty kilos.',
   toks('体重|tǐzhòng|body weight ; 吧|ba|probably ; 。 ; 我看|wǒ kàn|I\'d say ; …… ; 八十|bāshí|eighty ; 公斤|gōngjīn|kilograms ; 左右|zuǒyòu|about ; 。'), L['031b'], end_('031b', 0.5), False),
+ (REX, '我身边全是他妈的白痴。', 'Wǒ shēnbiān quán shì tā mā de báichī.', '"I am surrounded by goddamn idiots."',
+  toks('我|wǒ|I ; 身边|shēnbiān|around me ; 全是|quán shì|are all ; 他妈的|tā mā de|goddamn (rude) ; 白痴|báichī|idiots ; 。'), L['031c'], end_('031c', 0.35), True),   # v4 new row 31c
  (SI, '雷总很难约。我找了他三个月，今天只有五分钟。', 'Léi zǒng hěn nán yuē. Wǒ zhǎo le tā sān ge yuè, jīntiān zhǐ yǒu wǔ fēnzhōng.', 'Boss Lei is impossible to book. I chased him for three months, and we get five minutes.',
   toks('雷总|Léi zǒng|Boss Lei ; 很|hěn|very ; 难|nán|hard ; 约|yuē|to book ; 。 ; 我|wǒ|I ; 找了|zhǎo le|chased ; 他|tā|him ; 三个月|sān ge yuè|three months ; ， ; 今天|jīntiān|today ; 只有|zhǐ yǒu|only have ; 五分钟|wǔ fēnzhōng|five minutes ; 。'), L['032a'], end_('032a'), False),
  (SI, '慢慢说。别说错话。', 'Mànmàn shuō. Bié shuō cuò huà.', 'Speak slowly. Don\'t say the wrong thing.',
@@ -60,6 +62,7 @@ C = [
  (LEI, '……这是什么意思？', '…Zhè shì shénme yìsi?', '…What does that mean?',
   toks('…… ; 这|zhè|this ; 是|shì|is ; 什么|shénme|what ; 意思|yìsi|meaning ; ？'), L['044a'], end_('044a', 0.45), False),
  (AN, '等一下……', 'Děng yíxià…', 'Wait for it…', toks('等一下|děng yíxià|wait a moment ; ……'), L['044b'], end_('044b', 0.45), False),
+ (LEI, '卧槽。', 'Wòcào.', 'Holy sh—.', toks('卧槽|wòcào|holy sh— (rude) ; 。'), L['045c'], L['045c'] + 1.6, False),   # v4 new row 45c (the cue stays up 1.6 s: the word is 0.45 s)
  (SI, '家人们……他好像有兴趣了。', 'Jiārénmen… tā hǎoxiàng yǒu xìngqù le.', '(whispering) Fam… I think he\'s interested.',
   toks('家人们|jiārénmen|fam (hi everyone) ; …… ; 他|tā|he ; 好像|hǎoxiàng|seems ; 有兴趣了|yǒu xìngqù le|interested now ; 。'), L['045a'], end_('045a'), False),
 ]
@@ -67,6 +70,6 @@ C = [
 cues = [{'i': i, 's': s, 'zh': zh, 'py': py, 'en': en, 'tokens': tk, 'start': round(a, 3), 'end': round(b, 3), 'en_audio': ea}
         for i, (s, zh, py, en, tk, a, b, ea) in enumerate(C)]
 for a, b in zip(cues, cues[1:]): a['end'] = min(a['end'], b['start'] - 0.02)
-json.dump({'id': 'ep01-scene3', 'kind': 'theater-video', 'title': '玉米地来的老外 · 第1集 · 第三场 (scene 3, v3)', 'duration': round(T_END, 2),
+json.dump({'id': 'ep01-scene3', 'kind': 'theater-video', 'title': '玉米地来的老外 · 第1集 · 第三场 (scene 3, v4)', 'duration': round(T_END, 2),
            'targets': sorted(TARGET), 'cues': cues}, open(sys.argv[1], 'w'), ensure_ascii=False, indent=1)
 for c in cues: print(f"{c['start']:6.2f}-{c['end']:6.2f} {c['s']} {c['zh']}")

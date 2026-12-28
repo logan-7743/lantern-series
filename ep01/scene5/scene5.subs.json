@@ -2,7 +2,7 @@
  "id": "ep01-scene5",
  "kind": "theater-video",
  "title": "玉米地来的老外 · 第1集 · 第五场 (scene 5)",
- "duration": 70.33,
+ "duration": 71.12,
  "targets": [
   "冰",
   "合伙人",
@@ -39,7 +39,7 @@
    "s": "安守仁",
    "zh": "踢小腿。现代打法。我讨厌现代打法。",
    "py": "Tī xiǎotuǐ. Xiàndài dǎfǎ. Wǒ tǎoyàn xiàndài dǎfǎ.",
-   "en": "(thinking) \"Calf kicks. The modern game. I hate the modern game.\"",
+   "en": "(thinking) \"Calf kicks. Goddamn calf kicks. I hate the modern game.\"",
    "tokens": [
     {
      "t": "踢",
@@ -92,7 +92,7 @@
     }
    ],
    "start": 6.325,
-   "end": 10.311,
+   "end": 10.644,
    "en_audio": true
   },
   {
@@ -155,8 +155,8 @@
      "t": "！"
     }
    ],
-   "start": 10.525,
-   "end": 14.015,
+   "start": 10.817,
+   "end": 14.307,
    "en_audio": false
   },
   {
@@ -175,8 +175,8 @@
      "t": "！"
     }
    ],
-   "start": 14.067,
-   "end": 14.743,
+   "start": 14.358,
+   "end": 15.035,
    "en_audio": false
   },
   {
@@ -221,8 +221,8 @@
      "t": "！"
     }
    ],
-   "start": 17.267,
-   "end": 19.763,
+   "start": 17.558,
+   "end": 20.055,
    "en_audio": false
   },
   {
@@ -251,8 +251,8 @@
      "t": "？"
     }
    ],
-   "start": 19.828,
-   "end": 20.851,
+   "start": 20.12,
+   "end": 21.142,
    "en_audio": false
   },
   {
@@ -276,8 +276,8 @@
      "t": "——"
     }
    ],
-   "start": 20.975,
-   "end": 21.875,
+   "start": 21.267,
+   "end": 22.167,
    "en_audio": false
   },
   {
@@ -319,8 +319,8 @@
      "t": "！"
     }
    ],
-   "start": 22.225,
-   "end": 24.706,
+   "start": 22.517,
+   "end": 24.998,
    "en_audio": false
   },
   {
@@ -347,8 +347,8 @@
      "t": "？"
     }
    ],
-   "start": 24.733,
-   "end": 26.232,
+   "start": 25.025,
+   "end": 26.524,
    "en_audio": false
   },
   {
@@ -385,47 +385,51 @@
      "t": "？"
     }
    ],
-   "start": 28.708,
-   "end": 30.006,
+   "start": 29.0,
+   "end": 30.298,
    "en_audio": false
   },
   {
    "i": 10,
    "s": "刘丝雨",
-   "zh": "抱腿啊，你个傻子！",
-   "py": "Bào tuǐ a, nǐ ge shǎzi!",
-   "en": "DOUBLE LEG, YOU IDIOT!",
+   "zh": "双腿抱摔！你这个蠢货！",
+   "py": "Shuāngtuǐ bàoshuāi! Nǐ zhège chǔnhuò!",
+   "en": "DOUBLE LEG, YOU DUMBASS!",
    "tokens": [
     {
-     "t": "抱腿",
-     "p": "bào tuǐ",
-     "e": "double leg",
-     "target": true
+     "t": "双腿",
+     "p": "shuāngtuǐ",
+     "e": "both legs"
     },
     {
-     "t": "啊",
-     "p": "a",
-     "e": "(!)"
+     "t": "抱摔",
+     "p": "bàoshuāi",
+     "e": "takedown"
     },
     {
-     "t": "，"
+     "t": "！"
     },
     {
-     "t": "你个",
-     "p": "nǐ ge",
+     "t": "你",
+     "p": "nǐ",
      "e": "you"
     },
     {
-     "t": "傻子",
-     "p": "shǎzi",
-     "e": "idiot"
+     "t": "这个",
+     "p": "zhège",
+     "e": "this"
+    },
+    {
+     "t": "蠢货",
+     "p": "chǔnhuò",
+     "e": "dumbass"
     },
     {
      "t": "！"
     }
    ],
-   "start": 30.747,
-   "end": 32.247,
+   "start": 31.038,
+   "end": 32.747,
    "en_audio": true
   },
   {
@@ -459,8 +463,8 @@
      "t": "？！"
     }
    ],
-   "start": 32.267,
-   "end": 33.76,
+   "start": 32.767,
+   "end": 34.26,
    "en_audio": true
   },
   {
@@ -489,8 +493,8 @@
      "t": "。"
     }
    ],
-   "start": 33.858,
-   "end": 35.133,
+   "start": 34.358,
+   "end": 35.633,
    "en_audio": false
   },
   {
@@ -524,8 +528,8 @@
      "t": "。"
     }
    ],
-   "start": 35.183,
-   "end": 36.623,
+   "start": 35.683,
+   "end": 37.123,
    "en_audio": false
   },
   {
@@ -562,16 +566,16 @@
      "t": "\"！"
     }
    ],
-   "start": 38.408,
-   "end": 40.938,
+   "start": 38.908,
+   "end": 41.438,
    "en_audio": true
   },
   {
    "i": 15,
    "s": "雷总",
-   "zh": "阿彪！起来！膝盖！",
-   "py": "Ā Biāo! Qǐlái! Xīgài!",
-   "en": "Biao! Get up! The KNEE!",
+   "zh": "阿彪！他妈的起来！膝盖！",
+   "py": "Ā Biāo! Tā mā de qǐlái! Xīgài!",
+   "en": "Biao! Get the hell UP! KNEE!",
    "tokens": [
     {
      "t": "阿彪",
@@ -580,6 +584,11 @@
     },
     {
      "t": "！"
+    },
+    {
+     "t": "他妈的",
+     "p": "tā mā de",
+     "e": "damn it (rude)"
     },
     {
      "t": "起来",
@@ -598,8 +607,8 @@
      "t": "！"
     }
    ],
-   "start": 41.017,
-   "end": 42.945,
+   "start": 41.517,
+   "end": 43.746,
    "en_audio": false
   },
   {
@@ -649,8 +658,8 @@
      "t": "！"
     }
    ],
-   "start": 48.017,
-   "end": 50.333,
+   "start": 48.808,
+   "end": 51.125,
    "en_audio": false
   },
   {
@@ -689,8 +698,8 @@
      "t": "！"
     }
    ],
-   "start": 53.217,
-   "end": 55.058,
+   "start": 54.008,
+   "end": 55.849999999999994,
    "en_audio": false
   },
   {
@@ -753,8 +762,8 @@
      "t": "！"
     }
    ],
-   "start": 55.078,
-   "end": 59.309999999999995,
+   "start": 55.87,
+   "end": 60.102,
    "en_audio": false
   },
   {
@@ -805,8 +814,8 @@
      "t": "！"
     }
    ],
-   "start": 59.33,
-   "end": 62.434999999999995,
+   "start": 60.122,
+   "end": 63.227,
    "en_audio": false
   },
   {
@@ -843,8 +852,8 @@
      "t": "！"
     }
    ],
-   "start": 62.455,
-   "end": 64.394,
+   "start": 63.247,
+   "end": 65.186,
    "en_audio": false
   },
   {
@@ -902,8 +911,8 @@
      "t": "！"
     }
    ],
-   "start": 66.875,
-   "end": 69.809,
+   "start": 67.667,
+   "end": 70.601,
    "en_audio": true
   }
  ]

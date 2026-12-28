@@ -21,22 +21,23 @@ const NAME = { an: '安守仁', si: '丝雨', siEN: '丝雨', lei: '雷总', zho
 // id, speaker, spoken text (markup), opts {en: true for all-English line, style, deg, rate, pitch, vol}
 const L = [   // scene 4: beats 48-58c ("prove it in the cage")
   ['048', 'lei', '太厉害了！', { style: 'cheerful', deg: 1.6, rate: '+4%' }],
-  ['049', 'lei', '可是|450|我不跟不练的人做生意。|400|一个美国书呆子，|200|要给我的拳馆做AI？|400|你懂MMA吗？', { style: 'serious', rate: '-4%' }],
+  ['049', 'lei', '可是|450|我不跟不练的人做生意。|400|一个美国书呆子，|200|要给我的拳馆做AI？|400|就你这小身板，|200|我奶奶都能把你打哭。|400|你懂MMA吗？', { style: 'serious', rate: '-4%' }],
   ['049x', 'coach1', '哈哈哈哈哈！', { style: 'cheerful', deg: 2 }],
   ['049y', 'coach2', '哈哈哈！|100|书呆子！', { style: 'cheerful', deg: 2 }],
   ['049a', 'lei', '我问你：|300|内侧阿希和外侧阿希，|250|有什么区别？', { style: 'serious', rate: '-6%' }],
   ['049b', 'an', "Inside ah-shee:|200| my legs stay between yours,|150| foot on your hip.|450| Outside ah-shee:|200| my outside leg crosses over.|300| That's reaping the knee.|300| Illegal in a lot of ghee rulesets.", { en: true, rate: '-2%' }],
-  ['049c', 'lei', '说得挺好。|450|可是|200|说谁都会说。', { style: 'serious', rate: '-6%' }],
+  ['049c', 'lei', '说得挺好。|450|可是|200|嘴炮谁都会打。', { style: 'serious', rate: '-6%' }],
   ['050', 'an', '雷总，|250|我每天都练。|350|柔术，|200|还有MMA。', { rate: '-5%' }],
   ['051', 'lei', '我不看PPT。|400|证明给我看。|500|明天，|300|笼子里。', { style: 'serious', rate: '-6%' }],
-  ['053', 'lei', '我徒弟，|200|阿彪。|450|三分钟。|300|你撑得住，|200|我就听你讲。', { style: 'serious', rate: '-6%' }],
+  ['053', 'lei', '我徒弟，|200|阿彪。|450|三分钟。|300|你撑得住，|200|我就听你讲。|400|撑不住，|200|救护车你自己叫。', { style: 'serious', rate: '-6%' }],
   ['055', 'si', '打！|200|一定要打！|300|这个视频会火！', { rate: '+6%' }],
   ['056', 'an', 'Siyu.|350| We make SOFTWARE.', { en: true, rate: '-4%' }],
   ['057', 'si', '软件没人看。|350|打架有人看。', { rate: '+2%' }],
+  ['057b', 'si', '你被打哭的话，|200|看的人更多。', { rate: '+0%' }],   // v4
   ['058', 'an', 'In Iowa,|200| we settle things with a handshake.|700| Or wrestling at the county fair.', { en: true, rate: '-6%' }],
-  ['058a', 'an', '阿彪！|300|我今天要把你|500|打开！', { rate: '+0%' }],
-  ['058b', 'biao', '打开？|300|像开门那样？', { rate: '-4%' }],
-  ['058c', 'si', '他说他要打败你。|650|应该是吧。', { rate: '-4%' }],
+  ['058a', 'an', '阿彪！|300|我今天要|500|干你！', { rate: '+0%' }],
+  ['058b', 'biao', '你说什么？！', { rate: '-4%' }],
+  ['058c', 'si', '他是想说“干掉你”。|650|应该是吧。', { rate: '-4%' }],
 ]
 const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
 const brk = s => esc(s).replace(/\|(\d+)\|/g, '<break time="$1ms"/>')

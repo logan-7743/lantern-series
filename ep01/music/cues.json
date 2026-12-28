@@ -149,7 +149,7 @@
     ],
     "end": [
      "var:OFF0",
-     "sub:叉子？！没有@start-0.15"
+     "sub:叉子也没有@start-0.15"
     ],
     "desc": "Noodle shop: lo-fi night groove (dusty e-piano, lazy drums). Tape-stops on \"A fork?!\".",
     "fade_in": 1.2,
@@ -161,11 +161,11 @@
     "style": "comedy",
     "start": [
      "var:FIST0",
-     "sub:叉子？！没有@end+0.6"
+     "sub:叉子也没有@end+0.6"
     ],
     "end": [
      "var:SCORE0",
-     "sub:叉子？！没有@end+3.45"
+     "sub:叉子也没有@end+3.45"
     ],
     "desc": "Chopstick struggle montage: light pizzicato bounce, cut on the 0:1 buzzer.",
     "params": {
@@ -294,7 +294,7 @@
     ],
     "end": [
      "var:SKY0",
-     "sub:我不在乎那个美国人@start+1.89"
+     "sub:那个美国人@start+1.89"
     ],
     "desc": "Spy van: tiptoe pizzicato bass and plucks (G minor). Starts after the scene's own 1.5 s pizzicato SFX motif.",
     "level": -22
@@ -304,11 +304,11 @@
     "style": "drone",
     "start": [
      "var:SKY0",
-     "sub:我不在乎那个美国人@start+1.89"
+     "sub:那个美国人@start+1.89"
     ],
     "end": [
      "var:VINT2_0",
-     "sub:我不在乎那个美国人@end-0.16"
+     "sub:那个美国人@end-0.16"
     ],
     "desc": "Mystery boss: dark low drone with a beating high cluster (sits with the scene's own 49 Hz drone).",
     "level": -24,
@@ -320,7 +320,7 @@
     "style": "sneak",
     "start": [
      "var:VINT2_0",
-     "sub:我不在乎那个美国人@end-0.16"
+     "sub:那个美国人@end-0.16"
     ],
     "end": [
      "var:SIGH0",
@@ -493,7 +493,7 @@
     ],
     "end": [
      "var:PACKED0",
-     "sub:打架有人看@end+0.28"
+     "sub:看的人更多@end+0.28"
     ],
     "desc": "Siyu wants the fight video: comedic underscore with a button.",
     "params": {
@@ -507,7 +507,7 @@
     "style": "tension",
     "start": [
      "var:PACKED0",
-     "sub:打架有人看@end+0.28"
+     "sub:看的人更多@end+0.28"
     ],
     "end": [
      "var:REVEAL0",
@@ -529,7 +529,7 @@
     ],
     "end": [
      "var:LPOINT0",
-     "sub:我今天要把你@start-0.3"
+     "sub:我今天要@start-0.3"
     ],
     "desc": "Reveal: HERO version of the main theme (D major, matches the scene's own D brass hit). Cuts for the 打开 gag; silence to the end of the scene.",
     "params": {
@@ -610,7 +610,7 @@
     ],
     "end": [
      "shot:yell",
-     "sub:抱腿啊@start-0.08"
+     "sub:双腿抱摔@start-0.08"
     ],
     "desc": "Slow dance: a waltz (strings + music box). Only used with the scene 5 stem, so it never doubles the waltz baked into the scene mix.",
     "level": -19,
@@ -640,7 +640,7 @@
     ],
     "end": [
      "shot:leiknee",
-     "sub:阿彪！起来@start-0.1"
+     "sub:起来！膝盖@start-0.1"
     ],
     "desc": "Double leg: triumphant brass and timpani hit on the lift, a second hit on the slam, fanfare under \"Iowa Harvest\".",
     "marks": {
@@ -656,7 +656,7 @@
     "style": "fight",
     "start": [
      "shot:leiknee",
-     "sub:阿彪！起来@start-0.1"
+     "sub:起来！膝盖@start-0.1"
     ],
     "end": [
      "var:FZ",
@@ -802,7 +802,7 @@
     ],
     "end": [
      "var:BLACK0",
-     "sub:听听我的报价@end+7.15",
+     "sub:人什么都收@end+7.15",
      "scene:end-9.4"
     ],
     "desc": "Rex reveal to doorbell: ominous drone, rising cluster and an accelerating heartbeat, dipping for the doorbell. Hard cut to SILENCE on black.",

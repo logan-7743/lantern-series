@@ -39,10 +39,14 @@ L['017b'] = SIYU0 + 0.15
 TIRED0 = L['017b'] + wt('017b', '吃') - 0.15  # she angles the phone at him: weak wave
 FORK0 = end('017b') + 0.45
 L['017b1'] = FORK0 + 0.2
-OFF0 = end('017b1') + 0.1
-L['017b2'] = OFF0 + 0.15
-SLURP = end('017b2') + 0.0                  # background customer slurps
-FIST0 = SLURP + 0.8                          # struggle montage
+# v4 (Dec 27): 17b1 is now "Ummm……老板，请吻……你有叉子吗？" (请问 said as 请吻) + the 请问 ✓ / 请吻 ✗ card, which pops on 吻 and stays up 2.6 s
+CARD_KISS = L['017b1'] + wt('017b1', '吻') + 0.02
+OFF0 = max(end('017b1') + 0.1, CARD_KISS + 2.6)
+L['017b2'] = OFF0 + 0.15                     # v4: "吻？！不吻！叉子也没有！(slurp) 你怎么不要个奶瓶？"
+VEIN = L['017b2'] + wt('017b2', '吻', 1) - 0.15                       # vein pops on "不吻！"
+SLURP = L['017b2'] + wt('017b2', '没有') + 0.5                         # background customer slurps in the pause after "叉子也没有！"
+REACT0 = L['017b2'] + wt('017b2', '你') - 0.04                         # cut to Logan's face for the baby-bottle half (owner off screen)
+FIST0 = end('017b2') + 0.3                   # struggle montage
 SCIS0 = FIST0 + 1.25
 FLICK = SCIS0 + 0.9                         # noodle flicks off, chili oil hits his glasses
 SCORE0 = SCIS0 + 1.6                        # Siyu's phone: 美国人 vs 筷子 0:1
@@ -99,7 +103,7 @@ ROBOT0 = ASLEEP0 + 2.1
 BEEP = ROBOT0 + 1.1
 T_END = ROBOT0 + 2.7
 
-SHOTS = [('yawn', CARD0), ('siya', SIYA0), ('jet', JET0), ('jet2', JET2), ('wide', WIDE0), ('owner', OWN0), ('siyu', SIYU0), ('tired', TIRED0), ('fork', FORK0), ('offend', OFF0), ('fist', FIST0),
+SHOTS = [('yawn', CARD0), ('siya', SIYA0), ('jet', JET0), ('jet2', JET2), ('wide', WIDE0), ('owner', OWN0), ('siyu', SIYU0), ('tired', TIRED0), ('fork', FORK0), ('offend', OFF0), ('react', REACT0), ('fist', FIST0),
          ('scis', SCIS0), ('score', SCORE0), ('spoon', SPOON0), ('thank', THANK0), ('sink', SINK0), ('plant17', PLANT17), ('siyu6', SIYU6_0), ('flick2', FLICK2), ('wipe', WIPE0), ('nap', NAP0),
          ('siyu2', SIYU2_0), ('phone', PHONE0), ('mag', MAG0), ('nerd', NERD0), ('dev', DEV0), ('pull', PULL0), ('nerd2', NERD2_0),
          ('pluck', PLUCK), ('siyu3', SIYU3_0), ('empty', EMPTY0), ('flare', FLARE0), ('play', PLAY0), ('siyu4', SIYU4_0),

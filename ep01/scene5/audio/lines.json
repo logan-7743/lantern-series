@@ -52,9 +52,9 @@
   "file": "063.mp3",
   "speaker": "安守仁",
   "voice": "en-US-BrianMultilingualNeural",
-  "text": "Calf kicks. The modern game. I hate the modern game.",
-  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"en-US\"><voice name=\"en-US-BrianMultilingualNeural\"><lang xml:lang=\"en-US\"><prosody rate=\"-6%\">Calf kicks.<break time=\"250ms\"/> The modern game.<break time=\"400ms\"/> I hate the modern game.</prosody></lang></voice></speak>",
-  "dur": 5.122,
+  "text": "Calf kicks. Goddamn calf kicks. I hate the modern game.",
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"en-US\"><voice name=\"en-US-BrianMultilingualNeural\"><lang xml:lang=\"en-US\"><prosody rate=\"-6%\">Calf kicks.<break time=\"250ms\"/> Goddamn calf kicks.<break time=\"400ms\"/> I hate the modern game.</prosody></lang></voice></speak>",
+  "dur": 5.454,
   "visemes": [
    [
     0,
@@ -102,134 +102,138 @@
    ],
    [
     1.513,
-    17
-   ],
-   [
-    1.566,
-    1
-   ],
-   [
-    1.62,
-    21
-   ],
-   [
-    1.713,
-    2
-   ],
-   [
-    1.859,
-    19
-   ],
-   [
-    1.899,
-    1
-   ],
-   [
-    1.939,
-    13
-   ],
-   [
-    2.019,
-    19
-   ],
-   [
-    2.098,
     20
    ],
    [
-    2.205,
-    4
-   ],
-   [
-    2.285,
-    6
-   ],
-   [
-    2.364,
-    21
-   ],
-   [
-    2.523,
-    0
-   ],
-   [
-    3.256,
-    0
-   ],
-   [
-    3.256,
-    0
-   ],
-   [
-    3.31,
-    11
-   ],
-   [
-    3.403,
-    12
-   ],
-   [
-    3.536,
-    4
-   ],
-   [
-    3.595,
-    6
-   ],
-   [
-    3.655,
-    19
-   ],
-   [
-    3.775,
-    17
-   ],
-   [
-    3.828,
-    1
-   ],
-   [
-    3.881,
-    21
-   ],
-   [
-    3.974,
+    1.58,
     2
    ],
    [
-    4.121,
+    1.699,
     19
+   ],
+   [
+    1.753,
+    19
+   ],
+   [
+    1.806,
+    1
+   ],
+   [
+    1.926,
+    21
+   ],
+   [
+    2.019,
+    20
+   ],
+   [
+    2.138,
+    1
+   ],
+   [
+    2.258,
+    18
+   ],
+   [
+    2.364,
+    20
+   ],
+   [
+    2.471,
+    6
+   ],
+   [
+    2.577,
+    20
+   ],
+   [
+    2.644,
+    15
+   ],
+   [
+    2.856,
+    0
+   ],
+   [
+    3.589,
+    0
+   ],
+   [
+    3.589,
+    0
+   ],
+   [
+    3.642,
+    11
+   ],
+   [
+    3.735,
+    12
+   ],
+   [
+    3.868,
+    4
+   ],
+   [
+    3.928,
+    6
+   ],
+   [
+    3.988,
+    19
+   ],
+   [
+    4.107,
+    17
    ],
    [
     4.161,
     1
    ],
    [
-    4.201,
-    13
-   ],
-   [
-    4.267,
-    19
-   ],
-   [
-    4.347,
-    20
-   ],
-   [
-    4.453,
-    4
-   ],
-   [
-    4.533,
-    6
-   ],
-   [
-    4.613,
+    4.214,
     21
    ],
    [
-    4.785,
+    4.307,
+    2
+   ],
+   [
+    4.453,
+    19
+   ],
+   [
+    4.493,
+    1
+   ],
+   [
+    4.533,
+    13
+   ],
+   [
+    4.599,
+    19
+   ],
+   [
+    4.679,
+    20
+   ],
+   [
+    4.786,
+    4
+   ],
+   [
+    4.865,
+    6
+   ],
+   [
+    4.945,
+    21
+   ],
+   [
+    5.118,
     0
    ]
   ],
@@ -245,42 +249,42 @@
     "kicks"
    ],
    [
-    1.54,
-    0.067,
-    "The"
+    1.527,
+    0.479,
+    "Goddamn"
    ],
    [
-    1.62,
-    0.465,
-    "modern"
+    2.019,
+    0.332,
+    "calf"
    ],
    [
-    2.098,
-    0.426,
-    "game"
+    2.364,
+    0.492,
+    "kicks"
    ],
    [
-    3.31,
+    3.642,
     0.08,
     "I"
    ],
    [
-    3.403,
+    3.735,
     0.359,
     "hate"
    ],
    [
-    3.775,
+    4.107,
     0.093,
     "the"
    ],
    [
-    3.881,
+    4.214,
     0.452,
     "modern"
    ],
    [
-    4.347,
+    4.679,
     0.439,
     "game"
    ]
@@ -1274,9 +1278,9 @@
   "file": "075.mp3",
   "speaker": "丝雨",
   "voice": "zh-CN-XiaoyuMultilingualNeural",
-  "text": "Double leg! You idiot!",
-  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"en-US\"><voice name=\"zh-CN-XiaoyuMultilingualNeural\"><lang xml:lang=\"en-US\"><prosody rate=\"+10%\" pitch=\"+6%\" volume=\"+30%\">Double leg!<break time=\"150ms\"/> You idiot!</prosody></lang></voice></speak>",
-  "dur": 2.16,
+  "text": "Double leg! You dumbass!",
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"en-US\"><voice name=\"zh-CN-XiaoyuMultilingualNeural\"><lang xml:lang=\"en-US\"><prosody rate=\"+10%\" pitch=\"+6%\" volume=\"+30%\">Double leg!<break time=\"150ms\"/> You dumbass!</prosody></lang></voice></speak>",
+  "dur": 2.364,
   "visemes": [
    [
     0.05,
@@ -1331,31 +1335,31 @@
     6
    ],
    [
-    1.37,
+    1.393,
     7
    ],
    [
     1.461,
-    6
-   ],
-   [
-    1.552,
     19
    ],
    [
-    1.598,
-    6
-   ],
-   [
-    1.7,
+    1.507,
     1
    ],
    [
-    1.768,
-    19
+    1.564,
+    21
    ],
    [
-    1.87,
+    1.632,
+    1
+   ],
+   [
+    1.814,
+    15
+   ],
+   [
+    2.086,
     0
    ]
   ],
@@ -1377,8 +1381,8 @@
    ],
    [
     1.461,
-    0.409,
-    "idiot"
+    0.625,
+    "dumbass"
    ]
   ]
  },
@@ -1873,9 +1877,9 @@
   "file": "080.mp3",
   "speaker": "雷总",
   "voice": "zh-CN-YunjianNeural",
-  "text": "阿彪！起来！膝盖！",
-  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"zh-CN\"><voice name=\"zh-CN-YunjianNeural\"><mstts:express-as style=\"angry\" styledegree=\"1.6\"><prosody rate=\"+8%\" pitch=\"-6%\">阿彪！<break time=\"150ms\"/>起来！<break time=\"200ms\"/>膝盖！</prosody></mstts:express-as></voice></speak>",
-  "dur": 3.519,
+  "text": "阿彪！他妈的起来！膝盖！",
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"zh-CN\"><voice name=\"zh-CN-YunjianNeural\"><mstts:express-as style=\"angry\" styledegree=\"1.6\"><prosody rate=\"+8%\" pitch=\"-6%\">阿彪！<break time=\"150ms\"/>他妈的起来！<break time=\"200ms\"/>膝盖！</prosody></mstts:express-as></voice></speak>",
+  "dur": 3.806,
   "visemes": [
    [
     0.05,
@@ -1923,74 +1927,110 @@
    ],
    [
     1.122,
-    16
+    19
    ],
    [
-    1.18,
-    6
+    1.192,
+    2
    ],
    [
-    1.238,
-    6
+    1.226,
+    2
    ],
    [
     1.273,
-    6
+    21
    ],
    [
     1.307,
-    14
+    2
    ],
    [
     1.354,
     2
    ],
    [
+    1.4,
+    19
+   ],
+   [
     1.435,
-    4
+    1
    ],
    [
-    1.527,
-    0
+    1.458,
+    1
    ],
    [
-    2.202,
-    0
-   ],
-   [
-    2.202,
-    0
-   ],
-   [
-    2.248,
+    1.493,
     16
    ],
    [
-    2.318,
+    1.522,
     6
    ],
    [
-    2.387,
+    1.55,
     6
    ],
    [
-    2.433,
+    1.585,
     6
    ],
    [
-    2.503,
-    20
+    1.62,
+    14
    ],
    [
-    2.537,
+    1.666,
     2
    ],
    [
-    2.653,
+    1.736,
     4
    ],
    [
-    2.769,
+    1.816,
+    0
+   ],
+   [
+    2.491,
+    0
+   ],
+   [
+    2.491,
+    0
+   ],
+   [
+    2.538,
+    16
+   ],
+   [
+    2.607,
+    6
+   ],
+   [
+    2.676,
+    6
+   ],
+   [
+    2.723,
+    6
+   ],
+   [
+    2.792,
+    20
+   ],
+   [
+    2.827,
+    2
+   ],
+   [
+    2.943,
+    4
+   ],
+   [
+    3.058,
     0
    ]
   ],
@@ -2002,11 +2042,26 @@
    ],
    [
     1.122,
-    0.405,
+    0.15,
+    "他"
+   ],
+   [
+    1.273,
+    0.127,
+    "妈"
+   ],
+   [
+    1.4,
+    0.081,
+    "的"
+   ],
+   [
+    1.493,
+    0.324,
     "起来"
    ],
    [
-    2.248,
+    2.538,
     0.521,
     "膝盖"
    ]

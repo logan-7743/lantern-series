@@ -144,7 +144,7 @@ def rec(img, t):
     return img
 
 # chat bubbles (livestream comments) rising on the left
-CHATS = [('哈哈哈', 0.2), ('老外加油', 0.9), ('笑死', 1.6), ('CEO会扫码吗？', 2.3), ('哈哈哈哈哈', 3.1), ('加油！', 3.9), ('他拿的是现金？？', 4.6)]
+# CHATS now lives in times.py (v4: third bubble 这老外能活几天？; audio.py pops follow the same list)
 def mk_bubble(s):
     f = font('yuan', 40); tw = int(ImageDraw.Draw(Image.new('RGB', (1, 1))).textlength(s, font=f))
     im = Image.new('RGBA', (tw + 60, 74), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
@@ -323,8 +323,13 @@ def S_freeze(t, t0):
     if a > 0: img = comp(img, CARD_AN, a, dx=-30 * (1 - a))
     if 0 <= t - t0 < 1 / FPS * 2: img = flash(img, 0.35)
     return img
+def S_biao_f(t, t0):
+    # v4: frozen, desaturated 阿彪 (same freeze-frame world, no bounce, closed mouth) under "about to get his ass kicked"
+    u = ease_io((t - t0) / (shot_end('biao_f') - t0))
+    img, M = view(IM['biao_cage'], lerp(750, 745, u), lerp(400, 385, u), lerp(1.3, 1.4, u))
+    return grain(desat(img), t)
 def S_wide_f(t, t0):
-    d = BACKUP - t0
+    d = shot_end('wide_f') - t0
     u = ease_io(min(1, (t - t0) / d))
     img, M = view(IM['cage_wide'], 768, 500, lerp(1.25, 1.0, u))
     img = img * (0.25 + 0.75 * spot_mask(960, 620, 1000, 620)[..., None])
@@ -424,6 +429,13 @@ def S_cash(t, t0):
     img = sparkles(img, t, 14, 23, (*pt(M, 160, 280), *pt(M, 740, 720)), 10, 30, (1, 0.97, 0.8))
     if tx <= t < tx + 0.5: img = emph_marks(img, *pt(M, 1010, 260), 80, t, 1.0)
     return img
+def S_cashr(t, t0):
+    # v4: the taxi mocks his cash; he holds the same pose and smile (closed mouth, no flap), one sweat drop
+    u = U_(t, t0)
+    img, M = view(IM['logan_cash'], lerp(800, 815, u), lerp(360, 345, u), lerp(1.45, 1.55, u))
+    k = t - t0 - 0.9
+    if k > 0: px, py = pt(M, 985, 215); img = sweat_drop(img, px, py + 30 * smooth((k - 0.2) / 1.0), 50 * back_out(k / 0.18))
+    return img
 def S_siyu(t, t0, lid='s10', card=True):
     u = U_(t, t0)
     src = talk(t, 'siyu_air', lid, blinks=[L[lid] + 2.0], hair=1.5)
@@ -502,7 +514,8 @@ FN = {'open': S_open, 'lei': S_lei, 'biao': S_biao, 'logan': S_logan, 'freeze': 
       'apt': S_apt, 'apt2': lambda t, t0: S_apt(t, t0, True), 'call': S_call, 'pac': S_pac, 'land': S_land,
       'title': S_title, 'air': S_air, 'hero': S_hero, 'siyu': S_siyu, 'hug': S_hug, 'hug2': lambda t, t0: S_hug(t, t0, True), 'hugt': S_hugt,
       'ring': S_ring, 'umm': S_umm, 'siyu2': lambda t, t0: S_siyu(t, t0, 's12c', card=False),
-      'taxi': S_taxi, 'cash': S_cash, 'load': lambda t, t0: S_taxi(t, t0, 'load', 1.06, 1.09), 'fail': lambda t, t0: S_taxi(t, t0, 'x', 1.12, 1.2),
+      'taxi': S_taxi, 'cash': S_cash, 'load': lambda t, t0: S_taxi(t, t0, 'load', 1.06, 1.09), 'fail': lambda t, t0: S_taxi(t, t0, 'x', 1.12, 1.17), 'cashr': S_cashr, 'fail2': lambda t, t0: S_taxi(t, t0, 'x', 1.2, 1.23, jolt=False),
+      'biao_f': S_biao_f, 'rewind': lambda t, t0: S_wide_f(t, shot_start('wide_f')),
       'plead': S_plead, 'taxi2': lambda t, t0: S_taxi(t, t0, 'x', 1.2, 1.24, jolt=False), 'ring2': lambda t, t0: S_ring(t, t0, 's15'),
       'scan': lambda t, t0: S_taxi(t, t0, 'check', 1.0, 1.05), 'heart': S_heart}
 REC_ON = SIYU0

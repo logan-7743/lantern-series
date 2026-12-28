@@ -114,7 +114,7 @@ def seg(x, a, b, f=0.015):
 # ---- dialogue
 EN_LINES = {'005', '006', '006a', '006b', '006c', '009', 's12b'}
 for lid in ['002', '003', '004', '005', '006', '006a', '006b', '006c', '009', '010', 's10', 's11', 's12', 's12a', 's12b', 's12c', 's13a', 's13b', 's14', 's15', 's16']:
-    x = load(AU + lid + '.mp3')
+    x = load(apath(lid))
     if lid == '009':      # inner voice: slightly darker + short echo
         x = onepole(x, 6000); e = np.zeros_like(x); k = int(0.11 * SR); e[k:] = x[:-k] * 0.22; x = x + e
     if lid in ('010', 's13b'):   # robo-taxi speaker: band-limited
@@ -201,9 +201,9 @@ ph = 2 * np.pi * np.cumsum(f) / SR
 sc = (np.sin(ph) * 0.5 + bp(noise(n), 800, 5000) * 1.2) * np.sin(np.pi * t / 0.42) ** 0.5
 add(np.tanh(sc * 2).astype(np.float32) * 0.16, SCRATCH, 1, 0)
 # V.O. bed: soft plucks
-for i, (dt, f) in enumerate([(0.6, 261.6), (2.4, 329.6), (4.6, 392.0), (6.6, 349.2), (8.8, 293.7), (10.6, 261.6)]): add(pluck(f, 1.6, 0.05), SCRATCH + dt, 1, 0.2 * (-1) ** i)
+for i, (dt, f) in enumerate([(0.6, 261.6), (2.4, 329.6), (4.6, 392.0), (6.6, 349.2), (8.8, 293.7), (10.6, 261.6), (12.6, 246.9)]): add(pluck(f, 1.6, 0.05), SCRATCH + dt, 1, 0.2 * (-1) ** i)
 # rewind: the V.O. itself reversed and sped up x3, band-limited, plus tape whine
-vo = load(AU + '005.mp3'); r = vo[::-1][::3][:int((FARM0 - BACKUP) * SR)]
+vo = load(apath('005')); r = vo[::-1][::3][:int((FARM0 - BACKUP) * SR)]
 add(bp(r, 600, 6000) * np.linspace(0.2, 0.6, len(r)), BACKUP, 1, 0)
 n, t = tq(FARM0 - BACKUP); add((np.sin(2 * np.pi * np.cumsum(1500 + 2500 * t / t[-1]) / SR) * 0.02).astype(np.float32), BACKUP, 1, 0)
 # farm: country pluck + comedic woodblock + cow "moo" (saw with formant filter)
@@ -233,9 +233,10 @@ blip(L['010'] - 0.22, 1046.5, 1046.5, 0.07, 0.05); blip(L['010'] - 0.12, 1568.0,
 for s0 in np.arange(LOAD0 + 0.05, FAIL0, 0.125): plip(s0, 2400, 0.04, 0)
 chime(CASH0 + 0.3, 0.03, notes=(2637.0, 3136.0, 3951.0)); hit(CASH0 + 0.32, 0.07, 196.0)
 for t0_ in (SIYU0, SIYU2):
-    for dt in (0.2, 0.9, 1.6, 2.3, 3.1, 3.9): pop(t0_ + dt, 0.06, -0.6)   # chat bubbles (render.CHATS)
+    for _, dt in CHATS[:6]: pop(t0_ + dt, 0.06, -0.6)   # chat bubbles (render.CHATS)
 twinkle(SIYU0 + 0.5, 0.012, 3)
 blip(UMM0 + 0.55, 700, 1300, 0.1, 0.04)                                              # sweat drop
+blip(CASHR + 0.95, 700, 1300, 0.1, 0.04)                                             # v4: sweat drop on the frozen smile
 blip(PLEAD0 + 0.25, 700, 1300, 0.1, 0.04); blip(PLEAD0 + 0.75, 700, 1300, 0.1, 0.035)
 tok(RING0 + 0.4, 0.05, 1200, 0.2); tok(RING0 + 1.6, 0.05, 1100, 0.2)                 # ring-light clicks
 buzz(FAIL0 + 0.05, 0.06, 0.25); buzz(FAIL0 + 0.38, 0.06, 0.35)

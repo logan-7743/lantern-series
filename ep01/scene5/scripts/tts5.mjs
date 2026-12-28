@@ -22,7 +22,7 @@ const NAME = { an: '安守仁', si: '丝雨', siEN: '丝雨', lei: '雷总', zho
 // id, speaker, spoken text (markup), opts {en: true for all-English line, style, deg, rate, pitch, vol}
 const L = [   // scene 5: beats 59-89 (THE FIGHT)
   ['060', 'lei', '开始！', { style: 'angry', deg: 1.4, rate: '+6%' }],
-  ['063', 'an', "Calf kicks.|250| The modern game.|400| I hate the modern game.", { en: true, rate: '-6%' }],
+  ['063', 'an', "Calf kicks.|250| Goddamn calf kicks.|400| I hate the modern game.", { en: true, rate: '-6%' }],
   ['064', 'si', '灯，|150|看阿彪！|350|安守仁！|150|他要出右拳！', { rate: '+10%', vol: '+10%' }],
   ['065', 'an', '好！', { rate: '+0%' }],
   ['067', 'lei', '好！|200|肩滚！|250|这个老外懂行！', { style: 'cheerful', deg: 1.8, rate: '+6%' }],
@@ -31,11 +31,11 @@ const L = [   // scene 5: beats 59-89 (THE FIGHT)
   ['072', 'si', '灯说：|200|抱腿！|150|抱腿！', { rate: '+10%', vol: '+15%' }],
   ['073', 'an', '抱|500|退？', { rate: '-10%' }],
   ['074', 'lei', '他们在跳舞吗？', { style: 'serious', rate: '-8%' }],
-  ['075', 'siEN', 'Double leg!|150| You idiot!', { en: true, rate: '+10%', pitch: '+6%', vol: '+30%' }],
+  ['075', 'siEN', 'Double leg!|150| You dumbass!', { en: true, rate: '+10%', pitch: '+6%', vol: '+30%' }],
   ['076', 'an', 'You speak ENGLISH?!', { en: true, rate: '+4%' }],
   ['077', 'si', '我是做营销的。|300|我什么都会一点。', { rate: '-2%' }],
   ['079', 'an', "This one's called|300| the IOWA HARVEST!", { en: true, rate: '+2%' }],
-  ['080', 'lei', '阿彪！|150|起来！|200|膝盖！', { style: 'angry', deg: 1.6, rate: '+8%' }],
+  ['080', 'lei', '阿彪！|150|他妈的起来！|200|膝盖！', { style: 'angry', deg: 1.6, rate: '+8%' }],
   ['082', 'lei', '飞身三角！|300|连AI都猜不到他！', { style: 'cheerful', deg: 2, rate: '+6%' }],
   ['084', 'biao', '我认输！|150|我认输！', { rate: '+12%', pitch: '+6%' }],
   ['085', 'an', '认识？|250|你认识我？|400|你好，|200|我叫安守仁！', { rate: '-2%' }],

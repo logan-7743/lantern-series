@@ -490,7 +490,38 @@ def S_tired(t, t0):
     u = U('tired', t)
     img, M = view(IM['tired'], lerp(780, 770, u), lerp(500, 480, u), lerp(1.05, 1.14, u))   # held key, slow push-in
     return img
+def mk_kiss_card():
+    # v4: 请问 qǐng wèn = excuse me, may I ask ✓  /  请吻 qǐng wěn = please kiss ✗   (tick and cross drawn as shapes, not glyphs)
+    def dr(im, d):
+        x, y, w, h = 50, 60, 700, 300
+        d.rounded_rectangle([x + 6, y + 8, x + w + 6, y + h + 8], 24, fill=(10, 5, 5, 110))
+        d.rounded_rectangle([x, y, x + w, y + h], 24, fill=(255, 250, 242, 240), outline=(196, 140, 20, 255), width=5)
+        d.text((x + 36, y + 22), '请问', font=font('hira', 74), fill=(50, 150, 70, 255))
+        d.text((x + 230, y + 30), 'qǐng wèn', font=font('song', 42), fill=(110, 70, 45, 255))
+        d.text((x + 230, y + 88), '= excuse me, may I ask', font=font('song', 32), fill=(110, 80, 60, 255))
+        d.line([(x + 615, y + 60), (x + 640, y + 92), (x + 680, y + 36)], fill=(50, 160, 70, 255), width=10, joint='curve')
+        d.line([(x + 30, y + 160), (x + w - 30, y + 160)], fill=(210, 180, 150, 255), width=3)
+        d.text((x + 36, y + 176), '请吻', font=font('hira', 74), fill=(200, 70, 60, 255))
+        d.text((x + 230, y + 184), 'qǐng wěn', font=font('song', 42), fill=(110, 70, 45, 255))
+        d.text((x + 230, y + 242), '= please kiss', font=font('song', 32), fill=(110, 80, 60, 255))
+        d.line([(x + 622, y + 196), (x + 672, y + 251)], fill=(210, 50, 45, 255), width=10); d.line([(x + 672, y + 196), (x + 622, y + 251)], fill=(210, 50, 45, 255), width=10)
+    return rgba_layer(dr)
+CARD_KISS_L = mk_kiss_card()
 def S_fork(t, t0):
+    img = S_fork0(t, t0)
+    if t >= CARD_KISS:      # v4: screen-space card, top-left (clear of his face in both the wide framing and the punch-in)
+        k = back_out(clamp01((t - CARD_KISS) / 0.2))
+        img = comp(img, CARD_KISS_L, min(1, k * 1.5), scale=0.9 + 0.1 * k, cx=400, cy=210)
+    return img
+def S_react(t, t0):
+    # v4, 17b2 second half: the owner (off screen) "你怎么不要个奶瓶？" lands on Logan.  Existing fork key, mouth closed, tight on his face
+    # (a new framing of that drawing; the offend shot sits between this and the fork shot).  One code-drawn sweat drop; no pose change.
+    u = U('react', t)
+    img, M = view(IM['fork'], 830, lerp(335, 345, u), lerp(1.62, 1.7, u))
+    k = t - t0 - 0.15
+    if k > 0: px, py = pt(M, 1015, 205); img = sweat_drop(img, px, py + 34 * smooth((k - 0.2) / 0.9), 50 * back_out(k / 0.18))
+    return img
+def S_fork0(t, t0):
     u = U('fork', t)
     ts = L['017b1'] + wt('017b1', '叉子') - 0.3
     src = IM['fork' + ('_o' if flap('017b1', t) else '')]
@@ -503,7 +534,7 @@ def S_fork(t, t0):
 def S_offend(t, t0):
     u = U('offend', t)
     src = talk(t, 'offend', '017b2')
-    tv = L['017b2'] + wt('017b2', '这是') - 0.1
+    tv = VEIN
     img, M = view(src, lerp(760, 820, u), lerp(470, 480, u), lerp(1.05, 1.1, u), sh=shake(t, L['017b2'], 8, 0.25, 5))
     if t > tv:
         k = t - tv; x, y = pt(M, 650, 160); img = vein(img, x, y, 60 * back_out(k / 0.18))
@@ -842,7 +873,7 @@ def S_robot(t, t0):
     return np.clip(img, 0, 1)
 
 FN = {'yawn': S_yawn, 'siya': S_siya, 'jet': S_jet, 'jet2': lambda t, t0: S_jet(t, t0, True), 'wide': S_wide, 'owner': S_owner, 'siyu': lambda t, t0: S_siyu(t, t0, '017b', chat=True, blinks=[L['017b'] + 2.2]),
-      'tired': S_tired, 'fork': S_fork, 'offend': S_offend, 'fist': S_fist, 'scis': S_scis, 'score': S_score, 'spoon': S_spoon,
+      'tired': S_tired, 'fork': S_fork, 'offend': S_offend, 'react': S_react, 'fist': S_fist, 'scis': S_scis, 'score': S_score, 'spoon': S_spoon,
       'thank': S_thank, 'sink': S_sink, 'plant17': S_plant17, 'flick2': S_flick2,
       'siyu6': lambda t, t0: S_siyu(t, t0, '017d1', z=(1.12, 1.16)), 'wipe': S_wipe, 'nap': S_nap,
       'siyu2': lambda t, t0: S_siyu(t, t0, '019', z=(1.05, 1.1), blinks=[L['019'] + 0.9]), 'phone': S_phone, 'mag': S_mag,

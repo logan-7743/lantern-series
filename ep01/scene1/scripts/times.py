@@ -5,6 +5,12 @@ S1 = E + 'scene1/'
 G0 = E + 'gen/'; G = S1 + 'gen/'
 AU = E + 'audio/'
 J = json.load(open(AU + 'lines.json'))
+# v4 pass (Dec 27): the four re-voiced lines live in scene1/audio/v4/ (ep01/audio/ is shared and left as built)
+AU4 = S1 + 'audio/v4/'
+J4 = json.load(open(AU4 + 'lines.json'))
+V4 = ('003', '005', '006', 's13b')
+for _k in V4: J[_k] = J4[_k]
+def apath(lid): return (AU4 if lid in V4 else AU) + lid + '.mp3'
 FPS = 24
 
 def wt(lid, word, nth=0):
@@ -29,11 +35,12 @@ L['004'] = L['003'] + dur('003') + 0.35
 SCRATCH = L['004'] + dur('004') + 0.10   # freeze frame + record scratch
 L['005'] = SCRATCH + 0.55
 WONDER = L['005'] + wt('005', "You're") - 0.15
+KICK = L['005'] + wt('005', 'about') - 0.12   # v4: cut to the frozen 阿彪 on "about to get his ass kicked"
 BACKUP = L['005'] + wt('005', 'back') - 0.55 # "Let's back up": rewind
 FARM0 = L['005'] + dur('005') + 0.25
 L['006'] = FARM0 + 0.0                   # (line has a 300 ms lead-in pause)
 COW = L['006'] + wt('006', 'farm') + 0.05 # cow turns to camera on "farm"
-APT0 = COW + 0.6                         # v3 backstory: farm gag stays under 3 s
+APT0 = L['006'] + speech_end('006') + 0.45   # v4: the cow stares through the moo, then "Shut up." lands on its face
 L['006a'] = APT0 + 0.3                   # V.O. over Logan coding at night, Lantern + tiny gold wireframe cat
 APT2 = L['006a'] + wt('006a', 'built') - 0.35   # cut in on the Lantern + its gold wireframe cat
 CALL0 = L['006a'] + dur('006a') + 0.05   # video call: Siyu holding 来中国
@@ -67,6 +74,8 @@ L['s13a'] = CASH0 + 0.45
 LOAD0 = L['s13a'] + dur('s13a') + 0.15   # taxi: loading wheel (it 'thinks' about the cash)
 FAIL0 = LOAD0 + 0.95                     # red X face, flat: "不行。你应该扫一扫支付。"
 L['s13b'] = FAIL0 + 0.2
+CASHR = L['s13b'] + wt('s13b', '现金') - 0.12   # v4: cut to Logan, smile frozen, bills still fanned, for "现金？你是从哪个年代来的？"
+FAIL2 = L['s13b'] + wt('s13b', '请') - 0.2      # v4: back to the red X for "请扫码。"
 PLEAD0 = L['s13b'] + dur('s13b') + 0.05   # his face drops, sweat; he turns to her: "刘丝雨……我需要你帮我。我不知道怎么给车付钱。"
 L['s14'] = PLEAD0 + 0.35
 TAXI2 = L['s14'] + wt('s14', '我', 2) - 0.15   # cut to the red-X taxi on "我不知道怎么给车付钱" (no punch-in)
@@ -78,10 +87,13 @@ L['s16'] = HEART0 + 0.1
 DOOR = L['s16'] + dur('s16') + 0.2
 T_END = DOOR + 1.6
 
+# livestream chat bubbles: (text, seconds after the shot starts).  v4: 这老外能活几天？ added third.
+CHATS = [('哈哈哈', 0.2), ('老外加油', 0.8), ('这老外能活几天？', 1.45), ('笑死', 2.15), ('CEO会扫码吗？', 2.85), ('哈哈哈哈哈', 3.6), ('加油！', 4.3), ('他拿的是现金？？', 5.0)]
+
 SHOTS = [('open', 0.0), ('lei', L['002'] - 0.2), ('biao', L['003'] - 0.15), ('logan', L['004'] - 0.15), ('freeze', SCRATCH),
-         ('wide_f', WONDER), ('farm', FARM0), ('apt', APT0), ('apt2', APT2), ('call', CALL0), ('pac', PAC0), ('land', LAND0), ('title', TITLE0),
+         ('wide_f', WONDER), ('biao_f', KICK), ('rewind', BACKUP), ('farm', FARM0), ('apt', APT0), ('apt2', APT2), ('call', CALL0), ('pac', PAC0), ('land', LAND0), ('title', TITLE0),
          ('air', AIR0), ('hero', HERO0), ('siyu', SIYU0), ('hug', HUG0), ('hug2', HUG2), ('hugt', HUGT0), ('ring', RING0), ('umm', UMM0),
-         ('siyu2', SIYU2), ('taxi', TAXI0), ('cash', CASH0), ('load', LOAD0), ('fail', FAIL0), ('plead', PLEAD0), ('taxi2', TAXI2),
+         ('siyu2', SIYU2), ('taxi', TAXI0), ('cash', CASH0), ('load', LOAD0), ('fail', FAIL0), ('cashr', CASHR), ('fail2', FAIL2), ('plead', PLEAD0), ('taxi2', TAXI2),
          ('ring2', RING2), ('scan', SCAN), ('heart', HEART0)]
 
 def shot_at(t):

@@ -7,7 +7,10 @@ const sdk = createRequire(HSK + 'package.json')('microsoft-cognitiveservices-spe
 const AU = '/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene5/audio/'
 const J = JSON.parse(readFileSync(AU + 'lines2.json', 'utf8'))
 const EN = new Set(['063', '075', '076', '079', '089'])
+const ONLY = process.argv.slice(2)   // v4: optional ids
 for (const id of Object.keys(J)) {
+  if (ONLY.length && !ONLY.includes(id)) continue
+  await new Promise(r => setTimeout(r, 3500))
   const cfg = sdk.SpeechConfig.fromSubscription(process.env.AZURE_SPEECH_KEY, process.env.AZURE_SPEECH_REGION)
   cfg.speechRecognitionLanguage = EN.has(id) ? 'en-US' : 'zh-CN'
   const ac = sdk.AudioConfig.fromWavFileInput(readFileSync(AU + id + '.wav'))

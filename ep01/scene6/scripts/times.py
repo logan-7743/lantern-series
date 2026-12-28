@@ -20,8 +20,9 @@ L = {}
 LAUGH0 = 0.0                                 # cage-side, crowd roaring: Lei throws his head back
 HA0 = LAUGH0 + 0.25                          # synthesised belly laugh (not TTS text: TTS reads 哈哈哈哈 as syllables)
 HA_D = 1.05
-L['090'] = HA0 + HA_D + 0.1                 # I like this American!
-SLAP0 = end('090') + 0.05                    # the back slap: Logan staggers
+L['090'] = HA0 + HA_D + 0.1                 # v4: 这个美国人，有种！ (the laugh before it is unchanged)
+CARD_YZ0 = HA0 + 0.7                        # v4: 有种 card, top right over the cage; up 2.5 s, gone on the cut to the slap
+SLAP0 = max(end('090') + 0.05, CARD_YZ0 + 2.5)   # the back slap: Logan staggers
 HAND0 = SLAP0 + 1.15
 L['091'] = HAND0 + 0.25                      # contract, I'll sign. Ten gyms.  (card 合同)
 L['091a'] = end('091') + 0.25
@@ -35,7 +36,7 @@ L['093'] = LIMP0 + 1.0
 LIMPC0 = L['093'] - 0.12                     # closer on him: did we land the client?
 L['094'] = end('093') + 0.25
 PHONE0 = L['094'] - 0.15                     # her phone: the viral video, views spinning, tags
-L['095'] = end('094') + 0.35
+L['095'] = end('094') + 0.65                 # v4: +0.3 so the third tag (#老外差点勒死人) is up 2.5 s
 SMILE0 = L['095'] - 0.15                     # marketing department: very satisfied
 # ---------------- tag 1: the pharmacy
 PHARM0 = end('095') + 0.7
@@ -48,6 +49,7 @@ ICE0 = L['102'] - 0.15                        # counter 假装听懂: 2
 VAN0 = end('102') + 1.0
 FILE0 = VAN0 + 1.2                            # 安守仁：弱点
 L['097'] = FILE0 + 0.45
+PANG3_0 = L['097'] + wt('097', '弱点', 2) - 0.12   # v4: 弱点三：脑子。 on 胖哥 himself (the dossier shot would run 5.7 s otherwise)
 L['098'] = end('097') + 0.3
 VINT0 = L['098'] - 0.15
 L['099'] = end('098') + 0.2
@@ -58,10 +60,10 @@ PANG2_0 = L['099'] + wt('099', '今天') - 0.1
 REX0 = end('099') + 0.6                       # phone rings; wall of screens: the viral video, then frozen on the hologram
 REXF0 = REX0 + 3.0
 L['099b'] = REXF0 + 0.55
-REXF2_0 = L['099b'] + wt('099b', 'Get') - 0.1
-REXF3_0 = L['099b'] + wt('099b', 'Time') - 0.1
+REXW0 = L['099b'] + wt('099b', 'Get') - 0.12     # v4: back to the frozen wall for "Get me his address."
+REXF2_0 = L['099b'] + wt('099b', 'And') - 0.12   # v4: his face again: "And send him a hat. People will take anything if it's free."
 # ---------------- 2 a.m.: the apartment, the envelope
-APT0 = end('099b') + 0.6
+APT0 = end('099b') + 0.55
 BELL = APT0 + 1.5
 MAT0 = APT0 + 2.6                             # nobody there: a gold GFC envelope and a cheap cap on the mat
 DOOR0 = MAT0 + 1.7                            # he looks down the dark hallway
@@ -73,8 +75,8 @@ T_END = ENDC0 + 5.5
 SHOTS = [('laugh', LAUGH0), ('slap', SLAP0), ('hand', HAND0), ('shake', SHAKE0), ('blush', BLUSH0),
          ('siyu', SIYU0), ('limp', LIMP0), ('limpc', LIMPC0), ('phone', PHONE0), ('smile', SMILE0),
          ('pharm', PHARM0), ('ayi', AYI0), ('ice', ICE0),
-         ('van', VAN0), ('file', FILE0), ('vint', VINT0), ('pang', PANG0), ('file2', FILE2_0), ('pang2', PANG2_0),
-         ('rex', REX0), ('rexf', REXF0), ('rexf2', REXF2_0), ('rexf3', REXF3_0),
+         ('van', VAN0), ('file', FILE0), ('pang3', PANG3_0), ('vint', VINT0), ('pang', PANG0), ('file2', FILE2_0), ('pang2', PANG2_0),
+         ('rex', REX0), ('rexf', REXF0), ('rexw', REXW0), ('rexf2', REXF2_0),
          ('apt', APT0), ('mat', MAT0), ('door', DOOR0), ('black', BLACK0), ('title', TITLE0), ('endc', ENDC0)]
 def shot_at(t):
     cur = SHOTS[0]

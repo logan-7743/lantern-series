@@ -4,7 +4,7 @@ import sys, os, json, subprocess
 from PIL import Image, ImageDraw, ImageFont
 subs_p, clean, wav, out = sys.argv[1:5]
 W, H = 1920, 1080
-TMP = '/private/tmp/claude-501/s/204119412458/scratchpad/cs/caps/'
+TMP = os.environ.get('CAPS_TMP', '/private/tmp/claude-501/s/727487045136/scratchpad/ep01s1_v4/caps/')   # per-agent temp folder (v4: no shared temp)
 os.makedirs(TMP, exist_ok=True)
 HEI = '/System/Library/Fonts/STHeiti Medium.ttc'
 SONG = '/System/Library/Fonts/Supplemental/Songti.ttc'

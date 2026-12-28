@@ -37,7 +37,7 @@ K2 = shot('kimp2', t + 0.25)
 t = shot('kch3', K2 + 0.33)
 K3 = shot('kimp3', t + 0.25)
 t = shot('kbuck', K3 + 0.33)
-t = shot('limp', t + 1.0); L['063'] = t + 0.2     # inner voice: calf kicks. the modern game.
+t = shot('limp', t + 1.0); L['063'] = t + 0.2     # inner voice: calf kicks. goddamn calf kicks.  (v4)
 t = shot('limp2', L['063'] + wt('063', 'I') - 0.1)  # punch-in: I hate the modern game.
 # ---------------- Lantern: Siyu scans Biao, the gold ghost of the right straight
 t = shot('siyu1', end('063') + 0.2); L['064'] = t + 0.15
@@ -59,7 +59,7 @@ t = shot('lconf', end('072') + 0.05); L['073'] = t + 0.15
 DN = shot('dance', end('073') + 0.1)            # bear hug + backward shuffle, waltz sting
 t = shot('leidance', DN + 2.3); L['074'] = t + 0.25
 t = shot('danceb', end('074') + 0.1)
-t = shot('yell', t + 0.75); L['075'] = t + 0.08        # DOUBLE LEG, YOU IDIOT!
+t = shot('yell', t + 0.75); L['075'] = t + 0.08        # DOUBLE LEG, YOU DUMBASS!  (v4)
 t = shot('dclose', end('075') + 0.05); L['076'] = t + 0.1  # You speak ENGLISH?!
 t = shot('siyu5', end('076') + 0.1); L['077'] = t + 0.15   # I'm in marketing. card 腿/退
 t = shot('siyu5b', L['077'] + wt('077', '我', 1) - 0.1)

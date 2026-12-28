@@ -2,7 +2,7 @@
  "id": "ep01-scene2",
  "kind": "theater-video",
  "title": "玉米地来的老外 · 第1集 · 第二场 (scene 2)",
- "duration": 96.68,
+ "duration": 98.96,
  "targets": [
   "倒时差",
   "合伙人",
@@ -231,9 +231,9 @@
   {
    "i": 5,
    "s": "安守仁",
-   "zh": "Ummm……老板，你有……那个……叉子吗？",
-   "py": "Ummm… lǎobǎn, nǐ yǒu… nàge… chāzi ma?",
-   "en": "Ummm… boss, do you have… um… a fork?",
+   "zh": "Ummm……老板，请吻……你有叉子吗？",
+   "py": "Ummm… lǎobǎn, qǐng wěn… nǐ yǒu chāzi ma?",
+   "en": "Ummm… boss, please kiss… do you have a fork?",
    "tokens": [
     {
      "t": "Ummm……"
@@ -247,6 +247,14 @@
      "t": "，"
     },
     {
+     "t": "请吻",
+     "p": "qǐng wěn",
+     "e": "please kiss ✗ (he means 请问 qǐng wèn, excuse me)"
+    },
+    {
+     "t": "……"
+    },
+    {
      "t": "你",
      "p": "nǐ",
      "e": "you"
@@ -255,17 +263,6 @@
      "t": "有",
      "p": "yǒu",
      "e": "have"
-    },
-    {
-     "t": "……"
-    },
-    {
-     "t": "那个",
-     "p": "nàge",
-     "e": "um"
-    },
-    {
-     "t": "……"
     },
     {
      "t": "叉子",
@@ -282,23 +279,46 @@
     }
    ],
    "start": 17.9,
-   "end": 22.059,
+   "end": 22.25,
    "en_audio": false
   },
   {
    "i": 6,
    "s": "面馆老板",
-   "zh": "叉子？！没有！这是面馆！",
-   "py": "Chāzi?! Méiyǒu! Zhè shì miànguǎn!",
-   "en": "A fork?! No! This is a noodle shop!",
+   "zh": "吻？！不吻！叉子也没有！",
+   "py": "Wěn?! Bù wěn! Chāzi yě méiyǒu!",
+   "en": "Kiss?! No kissing! No fork either!",
    "tokens": [
+    {
+     "t": "吻",
+     "p": "wěn",
+     "e": "kiss"
+    },
+    {
+     "t": "？！"
+    },
+    {
+     "t": "不",
+     "p": "bù",
+     "e": "not"
+    },
+    {
+     "t": "吻",
+     "p": "wěn",
+     "e": "kiss"
+    },
+    {
+     "t": "！"
+    },
     {
      "t": "叉子",
      "p": "chāzi",
      "e": "fork"
     },
     {
-     "t": "？！"
+     "t": "也",
+     "p": "yě",
+     "e": "either"
     },
     {
      "t": "没有",
@@ -307,32 +327,59 @@
     },
     {
      "t": "！"
-    },
-    {
-     "t": "这",
-     "p": "zhè",
-     "e": "this"
-    },
-    {
-     "t": "是",
-     "p": "shì",
-     "e": "is"
-    },
-    {
-     "t": "面馆",
-     "p": "miànguǎn",
-     "e": "noodle shop"
-    },
-    {
-     "t": "！"
     }
    ],
-   "start": 22.14,
-   "end": 24.458,
+   "start": 22.677,
+   "end": 25.158,
    "en_audio": false
   },
   {
    "i": 7,
+   "s": "面馆老板",
+   "zh": "你怎么不要个奶瓶？",
+   "py": "Nǐ zěnme bú yào ge nǎipíng?",
+   "en": "Why don't you ask for a baby bottle?",
+   "tokens": [
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "you"
+    },
+    {
+     "t": "怎么",
+     "p": "zěnme",
+     "e": "why (how come)"
+    },
+    {
+     "t": "不",
+     "p": "bú",
+     "e": "not"
+    },
+    {
+     "t": "要",
+     "p": "yào",
+     "e": "ask for"
+    },
+    {
+     "t": "个",
+     "p": "ge",
+     "e": "a"
+    },
+    {
+     "t": "奶瓶",
+     "p": "nǎipíng",
+     "e": "baby bottle"
+    },
+    {
+     "t": "？"
+    }
+   ],
+   "start": 25.691,
+   "end": 27.221,
+   "en_audio": false
+  },
+  {
+   "i": 8,
    "s": "安守仁",
    "zh": "谢谢……勺子……老师……",
    "py": "Xièxie… sháozi… lǎoshī…",
@@ -363,12 +410,12 @@
      "t": "……"
     }
    ],
-   "start": 31.77,
-   "end": 35.495,
+   "start": 34.047,
+   "end": 37.772,
    "en_audio": false
   },
   {
-   "i": 8,
+   "i": 9,
    "s": "安守仁",
    "zh": "我……我……马上……睡觉……",
    "py": "Wǒ… wǒ… mǎshàng… shuìjiào…",
@@ -407,12 +454,12 @@
      "t": "……"
     }
    ],
-   "start": 35.73,
-   "end": 39.735,
+   "start": 38.007,
+   "end": 42.012,
    "en_audio": false
   },
   {
-   "i": 9,
+   "i": 10,
    "s": "刘丝雨",
    "zh": "守仁！你醒醒！",
    "py": "Shǒurén! Nǐ xǐngxing!",
@@ -440,12 +487,12 @@
      "t": "！"
     }
    ],
-   "start": 40.97,
-   "end": 42.551,
+   "start": 43.247,
+   "end": 44.828,
    "en_audio": false
   },
   {
-   "i": 10,
+   "i": 11,
    "s": "刘丝雨",
    "zh": "你记得我们只有三十天吗？",
    "py": "Nǐ jìde wǒmen zhǐyǒu sānshí tiān ma?",
@@ -485,12 +532,12 @@
      "t": "？"
     }
    ],
-   "start": 42.601,
-   "end": 44.964,
+   "start": 44.878,
+   "end": 47.241,
    "en_audio": false
   },
   {
-   "i": 11,
+   "i": 12,
    "s": "安守仁",
    "zh": "我醒着！我……算过了。",
    "py": "Wǒ xǐngzhe! Wǒ… suàn guò le.",
@@ -526,12 +573,12 @@
      "t": "。"
     }
    ],
-   "start": 45.08,
-   "end": 47.58,
+   "start": 47.357,
+   "end": 49.857,
    "en_audio": false
   },
   {
-   "i": 12,
+   "i": 13,
    "s": "安守仁",
    "zh": "我们的钱，只够烧三十天。",
    "py": "Wǒmen de qián, zhǐ gòu shāo sānshí tiān.",
@@ -574,12 +621,12 @@
      "t": "。"
     }
    ],
-   "start": 47.6,
-   "end": 50.809999999999995,
+   "start": 49.877,
+   "end": 53.086999999999996,
    "en_audio": false
   },
   {
-   "i": 13,
+   "i": 14,
    "s": "刘丝雨",
    "zh": "所以我们需要一个大客户。",
    "py": "Suǒyǐ wǒmen xūyào yí ge dà kèhù.",
@@ -620,12 +667,12 @@
      "t": "。"
     }
    ],
-   "start": 50.83,
-   "end": 52.656,
+   "start": 53.107,
+   "end": 54.933,
    "en_audio": false
   },
   {
-   "i": 14,
+   "i": 15,
    "s": "刘丝雨",
    "zh": "铁拳健身，全国两百家店。",
    "py": "Tiěquán Jiànshēn, quánguó liǎngbǎi jiā diàn.",
@@ -668,12 +715,12 @@
      "t": "。"
     }
    ],
-   "start": 52.706,
-   "end": 55.238,
+   "start": 54.983,
+   "end": 57.515,
    "en_audio": false
   },
   {
-   "i": 15,
+   "i": 16,
    "s": "刘丝雨",
    "zh": "雷总想给两百家店，每家都配一个AI教练。",
    "py": "Léi zǒng xiǎng gěi liǎngbǎi jiā diàn, měi jiā dōu pèi yí ge AI jiàoliàn.",
@@ -734,12 +781,12 @@
      "t": "。"
     }
    ],
-   "start": 55.38,
-   "end": 59.346,
+   "start": 57.657,
+   "end": 61.623,
    "en_audio": false
   },
   {
-   "i": 16,
+   "i": 17,
    "s": "安守仁",
    "zh": "那就用\"灯\"。给它看一个人十秒钟，",
    "py": "Nà jiù yòng \"Dēng\". Gěi tā kàn yí ge rén shí miǎozhōng,",
@@ -800,12 +847,12 @@
      "t": "，"
     }
    ],
-   "start": 59.4,
-   "end": 63.281,
+   "start": 61.677,
+   "end": 65.558,
    "en_audio": false
   },
   {
-   "i": 17,
+   "i": 18,
    "s": "安守仁",
    "zh": "它就能算出这个人下一步要做什么。",
    "py": "tā jiù néng suàn chū zhège rén xià yí bù yào zuò shénme.",
@@ -860,12 +907,12 @@
      "t": "。"
     }
    ],
-   "start": 63.331,
-   "end": 67.16000000000001,
+   "start": 65.608,
+   "end": 69.437,
    "en_audio": false
   },
   {
-   "i": 18,
+   "i": 19,
    "s": "面馆老板",
    "zh": "……这是什么东西？",
    "py": "… Zhè shì shénme dōngxi?",
@@ -898,12 +945,12 @@
      "t": "？"
     }
    ],
-   "start": 67.18,
-   "end": 68.51,
+   "start": 69.457,
+   "end": 70.787,
    "en_audio": false
   },
   {
-   "i": 19,
+   "i": 20,
    "s": "安守仁",
    "zh": "严格来说，它是一个动作基础模型……再加上一点点——",
    "py": "Yángé lái shuō, tā shì yí ge dòngzuò jīchǔ móxíng… zài jiā shàng yìdiǎndiǎn—",
@@ -959,12 +1006,12 @@
      "t": "——"
     }
    ],
-   "start": 68.53,
-   "end": 71.822,
+   "start": 70.807,
+   "end": 74.099,
    "en_audio": true
   },
   {
-   "i": 20,
+   "i": 21,
    "s": "刘丝雨",
    "zh": "说人话。",
    "py": "Shuō rénhuà.",
@@ -984,12 +1031,12 @@
      "t": "。"
     }
    ],
-   "start": 71.842,
-   "end": 72.842,
+   "start": 74.119,
+   "end": 75.119,
    "en_audio": false
   },
   {
-   "i": 21,
+   "i": 22,
    "s": "安守仁",
    "zh": "……它能看见未来。",
    "py": "… Tā néng kànjiàn wèilái.",
@@ -1022,12 +1069,12 @@
      "t": "。"
     }
    ],
-   "start": 72.862,
-   "end": 74.899,
+   "start": 75.139,
+   "end": 77.176,
    "en_audio": false
   },
   {
-   "i": 22,
+   "i": 23,
    "s": "刘丝雨",
    "zh": "哇……家人们一定会喜欢的！这个要上热搜！",
    "py": "Wā… jiārénmen yídìng huì xǐhuan de! Zhège yào shàng rèsōu!",
@@ -1088,12 +1135,12 @@
      "t": "！"
     }
    ],
-   "start": 75.093,
-   "end": 78.802,
+   "start": 77.37,
+   "end": 81.079,
    "en_audio": false
   },
   {
-   "i": 23,
+   "i": 24,
    "s": "刘丝雨",
    "zh": "很好。明天你去讲。用中文。我全程拍。",
    "py": "Hěn hǎo. Míngtiān nǐ qù jiǎng. Yòng Zhōngwén. Wǒ quánchéng pāi.",
@@ -1162,12 +1209,12 @@
      "t": "。"
     }
    ],
-   "start": 78.823,
-   "end": 82.82300000000001,
+   "start": 81.1,
+   "end": 85.10000000000001,
    "en_audio": false
   },
   {
-   "i": 24,
+   "i": 25,
    "s": "安守仁",
    "zh": "听懂了！没问题！……我现在要死了。",
    "py": "Tīng dǒng le! Méi wèntí! … Wǒ xiànzài yào sǐ le.",
@@ -1216,12 +1263,12 @@
      "t": "。"
     }
    ],
-   "start": 82.843,
-   "end": 86.74300000000001,
+   "start": 85.12,
+   "end": 89.02000000000001,
    "en_audio": false
   },
   {
-   "i": 25,
+   "i": 26,
    "s": "面馆老板",
    "zh": "啊？！要不要叫救护车？！",
    "py": "Á?! Yào bu yào jiào jiùhùchē?!",
@@ -1254,12 +1301,12 @@
      "t": "？！"
     }
    ],
-   "start": 86.763,
-   "end": 88.753,
+   "start": 89.04,
+   "end": 91.03,
    "en_audio": false
   },
   {
-   "i": 26,
+   "i": 27,
    "s": "刘丝雨",
    "zh": "不用。他是说他累死了。",
    "py": "Bú yòng. Tā shì shuō tā lèi sǐ le.",
@@ -1302,8 +1349,8 @@
      "t": "。"
     }
    ],
-   "start": 88.773,
-   "end": 91.437,
+   "start": 91.05,
+   "end": 93.714,
    "en_audio": false
   }
  ]

@@ -5,7 +5,7 @@ import numpy as np
 E = '/Users/loganbishop/Documents/Personal/lantern-series/ep01/'
 AU = E + 'scene3/audio/'; OUT = E + 'scene3/audio/'
 SR = 48000
-IDS = ['029', '030', '031', '031a', '031b', '032a', '032b', '032c', '033', '033a', '037', '039', '040', '041', '041a', '041b', '041c', '042', '043', '044a', '044b', '045a']
+IDS = ['029', '030', '031', '031a', '031b', '031c', '032a', '032b', '032c', '033', '033a', '037', '039', '040', '041', '041a', '041b', '041c', '042', '043', '044a', '044b', '045c', '045a']
 MAXGAP = {'031': 0.4, '031a': 0.32, '031b': 0.4, '037': 0.42, '041a': 0.38, '030': 0.34, '042': 0.32, '045a': 0.34}   # comic beats keep a longer pause
 DEF_GAP = 0.24; TEMPO = 1.04; LEAD = 0.04; TAIL = 0.12
 J = json.load(open(AU + 'lines.json'))

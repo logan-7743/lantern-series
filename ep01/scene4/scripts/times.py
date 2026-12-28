@@ -28,7 +28,8 @@ CIRC0 = end('048') + 0.25                     # two-shot: Lei circles in and ins
 L['049'] = CIRC0 + 0.35
 POV0 = L['049'] + wt('049', '一个') - 0.08     # his eyes: the glasses
 POV2_0 = L['049'] + wt('049', '要') - 0.08     # ...the corduroy jacket
-FOLDQ0 = L['049'] + wt('049', '你') - 0.1      # "what do you know about MMA?"
+GRAN0 = L['049'] + wt('049', '就') - 0.1       # v4: "my grandmother could make you cry" over Logan (closed mouth)
+FOLDQ0 = L['049'] + wt('049', '你', 2) - 0.1   # "what do you know about MMA?" (v4: third 你 of the line)
 LAUGH0 = end('049') + 0.1                     # coaches in the doorway burst out laughing
 L['049x'] = LAUGH0 + 0.12
 L['049y'] = LAUGH0 + 0.5
@@ -43,7 +44,9 @@ JAW0 = L['049b'] + wt('049b', 'That') - 0.08       # the coaches' jaws drop
 CALM2_0 = L['049b'] + wt('049b', 'Illegal') - 0.08 # punch-in on Logan
 FOLD0 = end('049b') + 0.2                     # Lei: nicely said... but anyone can talk
 L['049c'] = FOLD0 + 0.3
-CALM3_0 = end('049c') + 0.15                  # Logan: I train every day (first perfect sentence: gold sparkle)
+FOLDB0 = L['049c'] + wt('049c', '可是') - 0.1  # v4: punch-in on 可是嘴炮..., the 嘴炮 card pops with it
+ZUIPAO_T = FOLDB0 + 0.04
+CALM3_0 = max(end('049c') + 0.15, ZUIPAO_T + 2.6)                  # Logan: I train every day (first perfect sentence: gold sparkle)
 L['050'] = CALM3_0 + 0.3
 SLOOK0 = L['050'] + wt('050', '柔术') - 0.1    # Siyu glances up, surprised
 CALM4_0 = L['050'] + wt('050', '还有') - 0.08
@@ -51,7 +54,9 @@ FOLD2_0 = end('050') + 0.3                    # Lei: I don't read slide decks. P
 L['051'] = FOLD2_0 + 0.25
 POINT0 = L['051'] + wt('051', '明天') - 0.12   # he points through the glass at the cage
 L['053'] = end('051') + 0.25
-BSTARE0 = L['053'] + wt('053', '三') - 0.1     # Biao stops hitting the bag and turns to stare (card)
+BSTARE0 = L['053'] + wt('053', '三') - 0.25   # (v4: 0.15 s earlier so the card gets 2.5 s before the threat cut)
+THREAT0 = L['053'] + wt('053', '撑', 1) - 0.12  # v4: "if you don't, call your own ambulance" on Lei's ECU
+    # Biao stops hitting the bag and turns to stare (card)
 # ---------------- outside on the steps
 EXT0 = end('053') + 0.4                       # establishing beat (user note: the cut to the steps was abrupt): the two walk out, golden hour
 SST0 = EXT0 + 1.9
@@ -61,7 +66,9 @@ L['056'] = LST0 + 0.25
 SST2_0 = end('056') + 0.15
 L['057'] = SST2_0 + 0.2
 # ---------------- 第三天: the Iron Fist cage, packed
-PACKED0 = end('057') + 0.45                   # card 第三天 over the packed cage
+L['057b'] = end('057') + 0.2                  # v4: "if he makes you cry, even more people watch" (starts on Siyu)
+LST2_0 = L['057b'] + wt('057b', '看') - 0.15   # v4: cut to Logan's face
+PACKED0 = end('057b') + 0.55                   # card 第三天 over the packed cage
 CNERD0 = PACKED0 + 2.7                        # Logan in the cage, glasses + jacket, steely
 L['058'] = CNERD0 + 0.35
 HAND0 = L['058'] + wt('058', 'Or') - 0.62      # insert: glasses handed to Siyu without looking
@@ -72,18 +79,19 @@ LBROW0 = REVEAL0 + 1.8                        # Lei raises an eyebrow (cold-open
 BFREEZE0 = LBROW0 + 1.0                       # Biao stops bouncing for one frame
 LPOINT0 = BFREEZE0 + 1.15                     # trash talk: 打开!
 L['058a'] = LPOINT0 + 0.3
-LPOINT2_0 = L['058a'] + wt('058a', '打开') - 0.1   # punch-in on OPEN!
-BCONF0 = end('058a') + 0.2                    # ...like a door?
-L['058b'] = BCONF0 + 0.35
-SCAGE0 = end('058b') + 0.2                    # Siyu: he says he'll beat you. ...probably.
+LPOINT2_0 = L['058a'] + wt('058a', '干') - 0.1   # punch-in on 干你! (v4)
+QUIET0 = L['058a'] + speech_end('058a') + 0.05  # v4: the whole gym goes quiet
+BCONF0 = end('058a') + 0.6                    # v4: ...you're going to WHAT?!
+L['058b'] = BCONF0 + 0.5
+SCAGE0 = end('058b') + 0.45                    # Siyu: he says he'll beat you. ...probably.
 L['058c'] = SCAGE0 + 0.3
 SCAGE2_0 = L['058c'] + wt('058c', '应该') - 0.15  # punch-in: ...probably.
 T_END = end('058c') + 1.3
 
-SHOTS = [('up', UP0), ('circ', CIRC0), ('pov', POV0), ('pov2', POV2_0), ('foldq', FOLDQ0), ('laugh', LAUGH0), ('ecu', ECU0), ('ecu2', ECU2_0),
-         ('calm', CALM0), ('calmb', CALMB0), ('diag', DIAG0), ('jaw', JAW0), ('calm2', CALM2_0), ('fold', FOLD0), ('calm3', CALM3_0), ('slook', SLOOK0),
-         ('calm4', CALM4_0), ('fold2', FOLD2_0), ('point', POINT0), ('bstare', BSTARE0),
-         ('ext', EXT0), ('sst', SST0), ('lst', LST0), ('sst2', SST2_0),
+SHOTS = [('up', UP0), ('circ', CIRC0), ('pov', POV0), ('pov2', POV2_0), ('gran', GRAN0), ('foldq', FOLDQ0), ('laugh', LAUGH0), ('ecu', ECU0), ('ecu2', ECU2_0),
+         ('calm', CALM0), ('calmb', CALMB0), ('diag', DIAG0), ('jaw', JAW0), ('calm2', CALM2_0), ('fold', FOLD0), ('foldb', FOLDB0), ('calm3', CALM3_0), ('slook', SLOOK0),
+         ('calm4', CALM4_0), ('fold2', FOLD2_0), ('point', POINT0), ('bstare', BSTARE0), ('threat', THREAT0),
+         ('ext', EXT0), ('sst', SST0), ('lst', LST0), ('sst2', SST2_0), ('lst2', LST2_0),
          ('packed', PACKED0), ('cnerd', CNERD0), ('hand', HAND0), ('toss', TOSS0), ('fair', FAIR0), ('reveal', REVEAL0), ('lbrow', LBROW0),
          ('bfreeze', BFREEZE0), ('lpoint', LPOINT0), ('lpoint2', LPOINT2_0), ('bconf', BCONF0), ('scage', SCAGE0), ('scage2', SCAGE2_0)]
 

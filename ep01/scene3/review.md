@@ -211,3 +211,77 @@ Checks run:
   - Fix: `prep_patches.py` now feathers `_open` patches by about 1.5 source px. pitch_open, shady_open, thumbs_open and finger_open were regenerated at medium quality and are never upscaled (the old ones are in `gen/crops/lowq/`).
   - Checked at 2x nearest-neighbour (`qc/fix2/mouth_open.png`): the lower lip is crisp. 雷总's, 丝雨's and 胖哥's patches use the same new feather.
 - Re-rendered: scene3.mp4 / scene3.clean.mp4, 89.07 s, 1080p24. Scene 3 image spend is now **$3.74** (+$0.33 for the medium patches).
+
+# v4 pass (Dec 27): TV-14 script rows 31, 31c, 45c
+
+Applied the three [v4] rows of `ep01-script.md` (DRAFT v4) that fall in this scene (beats 28–45a). No other line, drawing or voice changed. No new drawings; image spend $0.00. Runtime 95.50 s → **101.83 s** (2444 frames, 50 shots; v3 had 47).
+
+v3 outputs are kept beside the new ones as `scene3.v3.mp4`, `scene3.v3.clean.mp4`, `scene3.v3.clean.noaudio.mp4`, `scene3.v3.subs.json`, `audio/scene3.v3.wav`. Edited scripts have `.bak_v3` copies. Replaced audio (031 mp3/wav, lines.json, lines2.json) is in `audio/v3_replaced/`. Rebuild with `scripts/build_v4.sh` (under the render lock).
+
+## What changed
+
+| time (v4) | row | change |
+|---|---|---|
+| 9.77–14.75 | 31 | New take, same voice and settings (Davis DragonHD, rate −12%, pitched down ~7%, speakerphone EQ): "I don't give a damn about the American. I want the MODEL. Get me its weights." 0.48 s longer than v3. Caption: 我才不管那个美国人。… The cut to the skybox still lands on "I want" (now 11.86); the ring taps still land on MODEL and weights. |
+| 22.34–24.99 | 31b (sigh) | Skybox sigh shot is 2.65 s (was 2.60). The 权重/体重 card now pops 0.12 s after the cut (was 0.6 s), so it is on screen 2.5 s (it was 2.0 s). The click and the dead-line beeps moved off this shot. |
+| 24.99–27.72 | 31c NEW | The two spies (existing look-at-each-other two-shot, `v_int` + look patches), slow push-in, nobody in frame speaks. Rex over the speakerphone, line 25.29–27.57: "I am surrounded by goddamn idiots." Caption 我身边全是他妈的白痴。 |
+| 27.72–28.77 | 31c "then the click" NEW | Insert of the existing phone drawing (`van_phone`). On the click (27.94) the code-drawn call screen flips from 通话中 00:18 (green) to 通话结束 00:18 (red, bars flat, button grey). Two dead-line beeps, then the cut to 第二天. |
+| 93.08–93.95 | 45b | Gasp shot as before, now 0.87 s before the word. |
+| 93.95–96.65 | 45c NEW | Hard punch-in on the same sparkly-eyed drawing (`lei_wow`) on the word; 雷总: 卧槽。 at 94.03–94.57. CARD 卧槽 · wòcào · "holy sh—" + red "rude" tag, top left, 93.99–96.65 (2.65 s), same design as the Ep 2 card. Small thump, card pop and chime. |
+| 96.65 → end | 45a, final hold | Unchanged, 6.33 s later. |
+
+## Voices
+
+- **031 / 031c (Rex):** same voice entry and settings as v3. The HD voice differs on every call. Take 1 of 031 was heard by whisper as "Give me its weights", so it was regenerated; take 2 reads back as scripted and is the one used (take 1 kept as `audio/audition/v4_031_take1_sttGive.mp3`).
+- **045c (雷总):** Yunjian, pitch −6%, `serious` 1.3, rate −10%: the same settings as his other lines in this scene. The reading is forced to wò cào with a phoneme tag (`wo 4 cao 4`), since the dictionary reading of 槽 is cáo. Three takes were made (serious / no style / cheerful); all read back as 我操 (= the same sound as 卧槽). Measured pitch: serious about 130 → 185 Hz, cheerful about 200 → 270 Hz, no-style about 105 Hz with the second syllable unvoiced to the tracker. I used the serious take because it sits in his normal range. The other two are `audio/audition/v4_045c_c.mp3` and `v4_045c_n.mp3`; swap with `scripts/pick045c.py c` after putting the takes back.
+- Mouths: 31c is a phone voice over two silent spies; 45c is held on a drawing whose mouth is already wide open. No new mouth patch, no lip movement on either line.
+
+## Review (frames looked at: `qc/v4/sheet_all.jpg`, `fix_van.jpg`, `fix_wow.jpg`)
+
+- Video and audio streams both 101.83 s. Subs: 25 cues (was 23).
+- New shots: spies two-shot has two people, four hands, seeds in the same hand as before; no card over a face (a first version carried the 权重/体重 card across the cut and it covered 胖哥's face; fixed by keeping the card on the skybox shot). Phone insert: text crisp, inside the screen, matches the first phone shot's layout; the call timer continues from the first phone shot (00:18).
+- 卧槽 card clear of his face and both hands; caption sits on his chest.
+- Holds: longest new hold 2.73 s. Cards: 权重/体重 2.5 s, 卧槽 2.65 s.
+- The punch-in on 卧槽 is a cut between two zooms of one drawing; kept deliberately because it is on the emphasis word (the qc-lessons exception).
+- Audio, by transcription and measurement only (I cannot hear): whisper on the final file returns all three new lines as scripted (卧槽 as 我操, same sound). −15.8 LUFS, peak −1.5 dBFS, FX 4.5 dB under speech as before. Unchanged lines are byte-identical wavs from the same mp3s.
+
+## Departures from the script / brief
+
+1. Row 31c says the spies are "nodding at each other, pleased with 80kg". The only existing two-shot has them looking at each other with 胖哥 frowning; nobody nods. No "pleased" drawing exists and none was made.
+2. "Then the click" is shown on a 1.05 s phone insert (existing drawing, code screen) instead of over the spies, so the hang-up is visible.
+3. The 权重/体重 card comes in 0.5 s earlier than in v3 so that it reaches 2.5 s without covering the spies.
+
+## Weak spots
+
+- 31c: the spies read as suspicious, not pleased. A whole-face expression patch on 胖哥 would fix it (about $0.07, medium).
+- About 0.9 s of near-silence on Rex's back between the end of the sigh (24.1) and the cut to the spies (24.99).
+- 45c: no lip movement; the word plays over a held open mouth.
+- Carried over from v3: everything in section 4 above.
+
+## Listen to
+
+- 9.8–14.8: Rex's new line (new take of an HD voice; check it still sounds like the same man, and that "Get me" is clear).
+- 25.3–27.6: "I am surrounded by goddamn idiots." through the speakerphone EQ.
+- 94.0–94.6: 卧槽。 Is the low, flat `serious` take right after a sparkly gasp, or should it be the excited one?
+- 27.9: click and beeps now sit on the phone insert.
+
+## Shot boundaries, v3 → v4 (for the score)
+
+| shot | v3 start | v4 start | shift |
+|---|---|---|---|
+| van … phone (0.00–9.12) | same | same | 0 |
+| sky | 11.66 | 11.86 | +0.21 |
+| vint2 | 14.42 | 14.90 | +0.48 |
+| pang2 | 16.73 | 17.20 | +0.48 |
+| shou2 | 18.62 | 19.10 | +0.48 |
+| file | 19.67 | 20.15 | +0.48 |
+| sigh | 21.86 | 22.34 | +0.48 |
+| vint3 (new) | – | 24.99 | |
+| hang (new) | – | 27.72 | |
+| ext (第二天) | 24.46 | 28.77 | +4.31 |
+| every shot from siyust to wow | v3 | v3 + 4.31 | +4.31 |
+| wow | 88.78 | 93.08 | +4.31 |
+| wowc (new) | – | 93.95 | |
+| siyu45 | 90.33 | 96.65 | +6.33 |
+| final | 92.91 | 99.23 | +6.33 |
+| END | 95.50 | 101.83 | +6.33 |
