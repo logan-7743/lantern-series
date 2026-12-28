@@ -1,0 +1,15 @@
+[
+ ["02", "si", "今天星期五。|350|他要是来了，|120|你就说两个字。", {}],
+ ["03", "an", "不卖。|320|四声。", {}],
+ ["04", "si", "对。|300|别说“不买”。|380|也别说“我爱你”。", {}],
+ ["06", "rex", "Friday, kid.|450|Here's what I'm gonna do for you.|550|Nine thousand, nine hundred ninety-nine.|550|I went up.", {"en": true, "rate": "-10%"}],
+ ["07", "an", "不卖。", {}],
+ ["08", "an", "And here's your free hat back.", {"en": true}],
+ ["10", "rex", "Nobody gives the hat back.", {"en": true, "rate": "-14%"}],
+ ["11", "rex", "Okay.|450|Boys?|500|Get me the lamp.|450|And break something he needs.", {"en": true, "rate": "-12%"}],
+ ["13", "si", "守仁？|250|他们是谁？|550|那个人为什么拿着秤？", {}],
+ ["14", "pang", "老板要你的weights。|450|上秤。", {"rate": "-6%", "nosil": true}],
+ ["16", "shou", "我帮你拿。", {"rate": "+2%"}],
+ ["17", "an", "谢谢。", {}],
+ ["18", "shou", "不客气。", {"rate": "+2%"}]
+]

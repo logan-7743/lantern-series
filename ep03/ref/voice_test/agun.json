@@ -1,0 +1,80 @@
+{
+ "voice": "zh-CN-YunjieNeural",
+ "text": "让开，废物。",
+ "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"zh-CN\"><voice name=\"zh-CN-YunjieNeural\"><mstts:silence type=\"Sentenceboundary-exact\" value=\"0ms\"/><mstts:silence type=\"Tailing-exact\" value=\"80ms\"/><prosody rate=\"+8%\" pitch=\"+0%\">让开，废物。</prosody></voice></speak>",
+ "dur": 1.409,
+ "words": [
+  [
+   0.05,
+   0.485,
+   "让开"
+  ],
+  [
+   0.634,
+   0.485,
+   "废物"
+  ]
+ ],
+ "visemes": [
+  [
+   0.05,
+   0
+  ],
+  [
+   0.094,
+   15
+  ],
+  [
+   0.171,
+   2
+  ],
+  [
+   0.204,
+   20
+  ],
+  [
+   0.259,
+   20
+  ],
+  [
+   0.326,
+   2
+  ],
+  [
+   0.48,
+   4
+  ],
+  [
+   0.535,
+   0
+  ],
+  [
+   0.634,
+   18
+  ],
+  [
+   0.755,
+   4
+  ],
+  [
+   0.822,
+   6
+  ],
+  [
+   0.888,
+   7
+  ],
+  [
+   0.954,
+   7
+  ],
+  [
+   1.009,
+   7
+  ],
+  [
+   1.119,
+   0
+  ]
+ ]
+}

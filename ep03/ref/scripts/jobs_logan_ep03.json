@@ -1,0 +1,13 @@
+[
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep03/ref/logan_ep03.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep03/ref/prompts/logan_ep03.prompt.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep03/ref/rejected/logan_ep03_try1_no_bruise.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep03/ref/logan_ep03_hurt.png"
+  ],
+  "fidelity": "high"
+ }
+]

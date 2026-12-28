@@ -1,0 +1,23 @@
+[
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep03/ref/logan_ep03_hurt.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep03/ref/prompts/logan_ep03_hurt.prompt.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep03/ref/logan_ep03.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep03/ref/dashan_size.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep03/ref/prompts/dashan_size.prompt.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep03/ref/dashan.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep03/ref/logan_ep03.png"
+  ],
+  "fidelity": "high"
+ }
+]

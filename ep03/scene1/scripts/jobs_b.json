@@ -1,0 +1,96 @@
+[
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep03/scene1/gen/rex_close.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep03/scene1/prompts/rex_close.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene6/gen/rex_face.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep02/scene3/gen/rex_cold.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep03/scene1/gen/four.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep03/scene1/prompts/four.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep03/ref/garage.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep03/ref/dashan.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep03/ref/agun.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/gen/sheet_spies.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep03/ref/dashan_size.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep03/scene1/gen/fat_scale.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep03/scene1/prompts/fat_scale.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/gen/sheet_spies.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep02/scene3/gen/spies.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep03/ref/garage.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep03/scene1/gen/scale_down.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep03/scene1/prompts/scale_down.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep03/ref/garage.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/gen/sheet_spies.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep03/scene1/gen/glasses_hold.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep03/scene1/prompts/glasses_hold.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep03/ref/logan_ep03.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep03/ref/garage.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep03/scene1/gen/thin_take.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep03/scene1/prompts/thin_take.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/gen/sheet_spies.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep02/scene3/gen/spies.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep03/ref/garage.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep03/scene1/gen/logan_look.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep03/scene1/prompts/logan_look.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep03/ref/logan_ep03.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep03/ref/garage.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep03/scene1/gen/thin_hold.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep03/scene1/prompts/thin_hold.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/gen/sheet_spies.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep02/scene3/gen/spies.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep03/ref/garage.png"
+  ],
+  "fidelity": "high"
+ }
+]
