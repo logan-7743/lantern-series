@@ -1,0 +1,1342 @@
+{
+ "summary": {
+  "v3": {
+   "f0_min": 85,
+   "f0_max": 286,
+   "pitch_range_st": 21.0,
+   "f0_sd_st": 6.5,
+   "level_min": -34.4,
+   "level_max": -18.0,
+   "level_range_db": 16.4,
+   "mean_within_line_range_st": 10.3
+  },
+  "liam": {
+   "f0_min": 99,
+   "f0_max": 216,
+   "pitch_range_st": 13.5,
+   "f0_sd_st": 3.6,
+   "level_min": -27.8,
+   "level_max": -12.0,
+   "level_range_db": 15.8,
+   "mean_within_line_range_st": 11.6,
+   "median_pitch_corr": 0.94,
+   "median_level_corr": 0.95,
+   "corr_of_line_medians_with_v3": 0.54
+  },
+  "harry": {
+   "f0_min": 76,
+   "f0_max": 229,
+   "pitch_range_st": 19.1,
+   "f0_sd_st": 6.2,
+   "level_min": -28.0,
+   "level_max": -18.4,
+   "level_range_db": 9.6,
+   "mean_within_line_range_st": 10.8,
+   "median_pitch_corr": 0.95,
+   "median_level_corr": 0.94,
+   "corr_of_line_medians_with_v3": 0.81
+  }
+ },
+ "takes": {
+  "v3:s1r03": {
+   "file": "s1r03.mp3",
+   "dur": 2.16,
+   "speech": 1.54,
+   "pauses": [
+    0.31
+   ],
+   "f0_med": 122,
+   "range_st": 13.5,
+   "sd_st": 4.53,
+   "final_st": 0.3,
+   "loud_range_db": 19.9,
+   "rms_db": -21.4
+  },
+  "liam_s1r03": {
+   "file": "liam_s1r03.mp3",
+   "dur": 2.18,
+   "speech": 1.53,
+   "pauses": [
+    0.31
+   ],
+   "f0_med": 110,
+   "range_st": 8.4,
+   "sd_st": 3.45,
+   "final_st": -0.6,
+   "loud_range_db": 16.1,
+   "rms_db": -20.6
+  },
+  "v3:s1r07": {
+   "file": "s1r07.mp3",
+   "dur": 1.6,
+   "speech": 0.44,
+   "pauses": [],
+   "f0_med": 95,
+   "range_st": 3.8,
+   "sd_st": 1.37,
+   "final_st": -1.3,
+   "loud_range_db": 15.7,
+   "rms_db": -22.6
+  },
+  "liam_s1r07": {
+   "file": "liam_s1r07.mp3",
+   "dur": 1.63,
+   "speech": 0.42,
+   "pauses": [],
+   "f0_med": 177,
+   "range_st": 6.3,
+   "sd_st": 2.75,
+   "final_st": -3.2,
+   "loud_range_db": 17.8,
+   "rms_db": -12.0
+  },
+  "v3:s1r08": {
+   "file": "s1r08.mp3",
+   "dur": 1.92,
+   "speech": 1.76,
+   "pauses": [],
+   "f0_med": 112,
+   "range_st": 11.1,
+   "sd_st": 4.13,
+   "final_st": -6.5,
+   "loud_range_db": 22.6,
+   "rms_db": -26.7
+  },
+  "liam_s1r08": {
+   "file": "liam_s1r08.mp3",
+   "dur": 1.95,
+   "speech": 1.72,
+   "pauses": [],
+   "f0_med": 102,
+   "range_st": 9.5,
+   "sd_st": 3.5,
+   "final_st": -5.5,
+   "loud_range_db": 24.5,
+   "rms_db": -19.4
+  },
+  "v3:s1r17": {
+   "file": "s1r17.mp3",
+   "dur": 2.0,
+   "speech": 1.44,
+   "pauses": [
+    0.34
+   ],
+   "f0_med": 89,
+   "range_st": 6.2,
+   "sd_st": 2.69,
+   "final_st": -0.7,
+   "loud_range_db": 24.7,
+   "rms_db": -29.2
+  },
+  "liam_s1r17": {
+   "file": "liam_s1r17.mp3",
+   "dur": 2.04,
+   "speech": 1.35,
+   "pauses": [
+    0.38
+   ],
+   "f0_med": 123,
+   "range_st": 8.3,
+   "sd_st": 3.32,
+   "final_st": -2.7,
+   "loud_range_db": 19.4,
+   "rms_db": -18.1
+  },
+  "v3:s2r10": {
+   "file": "s2r10.mp3",
+   "dur": 4.24,
+   "speech": 4.07,
+   "pauses": [
+    0.45,
+    0.93
+   ],
+   "f0_med": 163,
+   "range_st": 16.6,
+   "sd_st": 5.86,
+   "final_st": -1.2,
+   "loud_range_db": 18.5,
+   "rms_db": -21.7
+  },
+  "liam_s2r10": {
+   "file": "liam_s2r10.mp3",
+   "dur": 4.27,
+   "speech": 4.02,
+   "pauses": [
+    0.44,
+    0.93
+   ],
+   "f0_med": 132,
+   "range_st": 13.5,
+   "sd_st": 5.17,
+   "final_st": 0.3,
+   "loud_range_db": 19.2,
+   "rms_db": -18.9
+  },
+  "v3:s2r12": {
+   "file": "s2r12.mp3",
+   "dur": 4.48,
+   "speech": 4.31,
+   "pauses": [
+    0.45,
+    0.43
+   ],
+   "f0_med": 143,
+   "range_st": 15.1,
+   "sd_st": 5.58,
+   "final_st": -6.9,
+   "loud_range_db": 20.5,
+   "rms_db": -20.5
+  },
+  "liam_s2r12": {
+   "file": "liam_s2r12.mp3",
+   "dur": 4.5,
+   "speech": 4.34,
+   "pauses": [
+    0.53,
+    0.59
+   ],
+   "f0_med": 163,
+   "range_st": 16.2,
+   "sd_st": 5.41,
+   "final_st": -6.4,
+   "loud_range_db": 24.8,
+   "rms_db": -19.6
+  },
+  "v3:s2r15": {
+   "file": "s2r15.mp3",
+   "dur": 2.8,
+   "speech": 2.66,
+   "pauses": [
+    0.18
+   ],
+   "f0_med": 103,
+   "range_st": 14.5,
+   "sd_st": 5.83,
+   "final_st": -5.1,
+   "loud_range_db": 22.2,
+   "rms_db": -24.0
+  },
+  "liam_s2r15": {
+   "file": "liam_s2r15.mp3",
+   "dur": 2.83,
+   "speech": 2.7,
+   "pauses": [
+    0.46
+   ],
+   "f0_med": 127,
+   "range_st": 17.7,
+   "sd_st": 6.74,
+   "final_st": -7.5,
+   "loud_range_db": 24.8,
+   "rms_db": -22.0
+  },
+  "v3:s3r04": {
+   "file": "s3r04.mp3",
+   "dur": 3.2,
+   "speech": 3.09,
+   "pauses": [
+    0.73
+   ],
+   "f0_med": 286,
+   "range_st": 12.0,
+   "sd_st": 5.1,
+   "final_st": 0.9,
+   "loud_range_db": 21.6,
+   "rms_db": -18.6
+  },
+  "liam_s3r04": {
+   "file": "liam_s3r04.mp3",
+   "dur": 3.2,
+   "speech": 3.06,
+   "pauses": [
+    0.78
+   ],
+   "f0_med": 122,
+   "range_st": 18.9,
+   "sd_st": 6.97,
+   "final_st": 3.8,
+   "loud_range_db": 18.6,
+   "rms_db": -20.8
+  },
+  "v3:s3r08": {
+   "file": "s3r08.mp3",
+   "dur": 1.84,
+   "speech": 1.61,
+   "pauses": [
+    0.38
+   ],
+   "f0_med": 262,
+   "range_st": 10.2,
+   "sd_st": 3.61,
+   "final_st": -1.6,
+   "loud_range_db": 16.5,
+   "rms_db": -18.0
+  },
+  "liam_s3r08": {
+   "file": "liam_s3r08.mp3",
+   "dur": 1.86,
+   "speech": 1.61,
+   "pauses": [
+    0.34
+   ],
+   "f0_med": 170,
+   "range_st": 12.2,
+   "sd_st": 4.33,
+   "final_st": -2.7,
+   "loud_range_db": 17.0,
+   "rms_db": -17.7
+  },
+  "v3:s3r12": {
+   "file": "s3r12.mp3",
+   "dur": 4.0,
+   "speech": 2.83,
+   "pauses": [
+    0.33
+   ],
+   "f0_med": 234,
+   "range_st": 11.7,
+   "sd_st": 4.74,
+   "final_st": -4.1,
+   "loud_range_db": 14.6,
+   "rms_db": -19.7
+  },
+  "liam_s3r12": {
+   "file": "liam_s3r12.mp3",
+   "dur": 4.04,
+   "speech": 2.83,
+   "pauses": [
+    0.34
+   ],
+   "f0_med": 216,
+   "range_st": 11.1,
+   "sd_st": 4.26,
+   "final_st": -3.1,
+   "loud_range_db": 16.5,
+   "rms_db": -17.2
+  },
+  "v3:s3r16": {
+   "file": "s3r16.mp3",
+   "dur": 1.44,
+   "speech": 1.1,
+   "pauses": [],
+   "f0_med": 92,
+   "range_st": 8.3,
+   "sd_st": 3.11,
+   "final_st": 2.1,
+   "loud_range_db": 19.3,
+   "rms_db": -29.2
+  },
+  "liam_s3r16": {
+   "file": "liam_s3r16.mp3",
+   "dur": 1.49,
+   "speech": 1.07,
+   "pauses": [],
+   "f0_med": 107,
+   "range_st": 10.7,
+   "sd_st": 3.98,
+   "final_st": -0.3,
+   "loud_range_db": 20.7,
+   "rms_db": -20.1
+  },
+  "v3:s4r01": {
+   "file": "s4r01.mp3",
+   "dur": 8.96,
+   "speech": 8.86,
+   "pauses": [
+    0.21,
+    0.18,
+    0.45,
+    0.19,
+    0.21,
+    0.64,
+    0.25,
+    0.33
+   ],
+   "f0_med": 86,
+   "range_st": 8.1,
+   "sd_st": 3.56,
+   "final_st": 4.2,
+   "loud_range_db": 28.4,
+   "rms_db": -34.1
+  },
+  "liam_s4r01": {
+   "file": "liam_s4r01.mp3",
+   "dur": 8.96,
+   "speech": 8.83,
+   "pauses": [
+    1.01,
+    0.95,
+    1.35,
+    0.42,
+    1.1
+   ],
+   "f0_med": 100,
+   "range_st": 10.0,
+   "sd_st": 3.94,
+   "final_st": -0.8,
+   "loud_range_db": 18.8,
+   "rms_db": -25.2
+  },
+  "v3:s4r08": {
+   "file": "s4r08.mp3",
+   "dur": 5.68,
+   "speech": 3.75,
+   "pauses": [
+    0.91,
+    0.37
+   ],
+   "f0_med": 105,
+   "range_st": 11.9,
+   "sd_st": 4.22,
+   "final_st": -1.8,
+   "loud_range_db": 22.3,
+   "rms_db": -29.8
+  },
+  "liam_s4r08": {
+   "file": "liam_s4r08.mp3",
+   "dur": 5.71,
+   "speech": 3.72,
+   "pauses": [
+    0.92,
+    0.38
+   ],
+   "f0_med": 111,
+   "range_st": 12.4,
+   "sd_st": 4.72,
+   "final_st": -0.7,
+   "loud_range_db": 23.1,
+   "rms_db": -25.5
+  },
+  "v3:s5r03": {
+   "file": "s5r03.mp3",
+   "dur": 4.88,
+   "speech": 4.75,
+   "pauses": [
+    0.41,
+    0.57
+   ],
+   "f0_med": 108,
+   "range_st": 7.0,
+   "sd_st": 2.96,
+   "final_st": 0.3,
+   "loud_range_db": 21.0,
+   "rms_db": -23.4
+  },
+  "liam_s5r03": {
+   "file": "liam_s5r03.mp3",
+   "dur": 4.92,
+   "speech": 4.75,
+   "pauses": [
+    0.15,
+    0.54,
+    0.59
+   ],
+   "f0_med": 99,
+   "range_st": 11.3,
+   "sd_st": 4.25,
+   "final_st": -1.1,
+   "loud_range_db": 20.7,
+   "rms_db": -23.6
+  },
+  "v3:s5r08": {
+   "file": "s5r08.mp3",
+   "dur": 4.88,
+   "speech": 4.71,
+   "pauses": [
+    0.49,
+    0.73,
+    0.21
+   ],
+   "f0_med": 99,
+   "range_st": 8.6,
+   "sd_st": 3.33,
+   "final_st": 1.1,
+   "loud_range_db": 21.4,
+   "rms_db": -27.6
+  },
+  "liam_s5r08": {
+   "file": "liam_s5r08.mp3",
+   "dur": 4.92,
+   "speech": 4.56,
+   "pauses": [
+    0.5,
+    0.72,
+    0.3
+   ],
+   "f0_med": 115,
+   "range_st": 15.3,
+   "sd_st": 4.96,
+   "final_st": 0.6,
+   "loud_range_db": 24.1,
+   "rms_db": -22.3
+  },
+  "v3:s5r13": {
+   "file": "s5r13.mp3",
+   "dur": 5.2,
+   "speech": 3.74,
+   "pauses": [
+    0.89,
+    0.57
+   ],
+   "f0_med": 118,
+   "range_st": 11.3,
+   "sd_st": 4.29,
+   "final_st": -7.3,
+   "loud_range_db": 21.6,
+   "rms_db": -27.7
+  },
+  "liam_s5r13": {
+   "file": "liam_s5r13.mp3",
+   "dur": 5.2,
+   "speech": 3.73,
+   "pauses": [
+    0.9,
+    0.56
+   ],
+   "f0_med": 136,
+   "range_st": 12.6,
+   "sd_st": 4.29,
+   "final_st": -6.8,
+   "loud_range_db": 18.5,
+   "rms_db": -21.6
+  },
+  "v3:s5r15": {
+   "file": "s5r15.mp3",
+   "dur": 4.88,
+   "speech": 4.75,
+   "pauses": [
+    0.21,
+    0.26,
+    0.17,
+    0.6,
+    0.36
+   ],
+   "f0_med": 85,
+   "range_st": 5.6,
+   "sd_st": 2.66,
+   "final_st": -0.4,
+   "loud_range_db": 28.1,
+   "rms_db": -34.4
+  },
+  "liam_s5r15": {
+   "file": "liam_s5r15.mp3",
+   "dur": 4.92,
+   "speech": 4.73,
+   "pauses": [
+    1.18,
+    0.29,
+    1.07
+   ],
+   "f0_med": 120,
+   "range_st": 7.7,
+   "sd_st": 4.22,
+   "final_st": -0.9,
+   "loud_range_db": 27.2,
+   "rms_db": -27.8
+  },
+  "v3:s5r19": {
+   "file": "s5r19.mp3",
+   "dur": 1.52,
+   "speech": 1.05,
+   "pauses": [],
+   "f0_med": 93,
+   "range_st": 10.6,
+   "sd_st": 4.45,
+   "final_st": 5.8,
+   "loud_range_db": 14.2,
+   "rms_db": -27.2
+  },
+  "liam_s5r19": {
+   "file": "liam_s5r19.mp3",
+   "dur": 1.53,
+   "speech": 1.04,
+   "pauses": [],
+   "f0_med": 122,
+   "range_st": 7.5,
+   "sd_st": 2.86,
+   "final_st": 2.7,
+   "loud_range_db": 14.0,
+   "rms_db": -17.2
+  },
+  "harry_s1r03": {
+   "file": "harry_s1r03.mp3",
+   "dur": 2.18,
+   "speech": 1.53,
+   "pauses": [
+    0.29
+   ],
+   "f0_med": 157,
+   "range_st": 7.5,
+   "sd_st": 2.71,
+   "final_st": -0.4,
+   "loud_range_db": 17.3,
+   "rms_db": -20.4
+  },
+  "harry_s1r07": {
+   "file": "harry_s1r07.mp3",
+   "dur": 1.63,
+   "speech": 0.42,
+   "pauses": [],
+   "f0_med": 139,
+   "range_st": 7.2,
+   "sd_st": 3.11,
+   "final_st": -6.6,
+   "loud_range_db": 16.3,
+   "rms_db": -18.4
+  },
+  "harry_s1r08": {
+   "file": "harry_s1r08.mp3",
+   "dur": 1.95,
+   "speech": 1.77,
+   "pauses": [],
+   "f0_med": 105,
+   "range_st": 11.6,
+   "sd_st": 4.03,
+   "final_st": -5.7,
+   "loud_range_db": 19.2,
+   "rms_db": -21.7
+  },
+  "harry_s1r17": {
+   "file": "harry_s1r17.mp3",
+   "dur": 2.04,
+   "speech": 1.4,
+   "pauses": [
+    0.36
+   ],
+   "f0_med": 84,
+   "range_st": 8.6,
+   "sd_st": 3.26,
+   "final_st": -2.4,
+   "loud_range_db": 23.7,
+   "rms_db": -24.0
+  },
+  "harry_s2r10": {
+   "file": "harry_s2r10.mp3",
+   "dur": 4.27,
+   "speech": 4.04,
+   "pauses": [
+    0.46,
+    0.93
+   ],
+   "f0_med": 181,
+   "range_st": 11.7,
+   "sd_st": 4.81,
+   "final_st": -1.3,
+   "loud_range_db": 18.2,
+   "rms_db": -21.4
+  },
+  "harry_s2r12": {
+   "file": "harry_s2r12.mp3",
+   "dur": 4.5,
+   "speech": 4.35,
+   "pauses": [
+    0.44,
+    0.41
+   ],
+   "f0_med": 225,
+   "range_st": 13.9,
+   "sd_st": 5.03,
+   "final_st": -5.6,
+   "loud_range_db": 19.4,
+   "rms_db": -20.2
+  },
+  "harry_s2r15": {
+   "file": "harry_s2r15.mp3",
+   "dur": 2.83,
+   "speech": 2.69,
+   "pauses": [
+    0.18
+   ],
+   "f0_med": 108,
+   "range_st": 18.5,
+   "sd_st": 6.8,
+   "final_st": -5.2,
+   "loud_range_db": 21.6,
+   "rms_db": -22.0
+  },
+  "harry_s3r04": {
+   "file": "harry_s3r04.mp3",
+   "dur": 3.2,
+   "speech": 3.11,
+   "pauses": [
+    0.72
+   ],
+   "f0_med": 229,
+   "range_st": 14.6,
+   "sd_st": 5.25,
+   "final_st": 3.2,
+   "loud_range_db": 20.0,
+   "rms_db": -25.6
+  },
+  "harry_s3r08": {
+   "file": "harry_s3r08.mp3",
+   "dur": 1.86,
+   "speech": 1.62,
+   "pauses": [
+    0.37
+   ],
+   "f0_med": 208,
+   "range_st": 7.5,
+   "sd_st": 3.43,
+   "final_st": -1.5,
+   "loud_range_db": 18.2,
+   "rms_db": -20.3
+  },
+  "harry_s3r12": {
+   "file": "harry_s3r12.mp3",
+   "dur": 4.04,
+   "speech": 2.82,
+   "pauses": [
+    0.34
+   ],
+   "f0_med": 222,
+   "range_st": 12.9,
+   "sd_st": 5.09,
+   "final_st": -5.8,
+   "loud_range_db": 12.7,
+   "rms_db": -21.9
+  },
+  "harry_s3r16": {
+   "file": "harry_s3r16.mp3",
+   "dur": 1.49,
+   "speech": 1.08,
+   "pauses": [],
+   "f0_med": 92,
+   "range_st": 8.7,
+   "sd_st": 3.19,
+   "final_st": -0.8,
+   "loud_range_db": 19.6,
+   "rms_db": -25.8
+  },
+  "harry_s4r01": {
+   "file": "harry_s4r01.mp3",
+   "dur": 8.96,
+   "speech": 8.84,
+   "pauses": [
+    0.97,
+    0.94,
+    1.33,
+    0.36,
+    1.05
+   ],
+   "f0_med": 76,
+   "range_st": 4.9,
+   "sd_st": 2.1,
+   "final_st": 0.6,
+   "loud_range_db": 20.3,
+   "rms_db": -28.0
+  },
+  "harry_s4r08": {
+   "file": "harry_s4r08.mp3",
+   "dur": 5.71,
+   "speech": 3.75,
+   "pauses": [
+    0.93,
+    0.37
+   ],
+   "f0_med": 123,
+   "range_st": 14.1,
+   "sd_st": 4.53,
+   "final_st": -2.3,
+   "loud_range_db": 23.4,
+   "rms_db": -22.0
+  },
+  "harry_s5r03": {
+   "file": "harry_s5r03.mp3",
+   "dur": 4.92,
+   "speech": 4.78,
+   "pauses": [
+    0.16,
+    0.56
+   ],
+   "f0_med": 101,
+   "range_st": 8.9,
+   "sd_st": 3.16,
+   "final_st": 0.4,
+   "loud_range_db": 18.9,
+   "rms_db": -25.2
+  },
+  "harry_s5r08": {
+   "file": "harry_s5r08.mp3",
+   "dur": 4.92,
+   "speech": 4.71,
+   "pauses": [
+    0.49,
+    0.72,
+    0.22
+   ],
+   "f0_med": 111,
+   "range_st": 11.6,
+   "sd_st": 4.15,
+   "final_st": 2.2,
+   "loud_range_db": 20.5,
+   "rms_db": -23.4
+  },
+  "harry_s5r13": {
+   "file": "harry_s5r13.mp3",
+   "dur": 5.2,
+   "speech": 3.73,
+   "pauses": [
+    0.9,
+    0.58
+   ],
+   "f0_med": 134,
+   "range_st": 14.4,
+   "sd_st": 5.81,
+   "final_st": -7.9,
+   "loud_range_db": 20.9,
+   "rms_db": -23.5
+  },
+  "harry_s5r15": {
+   "file": "harry_s5r15.mp3",
+   "dur": 4.92,
+   "speech": 4.74,
+   "pauses": [
+    1.05,
+    1.07
+   ],
+   "f0_med": 86,
+   "range_st": 9.3,
+   "sd_st": 3.23,
+   "final_st": -0.9,
+   "loud_range_db": 23.3,
+   "rms_db": -27.7
+  },
+  "harry_s5r19": {
+   "file": "harry_s5r19.mp3",
+   "dur": 1.53,
+   "speech": 1.06,
+   "pauses": [],
+   "f0_med": 180,
+   "range_st": 8.0,
+   "sd_st": 2.9,
+   "final_st": 1.7,
+   "loud_range_db": 12.1,
+   "rms_db": -22.2
+  },
+  "liam_stab90sim95_s3r12": {
+   "file": "liam_stab90sim95_s3r12.mp3",
+   "dur": 4.04,
+   "speech": 2.82,
+   "pauses": [
+    0.35
+   ],
+   "f0_med": 260,
+   "range_st": 10.2,
+   "sd_st": 4.19,
+   "final_st": -4.2,
+   "loud_range_db": 15.5,
+   "rms_db": -17.1
+  },
+  "liam_stab50sim100_s3r12": {
+   "file": "liam_stab50sim100_s3r12.mp3",
+   "dur": 4.04,
+   "speech": 2.83,
+   "pauses": [
+    0.34
+   ],
+   "f0_med": 234,
+   "range_st": 13.1,
+   "sd_st": 4.91,
+   "final_st": -3.6,
+   "loud_range_db": 16.8,
+   "rms_db": -18.0
+  },
+  "liam_stab20sim75_s3r12": {
+   "file": "liam_stab20sim75_s3r12.mp3",
+   "dur": 4.04,
+   "speech": 2.82,
+   "pauses": [
+    0.35
+   ],
+   "f0_med": 239,
+   "range_st": 13.1,
+   "sd_st": 4.89,
+   "final_st": -3.1,
+   "loud_range_db": 15.5,
+   "rms_db": -16.6
+  },
+  "liam_vc2_s3r12": {
+   "file": "liam_vc2_s3r12.mp3",
+   "dur": 4.0,
+   "speech": 2.82,
+   "pauses": [
+    0.37
+   ],
+   "f0_med": 160,
+   "range_st": 14.9,
+   "sd_st": 6.12,
+   "final_st": -4.1,
+   "loud_range_db": 16.2,
+   "rms_db": -19.8
+  },
+  "liam_stab90sim95_s3r04": {
+   "file": "liam_stab90sim95_s3r04.mp3",
+   "dur": 3.2,
+   "speech": 3.06,
+   "pauses": [
+    0.77
+   ],
+   "f0_med": 142,
+   "range_st": 17.4,
+   "sd_st": 6.34,
+   "final_st": 2.3,
+   "loud_range_db": 18.9,
+   "rms_db": -19.9
+  },
+  "liam_stab50sim100_s3r04": {
+   "file": "liam_stab50sim100_s3r04.mp3",
+   "dur": 3.2,
+   "speech": 3.09,
+   "pauses": [
+    0.76
+   ],
+   "f0_med": 161,
+   "range_st": 18.1,
+   "sd_st": 7.26,
+   "final_st": 1.7,
+   "loud_range_db": 21.0,
+   "rms_db": -20.0
+  },
+  "liam_stab20sim75_s3r04": {
+   "file": "liam_stab20sim75_s3r04.mp3",
+   "dur": 3.2,
+   "speech": 3.05,
+   "pauses": [
+    0.77
+   ],
+   "f0_med": 148,
+   "range_st": 15.0,
+   "sd_st": 5.75,
+   "final_st": 3.2,
+   "loud_range_db": 19.9,
+   "rms_db": -21.8
+  },
+  "liam_vc2_s3r04": {
+   "file": "liam_vc2_s3r04.mp3",
+   "dur": 3.2,
+   "speech": 3.05,
+   "pauses": [
+    0.76
+   ],
+   "f0_med": 133,
+   "range_st": 15.9,
+   "sd_st": 6.34,
+   "final_st": 2.9,
+   "loud_range_db": 20.4,
+   "rms_db": -22.1
+  },
+  "liam_stab90sim95_s5r15": {
+   "file": "liam_stab90sim95_s5r15.mp3",
+   "dur": 4.92,
+   "speech": 4.7,
+   "pauses": [
+    1.1,
+    0.31,
+    1.09
+   ],
+   "f0_med": 119,
+   "range_st": 9.0,
+   "sd_st": 3.77,
+   "final_st": -2.8,
+   "loud_range_db": 27.6,
+   "rms_db": -27.2
+  },
+  "liam_stab50sim100_s5r15": {
+   "file": "liam_stab50sim100_s5r15.mp3",
+   "dur": 4.92,
+   "speech": 4.67,
+   "pauses": [
+    1.09,
+    0.3,
+    1.09
+   ],
+   "f0_med": 92,
+   "range_st": 5.6,
+   "sd_st": 2.11,
+   "final_st": -1.2,
+   "loud_range_db": 24.4,
+   "rms_db": -25.4
+  },
+  "liam_stab20sim75_s5r15": {
+   "file": "liam_stab20sim75_s5r15.mp3",
+   "dur": 4.92,
+   "speech": 4.72,
+   "pauses": [
+    1.09,
+    0.29,
+    1.08
+   ],
+   "f0_med": 105,
+   "range_st": 5.9,
+   "sd_st": 2.08,
+   "final_st": -1.4,
+   "loud_range_db": 25.8,
+   "rms_db": -25.8
+  },
+  "liam_vc2_s5r15": {
+   "file": "liam_vc2_s5r15.mp3",
+   "dur": 4.88,
+   "speech": 4.7,
+   "pauses": [
+    1.19,
+    0.43,
+    1.13
+   ],
+   "f0_med": 121,
+   "range_st": 4.6,
+   "sd_st": 2.96,
+   "final_st": -0.2,
+   "loud_range_db": 27.7,
+   "rms_db": -24.4
+  }
+ },
+ "follows_v3": {
+  "liam_s1r03": {
+   "pitch_corr": 0.85,
+   "pitch_shift_st": -1.8,
+   "frames": 86,
+   "level_corr": 0.96
+  },
+  "liam_s1r07": {
+   "pitch_corr": 0.85,
+   "pitch_shift_st": 7.6,
+   "frames": 35,
+   "level_corr": 0.97
+  },
+  "liam_s1r08": {
+   "pitch_corr": 0.96,
+   "pitch_shift_st": -1.7,
+   "frames": 88,
+   "level_corr": 0.93
+  },
+  "liam_s1r17": {
+   "pitch_corr": 0.98,
+   "pitch_shift_st": 3.9,
+   "frames": 36,
+   "level_corr": 0.93
+  },
+  "liam_s2r10": {
+   "pitch_corr": 0.96,
+   "pitch_shift_st": -2.8,
+   "frames": 207,
+   "level_corr": 0.96
+  },
+  "liam_s2r12": {
+   "pitch_corr": 0.98,
+   "pitch_shift_st": 0.9,
+   "frames": 236,
+   "level_corr": 0.91
+  },
+  "liam_s2r15": {
+   "pitch_corr": 0.99,
+   "pitch_shift_st": 2.1,
+   "frames": 99,
+   "level_corr": 0.95
+  },
+  "liam_s3r04": {
+   "pitch_corr": 0.94,
+   "pitch_shift_st": -10.2,
+   "frames": 112,
+   "level_corr": 0.84
+  },
+  "liam_s3r08": {
+   "pitch_corr": 0.87,
+   "pitch_shift_st": -7.5,
+   "frames": 110,
+   "level_corr": 0.96
+  },
+  "liam_s3r12": {
+   "pitch_corr": 0.98,
+   "pitch_shift_st": -1.8,
+   "frames": 178,
+   "level_corr": 0.96
+  },
+  "liam_s3r16": {
+   "pitch_corr": 0.42,
+   "pitch_shift_st": 4.4,
+   "frames": 45,
+   "level_corr": 0.91
+  },
+  "liam_s4r01": {
+   "pitch_corr": 0.9,
+   "pitch_shift_st": 1.2,
+   "frames": 196,
+   "level_corr": 0.96
+  },
+  "liam_s4r08": {
+   "pitch_corr": 0.94,
+   "pitch_shift_st": 0.5,
+   "frames": 110,
+   "level_corr": 0.95
+  },
+  "liam_s5r03": {
+   "pitch_corr": 0.91,
+   "pitch_shift_st": -2.0,
+   "frames": 257,
+   "level_corr": 0.97
+  },
+  "liam_s5r08": {
+   "pitch_corr": 0.94,
+   "pitch_shift_st": 2.2,
+   "frames": 159,
+   "level_corr": 0.94
+  },
+  "liam_s5r13": {
+   "pitch_corr": 0.93,
+   "pitch_shift_st": 1.5,
+   "frames": 112,
+   "level_corr": 0.91
+  },
+  "liam_s5r15": {
+   "pitch_corr": 0.9,
+   "pitch_shift_st": 5.5,
+   "frames": 130,
+   "level_corr": 0.92
+  },
+  "liam_s5r19": {
+   "pitch_corr": 0.96,
+   "pitch_shift_st": 3.6,
+   "frames": 79,
+   "level_corr": 0.96
+  },
+  "harry_s1r03": {
+   "pitch_corr": 0.96,
+   "pitch_shift_st": 3.9,
+   "frames": 84,
+   "level_corr": 0.93
+  },
+  "harry_s1r07": {
+   "pitch_corr": 0.77,
+   "pitch_shift_st": 5.1,
+   "frames": 37,
+   "level_corr": 0.97
+  },
+  "harry_s1r08": {
+   "pitch_corr": 0.95,
+   "pitch_shift_st": -1.3,
+   "frames": 90,
+   "level_corr": 0.97
+  },
+  "harry_s1r17": {
+   "pitch_corr": 1.0,
+   "pitch_shift_st": -1.8,
+   "frames": 30,
+   "level_corr": 0.92
+  },
+  "harry_s2r10": {
+   "pitch_corr": 0.98,
+   "pitch_shift_st": 2.1,
+   "frames": 217,
+   "level_corr": 0.95
+  },
+  "harry_s2r12": {
+   "pitch_corr": 0.97,
+   "pitch_shift_st": 6.8,
+   "frames": 247,
+   "level_corr": 0.93
+  },
+  "harry_s2r15": {
+   "pitch_corr": 0.98,
+   "pitch_shift_st": 2.8,
+   "frames": 105,
+   "level_corr": 0.93
+  },
+  "harry_s3r04": {
+   "pitch_corr": 0.97,
+   "pitch_shift_st": -1.1,
+   "frames": 133,
+   "level_corr": 0.86
+  },
+  "harry_s3r08": {
+   "pitch_corr": 0.87,
+   "pitch_shift_st": -3.2,
+   "frames": 106,
+   "level_corr": 0.97
+  },
+  "harry_s3r12": {
+   "pitch_corr": 0.97,
+   "pitch_shift_st": -1.3,
+   "frames": 179,
+   "level_corr": 0.96
+  },
+  "harry_s3r16": {
+   "pitch_corr": 0.94,
+   "pitch_shift_st": 1.5,
+   "frames": 50,
+   "level_corr": 0.86
+  },
+  "harry_s4r01": {
+   "pitch_corr": 0.96,
+   "pitch_shift_st": -1.8,
+   "frames": 190,
+   "level_corr": 0.94
+  },
+  "harry_s4r08": {
+   "pitch_corr": 0.89,
+   "pitch_shift_st": 1.4,
+   "frames": 114,
+   "level_corr": 0.95
+  },
+  "harry_s5r03": {
+   "pitch_corr": 0.93,
+   "pitch_shift_st": -1.4,
+   "frames": 275,
+   "level_corr": 0.96
+  },
+  "harry_s5r08": {
+   "pitch_corr": 0.91,
+   "pitch_shift_st": 1.4,
+   "frames": 172,
+   "level_corr": 0.92
+  },
+  "harry_s5r13": {
+   "pitch_corr": 0.95,
+   "pitch_shift_st": -0.8,
+   "frames": 139,
+   "level_corr": 0.94
+  },
+  "harry_s5r15": {
+   "pitch_corr": -0.49,
+   "pitch_shift_st": -28.2,
+   "frames": 149,
+   "level_corr": 0.91
+  },
+  "harry_s5r19": {
+   "pitch_corr": 0.93,
+   "pitch_shift_st": 11.4,
+   "frames": 77,
+   "level_corr": 0.89
+  }
+ },
+ "tone_check": {
+  "v3:s5r03:睛": {
+   "hz_first": 110,
+   "hz_last": 131,
+   "move_st": 3.0
+  },
+  "liam_s5r03:睛": {
+   "hz_first": 111,
+   "hz_last": 120,
+   "move_st": 1.3
+  },
+  "harry_s5r03:睛": {
+   "hz_first": 106,
+   "hz_last": 118,
+   "move_st": 1.8
+  },
+  "v3:s5r03:镜": {
+   "hz_first": 136,
+   "hz_last": 82,
+   "move_st": -8.8
+  },
+  "liam_s5r03:镜": {
+   "hz_first": 127,
+   "hz_last": 85,
+   "move_st": -7.0
+  },
+  "harry_s5r03:镜": {
+   "hz_first": 114,
+   "hz_last": 81,
+   "move_st": -6.1
+  },
+  "v3:s5r15:灯": {
+   "hz_first": 119,
+   "hz_last": 97,
+   "move_st": -3.5
+  },
+  "liam_s5r15:灯": {
+   "hz_first": 162,
+   "hz_last": 159,
+   "move_st": -0.3
+  },
+  "harry_s5r15:灯": {
+   "hz_first": 124,
+   "hz_last": 129,
+   "move_st": 0.8
+  },
+  "v3:s2r12:上": {
+   "hz_first": 195,
+   "hz_last": 123,
+   "move_st": -8.0
+  },
+  "liam_s2r12:上": {
+   "hz_first": 194,
+   "hz_last": 135,
+   "move_st": -6.3
+  },
+  "harry_s2r12:上": {
+   "hz_first": 292,
+   "hz_last": 196,
+   "move_st": -6.9
+  },
+  "v3:s3r12:下": null,
+  "liam_s3r12:下": null,
+  "harry_s3r12:下": null,
+  "v3:s4r08:输": {
+   "hz_first": 151,
+   "hz_last": 172,
+   "move_st": 2.3
+  },
+  "liam_s4r08:输": {
+   "hz_first": 176,
+   "hz_last": 196,
+   "move_st": 1.9
+  },
+  "harry_s4r08:输": {
+   "hz_first": 190,
+   "hz_last": 217,
+   "move_st": 2.3
+  }
+ },
+ "gain_db": {
+  "liam_s1r03": -0.8,
+  "liam_s1r07": -10.6,
+  "liam_s1r08": -7.3,
+  "liam_s1r17": -11.1,
+  "liam_s2r10": -2.8,
+  "liam_s2r12": -0.9,
+  "liam_s2r15": -2.0,
+  "liam_s3r04": 1.1,
+  "liam_s3r08": -0.3,
+  "liam_s3r12": -2.5,
+  "liam_s3r16": -9.1,
+  "liam_s4r01": -8.9,
+  "liam_s4r08": -4.3,
+  "liam_s5r03": 0.2,
+  "liam_s5r08": -5.3,
+  "liam_s5r13": -6.1,
+  "liam_s5r15": -6.6,
+  "liam_s5r19": -10.0,
+  "harry_s1r03": -1.0,
+  "harry_s1r07": -4.2,
+  "harry_s1r08": -5.0,
+  "harry_s1r17": -5.2,
+  "harry_s2r10": -0.3,
+  "harry_s2r12": -0.3,
+  "harry_s2r15": -2.0,
+  "harry_s3r04": 5.4,
+  "harry_s3r08": 1.1,
+  "harry_s3r12": 2.2,
+  "harry_s3r16": -3.4,
+  "harry_s4r01": -6.1,
+  "harry_s4r08": -7.8,
+  "harry_s5r03": 1.8,
+  "harry_s5r08": -4.2,
+  "harry_s5r13": -4.2,
+  "harry_s5r15": -6.7,
+  "harry_s5r19": -5.0,
+  "liam_stab90sim95_s3r12": -2.6,
+  "liam_stab50sim100_s3r12": -1.7,
+  "liam_stab20sim75_s3r12": -3.1,
+  "liam_vc2_s3r12": 0.1,
+  "liam_stab90sim95_s3r04": -0.3,
+  "liam_stab50sim100_s3r04": -0.0,
+  "liam_stab20sim75_s3r04": 0.2,
+  "liam_vc2_s3r04": 2.6,
+  "liam_stab90sim95_s5r15": -7.2,
+  "liam_stab50sim100_s5r15": -9.0,
+  "liam_stab20sim75_s5r15": -8.6,
+  "liam_vc2_s5r15": -10.0
+ }
+}

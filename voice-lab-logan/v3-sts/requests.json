@@ -1,0 +1,539 @@
+{
+ "liam_s1r07": {
+  "endpoint": "POST https://api.elevenlabs.io/v1/speech-to-speech/TX3LPaxmHKxFdv7VOQHJ?output_format=mp3_44100_128",
+  "voice": "liam",
+  "source": "v3-episode/takes/s1r07.mp3",
+  "fields": {
+   "model_id": "eleven_multilingual_sts_v2"
+  },
+  "credits": "27",
+  "request_id": "MEICQi6rBKEa0Rjejynk",
+  "balance_before": 5740
+ },
+ "liam_s1r03": {
+  "endpoint": "POST https://api.elevenlabs.io/v1/speech-to-speech/TX3LPaxmHKxFdv7VOQHJ?output_format=mp3_44100_128",
+  "voice": "liam",
+  "source": "v3-episode/takes/s1r03.mp3",
+  "fields": {
+   "model_id": "eleven_multilingual_sts_v2"
+  },
+  "credits": "36",
+  "request_id": "nZjRTCmG1KLKrZfjqXhl",
+  "balance_before": 5713
+ },
+ "liam_s1r08": {
+  "endpoint": "POST https://api.elevenlabs.io/v1/speech-to-speech/TX3LPaxmHKxFdv7VOQHJ?output_format=mp3_44100_128",
+  "voice": "liam",
+  "source": "v3-episode/takes/s1r08.mp3",
+  "fields": {
+   "model_id": "eleven_multilingual_sts_v2"
+  },
+  "credits": "32",
+  "request_id": "cMUmZAcQD4FLW3PvAc5m",
+  "balance_before": 5677
+ },
+ "liam_s1r17": {
+  "endpoint": "POST https://api.elevenlabs.io/v1/speech-to-speech/TX3LPaxmHKxFdv7VOQHJ?output_format=mp3_44100_128",
+  "voice": "liam",
+  "source": "v3-episode/takes/s1r17.mp3",
+  "fields": {
+   "model_id": "eleven_multilingual_sts_v2"
+  },
+  "credits": "33",
+  "request_id": "kfCfFhVS56rxHbaK37Ix",
+  "balance_before": 5645
+ },
+ "liam_s2r10": {
+  "endpoint": "POST https://api.elevenlabs.io/v1/speech-to-speech/TX3LPaxmHKxFdv7VOQHJ?output_format=mp3_44100_128",
+  "voice": "liam",
+  "source": "v3-episode/takes/s2r10.mp3",
+  "fields": {
+   "model_id": "eleven_multilingual_sts_v2"
+  },
+  "credits": "71",
+  "request_id": "AT0lF8pLehk3ep6Dp2XY",
+  "balance_before": 5612
+ },
+ "liam_s2r12": {
+  "endpoint": "POST https://api.elevenlabs.io/v1/speech-to-speech/TX3LPaxmHKxFdv7VOQHJ?output_format=mp3_44100_128",
+  "voice": "liam",
+  "source": "v3-episode/takes/s2r12.mp3",
+  "fields": {
+   "model_id": "eleven_multilingual_sts_v2"
+  },
+  "credits": "75",
+  "request_id": "kupP7KdwceCFwvatHQ6r",
+  "balance_before": 5541
+ },
+ "liam_s2r15": {
+  "endpoint": "POST https://api.elevenlabs.io/v1/speech-to-speech/TX3LPaxmHKxFdv7VOQHJ?output_format=mp3_44100_128",
+  "voice": "liam",
+  "source": "v3-episode/takes/s2r15.mp3",
+  "fields": {
+   "model_id": "eleven_multilingual_sts_v2"
+  },
+  "credits": "47",
+  "request_id": "x9Pb7rhchX77owySu774",
+  "balance_before": 5466
+ },
+ "liam_s3r04": {
+  "endpoint": "POST https://api.elevenlabs.io/v1/speech-to-speech/TX3LPaxmHKxFdv7VOQHJ?output_format=mp3_44100_128",
+  "voice": "liam",
+  "source": "v3-episode/takes/s3r04.mp3",
+  "fields": {
+   "model_id": "eleven_multilingual_sts_v2"
+  },
+  "credits": "53",
+  "request_id": "opVi0Clure23OPsrwlVn",
+  "balance_before": 5419
+ },
+ "liam_s3r08": {
+  "endpoint": "POST https://api.elevenlabs.io/v1/speech-to-speech/TX3LPaxmHKxFdv7VOQHJ?output_format=mp3_44100_128",
+  "voice": "liam",
+  "source": "v3-episode/takes/s3r08.mp3",
+  "fields": {
+   "model_id": "eleven_multilingual_sts_v2"
+  },
+  "credits": "31",
+  "request_id": "u1fOoNvwTimydAXjxGFZ",
+  "balance_before": 5366
+ },
+ "liam_s3r12": {
+  "endpoint": "POST https://api.elevenlabs.io/v1/speech-to-speech/TX3LPaxmHKxFdv7VOQHJ?output_format=mp3_44100_128",
+  "voice": "liam",
+  "source": "v3-episode/takes/s3r12.mp3",
+  "fields": {
+   "model_id": "eleven_multilingual_sts_v2"
+  },
+  "credits": "67",
+  "request_id": "nWhmpyr4Cofz7sZcY2EN",
+  "balance_before": 5335
+ },
+ "liam_s3r16": {
+  "endpoint": "POST https://api.elevenlabs.io/v1/speech-to-speech/TX3LPaxmHKxFdv7VOQHJ?output_format=mp3_44100_128",
+  "voice": "liam",
+  "source": "v3-episode/takes/s3r16.mp3",
+  "fields": {
+   "model_id": "eleven_multilingual_sts_v2"
+  },
+  "credits": "24",
+  "request_id": "Pdln81mkbn5H3R8nwDaO",
+  "balance_before": 5268
+ },
+ "liam_s4r01": {
+  "endpoint": "POST https://api.elevenlabs.io/v1/speech-to-speech/TX3LPaxmHKxFdv7VOQHJ?output_format=mp3_44100_128",
+  "voice": "liam",
+  "source": "v3-episode/takes/s4r01.mp3",
+  "fields": {
+   "model_id": "eleven_multilingual_sts_v2"
+  },
+  "credits": "149",
+  "request_id": "Cr8q3mgAD14EUNBWPeQc",
+  "balance_before": 5244
+ },
+ "liam_s4r08": {
+  "endpoint": "POST https://api.elevenlabs.io/v1/speech-to-speech/TX3LPaxmHKxFdv7VOQHJ?output_format=mp3_44100_128",
+  "voice": "liam",
+  "source": "v3-episode/takes/s4r08.mp3",
+  "fields": {
+   "model_id": "eleven_multilingual_sts_v2"
+  },
+  "credits": "95",
+  "request_id": "f78Wm1gkKbFA4JaHSXlu",
+  "balance_before": 5095
+ },
+ "liam_s5r03": {
+  "endpoint": "POST https://api.elevenlabs.io/v1/speech-to-speech/TX3LPaxmHKxFdv7VOQHJ?output_format=mp3_44100_128",
+  "voice": "liam",
+  "source": "v3-episode/takes/s5r03.mp3",
+  "fields": {
+   "model_id": "eleven_multilingual_sts_v2"
+  },
+  "credits": "81",
+  "request_id": "CJXFrEXfUSsLHjkYNdCc",
+  "balance_before": 5000
+ },
+ "liam_s5r08": {
+  "endpoint": "POST https://api.elevenlabs.io/v1/speech-to-speech/TX3LPaxmHKxFdv7VOQHJ?output_format=mp3_44100_128",
+  "voice": "liam",
+  "source": "v3-episode/takes/s5r08.mp3",
+  "fields": {
+   "model_id": "eleven_multilingual_sts_v2"
+  },
+  "credits": "81",
+  "request_id": "oZVnRFaETtX4ablXp9aj",
+  "balance_before": 4919
+ },
+ "liam_s5r13": {
+  "endpoint": "POST https://api.elevenlabs.io/v1/speech-to-speech/TX3LPaxmHKxFdv7VOQHJ?output_format=mp3_44100_128",
+  "voice": "liam",
+  "source": "v3-episode/takes/s5r13.mp3",
+  "fields": {
+   "model_id": "eleven_multilingual_sts_v2"
+  },
+  "credits": "87",
+  "request_id": "RF3SR2QsO7Ua7maLFTH3",
+  "balance_before": 4838
+ },
+ "liam_s5r15": {
+  "endpoint": "POST https://api.elevenlabs.io/v1/speech-to-speech/TX3LPaxmHKxFdv7VOQHJ?output_format=mp3_44100_128",
+  "voice": "liam",
+  "source": "v3-episode/takes/s5r15.mp3",
+  "fields": {
+   "model_id": "eleven_multilingual_sts_v2"
+  },
+  "credits": "81",
+  "request_id": "MnKl1fPLnenRyjMRg7jS",
+  "balance_before": 4751
+ },
+ "liam_s5r19": {
+  "endpoint": "POST https://api.elevenlabs.io/v1/speech-to-speech/TX3LPaxmHKxFdv7VOQHJ?output_format=mp3_44100_128",
+  "voice": "liam",
+  "source": "v3-episode/takes/s5r19.mp3",
+  "fields": {
+   "model_id": "eleven_multilingual_sts_v2"
+  },
+  "credits": "25",
+  "request_id": "JeN7A5u6DrC49PKTrhTZ",
+  "balance_before": 4670
+ },
+ "harry_s1r03": {
+  "endpoint": "POST https://api.elevenlabs.io/v1/speech-to-speech/SOYHLrjzK2X1ezoPC6cr?output_format=mp3_44100_128",
+  "voice": "harry",
+  "source": "v3-episode/takes/s1r03.mp3",
+  "fields": {
+   "model_id": "eleven_multilingual_sts_v2"
+  },
+  "credits": "36",
+  "request_id": "InDbQ8njtFgPN5I5xmvA",
+  "balance_before": 4645
+ },
+ "harry_s1r07": {
+  "endpoint": "POST https://api.elevenlabs.io/v1/speech-to-speech/SOYHLrjzK2X1ezoPC6cr?output_format=mp3_44100_128",
+  "voice": "harry",
+  "source": "v3-episode/takes/s1r07.mp3",
+  "fields": {
+   "model_id": "eleven_multilingual_sts_v2"
+  },
+  "credits": "27",
+  "request_id": "6Zr5PUyYlmIFmggJfqag",
+  "balance_before": 4609
+ },
+ "harry_s1r08": {
+  "endpoint": "POST https://api.elevenlabs.io/v1/speech-to-speech/SOYHLrjzK2X1ezoPC6cr?output_format=mp3_44100_128",
+  "voice": "harry",
+  "source": "v3-episode/takes/s1r08.mp3",
+  "fields": {
+   "model_id": "eleven_multilingual_sts_v2"
+  },
+  "credits": "32",
+  "request_id": "GciK0it4sgRF5f6HmWzW",
+  "balance_before": 4582
+ },
+ "harry_s1r17": {
+  "endpoint": "POST https://api.elevenlabs.io/v1/speech-to-speech/SOYHLrjzK2X1ezoPC6cr?output_format=mp3_44100_128",
+  "voice": "harry",
+  "source": "v3-episode/takes/s1r17.mp3",
+  "fields": {
+   "model_id": "eleven_multilingual_sts_v2"
+  },
+  "credits": "33",
+  "request_id": "JJG4GwxV4fnvkXT07rrD",
+  "balance_before": 4550
+ },
+ "harry_s2r10": {
+  "endpoint": "POST https://api.elevenlabs.io/v1/speech-to-speech/SOYHLrjzK2X1ezoPC6cr?output_format=mp3_44100_128",
+  "voice": "harry",
+  "source": "v3-episode/takes/s2r10.mp3",
+  "fields": {
+   "model_id": "eleven_multilingual_sts_v2"
+  },
+  "credits": "71",
+  "request_id": "YEsJudg3nODksHqRHmnl",
+  "balance_before": 4517
+ },
+ "harry_s2r12": {
+  "endpoint": "POST https://api.elevenlabs.io/v1/speech-to-speech/SOYHLrjzK2X1ezoPC6cr?output_format=mp3_44100_128",
+  "voice": "harry",
+  "source": "v3-episode/takes/s2r12.mp3",
+  "fields": {
+   "model_id": "eleven_multilingual_sts_v2"
+  },
+  "credits": "75",
+  "request_id": "u1OQzfU6gfChb2cVmJJI",
+  "balance_before": 4446
+ },
+ "harry_s2r15": {
+  "endpoint": "POST https://api.elevenlabs.io/v1/speech-to-speech/SOYHLrjzK2X1ezoPC6cr?output_format=mp3_44100_128",
+  "voice": "harry",
+  "source": "v3-episode/takes/s2r15.mp3",
+  "fields": {
+   "model_id": "eleven_multilingual_sts_v2"
+  },
+  "credits": "47",
+  "request_id": "6AqoBxEMrHnUoESvW4Ox",
+  "balance_before": 4371
+ },
+ "harry_s3r04": {
+  "endpoint": "POST https://api.elevenlabs.io/v1/speech-to-speech/SOYHLrjzK2X1ezoPC6cr?output_format=mp3_44100_128",
+  "voice": "harry",
+  "source": "v3-episode/takes/s3r04.mp3",
+  "fields": {
+   "model_id": "eleven_multilingual_sts_v2"
+  },
+  "credits": "53",
+  "request_id": "pY7udMo30dxigasHLuWH",
+  "balance_before": 4324
+ },
+ "harry_s3r08": {
+  "endpoint": "POST https://api.elevenlabs.io/v1/speech-to-speech/SOYHLrjzK2X1ezoPC6cr?output_format=mp3_44100_128",
+  "voice": "harry",
+  "source": "v3-episode/takes/s3r08.mp3",
+  "fields": {
+   "model_id": "eleven_multilingual_sts_v2"
+  },
+  "credits": "31",
+  "request_id": "SzqDF48C4eO6y35P2qQh",
+  "balance_before": 4271
+ },
+ "harry_s3r12": {
+  "endpoint": "POST https://api.elevenlabs.io/v1/speech-to-speech/SOYHLrjzK2X1ezoPC6cr?output_format=mp3_44100_128",
+  "voice": "harry",
+  "source": "v3-episode/takes/s3r12.mp3",
+  "fields": {
+   "model_id": "eleven_multilingual_sts_v2"
+  },
+  "credits": "67",
+  "request_id": "qDQg2ZDCGZtC9VHtnrq2",
+  "balance_before": 4240
+ },
+ "harry_s3r16": {
+  "endpoint": "POST https://api.elevenlabs.io/v1/speech-to-speech/SOYHLrjzK2X1ezoPC6cr?output_format=mp3_44100_128",
+  "voice": "harry",
+  "source": "v3-episode/takes/s3r16.mp3",
+  "fields": {
+   "model_id": "eleven_multilingual_sts_v2"
+  },
+  "credits": "24",
+  "request_id": "neQCUjGiKx3DPGbguDN0",
+  "balance_before": 4173
+ },
+ "harry_s4r01": {
+  "endpoint": "POST https://api.elevenlabs.io/v1/speech-to-speech/SOYHLrjzK2X1ezoPC6cr?output_format=mp3_44100_128",
+  "voice": "harry",
+  "source": "v3-episode/takes/s4r01.mp3",
+  "fields": {
+   "model_id": "eleven_multilingual_sts_v2"
+  },
+  "credits": "149",
+  "request_id": "wfrASfwIdW0x62fQR6O1",
+  "balance_before": 4149
+ },
+ "harry_s4r08": {
+  "endpoint": "POST https://api.elevenlabs.io/v1/speech-to-speech/SOYHLrjzK2X1ezoPC6cr?output_format=mp3_44100_128",
+  "voice": "harry",
+  "source": "v3-episode/takes/s4r08.mp3",
+  "fields": {
+   "model_id": "eleven_multilingual_sts_v2"
+  },
+  "credits": "95",
+  "request_id": "eZXWl3VO5GmiJEdJqmgH",
+  "balance_before": 4000
+ },
+ "harry_s5r03": {
+  "endpoint": "POST https://api.elevenlabs.io/v1/speech-to-speech/SOYHLrjzK2X1ezoPC6cr?output_format=mp3_44100_128",
+  "voice": "harry",
+  "source": "v3-episode/takes/s5r03.mp3",
+  "fields": {
+   "model_id": "eleven_multilingual_sts_v2"
+  },
+  "credits": "81",
+  "request_id": "kw6mGzFFmiJF4Mx7xWxO",
+  "balance_before": 3905
+ },
+ "harry_s5r08": {
+  "endpoint": "POST https://api.elevenlabs.io/v1/speech-to-speech/SOYHLrjzK2X1ezoPC6cr?output_format=mp3_44100_128",
+  "voice": "harry",
+  "source": "v3-episode/takes/s5r08.mp3",
+  "fields": {
+   "model_id": "eleven_multilingual_sts_v2"
+  },
+  "credits": "81",
+  "request_id": "XVjU2ELf790XVFeu0TE3",
+  "balance_before": 3824
+ },
+ "harry_s5r13": {
+  "endpoint": "POST https://api.elevenlabs.io/v1/speech-to-speech/SOYHLrjzK2X1ezoPC6cr?output_format=mp3_44100_128",
+  "voice": "harry",
+  "source": "v3-episode/takes/s5r13.mp3",
+  "fields": {
+   "model_id": "eleven_multilingual_sts_v2"
+  },
+  "credits": "87",
+  "request_id": "JFL0B57xoykZS4s0eGH2",
+  "balance_before": 3743
+ },
+ "harry_s5r15": {
+  "endpoint": "POST https://api.elevenlabs.io/v1/speech-to-speech/SOYHLrjzK2X1ezoPC6cr?output_format=mp3_44100_128",
+  "voice": "harry",
+  "source": "v3-episode/takes/s5r15.mp3",
+  "fields": {
+   "model_id": "eleven_multilingual_sts_v2"
+  },
+  "credits": "81",
+  "request_id": "q3hEGticCUJBISdofQD9",
+  "balance_before": 3656
+ },
+ "harry_s5r19": {
+  "endpoint": "POST https://api.elevenlabs.io/v1/speech-to-speech/SOYHLrjzK2X1ezoPC6cr?output_format=mp3_44100_128",
+  "voice": "harry",
+  "source": "v3-episode/takes/s5r19.mp3",
+  "fields": {
+   "model_id": "eleven_multilingual_sts_v2"
+  },
+  "credits": "25",
+  "request_id": "MsYTbqyEYAd8UYxZ2xWw",
+  "balance_before": 3575
+ },
+ "liam_stab90sim95_s3r04": {
+  "endpoint": "POST https://api.elevenlabs.io/v1/speech-to-speech/TX3LPaxmHKxFdv7VOQHJ?output_format=mp3_44100_128",
+  "voice": "liam",
+  "source": "v3-episode/takes/s3r04.mp3",
+  "fields": {
+   "model_id": "eleven_multilingual_sts_v2",
+   "voice_settings": "{\"stability\": 0.9, \"similarity_boost\": 0.95}"
+  },
+  "credits": "53",
+  "request_id": "49mulWDfKKZFLNPUVeZV",
+  "balance_before": 3550
+ },
+ "liam_stab90sim95_s3r12": {
+  "endpoint": "POST https://api.elevenlabs.io/v1/speech-to-speech/TX3LPaxmHKxFdv7VOQHJ?output_format=mp3_44100_128",
+  "voice": "liam",
+  "source": "v3-episode/takes/s3r12.mp3",
+  "fields": {
+   "model_id": "eleven_multilingual_sts_v2",
+   "voice_settings": "{\"stability\": 0.9, \"similarity_boost\": 0.95}"
+  },
+  "credits": "67",
+  "request_id": "X9tMimMewBsqTNSOP0M7",
+  "balance_before": 3497
+ },
+ "liam_stab90sim95_s5r15": {
+  "endpoint": "POST https://api.elevenlabs.io/v1/speech-to-speech/TX3LPaxmHKxFdv7VOQHJ?output_format=mp3_44100_128",
+  "voice": "liam",
+  "source": "v3-episode/takes/s5r15.mp3",
+  "fields": {
+   "model_id": "eleven_multilingual_sts_v2",
+   "voice_settings": "{\"stability\": 0.9, \"similarity_boost\": 0.95}"
+  },
+  "credits": "81",
+  "request_id": "naZZLq1r6JPaTjdZyHaa",
+  "balance_before": 3430
+ },
+ "liam_stab50sim100_s3r04": {
+  "endpoint": "POST https://api.elevenlabs.io/v1/speech-to-speech/TX3LPaxmHKxFdv7VOQHJ?output_format=mp3_44100_128",
+  "voice": "liam",
+  "source": "v3-episode/takes/s3r04.mp3",
+  "fields": {
+   "model_id": "eleven_multilingual_sts_v2",
+   "voice_settings": "{\"stability\": 0.5, \"similarity_boost\": 1.0}"
+  },
+  "credits": "53",
+  "request_id": "Jo2j4gCn8HHMPsVgAtxD",
+  "balance_before": 3349
+ },
+ "liam_stab50sim100_s3r12": {
+  "endpoint": "POST https://api.elevenlabs.io/v1/speech-to-speech/TX3LPaxmHKxFdv7VOQHJ?output_format=mp3_44100_128",
+  "voice": "liam",
+  "source": "v3-episode/takes/s3r12.mp3",
+  "fields": {
+   "model_id": "eleven_multilingual_sts_v2",
+   "voice_settings": "{\"stability\": 0.5, \"similarity_boost\": 1.0}"
+  },
+  "credits": "67",
+  "request_id": "hUfRrRmReLJVwPc9LpSD",
+  "balance_before": 3296
+ },
+ "liam_stab50sim100_s5r15": {
+  "endpoint": "POST https://api.elevenlabs.io/v1/speech-to-speech/TX3LPaxmHKxFdv7VOQHJ?output_format=mp3_44100_128",
+  "voice": "liam",
+  "source": "v3-episode/takes/s5r15.mp3",
+  "fields": {
+   "model_id": "eleven_multilingual_sts_v2",
+   "voice_settings": "{\"stability\": 0.5, \"similarity_boost\": 1.0}"
+  },
+  "credits": "81",
+  "request_id": "WKxNhUQ3tJk6HOFseoJx",
+  "balance_before": 3229
+ },
+ "liam_stab20sim75_s3r04": {
+  "endpoint": "POST https://api.elevenlabs.io/v1/speech-to-speech/TX3LPaxmHKxFdv7VOQHJ?output_format=mp3_44100_128",
+  "voice": "liam",
+  "source": "v3-episode/takes/s3r04.mp3",
+  "fields": {
+   "model_id": "eleven_multilingual_sts_v2",
+   "voice_settings": "{\"stability\": 0.2, \"similarity_boost\": 0.75}"
+  },
+  "credits": "53",
+  "request_id": "E79AnQRQGSaWYVTzuOO9",
+  "balance_before": 3148
+ },
+ "liam_stab20sim75_s3r12": {
+  "endpoint": "POST https://api.elevenlabs.io/v1/speech-to-speech/TX3LPaxmHKxFdv7VOQHJ?output_format=mp3_44100_128",
+  "voice": "liam",
+  "source": "v3-episode/takes/s3r12.mp3",
+  "fields": {
+   "model_id": "eleven_multilingual_sts_v2",
+   "voice_settings": "{\"stability\": 0.2, \"similarity_boost\": 0.75}"
+  },
+  "credits": "67",
+  "request_id": "VZXvf4MvcndSrx8fadbw",
+  "balance_before": 3095
+ },
+ "liam_stab20sim75_s5r15": {
+  "endpoint": "POST https://api.elevenlabs.io/v1/speech-to-speech/TX3LPaxmHKxFdv7VOQHJ?output_format=mp3_44100_128",
+  "voice": "liam",
+  "source": "v3-episode/takes/s5r15.mp3",
+  "fields": {
+   "model_id": "eleven_multilingual_sts_v2",
+   "voice_settings": "{\"stability\": 0.2, \"similarity_boost\": 0.75}"
+  },
+  "credits": "81",
+  "request_id": "IV5Vi1xW8hgsD68gmKOS",
+  "balance_before": 3028
+ },
+ "liam_vc2_s3r04": {
+  "endpoint": "POST https://api.elevenlabs.io/v1/speech-to-speech/TX3LPaxmHKxFdv7VOQHJ?output_format=mp3_44100_128",
+  "voice": "liam",
+  "source": "v3-episode/takes/s3r04.mp3",
+  "fields": {
+   "model_id": "eleven_voice_changer_v2"
+  },
+  "credits": "53",
+  "request_id": "F5N0naEnWMmK9o4Jwfua",
+  "balance_before": 2947
+ },
+ "liam_vc2_s3r12": {
+  "endpoint": "POST https://api.elevenlabs.io/v1/speech-to-speech/TX3LPaxmHKxFdv7VOQHJ?output_format=mp3_44100_128",
+  "voice": "liam",
+  "source": "v3-episode/takes/s3r12.mp3",
+  "fields": {
+   "model_id": "eleven_voice_changer_v2"
+  },
+  "credits": "67",
+  "request_id": "n9lpndfXCNdA3iLcQtKy",
+  "balance_before": 2894
+ },
+ "liam_vc2_s5r15": {
+  "endpoint": "POST https://api.elevenlabs.io/v1/speech-to-speech/TX3LPaxmHKxFdv7VOQHJ?output_format=mp3_44100_128",
+  "voice": "liam",
+  "source": "v3-episode/takes/s5r15.mp3",
+  "fields": {
+   "model_id": "eleven_voice_changer_v2"
+  },
+  "credits": "81",
+  "request_id": "MxFaebPWGHigwtl7OARC",
+  "balance_before": 2827
+ }
+}
