@@ -257,10 +257,11 @@ for lid in L:
 
 # ---------------------------------------------------------------- ambience (hard-cut with the picture)
 def win(a, b, f=0.03): return ramp_(a - f, a + f, tt) * (1 - ramp_(b - f, b + f, tt))
-HALL_W = win(-1, IN0) + win(SPY0, PH24_0)
+HALL_W = win(-1, IN0) + win(SPY0, PH24_0) - 0.75 * win(MAT0, PT2_0)     # v4: the corridor drops back during the flashback insert
 APT_W = win(IN0, SPY0) + win(PH24_0, T_END + 1)
 # the corridor's dying fluorescent tube: mains buzz (100 Hz + harmonics) that sputters with the picture's flicker
-FLICK = [0.55, 0.62, 1.7, 2.45, 2.52, 3.3, 4.6, 5.9, 6.0, 6.9, 8.6, 10.2, 12.1, 12.2, 14.9, 16.6, 18.1, 19.9, 20.0, 21.4, 22.9, 24.2, 24.3, 25.6]
+FLICK = [0.55, 0.62, 1.7, 2.45, 2.52, 3.3, 4.6, 5.9, 6.0, 6.9, 8.6, 10.2, 12.1, 12.2, 14.9, 16.6, 18.1, 19.9, 20.0, 21.4, 22.9, 24.2, 24.3, 25.6, 27.3, 28.9, 29.0, 30.4, 32.2, 33.6, 33.7]
+FLICK = [f for f in FLICK if not (MAT0 - 0.15 <= f < PT2_0 + 0.1)]     # v4: same list as render.py
 buzzz = sum(np.sin(2 * np.pi * 100 * k * tt + k) / k for k in (1, 2, 3, 5, 7)).astype(np.float32)
 bz_env = np.ones(N, np.float32)
 for f in FLICK: bz_env *= (1 - 0.8 * np.exp(-((tt - f) / 0.035) ** 2)).astype(np.float32)
@@ -281,7 +282,13 @@ pop(CARDR, 0.07, -0.4)
 boing(LQ0 + 0.15, 0.025, 0.0, 200)
 jingle(KEYS0 + 0.05, 0.028, 10, 0.3, 0.55); jingle(L['05'] + speech_end('05') + 0.1, 0.03, 12, 0.3, 0.6)
 blip(POINT0 + 0.05, 700, 1100, 0.08, 0.035, 0.2)
-rustle(CAPT0 + 0.25, 0.4, 0.03, -0.2)
+plip(CAPC0 + 0.06, 1500, 0.035, 0.1)                                                              # v4: a look at the hat
+whoosh(MAT0 - 0.16, 0.3, 0.07, 700, 8000, 0.0); chime(MAT0 + 0.02, 0.02, notes=(1568.0, 2349.3, 3136.0), step=0.07, pan=0.0)   # v4: flash into the memory
+bell(MAT0 + 0.3, 392.0, 0.02, 0.0, 1.6)                                                           # a soft held note under the doormat
+pop(CARDY, 0.06, -0.4)                                                                             # CARD 昨晚
+whoosh(PT2_0 - 0.2, 0.26, 0.06, 700, 8000, 0.0, up=False)                                         # and back out
+rustle(CAPT0 + 0.2, 0.4, 0.03, -0.2)
+whoosh(FREE0 - 0.05, 0.25, 0.05, 400, 5000, 0.0)                                                   # v4 7a: arms wide
 latch(IN0 + 0.05, 0.09, 0.5)
 for i, (dt, g_) in enumerate(((0.45, 0.09), (0.95, 0.1), (1.45, 0.11), (1.95, 0.1))): step(IN0 + dt, g_, 0.3 - 0.2 * i, 110)     # Rex walks in first (heavy)
 rustle(IN0 + 2.25, 0.3, 0.04, -0.3)                                                             # the envelope comes off the desk

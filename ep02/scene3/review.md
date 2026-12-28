@@ -237,3 +237,90 @@ Added: a low hit on the cut to the pointing hand, a soft gloom note when the ins
 `tts.mjs 04 05 14 15a 22 25a` → `prep_audio.py` → `audio.py audio/scene3.wav` → `subs.py scene3.subs.json` → `render.py scene3.clean.mp4` → `captions.py` → mux `audio/scene3.wav` into the clean file → `qc_frames.py scene3.mp4 v3`. Python is still the temp venv noted in scene 1's review. `captions.py` and `qc_frames.py` now use this session's scratch folder. If `gen/spies_gesture.png` is removed, `times.py` drops the gesture shot and the scene rebuilds without it.
 
 Not done: no new rule was added to `ep01/qc-lessons.md` (outside this scene's folder).
+
+---
+
+## v4 hat fix (Dec 27)
+
+Owner's note: he did not understand the line where Rex says the cap is his hat. The scene never reminded the viewer that the cap arrived on the doormat with the envelope at the end of Episode 1. Script rows 6, 7 and 7a ([v4]) are now built. Nobody has listened to it or watched it at speed; everything below is from extracted frames (`qc/v4_0.jpg` … `v4_6.jpg`, 56 frames of 19.2-39.1 s, and `qc/v4_whole_0.jpg` … `_3.jpg`, 49 frames across the scene, all looked at), speech-to-text and loudness measurement.
+
+- `scene3.mp4` / `scene3.clean.mp4`: 124.67 s (was 116.42 s), 1920x1080, 24 fps, video 124.67 s and audio 124.65 s. `scene3.subs.json`: 31 cues.
+- Previous version kept as `scene3.v3.mp4`, `scene3.v3.clean.mp4`, `scene3.v3.subs.json` (the `.v2` files are untouched). Replaced voice files and the v3 mix are in `audio/v3_replaced/`; voice takes that were tried and not used are in `audio/v4_tries/`. Edited scripts have `*.bak_v3` copies (`times.py`, `render.py`, `audio.py`, `subs.py`, `prep_audio.py`, `lines.src.json`, `qc_frames.py`).
+- Mix: -16.1 LUFS, true peak -2.9 dBTP (mp4), music at least 18.2 dB under every line (19.2 / 24.9 / 21.0 dB under lines 6 / 7 / 7a).
+
+### What changed (times in the new file)
+
+| Time (s) | Line | Picture |
+|---|---|---|
+| 20.80-21.85 | 6, Rex: "That hat?" (spoken 21.15-21.65) | `rex_point`, Rex pointing, as before |
+| 21.85-22.85 | (the pause in his line) | NEW framing: close on the grey cap on Logan's head, from `hall_stop` |
+| 22.85-25.52 | 6: "I left it on your doormat. With the envelope." | FLASH INSERT, 2.67 s: Episode 1's doormat drawing (`gen/mat_insert_ep01.png`, copied from `ep01/scene6/gen/mat_insert.png`), black-and-white with the envelope kept pale gold, GFC on the seal in code, white flash in (4 frames) and out (2 frames, plus 2 on the next shot), slow push-in. CARD 昨晚 / Last night, on screen 22.93-25.52 (2.6 s) |
+| 25.52-28.06 | 6: "You wore the free hat and skipped the letter." | `rex_point` again, the push-in carried on from where it stopped |
+| 28.06-30.54 | 7, Logan: "…I thought it was a free hat." (spoken 28.76-30.19) | `cap_touch`, his hand at the cap brim, existing mouth patch |
+| 30.54-34.40 | 7a NEW, Rex: "Kid. There's no such thing as a free hat." (spoken 30.84-33.65) | `rex_arms` (arms wide), existing mouth patch, slow push-in |
+
+Everything after 34.40 is the v3 build moved 8.25 s later; no other shot, line, card or drawing changed. The corridor light flicker list was extended to cover the longer corridor section and skips the flashback. Longest held framings are unchanged from v3 (last phone shot 4.2 s, scan 4.0 s); the longest new one is Rex's arms-wide shot, 3.86 s with a push-in.
+
+### Voices
+
+Same cast entries. Line 6 Rex `en-US-Davis:DragonHDLatestNeural` at -14 % (was -10 %; still inside his 8-14 % range), line 7 Logan `en-US-BrianMultilingualNeural`, line 7a Rex at -14 %. Same pitch-down chain for Rex in the mix.
+
+- "That hat?" on its own (0.6 s) could not be recognised by speech-to-text in any of five takes ("The hat.", "Eh-heh.", "Bye-bye", "That's it"). It is therefore generated as the first sentence of one continuous line 6, where it transcribes correctly; the 1.3 s pause after it is the voice's own, kept whole, and the other pauses are trimmed to 0.32 s.
+- 7a at -10 % was heard as "a freehead"; at -14 % it is heard as "a free hat". The -14 % take is used.
+- Azure speech-to-text stopped answering during this pass (the shared key; one reply in 26 tries), so the read-back is whisper large-v3-turbo only.
+
+Read-back from the audio of the final `scene3.mp4`, 20.6-34.2 s:
+
+| Line | Heard as | Verdict |
+|---|---|---|
+| 6 | That hat? / I left it on your doormat with the envelope. / You wore the free hat and skipped the letter. | ok |
+| 7 | I thought it was a free hat. | ok |
+| 7a | Kid, there's no such thing as a free hat. | ok |
+| 5 and 9 (neighbours, from the music-free stem) | I own the building. Bought it this morning. Your landlord cried. I like that. / Here's what I'm going to do for you. | as in v3 |
+
+### Sound
+
+Added: a small tick on the close shot of the cap; a whoosh and three soft chime notes into the flashback, a quiet low bell under it, a card pop, a whoosh out; the corridor hum drops by three quarters during the insert; a whoosh as Rex opens his arms. The Rex riff carries on under the whole corridor section, ducked under the lines as before. No voice text contains a sound word.
+
+### Checks on the frames
+
+- The cap in Episode 1's doormat drawing is RED (it has been grey since Episode 2 scene 1, where it was recoloured in code). The flashback grade is colour only, no geometry: the cap's red is mapped to the mid grey of the cap Logan is wearing, the rest is black-and-white, the envelope keeps 60 % of its gold inside its own outline. No red is left at the cap's edge (first preview showed a sliver; fixed before rendering).
+- Flash frames looked at one by one: 1 near-white frame, then 3 clearing frames going in; 2 rising frames going out and 2 fading frames on the Rex shot. No strobe run.
+- Card 昨晚 is top left over the door sill; it does not touch the envelope or the cap. The captions sit over the bare feet at the bottom of the drawing, clear of the envelope and the cap.
+- Close shot of the cap: glasses, black eye on his left (viewer's right), bandage on the left cheek, backpack strap out of frame. It is a 1.9x reframing of a 1536-px drawing; it reads sharp at sheet size and at full size.
+- Mouths: one mouth in every open frame of `rex_point`, `cap_touch` and `rex_arms` (patches that already existed).
+- Rex arms-wide: both hands in frame, ring on his right hand; no name card on this use of the drawing.
+- Prop state across the new cuts: cap on Logan's head in every corridor shot; the envelope is still sealed when Rex picks it up in the apartment at 34.4.
+
+### Departures from the script (v4)
+
+1. The flash insert is 2.67 s, not about 1.5 s. It covers "I left it on your doormat. With the envelope." so that the card 昨晚 stays up 2.6 s (the 2.5 s card rule) and the picture shows exactly the two things he names.
+2. "That hat?" is on the existing drawing of Rex pointing; the close shot of the cap is the one-second pause after it. The script asks for the close shot only.
+3. "You wore the free hat and skipped the letter." is on Rex (the pointing drawing again), and the hand-to-cap shot carries Logan's own line 7. Keeping the hand shot under both, as in v3, would have held it 4.9 s.
+4. 7a is on the arms-wide drawing from Rex's entrance.
+5. Rex's rate for lines 6 and 7a is -14 % instead of -10 %, for the two recognition problems above.
+6. The doormat drawing shows Logan's bare toes at the bottom edge, as in Episode 1; they are under the caption band in the captioned file and visible in the clean file.
+
+### Weak spots
+
+- 21.15-21.65: "That hat?" is short and was only recognised in context. Listen.
+- 21.85-22.85: the close shot of the cap is a held second with no sound but a tick; Logan does not react in it.
+- 25.52-28.06: a return to the same Rex drawing as two shots earlier (the insert and the cap shot sit between). His mouth patch is the big grin.
+- 22.85-25.52: the flashback cap is a different drawing of the cap (top view, flatter brim) and comes out slightly lighter than the cap on his head.
+- 25.44-25.52: the caption for "You wore the free hat…" comes up two frames before the cut out of the flashback.
+- 30.54-34.40: Rex's arms-wide shot is 3.86 s on one drawing (push-in, mouth moving).
+- The Chinese caption for line 7 is the script's 我以为是送的 ("I thought it was a gift"); the English audio says "free hat".
+
+### Lines to listen to
+
+Line 6 "That hat?" (21.2 s) and the pause after it; line 6 as a whole for pace (21.2-27.8 s); line 7a "free hat" (33.0 s). The flashback whoosh and chime at 22.7-23.2 s and the whoosh out at 25.3 s, for level.
+
+### Image spend (v4)
+
+No image call. $0.00 of the $0.50 allowance; scene total still $3.633.
+
+### Rebuild
+
+`tts.mjs 06 07 07a` → `prep_audio.py` → `audio.py audio/scene3.wav` → `subs.py scene3.subs.json` → `render.py <video>` → mux `audio/scene3.wav` into the clean file → `captions.py`. The render was run under the shared `ep02/.render.lock`; log in `qc/render_v4.log`. If `gen/mat_insert_ep01.png` is missing, `render.py` stops at load.
+
+Not done: no rule added to `ep01/qc-lessons.md` (outside this scene's folder). Suggested rule: when a prop arrives in one episode and pays off in the next, the payoff line names where it came from and a short flashback insert shows it.

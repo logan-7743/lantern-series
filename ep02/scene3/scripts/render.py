@@ -262,7 +262,8 @@ def fx_text(img, s, x, y, sz, a=1.0, col=(255, 255, 255, 255), edge=(40, 25, 20,
     if rot:
         M = cv2.getRotationMatrix2D((x, y), rot, 1.0); lay = cv2.warpAffine(lay, M, (W, H), flags=cv2.INTER_LINEAR)
     return comp(img, lay, a)
-FLICK = [0.55, 0.62, 1.7, 2.45, 2.52, 3.3, 4.6, 5.9, 6.0, 6.9, 8.6, 10.2, 12.1, 12.2, 14.9, 16.6, 18.1, 19.9, 20.0, 21.4, 22.9, 24.2, 24.3, 25.6]
+FLICK = [0.55, 0.62, 1.7, 2.45, 2.52, 3.3, 4.6, 5.9, 6.0, 6.9, 8.6, 10.2, 12.1, 12.2, 14.9, 16.6, 18.1, 19.9, 20.0, 21.4, 22.9, 24.2, 24.3, 25.6, 27.3, 28.9, 29.0, 30.4, 32.2, 33.6, 33.7]
+FLICK = [f for f in FLICK if not (MAT0 - 0.15 <= f < PT2_0 + 0.1)]     # v4: the tube does not flicker across the flashback
 def flick(img, t):
     """the dying fluorescent tube: brief brightness dips of the whole frame (2 frames each, never a strobe run)."""
     g = 1.0
@@ -309,6 +310,52 @@ def brackets(img, x0, y0, x1, y1, a=1.0, ln=46, col=GOLDC, th=5):
         cv2.line(m, (int(x), int(y)), (int(x + sx * ln), int(y)), 1.0, th, cv2.LINE_AA); cv2.line(m, (int(x), int(y)), (int(x), int(y + sy * ln)), 1.0, th, cv2.LINE_AA)
     return np.clip(img + (m + cv2.GaussianBlur(m, (0, 0), 5) * 0.8)[..., None] * col * a, 0, 1)
 
+# ------------------------------------------------------------------ v4: the flashback insert (Ep 1's doormat drawing, read-only copy in gen/mat_insert_ep01.png)
+def _flashback(img):
+    """memory grade, colour only (no geometry): black-and-white with a cool lift; the envelope keeps a little of its gold;
+    the cap (drawn red in Ep 1, grey ever since Ep 2 scene 1) comes out the grey of the cap he is wearing."""
+    hsv = cv2.cvtColor(img, cv2.COLOR_RGB2HSV); hue, sat, val = hsv[..., 0], hsv[..., 1], hsv[..., 2]
+    lum = (img * np.array([0.299, 0.587, 0.114], np.float32)).sum(2)
+    red = (((hue < 14) | (hue > 340)) & (sat > 0.45) & (val > 0.12)).astype(np.uint8)
+    red = cv2.morphologyEx(red, cv2.MORPH_OPEN, np.ones((5, 5), np.uint8)); red = cv2.morphologyEx(red, cv2.MORPH_CLOSE, np.ones((9, 9), np.uint8))
+    n, lab, st, _ = cv2.connectedComponentsWithStats(red)
+    red = (lab == 1 + int(np.argmax(st[1:, 4]))).astype(np.float32) if n > 1 else red.astype(np.float32)        # the cap only
+    ra = cv2.GaussianBlur(red, (0, 0), 1.0)
+    g = lum * (1 - ra) + val * 0.66 * ra                                                                     # red is dark in luma; lift it to the cap's mid grey
+    g = np.clip(g, 0, 1) ** 0.82 * 1.45
+    out = g[..., None] * np.array([0.96, 0.99, 1.06], np.float32)
+    gold = ((hue > 26) & (hue < 46) & (sat > 0.36) & (val > 0.22)).astype(np.uint8)
+    gold = cv2.morphologyEx(gold, cv2.MORPH_OPEN, np.ones((7, 7), np.uint8))
+    n, lab, st, _ = cv2.connectedComponentsWithStats(gold)
+    pts = cv2.findNonZero((lab == 1 + int(np.argmax(st[1:, 4]))).astype(np.uint8))                             # the envelope: its convex hull, so the whole flat shape is tinted evenly
+    gold = np.zeros(img.shape[:2], np.uint8); cv2.fillConvexPoly(gold, cv2.convexHull(pts), 1)
+    gold = cv2.erode(gold, np.ones((3, 3), np.uint8)).astype(np.float32)
+    gold = gold * (1 - cv2.dilate(red, np.ones((7, 7), np.uint8)))                                           # never the cap's edge
+    ga = cv2.GaussianBlur(gold, (0, 0), 1.2)[..., None]
+    col = np.clip(img ** 0.82 * 1.45, 0, 1)
+    return np.clip(out * (1 - 0.6 * ga) + col * 0.6 * ga, 0, 1)
+def _mat_seal(img):   # GFC on the blank wax seal, as in Ep 1 scene 6
+    lay = Image.new('L', (1536, 1024), 0); d = ImageDraw.Draw(lay)
+    d.text((566, 498), 'GFC', font=font('heavy', 30), fill=255, anchor='mm'); d.ellipse([530, 462, 602, 534], outline=255, width=3)
+    m = cv2.GaussianBlur(np.array(lay).astype(np.float32) / 255, (0, 0), 0.6)[..., None]
+    return img * (1 - m) + np.array([0.78, 0.62, 0.26], np.float32) * m
+IM['mat_fb'] = _flashback(_mat_seal(rd(G + 'mat_insert_ep01.png')))
+def mk_lastnight():
+    def dr(im, d):
+        d.rounded_rectangle([70, 50, 470, 210], 22, fill=(18, 16, 22, 215), outline=(235, 235, 240, 255), width=3)
+        d.text((270, 108), '昨晚', font=font('heavy', 76), fill=(255, 250, 240, 255), anchor='mm')
+        d.text((270, 172), 'Last night', font=font('song', 36), fill=(225, 225, 232, 255), anchor='mm')
+    return rgba_layer(dr)
+CARD_LASTNIGHT = mk_lastnight()
+_yy, _xx = np.mgrid[0:H, 0:W].astype(np.float32)
+_FB_EDGE = (np.clip((np.sqrt(((_xx - W / 2) / (W / 2)) ** 2 + ((_yy - H / 2) / (H / 2)) ** 2) - 0.62) / 0.75, 0, 1) ** 1.6 * 0.55)
+def white_flash(t):
+    """white flash into the flashback (4 frames, decaying) and out of it (2 frames up, 2 frames down on the next shot): never a strobe run."""
+    a = 0.0
+    if 0 <= t - MAT0 < 4.5 / FPS: a = max(a, (1 - (t - MAT0) / (4.5 / FPS)) ** 1.5)
+    if 0 < PT2_0 - t <= 2.5 / FPS: a = max(a, 0.75 * (1 - (PT2_0 - t) / (3 / FPS)))
+    if 0 <= t - PT2_0 < 2.5 / FPS: a = max(a, 0.55 * (1 - (t - PT2_0) / (2.5 / FPS)))
+    return a
 # ------------------------------------------------------------------ shots
 def cam(name, t, key, a, b, sh=(0, 0), lid=None, ease=True, img=None):
     u = U(name, t) if ease else (t - shot_start(name)) / (shot_end(name) - shot_start(name))
@@ -356,8 +403,27 @@ def S_keys2(t, t0):
 def S_point(t, t0):
     img, M = cam('point', t, 'rex_point', PT_A, PT_B, lid='06', sh=shake(t, t0, 8, 0.25, 3))
     return flick(img, t)
+def S_capc(t, t0):
+    # v4: a beat on the hat itself (the cap on his head, his eyes going up to it), before Rex explains where it came from
+    tt = t - t0
+    img, M = cam('capc', t, 'hall_stop', CC_A, CC_B)
+    if tt < 0.5: img = emph_marks(img, *pt(M, *CC_PT), 70, t, 1 - tt / 0.5, col=(1, 1, 1))
+    return flick(img, t)
+def S_mat(t, t0):
+    # v4 flash insert: Ep 1's doormat, the gold envelope and the cap, as a memory.  One held drawing, slow push-in, card 昨晚 for the whole insert.
+    img, M = cam('mat', t, 'mat_fb', MAT_A, MAT_B, ease=False)
+    img = over(img, np.array([1, 1, 1], np.float32), _FB_EDGE)
+    return card_in(img, CARD_LASTNIGHT, t, CARDY, (270, 130))
+def S_point2(t, t0):
+    # v4: "You wore the free hat and skipped the letter."  back on Rex, same drawing as before the insert, the push-in carried on from where it stopped
+    img, M = cam('point2', t, 'rex_point', PT_B, PT_C, lid='06')
+    return flick(img, t)
+def S_free(t, t0):
+    # v4 7a: "Kid. There's no such thing as a free hat."  Rex, arms wide
+    img, M = cam('free', t, 'rex_arms', FR_A, FR_B, lid='07a')
+    return flick(img, t)
 def S_capt(t, t0):
-    img, M = cam('capt', t, 'cap_touch', (800, 400, 1.05), (810, 380, 1.22), lid='07')
+    img, M = cam('capt', t, 'cap_touch', (800, 400, 1.05), (808, 386, 1.17), lid='07')
     return flick(img, t)
 def S_in(t, t0):
     img, M = cam('in', t, 'apt_in', IN_A, IN_B)
@@ -532,7 +598,10 @@ def S_pov(t, t0):
     return card_in(img, CARD_MAFAN, t, CARDT, (1470, 160))
 
 # camera table for keys measured after generation (source px: centre x, centre y, zoom)
-PT_A, PT_B = (800, 420, 1.08), (800, 410, 1.14)
+PT_A, PT_B = (800, 420, 1.08), (800, 410, 1.14); PT_C = (800, 400, 1.22)
+CC_A, CC_B = (815, 216, 1.9), (815, 210, 1.98); CC_PT = (1000, 60)
+MAT_A, MAT_B = (768, 585, 1.0), (768, 585, 1.025)
+FR_A, FR_B = (768, 500, 1.0), (768, 490, 1.045)
 IN_A, IN_B = (768, 512, 1.0), (740, 500, 1.08)
 TAP_A, TAP_B = (800, 700, 1.08), (800, 700, 1.16); TAP_PT = (1075, 398)
 BL_A, BL_B = (700, 440, 1.04), (700, 430, 1.1)
@@ -548,12 +617,14 @@ if os.path.exists(_cp): exec(open(_cp).read())
 FN = {'hall': S_hall, 'stop': S_stop, 'sil': S_sil, 'arms': S_arms, 'lq': S_lq, 'keys': S_keys, 'point': S_point, 'capt': S_capt, 'in': S_in, 'tear': S_tear,
       'sit': S_sit, 'pset': S_pset, 'buy': S_buy, 'tap': S_tap, 'slide': S_slide, 'chq': S_chq, 'thumb': S_thumb, 'react': S_react, 'corr': S_corr,
       'blank': S_blank, 'chk': S_chk, 'and': S_and, 'scan': S_scan, 'ring': S_ring, 'ans': S_ans, 'ph18': S_ph('ph18', '18'), 'l19': S_l19, 'pt': S_pt,
-      'ph20': S_ph('ph20', '20'), 'pt21': S_pt21, 'cold': S_cold, 'cold2': S_cold2, 'door': S_door, 'spy': S_spy, 'spy2': S_spy2, 'kreact': S_kreact, 'keys2': S_keys2, 'lap': S_lap,
+      'ph20': S_ph('ph20', '20'), 'pt21': S_pt21, 'cold': S_cold, 'cold2': S_cold2, 'door': S_door, 'spy': S_spy, 'spy2': S_spy2, 'capc': S_capc, 'mat': S_mat, 'point2': S_point2, 'free': S_free, 'kreact': S_kreact, 'keys2': S_keys2, 'lap': S_lap,
       'sit2': S_sit2, 'hurt': S_hurt, 'fing': S_fing, 'ph25a': S_ph('ph25a', '25a'), 'ph24': S_ph('ph24', '24'), 'off': S_off, 'pov': S_pov}
 
 def frame(t):
     name, t0 = shot_at(t)
     out = finish(FN[name](t, t0))
+    wf = white_flash(t)
+    if wf > 0: out = out * (1 - wf) + wf
     return out * smooth(min(1.0, t / 0.35 + 0.35))        # short lift from 35% at the very start (no long black opening); hard cut at the end
 
 if __name__ == '__main__':

@@ -2,7 +2,7 @@
  "id": "ep02-scene3",
  "kind": "theater-video",
  "title": "玉米地来的老外 · 第2集 · 第三场 (scene 3)",
- "duration": 116.45,
+ "duration": 124.67,
  "targets": [
   "买",
   "信封",
@@ -243,104 +243,19 @@
   {
    "i": 4,
    "s": "Rex Calloway",
-   "zh": "你戴着我的帽子，",
-   "py": "Nǐ dàizhe wǒ de màozi,",
-   "en": "\"You're wearing my hat.\"",
+   "zh": "那顶帽子？",
+   "py": "Nà dǐng màozi?",
+   "en": "\"That hat?\"",
    "tokens": [
     {
-     "t": "你",
-     "p": "nǐ",
-     "e": "you"
+     "t": "那",
+     "p": "nà",
+     "e": "that"
     },
     {
-     "t": "戴着",
-     "p": "dàizhe",
-     "e": "are wearing"
-    },
-    {
-     "t": "我的",
-     "p": "wǒ de",
-     "e": "my"
-    },
-    {
-     "t": "帽子",
-     "p": "màozi",
-     "e": "hat",
-     "target": true
-    },
-    {
-     "t": "，"
-    }
-   ],
-   "start": 21.046,
-   "end": 22.182,
-   "en_audio": true
-  },
-  {
-   "i": 5,
-   "s": "Rex Calloway",
-   "zh": "却没打开我的信封。",
-   "py": "què méi dǎkāi wǒ de xìnfēng.",
-   "en": "\"But you didn't open my envelope.\"",
-   "tokens": [
-    {
-     "t": "却",
-     "p": "què",
-     "e": "but, yet"
-    },
-    {
-     "t": "没",
-     "p": "méi",
-     "e": "did not"
-    },
-    {
-     "t": "打开",
-     "p": "dǎkāi",
-     "e": "open"
-    },
-    {
-     "t": "我的",
-     "p": "wǒ de",
-     "e": "my"
-    },
-    {
-     "t": "信封",
-     "p": "xìnfēng",
-     "e": "envelope",
-     "target": true
-    },
-    {
-     "t": "。"
-    }
-   ],
-   "start": 22.212,
-   "end": 24.068,
-   "en_audio": true
-  },
-  {
-   "i": 6,
-   "s": "安守仁",
-   "zh": "……这是你的帽子？",
-   "py": "…Zhè shì nǐ de màozi?",
-   "en": "\"…This is YOUR hat?\"",
-   "tokens": [
-    {
-     "t": "……"
-    },
-    {
-     "t": "这",
-     "p": "zhè",
-     "e": "this"
-    },
-    {
-     "t": "是",
-     "p": "shì",
-     "e": "is"
-    },
-    {
-     "t": "你的",
-     "p": "nǐ de",
-     "e": "your"
+     "t": "顶",
+     "p": "dǐng",
+     "e": "(measure word for hats)"
     },
     {
      "t": "帽子",
@@ -352,12 +267,239 @@
      "t": "？"
     }
    ],
-   "start": 24.466,
-   "end": 25.962,
+   "start": 21.146,
+   "end": 22.457,
+   "en_audio": true
+  },
+  {
+   "i": 5,
+   "s": "Rex Calloway",
+   "zh": "是我跟信封一起放在你门口的。",
+   "py": "Shì wǒ gēn xìnfēng yìqǐ fàng zài nǐ ménkǒu de.",
+   "en": "\"I left it on your doormat. With the envelope.\"",
+   "tokens": [
+    {
+     "t": "是",
+     "p": "shì",
+     "e": "(it was)"
+    },
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "跟",
+     "p": "gēn",
+     "e": "together with"
+    },
+    {
+     "t": "信封",
+     "p": "xìnfēng",
+     "e": "envelope",
+     "target": true
+    },
+    {
+     "t": "一起",
+     "p": "yìqǐ",
+     "e": "together"
+    },
+    {
+     "t": "放",
+     "p": "fàng",
+     "e": "put"
+    },
+    {
+     "t": "在",
+     "p": "zài",
+     "e": "at"
+    },
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "your"
+    },
+    {
+     "t": "门口",
+     "p": "ménkǒu",
+     "e": "doorway"
+    },
+    {
+     "t": "的",
+     "p": "de",
+     "e": "(who did it)"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 22.904,
+   "end": 25.342,
+   "en_audio": true
+  },
+  {
+   "i": 6,
+   "s": "Rex Calloway",
+   "zh": "免费的帽子你戴了，信你不看。",
+   "py": "Miǎnfèi de màozi nǐ dài le, xìn nǐ bú kàn.",
+   "en": "\"You wore the free hat and skipped the letter.\"",
+   "tokens": [
+    {
+     "t": "免费",
+     "p": "miǎnfèi",
+     "e": "free (no charge)"
+    },
+    {
+     "t": "的",
+     "p": "de",
+     "e": "(describing)"
+    },
+    {
+     "t": "帽子",
+     "p": "màozi",
+     "e": "hat",
+     "target": true
+    },
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "you"
+    },
+    {
+     "t": "戴",
+     "p": "dài",
+     "e": "wear"
+    },
+    {
+     "t": "了",
+     "p": "le",
+     "e": "(did)"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "信",
+     "p": "xìn",
+     "e": "letter"
+    },
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "you"
+    },
+    {
+     "t": "不",
+     "p": "bú",
+     "e": "not"
+    },
+    {
+     "t": "看",
+     "p": "kàn",
+     "e": "read"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 25.442,
+   "end": 28.063,
    "en_audio": true
   },
   {
    "i": 7,
+   "s": "安守仁",
+   "zh": "……我以为是送的。",
+   "py": "…Wǒ yǐwéi shì sòng de.",
+   "en": "\"…I thought it was a free hat.\"",
+   "tokens": [
+    {
+     "t": "……"
+    },
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "以为",
+     "p": "yǐwéi",
+     "e": "thought (wrongly)"
+    },
+    {
+     "t": "是",
+     "p": "shì",
+     "e": "it was"
+    },
+    {
+     "t": "送",
+     "p": "sòng",
+     "e": "give for free"
+    },
+    {
+     "t": "的",
+     "p": "de",
+     "e": "(one that is)"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 28.763,
+   "end": 30.541,
+   "en_audio": true
+  },
+  {
+   "i": 8,
+   "s": "Rex Calloway",
+   "zh": "小子，世上没有免费的帽子。",
+   "py": "Xiǎozi, shìshàng méiyǒu miǎnfèi de màozi.",
+   "en": "\"Kid. There's no such thing as a free hat.\"",
+   "tokens": [
+    {
+     "t": "小子",
+     "p": "xiǎozi",
+     "e": "kid"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "世上",
+     "p": "shìshàng",
+     "e": "in this world"
+    },
+    {
+     "t": "没有",
+     "p": "méiyǒu",
+     "e": "there is no"
+    },
+    {
+     "t": "免费",
+     "p": "miǎnfèi",
+     "e": "free (no charge)"
+    },
+    {
+     "t": "的",
+     "p": "de",
+     "e": "(describing)"
+    },
+    {
+     "t": "帽子",
+     "p": "màozi",
+     "e": "hat",
+     "target": true
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 30.841,
+   "end": 34.253,
+   "en_audio": true
+  },
+  {
+   "i": 9,
    "s": "Rex Calloway",
    "zh": "我来告诉你，我要为你做什么。",
    "py": "Wǒ lái gàosu nǐ, wǒ yào wèi nǐ zuò shénme.",
@@ -420,12 +562,12 @@
      "t": "。"
     }
    ],
-   "start": 31.736,
-   "end": 33.612,
+   "start": 39.953,
+   "end": 41.829,
    "en_audio": true
   },
   {
-   "i": 8,
+   "i": 10,
    "s": "Rex Calloway",
    "zh": "我买下灯笼。全部。",
    "py": "Wǒ mǎi xià Dēnglong. Quánbù.",
@@ -464,12 +606,12 @@
      "t": "。"
     }
    ],
-   "start": 35.396,
-   "end": 37.282,
+   "start": 43.613,
+   "end": 45.499,
    "en_audio": true
   },
   {
-   "i": 9,
+   "i": 11,
    "s": "Rex Calloway",
    "zh": "模型、权重、还有这个小灯。",
    "py": "Móxíng, quánzhòng, hái yǒu zhège xiǎo dēng.",
@@ -515,12 +657,12 @@
      "t": "。"
     }
    ],
-   "start": 37.312,
-   "end": 40.475,
+   "start": 45.529,
+   "end": 48.692,
    "en_audio": true
   },
   {
-   "i": 10,
+   "i": 12,
    "s": "Rex Calloway",
    "zh": "Bah chee-en bah！很……吉利！",
    "py": "(bā qiān bā?)  Hěn… jílì!",
@@ -550,12 +692,12 @@
      "t": "！"
     }
    ],
-   "start": 45.409,
-   "end": 49.042,
+   "start": 53.626,
+   "end": 57.259,
    "en_audio": false
   },
   {
-   "i": 11,
+   "i": 13,
    "s": "安守仁",
    "zh": "是“八千八”。bā qiān bā。",
    "py": "Shì \"bā qiān bā\".",
@@ -588,12 +730,12 @@
      "t": "。"
     }
    ],
-   "start": 49.669,
-   "end": 53.649,
+   "start": 57.886,
+   "end": 61.866,
    "en_audio": false
   },
   {
-   "i": 12,
+   "i": 14,
    "s": "安守仁",
    "zh": "八千八……才一千两百美元。",
    "py": "Bā qiān bā… cái yì qiān liǎng bǎi měiyuán.",
@@ -627,12 +769,12 @@
      "t": "。"
     }
    ],
-   "start": 54.749,
-   "end": 57.612,
+   "start": 62.966,
+   "end": 65.829,
    "en_audio": true
   },
   {
-   "i": 13,
+   "i": 15,
    "s": "安守仁",
    "zh": "我的电脑都比这贵。",
    "py": "Wǒ de diànnǎo dōu bǐ zhè guì.",
@@ -672,12 +814,12 @@
      "t": "。"
     }
    ],
-   "start": 57.712,
-   "end": 60.0,
+   "start": 65.929,
+   "end": 68.217,
    "en_audio": true
   },
   {
-   "i": 14,
+   "i": 16,
    "s": "Rex Calloway",
    "zh": "还有一顶帽子。",
    "py": "Hái yǒu yì dǐng màozi.",
@@ -708,12 +850,12 @@
      "t": "。"
     }
    ],
-   "start": 60.279,
-   "end": 61.509,
+   "start": 68.496,
+   "end": 69.726,
    "en_audio": true
   },
   {
-   "i": 15,
+   "i": 17,
    "s": "Rex Calloway",
    "zh": "小子，你在一个脚臭味的拳馆里赢了一个叫阿彪的。",
    "py": "Xiǎozi, nǐ zài yí ge jiǎochòu wèi de quánguǎn lǐ yíng le yí ge jiào Ā-Biāo de.",
@@ -791,12 +933,12 @@
      "t": "。"
     }
    ],
-   "start": 61.529,
-   "end": 66.121,
+   "start": 69.746,
+   "end": 74.338,
    "en_audio": true
   },
   {
-   "i": 16,
+   "i": 18,
    "s": "Rex Calloway",
    "zh": "一千两百块，比你现在值的多。",
    "py": "Yì qiān liǎng bǎi kuài, bǐ nǐ xiànzài zhí de duō.",
@@ -849,12 +991,12 @@
      "t": "。"
     }
    ],
-   "start": 66.371,
-   "end": 69.449,
+   "start": 74.588,
+   "end": 77.666,
    "en_audio": true
   },
   {
-   "i": 17,
+   "i": 19,
    "s": "刘丝雨",
    "zh": "你打开了吗？里面是什么？",
    "py": "Nǐ dǎkāi le ma? Lǐmiàn shì shénme?",
@@ -902,12 +1044,12 @@
      "t": "？"
     }
    ],
-   "start": 77.319,
-   "end": 79.541,
+   "start": 85.536,
+   "end": 87.758,
    "en_audio": false
   },
   {
-   "i": 18,
+   "i": 20,
    "s": "安守仁",
    "zh": "他想买我们的公司。",
    "py": "Tā xiǎng mǎi wǒmen de gōngsī.",
@@ -943,12 +1085,12 @@
      "t": "。"
     }
    ],
-   "start": 79.864,
-   "end": 81.695,
+   "start": 88.081,
+   "end": 89.912,
    "en_audio": false
   },
   {
-   "i": 19,
+   "i": 21,
    "s": "安守仁",
    "zh": "我……我不买！",
    "py": "Wǒ… wǒ bù mǎi!",
@@ -982,12 +1124,12 @@
      "t": "！"
     }
    ],
-   "start": 82.064,
-   "end": 83.908,
+   "start": 90.281,
+   "end": 92.125,
    "en_audio": false
   },
   {
-   "i": 20,
+   "i": 22,
    "s": "刘丝雨",
    "zh": "是“不卖”！四声！",
    "py": "Shì \"bú mài\"! Sì shēng!",
@@ -1027,12 +1169,12 @@
      "t": "！"
     }
    ],
-   "start": 84.164,
-   "end": 86.449,
+   "start": 92.381,
+   "end": 94.666,
    "en_audio": false
   },
   {
-   "i": 21,
+   "i": 23,
    "s": "安守仁",
    "zh": "不卖！",
    "py": "Bú mài!",
@@ -1053,12 +1195,12 @@
      "t": "！"
     }
    ],
-   "start": 87.433,
-   "end": 88.706,
+   "start": 95.65,
+   "end": 96.923,
    "en_audio": false
   },
   {
-   "i": 22,
+   "i": 24,
    "s": "Rex Calloway",
    "zh": "每个人都会卖的，小子。",
    "py": "Měi ge rén dōu huì mài de, xiǎozi.",
@@ -1102,12 +1244,12 @@
      "t": "。"
     }
    ],
-   "start": 89.523,
-   "end": 91.153,
+   "start": 97.74,
+   "end": 99.37,
    "en_audio": true
   },
   {
-   "i": 23,
+   "i": 25,
    "s": "Rex Calloway",
    "zh": "聪明人趁十根手指都还在的时候卖。",
    "py": "Cōngmíng rén chèn shí gēn shǒuzhǐ dōu hái zài de shíhou mài.",
@@ -1168,12 +1310,12 @@
      "t": "。"
     }
    ],
-   "start": 91.303,
-   "end": 94.883,
+   "start": 99.52,
+   "end": 103.1,
    "en_audio": true
   },
   {
-   "i": 24,
+   "i": 26,
    "s": "Rex Calloway",
    "zh": "你有时间，到星期五。",
    "py": "Nǐ yǒu shíjiān, dào xīngqīwǔ.",
@@ -1211,12 +1353,12 @@
      "t": "。"
     }
    ],
-   "start": 95.033,
-   "end": 96.783,
+   "start": 103.25,
+   "end": 105.0,
    "en_audio": true
   },
   {
-   "i": 25,
+   "i": 27,
    "s": "Rex Calloway",
    "zh": "帽子你留着。",
    "py": "Màozi nǐ liúzhe.",
@@ -1242,12 +1384,12 @@
      "t": "。"
     }
    ],
-   "start": 97.729,
-   "end": 99.267,
+   "start": 105.946,
+   "end": 107.484,
    "en_audio": true
   },
   {
-   "i": 26,
+   "i": 28,
    "s": "刘丝雨",
    "zh": "守仁？谁在你家？！",
    "py": "Shǒurén? Shéi zài nǐ jiā?!",
@@ -1285,12 +1427,12 @@
      "t": "？！"
     }
    ],
-   "start": 104.237,
-   "end": 106.395,
+   "start": 112.454,
+   "end": 114.612,
    "en_audio": false
   },
   {
-   "i": 27,
+   "i": 29,
    "s": "安守仁",
    "zh": "丝雨……我觉得……我们有麻烦了。",
    "py": "Sīyǔ… wǒ juéde… wǒmen yǒu máfan le.",
@@ -1342,12 +1484,12 @@
      "t": "。"
     }
    ],
-   "start": 107.057,
-   "end": 111.089,
+   "start": 115.274,
+   "end": 119.306,
    "en_audio": false
   },
   {
-   "i": 28,
+   "i": 30,
    "s": "刘丝雨",
    "zh": "那不叫麻烦。那叫完蛋了。",
    "py": "Nà bú jiào máfan. Nà jiào wándàn le.",
@@ -1402,8 +1544,8 @@
      "t": "。"
     }
    ],
-   "start": 112.573,
-   "end": 116.008,
+   "start": 120.79,
+   "end": 124.225,
    "en_audio": false
   }
  ]

@@ -5,8 +5,9 @@ import numpy as np
 E = '/Users/loganbishop/Documents/Personal/lantern-series/ep02/'
 AU = E + 'scene3/audio/'; OUT = E + 'scene3/audio/'
 SR = 48000
-IDS = ['03', '04', '05', '06', '07', '09', '10', '12', '13', '13b', '14', '15', '15a', '18', '19', '19b', '20', '21', '22', '23', '24', '25', '25a']
-MAXGAP = {'12': 0.4, '14': 0.4, '19b': 0.4, '22': 0.5, '25': 0.42, '06': 0.4, '10': 0.3, '05': 0.45, '15a': 0.32, '25a': 0.35}   # comic beats keep a longer pause
+IDS = ['03', '04', '05', '06', '07', '07a', '09', '10', '12', '13', '13b', '14', '15', '15a', '18', '19', '19b', '20', '21', '22', '23', '24', '25', '25a']
+MAXGAP = {'12': 0.4, '14': 0.4, '19b': 0.4, '22': 0.5, '25': 0.42, '06': 0.32, '07a': 0.35, '10': 0.3, '05': 0.45, '15a': 0.32, '25a': 0.35}   # comic beats keep a longer pause
+FIRSTGAP = {'06': 1.5}   # v4: the beat after "That hat?" is kept whole (the close shot of the cap sits in it)
 DEF_GAP = 0.26; TEMPO = 1.0; LEAD = 0.04; TAIL = 0.12
 J = json.load(open(AU + 'lines.json'))
 LEAD_CUT = {}   # 18 now starts at 我们的钱 ("我算过了" moved to the end of 17d2)
@@ -55,11 +56,14 @@ for lid in IDS:
         else: i += 1
     mg = MAXGAP.get(lid, DEF_GAP)
     cuts = []   # (t0, t1) source spans removed
+    first_in = True
     for a, b in runs:
         t0, t1 = a * 0.01, b * 0.01
         if a == 0: keep = LEAD
         elif b >= len(sil): keep = TAIL
-        else: keep = mg
+        else:
+            keep = FIRSTGAP.get(lid, mg) if first_in and (t1 - t0) > 0.15 else mg
+            if (t1 - t0) > 0.15: first_in = False
         if t1 - t0 > keep + 0.03:
             m = (t0 + t1) / 2 if 0 < a and b < len(sil) else (t1 - keep if a == 0 else t0 + keep)
             if 0 < a and b < len(sil): c0, c1 = m - (t1 - t0 - keep) / 2, m + (t1 - t0 - keep) / 2

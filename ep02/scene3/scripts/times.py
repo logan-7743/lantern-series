@@ -29,11 +29,17 @@ KEYS0 = end('04') + 0.35                      # 5 (EN): I own the building. Boug
 L['05'] = KEYS0 + 0.3
 KREACT0 = L['05'] + wt('05', 'Your') - 0.15   # v3: Your landlord cried.  (Logan, not amused)
 KEYS2_0 = L['05'] + wt('05', 'liked') - 0.25  # v3: I liked that.  (Rex's grin, closer; keys jingle after)
-POINT0 = end('05') + 0.75                     # 6 (EN): You're wearing my hat.
-L['06'] = POINT0 + 0.25
-CAPT0 = L['06'] + wt('06', 'But') - 0.12      # But you didn't open my envelope.  (his hand goes up to the cap)
-L['07'] = end('06') + 0.6                     # 7 (EN): ...This is YOUR hat?
-IN0 = end('07') + 0.7                         # 8: inside; Rex walks in first, picks up the sealed envelope
+POINT0 = end('05') + 0.75                     # 6 (EN) v4: That hat?  (Rex points at it)
+L['06'] = POINT0 + 0.35
+MAT0 = L['06'] + wt('06', 'I') - 0.1          # v4 flash insert on "I left it on your doormat. With the envelope.": the Ep 1 doormat drawing (gold envelope + the cap), desaturated, white flash in and out   CARD 昨晚
+CAPC0 = POINT0 + 1.05                              # v4: a beat, close on the grey cap on Logan's head (the pause in Rex's line)
+CARDY = MAT0 + 0.08
+PT2_0 = L['06'] + wt('06', 'You', 1) - 0.02   # v4: You wore the free hat and skipped the letter.  (back on Rex, the push-in carried on)
+CAPT0 = L['06'] + speech_end('06') + 0.3    # 7 (EN) v4: ...I thought it was a free hat.  (his hand goes up to the cap)
+L['07'] = CAPT0 + 0.7
+FREE0 = L['07'] + speech_end('07') + 0.35     # 7a (EN) v4: Kid. There's no such thing as a free hat.  (Rex, arms wide)
+L['07a'] = FREE0 + 0.3
+IN0 = L['07a'] + speech_end('07a') + 0.75                         # 8: inside; Rex walks in first, picks up the sealed envelope
 TEAR0 = IN0 + 2.6                             # he tears it open himself
 RIP = TEAR0 + 0.35
 SIT0 = TEAR0 + 2.2                            # 9 (EN): Here's what I'm gonna do for you.  (sits; chair squeaks)
@@ -102,7 +108,7 @@ L['25a'] = PH25A_0 + 0.3
 CARDW = L['25a'] + wt('25a', '那', 1) - 0.05
 T_END = max(end('25a') + 0.9, CARDW + 2.6)   # hard cut
 
-SHOTS = [('hall', HALL0), ('stop', STOP0), ('sil', SIL0), ('arms', ARMS0), ('lq', LQ0), ('keys', KEYS0), ('kreact', KREACT0), ('keys2', KEYS2_0), ('point', POINT0), ('capt', CAPT0),
+SHOTS = [('hall', HALL0), ('stop', STOP0), ('sil', SIL0), ('arms', ARMS0), ('lq', LQ0), ('keys', KEYS0), ('kreact', KREACT0), ('keys2', KEYS2_0), ('point', POINT0), ('capc', CAPC0), ('mat', MAT0), ('point2', PT2_0), ('capt', CAPT0), ('free', FREE0),
          ('in', IN0), ('tear', TEAR0), ('sit', SIT0), ('pset', PSET0), ('buy', BUY0), ('tap', TAP0), ('slide', SLIDE0), ('chq', CHQ0),
          ('thumb', THUMB0), ('react', REACT0), ('corr', CORR0), ('blank', BLANK0), ('chk', CHK0), ('lap', LAP0), ('and', AND0), ('sit2', SIT2_0), ('hurt', HURT0), ('scan', SCAN0), ('ring', RING0),
          ('ans', ANS0), ('ph18', PH18_0), ('l19', L19_0), ('pt', PT0), ('ph20', PH20_0), ('pt21', PT21_0), ('cold', COLD0), ('fing', FING0), ('cold2', COLD2_0),

@@ -28,18 +28,27 @@
  [
   "06",
   "rex",
-  "You're wearing my hat.|450|But you didn't open my envelope.",
+  "That hat?|950|I left it on your doormat.|300|With the envelope.|450|You wore the free hat and skipped the letter.",
   {
    "en": true,
-   "rate": "-10%"
+   "rate": "-14%"
   }
  ],
  [
   "07",
   "an",
-  "This is YOUR hat?",
+  "I thought it was a free hat.",
   {
    "en": true
+  }
+ ],
+ [
+  "07a",
+  "rex",
+  "Kid.|350|There's no such thing as a free hat.",
+  {
+   "en": true,
+   "rate": "-14%"
   }
  ],
  [
