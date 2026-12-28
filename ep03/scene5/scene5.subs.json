@@ -1,0 +1,968 @@
+{
+ "id": "ep03-scene5",
+ "kind": "theater-video",
+ "title": "玉米地来的老外 · 第3集 · 第五场 (scene 5)",
+ "duration": 97.8,
+ "targets": [
+  "医院",
+  "坏了",
+  "完蛋",
+  "暂停",
+  "死了",
+  "眼睛",
+  "眼镜"
+ ],
+ "cues": [
+  {
+   "i": 0,
+   "s": "瘦哥",
+   "zh": "你的眼镜！",
+   "py": "Nǐ de yǎnjìng!",
+   "en": "Your glasses!",
+   "tokens": [
+    {
+     "t": "你的",
+     "p": "nǐ de",
+     "e": "your"
+    },
+    {
+     "t": "眼镜",
+     "p": "yǎnjìng",
+     "e": "glasses",
+     "target": true
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 7.4,
+   "end": 9.279,
+   "en_audio": false
+  },
+  {
+   "i": 1,
+   "s": "安守仁",
+   "zh": "谢谢。我的眼睛……",
+   "py": "Xièxie. Wǒ de yǎnjing…",
+   "en": "Thanks. My eyes…",
+   "tokens": [
+    {
+     "t": "谢谢",
+     "p": "xièxie",
+     "e": "thanks"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "我的",
+     "p": "wǒ de",
+     "e": "my"
+    },
+    {
+     "t": "眼睛",
+     "p": "yǎnjing",
+     "e": "eyes",
+     "target": true
+    },
+    {
+     "t": "……"
+    }
+   ],
+   "start": 10.22,
+   "end": 12.319,
+   "en_audio": false
+  },
+  {
+   "i": 2,
+   "s": "安守仁",
+   "zh": "Ummm……",
+   "py": "",
+   "en": "",
+   "tokens": [
+    {
+     "t": "Ummm"
+    },
+    {
+     "t": "……"
+    }
+   ],
+   "start": 12.76,
+   "end": 13.136,
+   "en_audio": false
+  },
+  {
+   "i": 3,
+   "s": "安守仁",
+   "zh": "……眼镜。",
+   "py": "…yǎnjìng.",
+   "en": "…glasses.",
+   "tokens": [
+    {
+     "t": "……"
+    },
+    {
+     "t": "眼镜",
+     "p": "yǎnjìng",
+     "e": "glasses",
+     "target": true
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 13.86,
+   "end": 15.31,
+   "en_audio": false
+  },
+  {
+   "i": 4,
+   "s": "瘦哥",
+   "zh": "对了。",
+   "py": "Duì le.",
+   "en": "Correct.",
+   "tokens": [
+    {
+     "t": "对",
+     "p": "duì",
+     "e": "right, correct"
+    },
+    {
+     "t": "了",
+     "p": "le",
+     "e": "(now)"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 15.61,
+   "end": 16.201,
+   "en_audio": false
+  },
+  {
+   "i": 5,
+   "s": "胖哥",
+   "zh": "快跑！",
+   "py": "Kuài pǎo!",
+   "en": "Run!",
+   "tokens": [
+    {
+     "t": "快",
+     "p": "kuài",
+     "e": "quick"
+    },
+    {
+     "t": "跑",
+     "p": "pǎo",
+     "e": "run"
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 16.591,
+   "end": 17.625,
+   "en_audio": false
+  },
+  {
+   "i": 6,
+   "s": "手机",
+   "zh": "老板",
+   "py": "lǎobǎn",
+   "en": "(caller ID) Boss",
+   "tokens": [
+    {
+     "t": "老板",
+     "p": "lǎobǎn",
+     "e": "boss"
+    }
+   ],
+   "start": 22.682,
+   "end": 24.432,
+   "en_audio": false
+  },
+  {
+   "i": 7,
+   "s": "Rex Calloway",
+   "zh": "灯拿到了吗？",
+   "py": "Dēng ná dào le ma?",
+   "en": "\"Did you get the lamp?\"",
+   "tokens": [
+    {
+     "t": "灯",
+     "p": "dēng",
+     "e": "lamp"
+    },
+    {
+     "t": "拿到",
+     "p": "ná dào",
+     "e": "get hold of"
+    },
+    {
+     "t": "了",
+     "p": "le",
+     "e": "(done)"
+    },
+    {
+     "t": "吗",
+     "p": "ma",
+     "e": "(question)"
+    },
+    {
+     "t": "？"
+    }
+   ],
+   "start": 24.582,
+   "end": 25.916,
+   "en_audio": true
+  },
+  {
+   "i": 8,
+   "s": "安守仁",
+   "zh": "你的人用两根手指把它捏扁了。",
+   "py": "Nǐ de rén yòng liǎng gēn shǒuzhǐ bǎ tā niē biǎn le.",
+   "en": "\"Your guy crushed it. With two fingers.\"",
+   "tokens": [
+    {
+     "t": "你的",
+     "p": "nǐ de",
+     "e": "your"
+    },
+    {
+     "t": "人",
+     "p": "rén",
+     "e": "guy"
+    },
+    {
+     "t": "用",
+     "p": "yòng",
+     "e": "using"
+    },
+    {
+     "t": "两",
+     "p": "liǎng",
+     "e": "two"
+    },
+    {
+     "t": "根",
+     "p": "gēn",
+     "e": "(measure word for fingers)"
+    },
+    {
+     "t": "手指",
+     "p": "shǒuzhǐ",
+     "e": "fingers"
+    },
+    {
+     "t": "把",
+     "p": "bǎ",
+     "e": "(took it and)"
+    },
+    {
+     "t": "它",
+     "p": "tā",
+     "e": "it"
+    },
+    {
+     "t": "捏扁",
+     "p": "niē biǎn",
+     "e": "pinch flat"
+    },
+    {
+     "t": "了",
+     "p": "le",
+     "e": "(done)"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 26.512,
+   "end": 29.249,
+   "en_audio": true
+  },
+  {
+   "i": 9,
+   "s": "安守仁",
+   "zh": "还有，他睡着了。",
+   "py": "Hái yǒu, tā shuìzháo le.",
+   "en": "\"Also, he's asleep.\"",
+   "tokens": [
+    {
+     "t": "还有",
+     "p": "hái yǒu",
+     "e": "also"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "他",
+     "p": "tā",
+     "e": "he"
+    },
+    {
+     "t": "睡着",
+     "p": "shuìzháo",
+     "e": "fall asleep"
+    },
+    {
+     "t": "了",
+     "p": "le",
+     "e": "(now)"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 29.349,
+   "end": 31.529,
+   "en_audio": true
+  },
+  {
+   "i": 10,
+   "s": "Rex Calloway",
+   "zh": "……小子，这种冠军我有四十个。",
+   "py": "…Xiǎozi, zhè zhǒng guànjūn wǒ yǒu sìshí ge.",
+   "en": "\"…Kid, I own forty slap champions.\"",
+   "tokens": [
+    {
+     "t": "……"
+    },
+    {
+     "t": "小子",
+     "p": "xiǎozi",
+     "e": "kid"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "这种",
+     "p": "zhè zhǒng",
+     "e": "this kind of"
+    },
+    {
+     "t": "冠军",
+     "p": "guànjūn",
+     "e": "champion"
+    },
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "有",
+     "p": "yǒu",
+     "e": "have"
+    },
+    {
+     "t": "四十",
+     "p": "sìshí",
+     "e": "forty"
+    },
+    {
+     "t": "个",
+     "p": "ge",
+     "e": "(measure word)"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 32.432,
+   "end": 35.872,
+   "en_audio": true
+  },
+  {
+   "i": 11,
+   "s": "Rex Calloway",
+   "zh": "我来告诉你我要为你做什么。",
+   "py": "Wǒ lái gàosu nǐ wǒ yào wèi nǐ zuò shénme.",
+   "en": "\"Here's what I'm gonna do for you.\"",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "来",
+     "p": "lái",
+     "e": "(let me)"
+    },
+    {
+     "t": "告诉",
+     "p": "gàosu",
+     "e": "tell"
+    },
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "you"
+    },
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "要",
+     "p": "yào",
+     "e": "am going to"
+    },
+    {
+     "t": "为",
+     "p": "wèi",
+     "e": "for"
+    },
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "you"
+    },
+    {
+     "t": "做",
+     "p": "zuò",
+     "e": "do"
+    },
+    {
+     "t": "什么",
+     "p": "shénme",
+     "e": "what"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 37.659,
+   "end": 39.46,
+   "en_audio": true
+  },
+  {
+   "i": 12,
+   "s": "Rex Calloway",
+   "zh": "什么都不做。",
+   "py": "Shénme dōu bú zuò.",
+   "en": "\"Nothing.\"",
+   "tokens": [
+    {
+     "t": "什么",
+     "p": "shénme",
+     "e": "anything"
+    },
+    {
+     "t": "都",
+     "p": "dōu",
+     "e": "at all"
+    },
+    {
+     "t": "不",
+     "p": "bú",
+     "e": "not"
+    },
+    {
+     "t": "做",
+     "p": "zuò",
+     "e": "do"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 39.61,
+   "end": 40.621,
+   "en_audio": true
+  },
+  {
+   "i": 13,
+   "s": "Rex Calloway",
+   "zh": "从今晚起，这个城市里别的人也一样。",
+   "py": "Cóng jīnwǎn qǐ, zhège chéngshì lǐ bié de rén yě yíyàng.",
+   "en": "\"And starting tonight, neither will anybody else in this city.\"",
+   "tokens": [
+    {
+     "t": "从",
+     "p": "cóng",
+     "e": "from"
+    },
+    {
+     "t": "今晚",
+     "p": "jīnwǎn",
+     "e": "tonight"
+    },
+    {
+     "t": "起",
+     "p": "qǐ",
+     "e": "starting"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "这个",
+     "p": "zhège",
+     "e": "this"
+    },
+    {
+     "t": "城市",
+     "p": "chéngshì",
+     "e": "city"
+    },
+    {
+     "t": "里",
+     "p": "lǐ",
+     "e": "in"
+    },
+    {
+     "t": "别的",
+     "p": "bié de",
+     "e": "other"
+    },
+    {
+     "t": "人",
+     "p": "rén",
+     "e": "people"
+    },
+    {
+     "t": "也",
+     "p": "yě",
+     "e": "also"
+    },
+    {
+     "t": "一样",
+     "p": "yíyàng",
+     "e": "the same"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 41.179,
+   "end": 45.205,
+   "en_audio": true
+  },
+  {
+   "i": 14,
+   "s": "刘丝雨",
+   "zh": "家人们，他还——",
+   "py": "Jiārenmen, tā hái—",
+   "en": "Fam, he's still—",
+   "tokens": [
+    {
+     "t": "家人们",
+     "p": "jiārenmen",
+     "e": "fam (what a streamer calls viewers)"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "他",
+     "p": "tā",
+     "e": "he"
+    },
+    {
+     "t": "还",
+     "p": "hái",
+     "e": "still"
+    },
+    {
+     "t": "——"
+    }
+   ],
+   "start": 48.455,
+   "end": 49.861,
+   "en_audio": false
+  },
+  {
+   "i": 15,
+   "s": "刘丝雨",
+   "zh": "……你还好吗？",
+   "py": "…Nǐ hái hǎo ma?",
+   "en": "…Are you okay?",
+   "tokens": [
+    {
+     "t": "……"
+    },
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "you"
+    },
+    {
+     "t": "还",
+     "p": "hái",
+     "e": "still"
+    },
+    {
+     "t": "好",
+     "p": "hǎo",
+     "e": "okay"
+    },
+    {
+     "t": "吗",
+     "p": "ma",
+     "e": "(question)"
+    },
+    {
+     "t": "？"
+    }
+   ],
+   "start": 54.073,
+   "end": 55.439,
+   "en_audio": false
+  },
+  {
+   "i": 16,
+   "s": "安守仁",
+   "zh": "丝雨……灯……死了。",
+   "py": "Sīyǔ… Dēng… sǐ le.",
+   "en": "Siyu… Lantern… is dead.",
+   "tokens": [
+    {
+     "t": "丝雨",
+     "p": "Sīyǔ",
+     "e": "Siyu"
+    },
+    {
+     "t": "……"
+    },
+    {
+     "t": "灯",
+     "p": "Dēng",
+     "e": "Lantern (the lamp)"
+    },
+    {
+     "t": "……"
+    },
+    {
+     "t": "死了",
+     "p": "sǐ le",
+     "e": "dead",
+     "target": true
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 56.023,
+   "end": 59.036,
+   "en_audio": false
+  },
+  {
+   "i": 17,
+   "s": "刘丝雨",
+   "zh": "东西不说“死了”。说“坏了”。",
+   "py": "Dōngxi bù shuō \"sǐ le\". Shuō \"huài le\".",
+   "en": "Things don't \"die\". You say \"broke\".",
+   "tokens": [
+    {
+     "t": "东西",
+     "p": "dōngxi",
+     "e": "things"
+    },
+    {
+     "t": "不",
+     "p": "bù",
+     "e": "not"
+    },
+    {
+     "t": "说",
+     "p": "shuō",
+     "e": "say"
+    },
+    {
+     "t": "“"
+    },
+    {
+     "t": "死了",
+     "p": "sǐ le",
+     "e": "dead",
+     "target": true
+    },
+    {
+     "t": "”"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "说",
+     "p": "shuō",
+     "e": "say"
+    },
+    {
+     "t": "“"
+    },
+    {
+     "t": "坏了",
+     "p": "huài le",
+     "e": "broken",
+     "target": true
+    },
+    {
+     "t": "”"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 59.603,
+   "end": 62.953,
+   "en_audio": false
+  },
+  {
+   "i": 18,
+   "s": "安守仁",
+   "zh": "灯坏了。我们……完蛋了。",
+   "py": "Dēng huài le. Wǒmen… wándàn le.",
+   "en": "Lantern broke. And we… are screwed.",
+   "tokens": [
+    {
+     "t": "灯",
+     "p": "Dēng",
+     "e": "Lantern (the lamp)"
+    },
+    {
+     "t": "坏了",
+     "p": "huài le",
+     "e": "broken",
+     "target": true
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "我们",
+     "p": "wǒmen",
+     "e": "we"
+    },
+    {
+     "t": "……"
+    },
+    {
+     "t": "完蛋",
+     "p": "wándàn",
+     "e": "done for, screwed",
+     "target": true
+    },
+    {
+     "t": "了",
+     "p": "le",
+     "e": "(now)"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 63.229,
+   "end": 66.7,
+   "en_audio": false
+  },
+  {
+   "i": 19,
+   "s": "刘丝雨",
+   "zh": "……这次你用对了。",
+   "py": "…Zhè cì nǐ yòng duì le.",
+   "en": "…You used that one right.",
+   "tokens": [
+    {
+     "t": "……"
+    },
+    {
+     "t": "这次",
+     "p": "zhè cì",
+     "e": "this time"
+    },
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "you"
+    },
+    {
+     "t": "用",
+     "p": "yòng",
+     "e": "use"
+    },
+    {
+     "t": "对",
+     "p": "duì",
+     "e": "correctly"
+    },
+    {
+     "t": "了",
+     "p": "le",
+     "e": "(done)"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 67.019,
+   "end": 68.416,
+   "en_audio": false
+  },
+  {
+   "i": 20,
+   "s": "雷总",
+   "zh": "合同先暂停。对不起，有人给我打了电话。",
+   "py": "Hétong xiān zàntíng. Duìbuqǐ, yǒu rén gěi wǒ dǎ le diànhuà.",
+   "en": "(text message) Contract on hold. Sorry. Somebody called me.",
+   "tokens": [
+    {
+     "t": "合同",
+     "p": "hétong",
+     "e": "contract"
+    },
+    {
+     "t": "先",
+     "p": "xiān",
+     "e": "for now"
+    },
+    {
+     "t": "暂停",
+     "p": "zàntíng",
+     "e": "pause, put on hold",
+     "target": true
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "对不起",
+     "p": "duìbuqǐ",
+     "e": "sorry"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "有人",
+     "p": "yǒu rén",
+     "e": "somebody"
+    },
+    {
+     "t": "给",
+     "p": "gěi",
+     "e": "to"
+    },
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "me"
+    },
+    {
+     "t": "打了",
+     "p": "dǎ le",
+     "e": "made"
+    },
+    {
+     "t": "电话",
+     "p": "diànhuà",
+     "e": "phone call"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 70.266,
+   "end": 73.616,
+   "en_audio": false
+  },
+  {
+   "i": 21,
+   "s": "刘丝雨",
+   "zh": "先去医院。然后吃面。",
+   "py": "Xiān qù yīyuàn. Ránhòu chī miàn.",
+   "en": "Hospital first. Then noodles.",
+   "tokens": [
+    {
+     "t": "先",
+     "p": "xiān",
+     "e": "first"
+    },
+    {
+     "t": "去",
+     "p": "qù",
+     "e": "go to"
+    },
+    {
+     "t": "医院",
+     "p": "yīyuàn",
+     "e": "hospital",
+     "target": true
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "然后",
+     "p": "ránhòu",
+     "e": "then"
+    },
+    {
+     "t": "吃",
+     "p": "chī",
+     "e": "eat"
+    },
+    {
+     "t": "面",
+     "p": "miàn",
+     "e": "noodles"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 79.616,
+   "end": 82.214,
+   "en_audio": false
+  },
+  {
+   "i": 22,
+   "s": "安守仁",
+   "zh": "……下面？",
+   "py": "…Xiàmiàn?",
+   "en": "…Down-there?",
+   "tokens": [
+    {
+     "t": "……"
+    },
+    {
+     "t": "下面",
+     "p": "xiàmiàn",
+     "e": "\"down there\" / \"cook noodles\""
+    },
+    {
+     "t": "？"
+    }
+   ],
+   "start": 83.09,
+   "end": 84.242,
+   "en_audio": false
+  },
+  {
+   "i": 23,
+   "s": "刘丝雨",
+   "zh": "闭嘴。",
+   "py": "Bì zuǐ.",
+   "en": "Shut up.",
+   "tokens": [
+    {
+     "t": "闭嘴",
+     "p": "bì zuǐ",
+     "e": "shut up"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 84.9,
+   "end": 86.514,
+   "en_audio": false
+  }
+ ]
+}

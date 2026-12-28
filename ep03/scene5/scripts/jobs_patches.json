@@ -1,0 +1,24 @@
+[
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep03/scene5/gen/crops/stand_sclosed.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep03/scene5/prompts/stand_sclosed.txt",
+  "size": "1024x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep03/scene5/gen/crops/stand_sclosed_base.png"
+  ],
+  "mask": "/Users/loganbishop/Documents/Personal/lantern-series/ep03/scene5/gen/crops/stand_sclosed_mask.png",
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep03/scene5/gen/crops/stand_lopen.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep03/scene5/prompts/stand_lopen.txt",
+  "size": "1024x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep03/scene5/gen/crops/stand_lopen_base.png"
+  ],
+  "mask": "/Users/loganbishop/Documents/Personal/lantern-series/ep03/scene5/gen/crops/stand_lopen_mask.png",
+  "fidelity": "high"
+ }
+]

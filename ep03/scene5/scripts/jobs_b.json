@@ -1,0 +1,94 @@
+[
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep03/scene5/gen/wide_est.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep03/scene5/prompts/wide_est.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep03/ref/garage.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/gen/sheet_spies.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep03/ref/dashan.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep03/scene5/gen/shou_give.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep03/scene5/prompts/shou_give.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/gen/sheet_spies.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep02/scene3/gen/spies.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep03/scene5/gen/shou_thumb.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep03/scene5/prompts/shou_thumb.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/gen/sheet_spies.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep02/scene3/gen/spies.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep03/scene5/gen/ramp_run.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep03/scene5/prompts/ramp_run.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep03/ref/garage.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep03/ref/dashan.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/gen/sheet_spies.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep03/scene5/gen/siyu_scooter.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep03/scene5/prompts/siyu_scooter.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene1/gen/siyu_ring.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene4/gen/siyu_cage.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep03/ref/garage.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep03/scene5/gen/siyu_tissue.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep03/scene5/prompts/siyu_tissue.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene4/gen/siyu_cage.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep03/ref/logan_ep03_hurt.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep03/ref/logan_ep03.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep03/scene5/gen/stand.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep03/scene5/prompts/stand.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene4/gen/siyu_cage.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep03/ref/logan_ep03_hurt.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep03/ref/logan_ep03.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep03/scene5/gen/ramp_backs.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep03/scene5/prompts/ramp_backs.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep03/ref/garage.png"
+  ],
+  "fidelity": "high"
+ }
+]
