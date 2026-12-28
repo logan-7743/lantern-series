@@ -1,0 +1,519 @@
+{
+ "id": "ep03-scene2",
+ "kind": "theater-video",
+ "title": "玉米地来的老外 · 第3集 · 第二场 (scene 2)",
+ "duration": 72.0,
+ "targets": [
+  "上面",
+  "关注",
+  "废物",
+  "看得见",
+  "轮到"
+ ],
+ "cues": [
+  {
+   "i": 0,
+   "s": "刘丝雨",
+   "zh": "我看得见！……是横的。",
+   "py": "Wǒ kàn de jiàn! …Shì héng de.",
+   "en": "I can see! …It's sideways.",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "看得见",
+     "p": "kàn de jiàn",
+     "e": "can see",
+     "target": true
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "……"
+    },
+    {
+     "t": "是",
+     "p": "shì",
+     "e": "it is"
+    },
+    {
+     "t": "横",
+     "p": "héng",
+     "e": "sideways, horizontal"
+    },
+    {
+     "t": "的",
+     "p": "de",
+     "e": "(describing)"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 7.85,
+   "end": 11.156,
+   "en_audio": false
+  },
+  {
+   "i": 1,
+   "s": "刘丝雨",
+   "zh": "家人们，我的合伙人要挨打了。",
+   "py": "Jiārenmen, wǒ de héhuǒrén yào ái dǎ le.",
+   "en": "Fam, my partner is about to get beaten up.",
+   "tokens": [
+    {
+     "t": "家人们",
+     "p": "jiārenmen",
+     "e": "fam (to followers)"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "我的",
+     "p": "wǒ de",
+     "e": "my"
+    },
+    {
+     "t": "合伙人",
+     "p": "héhuǒrén",
+     "e": "business partner"
+    },
+    {
+     "t": "要",
+     "p": "yào",
+     "e": "is about to"
+    },
+    {
+     "t": "挨打",
+     "p": "ái dǎ",
+     "e": "get beaten up"
+    },
+    {
+     "t": "了",
+     "p": "le",
+     "e": "(now)"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 11.99,
+   "end": 14.275,
+   "en_audio": false
+  },
+  {
+   "i": 2,
+   "s": "刘丝雨",
+   "zh": "先点关注。",
+   "py": "Xiān diǎn guānzhù.",
+   "en": "Hit follow first.",
+   "tokens": [
+    {
+     "t": "先",
+     "p": "xiān",
+     "e": "first"
+    },
+    {
+     "t": "点",
+     "p": "diǎn",
+     "e": "tap"
+    },
+    {
+     "t": "关注",
+     "p": "guānzhù",
+     "e": "follow",
+     "target": true
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 14.425,
+   "end": 15.767,
+   "en_audio": false
+  },
+  {
+   "i": 3,
+   "s": "瘦哥",
+   "zh": "记下来：胖哥，一百一十二公斤半。",
+   "py": "Jì xiàlái: Pàng gē, yìbǎi yīshí'èr gōngjīn bàn.",
+   "en": "Noted: Fat Bro, one hundred and twelve and a half kilos.",
+   "tokens": [
+    {
+     "t": "记下来",
+     "p": "jì xiàlái",
+     "e": "note it down"
+    },
+    {
+     "t": "："
+    },
+    {
+     "t": "胖哥",
+     "p": "Pàng gē",
+     "e": "Fat Bro"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "一百一十二",
+     "p": "yìbǎi yīshí'èr",
+     "e": "112"
+    },
+    {
+     "t": "公斤",
+     "p": "gōngjīn",
+     "e": "kilograms"
+    },
+    {
+     "t": "半",
+     "p": "bàn",
+     "e": "and a half"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 25.527,
+   "end": 28.658,
+   "en_audio": false
+  },
+  {
+   "i": 4,
+   "s": "阿棍",
+   "zh": "让开，废物。",
+   "py": "Ràng kāi, fèiwu.",
+   "en": "Move, you waste of space.",
+   "tokens": [
+    {
+     "t": "让开",
+     "p": "ràng kāi",
+     "e": "get out of the way"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "废物",
+     "p": "fèiwu",
+     "e": "useless person (rude)",
+     "target": true
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 29.592,
+   "end": 31.811,
+   "en_audio": false
+  },
+  {
+   "i": 5,
+   "s": "刘丝雨",
+   "zh": "灯说：上面！上面！",
+   "py": "Dēng shuō: shàngmiàn! Shàngmiàn!",
+   "en": "Lantern says: above! ABOVE!",
+   "tokens": [
+    {
+     "t": "灯",
+     "p": "Dēng",
+     "e": "Lantern"
+    },
+    {
+     "t": "说",
+     "p": "shuō",
+     "e": "says"
+    },
+    {
+     "t": "："
+    },
+    {
+     "t": "上面",
+     "p": "shàngmiàn",
+     "e": "above",
+     "target": true
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "上面",
+     "p": "shàngmiàn",
+     "e": "above",
+     "target": true
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 36.127,
+   "end": 38.307,
+   "en_audio": false
+  },
+  {
+   "i": 6,
+   "s": "安守仁",
+   "zh": "上面……面？又是面？！",
+   "py": "Shàngmiàn… miàn? Yòu shì miàn?!",
+   "en": "Shàngmiàn… noodles? Noodles AGAIN?!",
+   "tokens": [
+    {
+     "t": "上面",
+     "p": "shàngmiàn",
+     "e": "above",
+     "target": true
+    },
+    {
+     "t": "……"
+    },
+    {
+     "t": "面",
+     "p": "miàn",
+     "e": "noodles"
+    },
+    {
+     "t": "？"
+    },
+    {
+     "t": "又",
+     "p": "yòu",
+     "e": "again"
+    },
+    {
+     "t": "是",
+     "p": "shì",
+     "e": "is"
+    },
+    {
+     "t": "面",
+     "p": "miàn",
+     "e": "noodles"
+    },
+    {
+     "t": "？！"
+    }
+   ],
+   "start": 38.912,
+   "end": 41.868,
+   "en_audio": false
+  },
+  {
+   "i": 7,
+   "s": "安守仁",
+   "zh": "上面。“上”是上。",
+   "py": "Shàngmiàn. \"Shàng\" shì shàng.",
+   "en": "\"Above. 上 is up.\"",
+   "tokens": [
+    {
+     "t": "上面",
+     "p": "shàngmiàn",
+     "e": "above",
+     "target": true
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "“"
+    },
+    {
+     "t": "上",
+     "p": "shàng",
+     "e": "up"
+    },
+    {
+     "t": "”"
+    },
+    {
+     "t": "是",
+     "p": "shì",
+     "e": "is"
+    },
+    {
+     "t": "上",
+     "p": "shàng",
+     "e": "up"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 46.041,
+   "end": 48.116,
+   "en_audio": true
+  },
+  {
+   "i": 8,
+   "s": "安守仁",
+   "zh": "这个我明明会。",
+   "py": "Zhège wǒ míngmíng huì.",
+   "en": "\"I KNEW that one.\"",
+   "tokens": [
+    {
+     "t": "这个",
+     "p": "zhège",
+     "e": "this one"
+    },
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "明明",
+     "p": "míngmíng",
+     "e": "obviously, clearly"
+    },
+    {
+     "t": "会",
+     "p": "huì",
+     "e": "know (how)"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 48.216,
+   "end": 49.529,
+   "en_audio": true
+  },
+  {
+   "i": 9,
+   "s": "安守仁",
+   "zh": "爱荷华秋收。停车场版。",
+   "py": "Àihéhuá qiūshōu. Tíngchēchǎng bǎn.",
+   "en": "\"Iowa Harvest. Parking edition.\"",
+   "tokens": [
+    {
+     "t": "爱荷华",
+     "p": "Àihéhuá",
+     "e": "Iowa"
+    },
+    {
+     "t": "秋收",
+     "p": "qiūshōu",
+     "e": "autumn harvest"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "停车场",
+     "p": "tíngchēchǎng",
+     "e": "car park"
+    },
+    {
+     "t": "版",
+     "p": "bǎn",
+     "e": "edition"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 55.671,
+   "end": 58.444,
+   "en_audio": true
+  },
+  {
+   "i": 10,
+   "s": "刘丝雨",
+   "zh": "好！一个！不对，两个！",
+   "py": "Hǎo! Yí ge! Bú duì, liǎng ge!",
+   "en": "Yes! One down! No, two!",
+   "tokens": [
+    {
+     "t": "好",
+     "p": "hǎo",
+     "e": "good, yes"
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "一个",
+     "p": "yí ge",
+     "e": "one"
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "不对",
+     "p": "bú duì",
+     "e": "no, wrong"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "两个",
+     "p": "liǎng ge",
+     "e": "two"
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 58.981,
+   "end": 62.126,
+   "en_audio": false
+  },
+  {
+   "i": 11,
+   "s": "刘丝雨",
+   "zh": "还有……",
+   "py": "Hái yǒu…",
+   "en": "And…",
+   "tokens": [
+    {
+     "t": "还有",
+     "p": "hái yǒu",
+     "e": "and there is also"
+    },
+    {
+     "t": "……"
+    }
+   ],
+   "start": 62.798,
+   "end": 64.521,
+   "en_audio": false
+  },
+  {
+   "i": 12,
+   "s": "大山",
+   "zh": "轮到我了。",
+   "py": "Lún dào wǒ le.",
+   "en": "My turn.",
+   "tokens": [
+    {
+     "t": "轮到",
+     "p": "lún dào",
+     "e": "it is (someone's) turn",
+     "target": true
+    },
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "me"
+    },
+    {
+     "t": "了",
+     "p": "le",
+     "e": "(now)"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 69.398,
+   "end": 71.586,
+   "en_audio": false
+  }
+ ]
+}

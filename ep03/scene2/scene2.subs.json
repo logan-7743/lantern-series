@@ -2,7 +2,7 @@
  "id": "ep03-scene2",
  "kind": "theater-video",
  "title": "玉米地来的老外 · 第3集 · 第二场 (scene 2)",
- "duration": 72.0,
+ "duration": 72.12,
  "targets": [
   "上面",
   "关注",
@@ -140,9 +140,9 @@
   {
    "i": 3,
    "s": "瘦哥",
-   "zh": "记下来：胖哥，一百一十二公斤半。",
-   "py": "Jì xiàlái: Pàng gē, yìbǎi yīshí'èr gōngjīn bàn.",
-   "en": "Noted: Fat Bro, one hundred and twelve and a half kilos.",
+   "zh": "记下来：胖哥，一百四十九公斤半。",
+   "py": "Jì xiàlái: Pàng gē, yìbǎi sìshíjiǔ gōngjīn bàn.",
+   "en": "Noted: Fat Bro, one hundred forty-nine and a half kilos.",
    "tokens": [
     {
      "t": "记下来",
@@ -161,9 +161,9 @@
      "t": "，"
     },
     {
-     "t": "一百一十二",
-     "p": "yìbǎi yīshí'èr",
-     "e": "112"
+     "t": "一百四十九",
+     "p": "yìbǎi sìshíjiǔ",
+     "e": "149"
     },
     {
      "t": "公斤",
@@ -180,7 +180,7 @@
     }
    ],
    "start": 25.527,
-   "end": 28.658,
+   "end": 28.774,
    "en_audio": false
   },
   {
@@ -208,8 +208,8 @@
      "t": "。"
     }
    ],
-   "start": 29.592,
-   "end": 31.811,
+   "start": 29.712,
+   "end": 31.931,
    "en_audio": false
   },
   {
@@ -251,8 +251,8 @@
      "t": "！"
     }
    ],
-   "start": 36.127,
-   "end": 38.307,
+   "start": 36.247,
+   "end": 38.427,
    "en_audio": false
   },
   {
@@ -298,8 +298,8 @@
      "t": "？！"
     }
    ],
-   "start": 38.912,
-   "end": 41.868,
+   "start": 39.032,
+   "end": 41.988,
    "en_audio": false
   },
   {
@@ -343,8 +343,8 @@
      "t": "。"
     }
    ],
-   "start": 46.041,
-   "end": 48.116,
+   "start": 46.161,
+   "end": 48.236,
    "en_audio": true
   },
   {
@@ -378,8 +378,8 @@
      "t": "。"
     }
    ],
-   "start": 48.216,
-   "end": 49.529,
+   "start": 48.336,
+   "end": 49.649,
    "en_audio": true
   },
   {
@@ -416,8 +416,8 @@
      "t": "。"
     }
    ],
-   "start": 55.671,
-   "end": 58.444,
+   "start": 55.791,
+   "end": 58.564,
    "en_audio": true
   },
   {
@@ -460,8 +460,8 @@
      "t": "！"
     }
    ],
-   "start": 58.981,
-   "end": 62.126,
+   "start": 59.101,
+   "end": 62.246,
    "en_audio": false
   },
   {
@@ -480,8 +480,8 @@
      "t": "……"
     }
    ],
-   "start": 62.798,
-   "end": 64.521,
+   "start": 62.918,
+   "end": 64.641,
    "en_audio": false
   },
   {
@@ -511,8 +511,8 @@
      "t": "。"
     }
    ],
-   "start": 69.398,
-   "end": 71.586,
+   "start": 69.518,
+   "end": 71.706,
    "en_audio": false
   }
  ]

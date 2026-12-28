@@ -51,8 +51,8 @@
 | 2 | 丝雨 | 我看得见！……是横的。 | Wǒ kàn de jiàn! …Shì héng de. | I can see! …It's sideways. | Her desk. Her laptop shows the garage turned 90 degrees (the same drawing rotated in code). She tilts her head to match. CARD: 看得见 kàn de jiàn = can see. |
 | 3 | 丝雨 | 家人们，我的合伙人要挨打了。先点关注。 | Jiārenmen, wǒ de héhuǒrén yào ái dǎ le. Xiān diǎn guānzhù. | Fam, my partner is about to get beaten up. Hit follow first. | She taps record. REC dot on from here. |
 | 4 | SFX | (脚步声) | — | (charging footsteps) | 胖哥 charges, arms wide. HUD over him: 预测：绊倒 · 自己的秤 · 98% ("prediction: trips, his own scale"). |
-| 5 | SFX | (哐！) | — | (CLANG) | Already-moved cut: Logan is one step to the side, hands in his hoodie pocket. 胖哥 is face-down past the scale. Insert, drawn in code: the scale's display settling on 112.5 kg. |
-| 6 | 瘦哥 | 记下来：胖哥，一百一十二公斤半。 | Jì xiàlái: Pàng gē, yìbǎi yīshí'èr gōngjīn bàn. | Noted: Fat Bro, one hundred and twelve and a half kilos. | Writing on the clipboard, glasses held safely in his other hand. |
+| 5 [v2] | SFX | (哐！) | — | (CLANG) | Already-moved cut: Logan is one step to the side, hands in his hoodie pocket. 胖哥 is face-down past the scale. Insert, drawn in code: the scale's display settling on 149.5 kg. |
+| 6 [v2] | 瘦哥 | 记下来：胖哥，一百四十九公斤半。 | Jì xiàlái: Pàng gē, yìbǎi sìshíjiǔ gōngjīn bàn. | Noted: Fat Bro, one hundred forty-nine and a half kilos. | Writing on the clipboard, glasses held safely in his other hand. |
 | 7 | 阿棍 | 让开，废物。 | Ràng kāi, fèiwu. | Move, you waste of space. | He steps over 胖哥, pipe on his shoulder. CARD: 阿棍 · "The Stick". CARD: 废物 fèiwu = useless person (rude). |
 | 8 | SFX | (扫描声) | — | (scan) | Gold ghost ahead of 阿棍: the pipe coming straight down from overhead. HUD: 下一招：上面 · 钢管 · 0.8秒 ("next: from above, pipe"). |
 | 9 | 丝雨 | 灯说：上面！上面！ | Dēng shuō: shàngmiàn! Shàngmiàn! | Lantern says: above! ABOVE! | Shouting at her laptop. |

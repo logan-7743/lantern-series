@@ -153,3 +153,15 @@ Azure gpt-image, medium quality, one attempt each, nothing rejected. From `gen/s
 Drawings: `mkjobs.py a|b|<keys>` writes a job file and the prompts, `img.py <jobs>` runs it and skips outputs that exist. Mouth patches: measure with `mz.py`, add to `prep_crops.py`, then `mkjobs.py <patch keys>` → `img.py` → `prep_patches.py`. Measured coordinates are in `scripts/cams.py`. Python is the temp venv used by the earlier scenes; temp files go to the session scratch folder named in the scripts.
 
 Nothing outside `ep03/scene2/` was written. No rule was added to `ep01/qc-lessons.md`. Suggested rule: when a caption band would cover a prop that is the point of the shot (the glasses in 瘦哥's hand), open the shot on the prop before the line starts.
+
+## v2 (Dec 28): 胖哥 weighs 149.5 kg
+
+Owner's note: "make the fat guy weight closer to 150 when he falls on it."
+
+- **Scale insert (shot 7, 21.23-24.23 s, code):** the display now jumps 0.0 → 238.5 → 121.0 → 172.5 → 139.5 → 156.0 → 146.5 → 151.5 → 148.5 → 150.5 and settles on **149.5 kg** at 22.23 s (was 112.5). Same timing, blink and glint.
+- **Row 6 (瘦哥, 25.53-28.5 s):** 记下来：胖哥，一百四十九公斤半。 Same voice and settings as v1 (zh-CN-YunhaoNeural, pitch +6%, rate -3%, same breaks). Speech-to-text on the new take and again on the line cut from the final `scene2.mp4`: 记下来，胖哥，149公斤半。 The take is 2.98 s (was 2.87 s); word timings and visemes come from the new take, so the mouth flaps and the caption follow it.
+- **Caption cue 3:** 记下来：胖哥，一百四十九公斤半。 / Jì xiàlái: Pàng gē, yìbǎi sìshíjiǔ gōngjīn bàn. / Noted: Fat Bro, one hundred forty-nine and a half kilos. (token 一百四十九 = 149).
+- **Length:** 72.12 s (was 72.00 s). Everything after 瘦哥's line starts 0.12 s later than in the shot list above (阿棍 enters at 28.96 s, the hit is at 43.06 s, the slam at 51.26 s, 大山 at 64.77 s). Nothing else in the timeline, drawings, sound design or music changed; the mix was rebuilt from the same code (mix -15.9 LUFS; measured on `scene2.mp4`: -16.0 LUFS, peak -1.8 dBFS; music margins unchanged).
+- **Other mentions of 112:** none on screen. The clipboard has no readable writing, and no HUD or card carries the number. `ep03-script.md` scene 2 rows 5 and 6 are updated and marked [v2]. The tables above this section describe v1.
+- Checked from frames of the new `scene2.mp4` at 21.5, 22.0, 22.6, 24.0, 24.5, 26.6, 27.6 and 28.6 s (count-up, settled display, caption). Nobody has listened to the new take: is 四十九 natural and 半 clear.
+- v1 kept as `scene2.v1.mp4`, `scene2.v1.clean.mp4`, `scene2.v1.subs.json`, `audio/v1_replaced/` (the old take, line timing files and mixes), `scripts/*.bak_v1` (render.py, times.py, subs.py, lines.src.json). No image calls.

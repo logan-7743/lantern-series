@@ -323,7 +323,7 @@ def scale_img(val, lit=1.0, s=760):
     d.text((xx, (y0 + y1) / 2 - 4), val, font=f, fill=(24, 34, 30, 255), anchor='lm')
     d.text((xx + tw + 18, (y0 + y1) / 2 + 22), 'kg', font=fk, fill=(24, 34, 30, 255), anchor='lm')
     return np.array(im).astype(np.float32) / 255
-_SCALE_SEQ = ['0.0', '187.5', '96.0', '131.5', '104.5', '118.0', '110.5', '114.0', '112.0', '113.0']
+_SCALE_SEQ = ['0.0', '238.5', '121.0', '172.5', '139.5', '156.0', '146.5', '151.5', '148.5', '150.5']   # v2: settles on 149.5 (was 112.5)
 _SC = {}
 def scale_tex(val, lit):
     if (val, lit) not in _SC: _SC[(val, lit)] = scale_img(val, lit)
@@ -424,11 +424,11 @@ def S_down(t, t0):
     return impact(img, t, t0, 2)
 _SC_BG = cv2.GaussianBlur(IM['pang_down'], (0, 0), 12) * 0.5
 def S_scale(t, t0):
-    """insert, drawn in code: the scale's display jumps about and settles on 112.5 kg."""
+    """insert, drawn in code: the scale's display jumps about and settles on 149.5 kg."""
     tt = t - t0
     img, M = view(_SC_BG, SCALE_PT[0], SCALE_PT[1], 2.0)
     if t < SETTLE: val = _SCALE_SEQ[min(len(_SCALE_SEQ) - 1, int(tt / (SETTLE - t0) * len(_SCALE_SEQ)))]; lit = 1.0
-    else: val = '112.5'; lit = 1.0 if (t - SETTLE < 0.9 and int((t - SETTLE) / 0.15) % 2 == 1) else 0.4
+    else: val = '149.5'; lit = 1.0 if (t - SETTLE < 0.9 and int((t - SETTLE) / 0.15) % 2 == 1) else 0.4
     tex = scale_tex(val, lit); s = tex.shape[0]
     k = back_out(clamp01(tt / 0.25), 1.2); sc = (0.98 + 0.03 * clamp01(tt / 3.0)) * (0.9 + 0.1 * k)
     sh_ = shake(t, t0, 8, 0.3, 3) if t < SETTLE else shake(t, SETTLE, 5, 0.2, 4)

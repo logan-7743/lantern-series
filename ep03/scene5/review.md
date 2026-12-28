@@ -121,3 +121,15 @@ Nobody has listened to the audio or watched the film at speed. Everything below 
 ## Rebuild
 
 `tts.mjs` → `prep_audio.py` → `mkjobs5.py a|b` + `img.py` → `prep_crops.py` + `mkjobs5.py <patch keys>` + `img.py` + `prep_patches.py` → `audio.py audio/scene5.wav` → `subs.py scene5.subs.json` → `render_all.sh` (takes the shared render lock; picture, captions, mux) → `qc_frames.py scene5.mp4 fin`. Timeline in `times.py`, camera table and measured points in `cams.py`. Python is the temp venv used by the other scenes; temp files go to this session's scratch folder.
+
+## v2 (Dec 28): the glasses in 瘦哥's hands
+
+Owner's note: "at 4:23 his glasses is a bad picture of glasses and different colors than the ones he put on."
+
+- **Changed: shot 3 (5.80-9.67 s), drawing `gen/shou_give.png`.** The folded glasses on 瘦哥's two palms were a chunky solid-black pair with rounded lenses, seen edge-on. They are now the pair Logan puts on in shot 4: thin dark-grey (gunmetal) metal frame, two rectangular clear lenses with the palms showing through, thin bridge, nose pads, both arms folded in behind the lenses, seen slightly from above so both lenses read. Hands unchanged: four fingers and a thumb on each.
+- How: one masked edit (medium, 1024x1024) of a 512 px crop around the hands, with the glasses as drawn in `hands_pov` as the second reference; only the masked area (the glasses and the palm under them) was pasted back with a hard 1-2 px edge. Crop, mask, edit and reference are in `gen/crops/give_glasses_v2_*.png`, the prompt in `prompts/shou_give_glasses_v2.txt`. First attempt accepted. US$0.09 (`gen/spend.log`), scene total US$1.97.
+- Nothing else changed: same timeline, audio, captions and length (97.79 s). `scene5.subs.json` is identical to v1.
+- Checked the other glasses-off shots: shot 27 (`hands_pov`, 73.8 s) already shows the thin rectangular dark frame with clear lenses and was left alone; in shot 1 (`wide_est`) the glasses are too small to see.
+- Looked at frames from the new `scene5.mp4` at 6.0, 7.0, 8.6, 10.6 and 76 s next to the v1 frame at 6.0 s. No seam at the edit edge at 3x zoom, also with the picture brightened.
+- Still true from v1: once the camera has pulled back and 瘦哥's caption is up (about 8.3 s on), the caption band sits over the glasses; they are clear in the close opening of the shot. Nobody has watched this at speed.
+- v1 kept as `scene5.v1.mp4`, `scene5.v1.clean.mp4`, `scene5.v1.subs.json`, `gen/v1_replaced/shou_give.png`. No script file changed.
