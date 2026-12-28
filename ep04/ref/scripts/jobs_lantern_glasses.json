@@ -1,0 +1,12 @@
+[
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep04/ref/lantern_glasses.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep04/ref/prompts/lantern_glasses.prompt.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep04/ref/rejected/lantern_glasses_try1_table_wrong_arm.png"
+  ],
+  "fidelity": "high"
+ }
+]

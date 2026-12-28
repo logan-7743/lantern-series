@@ -1,0 +1,102 @@
+[
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep04/ref/logan_ep04.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep04/ref/prompts/logan_ep04.prompt.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/gen/sheet_logan2.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep03/ref/logan_ep03_hurt.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep04/ref/logan_ep04_hospital.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep04/ref/prompts/logan_ep04_hospital.prompt.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep03/ref/logan_ep03_hurt.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep03/ref/logan_ep03.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep04/ref/doctor.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep04/ref/prompts/doctor.prompt.txt",
+  "size": "1536x1024",
+  "quality": "medium"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep04/ref/zheng.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep04/ref/prompts/zheng.prompt.txt",
+  "size": "1536x1024",
+  "quality": "medium"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep04/ref/owner7.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep04/ref/prompts/owner7.prompt.txt",
+  "size": "1536x1024",
+  "quality": "medium"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep04/ref/he_nainai.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep04/ref/prompts/he_nainai.prompt.txt",
+  "size": "1536x1024",
+  "quality": "medium"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep04/ref/mum.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep04/ref/prompts/mum.prompt.txt",
+  "size": "1536x1024",
+  "quality": "medium"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep04/ref/set_hospital.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep04/ref/prompts/set_hospital.prompt.txt",
+  "size": "1536x1024",
+  "quality": "medium"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep04/ref/set_noodle.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep04/ref/prompts/set_noodle.prompt.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene2/gen/n_wide.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep04/ref/set_apartment_night.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep04/ref/prompts/set_apartment_night.prompt.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep02/scene3/gen/apt_in.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene6/gen/apt_desk.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep04/ref/set_apartment_morning.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep04/ref/prompts/set_apartment_morning.prompt.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep02/scene3/gen/apt_in.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep02/scene1/gen/wide_sleep.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep04/ref/crushed_puck.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep04/ref/prompts/crushed_puck.prompt.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep03/scene5/gen/hands_pov.png"
+  ],
+  "fidelity": "high"
+ }
+]
