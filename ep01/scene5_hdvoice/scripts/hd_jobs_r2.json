@@ -1,0 +1,154 @@
+[
+ {
+  "name": "063_e",
+  "voice": "en-US-Brian:DragonHDLatestNeural",
+  "segs": [
+   {
+    "text": "[resigned] Calf kicks. [disgusted] Goddamn calf kicks. [resigned] I hate the modern game.",
+    "lang": "en-US"
+   }
+  ]
+ },
+ {
+  "name": "063_f",
+  "voice": "en-US-Brian:DragonHDLatestNeural",
+  "segs": [
+   {
+    "text": "[defeated] Calf kicks. [annoyed] Goddamn calf kicks. [defeated] I hate the modern game.",
+    "lang": "en-US"
+   }
+  ]
+ },
+ {
+  "name": "063_g",
+  "voice": "en-US-Brian:DragonHDLatestNeural",
+  "segs": [
+   {
+    "text": "[quiet] Calf kicks. Goddamn calf kicks. [quiet] I hate the modern game.",
+    "lang": "en-US"
+   }
+  ]
+ },
+ {
+  "name": "063_h",
+  "voice": "en-US-Brian:DragonHDLatestNeural",
+  "segs": [
+   {
+    "text": "[serious] Calf kicks. Goddamn calf kicks. I hate the modern game.",
+    "lang": "en-US"
+   }
+  ]
+ },
+ {
+  "name": "076_c",
+  "voice": "en-US-Brian:DragonHDLatestNeural",
+  "segs": [
+   {
+    "text": "[amazed] You speak ENGLISH?!",
+    "lang": "en-US"
+   }
+  ]
+ },
+ {
+  "name": "076_d",
+  "voice": "en-US-Brian:DragonHDLatestNeural",
+  "segs": [
+   {
+    "text": "[confused] You speak ENGLISH?!",
+    "lang": "en-US"
+   }
+  ]
+ },
+ {
+  "name": "076_e",
+  "voice": "en-US-Brian:DragonHDLatestNeural",
+  "params": "temperature=0.5",
+  "segs": [
+   {
+    "text": "[shocked] You speak ENGLISH?!",
+    "lang": "en-US"
+   }
+  ]
+ },
+ {
+  "name": "079_c",
+  "voice": "en-US-Brian:DragonHDLatestNeural",
+  "segs": [
+   {
+    "text": "[excited] This one's called… the IOWA HARVEST!",
+    "lang": "en-US"
+   }
+  ]
+ },
+ {
+  "name": "079_d",
+  "voice": "en-US-Brian:DragonHDLatestNeural",
+  "segs": [
+   {
+    "text": "[determined] This one's called… the IOWA HARVEST!",
+    "lang": "en-US"
+   }
+  ]
+ },
+ {
+  "name": "079_e",
+  "voice": "en-US-Brian:DragonHDLatestNeural",
+  "params": "temperature=0.5",
+  "segs": [
+   {
+    "text": "[shouting] This one's called… the IOWA HARVEST!",
+    "lang": "en-US"
+   }
+  ]
+ },
+ {
+  "name": "079_f",
+  "voice": "en-US-Brian:DragonHDLatestNeural",
+  "segs": [
+   {
+    "text": "[proud] This one's called… the IOWA HARVEST!",
+    "lang": "en-US"
+   }
+  ]
+ },
+ {
+  "name": "073_e",
+  "voice": "en-US-Brian:DragonHDLatestNeural",
+  "segs": [
+   {
+    "text": "[confused] 抱……退。",
+    "lang": "zh-CN"
+   }
+  ]
+ },
+ {
+  "name": "073_f",
+  "voice": "en-US-Brian:DragonHDLatestNeural",
+  "segs": [
+   {
+    "text": "[doubtful] 抱|450|退。",
+    "lang": "zh-CN"
+   }
+  ]
+ },
+ {
+  "name": "089_c",
+  "voice": "en-US-Brian:DragonHDLatestNeural",
+  "segs": [
+   {
+    "text": "[surprised] Oh! Sorry! [remorseful] Back home we just TAP!",
+    "lang": "en-US"
+   }
+  ]
+ },
+ {
+  "name": "085_d",
+  "voice": "en-US-Brian:DragonHDLatestNeural",
+  "segs": [
+   {
+    "text": "[confused] 认识？你认识我？ [happy] 你好，我叫安守仁！",
+    "lang": "zh-CN"
+   }
+  ]
+ }
+]

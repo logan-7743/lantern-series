@@ -1,0 +1,212 @@
+[
+ {
+  "name": "063_a",
+  "voice": "en-US-Brian:DragonHDLatestNeural",
+  "segs": [
+   {
+    "text": "[quiet] Calf kicks. [annoyed] Goddamn calf kicks. [frustrated] I hate the modern game.",
+    "lang": "en-US"
+   }
+  ]
+ },
+ {
+  "name": "063_b",
+  "voice": "en-US-Brian:DragonHDLatestNeural",
+  "segs": [
+   {
+    "text": "[annoyed] Calf kicks. Goddamn calf kicks. [frustrated] I hate the modern game.",
+    "lang": "en-US"
+   }
+  ]
+ },
+ {
+  "name": "063_c",
+  "voice": "en-US-Brian:DragonHDLatestNeural",
+  "segs": [
+   {
+    "text": "[frustrated] Calf kicks. Goddamn calf kicks. I hate the modern game.",
+    "lang": "en-US"
+   }
+  ]
+ },
+ {
+  "name": "063_d",
+  "voice": "en-US-Brian:DragonHDLatestNeural",
+  "segs": [
+   {
+    "text": "[quiet] Calf kicks. [quiet] Goddamn calf kicks. [quiet] I hate the modern game.",
+    "lang": "en-US"
+   }
+  ]
+ },
+ {
+  "name": "065_a",
+  "voice": "en-US-Brian:DragonHDLatestNeural",
+  "segs": [
+   {
+    "text": "[determined] 好！",
+    "lang": "zh-CN"
+   }
+  ]
+ },
+ {
+  "name": "065_b",
+  "voice": "en-US-Brian:DragonHDLatestNeural",
+  "segs": [
+   {
+    "text": "好！",
+    "lang": "zh-CN"
+   }
+  ]
+ },
+ {
+  "name": "071_a",
+  "voice": "en-US-Brian:DragonHDLatestNeural",
+  "segs": [
+   {
+    "text": "[confident] 不重要——",
+    "lang": "zh-CN"
+   }
+  ]
+ },
+ {
+  "name": "071_b",
+  "voice": "en-US-Brian:DragonHDLatestNeural",
+  "segs": [
+   {
+    "text": "不重要——",
+    "lang": "zh-CN"
+   }
+  ]
+ },
+ {
+  "name": "073_a",
+  "voice": "en-US-Brian:DragonHDLatestNeural",
+  "segs": [
+   {
+    "text": "[confused] 抱|450|退。",
+    "lang": "zh-CN"
+   }
+  ]
+ },
+ {
+  "name": "073_b",
+  "voice": "en-US-Brian:DragonHDLatestNeural",
+  "segs": [
+   {
+    "text": "抱……退。",
+    "lang": "zh-CN"
+   }
+  ]
+ },
+ {
+  "name": "073_c",
+  "voice": "en-US-Brian:DragonHDLatestNeural",
+  "segs": [
+   {
+    "text": "[hesitant] 抱……退。",
+    "lang": "zh-CN"
+   }
+  ]
+ },
+ {
+  "name": "073_d",
+  "voice": "en-US-Brian:DragonHDLatestNeural",
+  "segs": [
+   {
+    "text": "抱|450|退。",
+    "lang": "zh-CN"
+   }
+  ]
+ },
+ {
+  "name": "076_a",
+  "voice": "en-US-Brian:DragonHDLatestNeural",
+  "segs": [
+   {
+    "text": "[shocked] You speak ENGLISH?!",
+    "lang": "en-US"
+   }
+  ]
+ },
+ {
+  "name": "076_b",
+  "voice": "en-US-Brian:DragonHDLatestNeural",
+  "segs": [
+   {
+    "text": "[surprised] You speak ENGLISH?!",
+    "lang": "en-US"
+   }
+  ]
+ },
+ {
+  "name": "079_a",
+  "voice": "en-US-Brian:DragonHDLatestNeural",
+  "segs": [
+   {
+    "text": "[shouting] This one's called… the IOWA HARVEST!",
+    "lang": "en-US"
+   }
+  ]
+ },
+ {
+  "name": "079_b",
+  "voice": "en-US-Brian:DragonHDLatestNeural",
+  "segs": [
+   {
+    "text": "[shouting] This one's called|300| the IOWA HARVEST!",
+    "lang": "en-US"
+   }
+  ]
+ },
+ {
+  "name": "085_a",
+  "voice": "en-US-Brian:DragonHDLatestNeural",
+  "segs": [
+   {
+    "text": "[confused] 认识？你认识我？|350| [happy] 你好，我叫安守仁！",
+    "lang": "zh-CN"
+   }
+  ]
+ },
+ {
+  "name": "085_b",
+  "voice": "en-US-Brian:DragonHDLatestNeural",
+  "segs": [
+   {
+    "text": "认识？你认识我？|350| 你好，我叫安守仁！",
+    "lang": "zh-CN"
+   }
+  ]
+ },
+ {
+  "name": "085_c",
+  "voice": "en-US-Brian:DragonHDLatestNeural",
+  "segs": [
+   {
+    "text": "[curious] 认识？ [curious] 你认识我？|350| [excited] 你好，我叫安守仁！",
+    "lang": "zh-CN"
+   }
+  ]
+ },
+ {
+  "name": "089_a",
+  "voice": "en-US-Brian:DragonHDLatestNeural",
+  "segs": [
+   {
+    "text": "[surprised] Oh! Sorry! [shy] Back home we just TAP!",
+    "lang": "en-US"
+   }
+  ]
+ },
+ {
+  "name": "089_b",
+  "voice": "en-US-Brian:DragonHDLatestNeural",
+  "segs": [
+   {
+    "text": "[shocked] Oh! Sorry! [remorseful] Back home we just TAP!",
+    "lang": "en-US"
+   }
+  ]
+ }
+]
