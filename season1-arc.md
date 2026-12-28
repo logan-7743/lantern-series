@@ -73,3 +73,18 @@ Top of TV-14, "borderline Boondocks". Episodes 1 and 2 as first written played t
 - **Satire targets:** founders, investors, influencers, fight promoters, the clueless foreigner, American and Chinese stereotypes played both ways.
 - **Still off limits:** nudity, slurs, real people or brands, the government or politics as a target, and making the fighters the butt of the joke.
 - **Platforms:** the full cut goes on the site and YouTube. Bilibili and Xiaohongshu may need a softer cut (caption and a few line swaps) to get through review.
+
+## Revised running order (Logan, Dec 27). Replaces the table above for episodes 2 onward
+
+Logan moved the ¥8,888 offer up to Episode 2 and added three things: Lantern goes into wearable glasses, the company struggles to find work, and 丝雨 forces a Sichuan trip (pandas, monkeys) where they meet famous people (always renamed stand-ins, never real names or faces).
+
+| # | Working title | What happens |
+|---|---|---|
+| 2 | 八千八 | Built. Ten gyms in a day, Rex's ¥8,888 offer, "you've got till Friday". |
+| 3 | 星期五 Friday | Logan says no. Rex sends 胖哥, 瘦哥 and real muscle. First fight at the new TV-14 level; Lantern's prediction keeps him alive. The puck is smashed in the fight. Rex's parting shot: nobody in 新海 will sign with them now. |
+| 4 | 没人要 Nobody Wants Us | The struggle. Gym after gym turns them down because of Rex; the money counter drops; 雷总 pays late. Logan rebuilds Lantern out of the broken puck and his own glasses: Lantern 眼镜. From here the HUD is what he sees. |
+| 5 | 四川 (part 1) | 丝雨 forces the trip ("you need rest, I need content"). Pandas at the base, with 熊猫 / 胸毛 coming back. They run into 陆野 shooting a video there. |
+| 6 | 四川 (part 2) | 峨眉山 monkeys steal the Lantern glasses. The chase ends with 白师父, the retired kung-fu star, getting them back; 铁兰 is training at altitude nearby. They go home with a coach and a way around Rex's blacklist. |
+| 7+ | The gym ladder | The wrestling garage, Muay Thai noodles, senior judo and the rest of the original plan, now with the glasses, 白师父 coaching and Rex's goons as a running threat. Ends at the GFC tryout as before. |
+
+**The glasses and the "glasses off" gag.** Logan hands his glasses to 丝雨 before every fight, so once Lantern lives in them he has to choose: fight blind to the predictions, strap them on, or have 丝雨 wear them and call the moves, with the language barrier between what she shouts and what he hears.
