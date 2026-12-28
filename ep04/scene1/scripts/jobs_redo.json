@@ -1,0 +1,12 @@
+[
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep04/scene1/gen/pillow_thumb.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep04/scene1/prompts/pillow_thumb.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep04/ref/logan_ep04_hospital.png"
+  ],
+  "fidelity": "high"
+ }
+]

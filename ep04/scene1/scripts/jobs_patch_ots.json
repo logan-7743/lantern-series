@@ -1,0 +1,13 @@
+[
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep04/scene1/gen/crops/ots_open.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep04/scene1/prompts/ots_open.txt",
+  "size": "1024x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep04/scene1/gen/crops/ots_open_base.png"
+  ],
+  "mask": "/Users/loganbishop/Documents/Personal/lantern-series/ep04/scene1/gen/crops/ots_open_mask.png",
+  "fidelity": "high"
+ }
+]

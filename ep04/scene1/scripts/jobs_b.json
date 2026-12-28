@@ -1,0 +1,83 @@
+[
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep04/scene1/gen/tray.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep04/scene1/prompts/tray.txt",
+  "size": "1536x1024",
+  "quality": "medium"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep04/scene1/gen/logan_wall.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep04/scene1/prompts/logan_wall.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep04/ref/logan_ep04_hospital.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep04/ref/set_hospital.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep04/scene1/gen/pillow_yelp.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep04/scene1/prompts/pillow_yelp.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep04/ref/logan_ep04_hospital.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep04/scene1/gen/pillow_thumb.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep04/scene1/prompts/pillow_thumb.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep04/ref/logan_ep04_hospital.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep04/scene1/gen/over_shoulder.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep04/scene1/prompts/over_shoulder.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene4/gen/siyu_cage.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep04/ref/logan_ep04_hospital.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep04/scene1/gen/cashier.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep04/scene1/prompts/cashier.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene4/gen/siyu_cage.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep04/ref/logan_ep04_hospital.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep04/scene1/gen/siyu_helmet.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep04/scene1/prompts/siyu_helmet.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene4/gen/siyu_cage.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep03/scene5/gen/siyu_scooter.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep04/scene1/gen/doc_gloves.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep04/scene1/prompts/doc_gloves.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep04/ref/doctor.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep04/ref/set_hospital.png"
+  ],
+  "fidelity": "high"
+ }
+]

@@ -1,0 +1,1079 @@
+{
+ "id": "ep04-scene1",
+ "kind": "theater-video",
+ "title": "玉米地来的老外 · 第4集 · 第一场 (scene 1)",
+ "duration": 79.46,
+ "targets": [
+  "关心",
+  "冰",
+  "听懂",
+  "屁股",
+  "打针",
+  "有病",
+  "看热闹"
+ ],
+ "cues": [
+  {
+   "i": 0,
+   "s": "广播",
+   "zh": "请106号，到3号诊室。",
+   "py": "Qǐng yāo líng liù hào, dào sān hào zhěnshì.",
+   "en": "(loudspeaker) Number 106, to room 3.",
+   "tokens": [
+    {
+     "t": "请",
+     "p": "qǐng",
+     "e": "please"
+    },
+    {
+     "t": "106号",
+     "p": "yāo líng liù hào",
+     "e": "number 106"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "到",
+     "p": "dào",
+     "e": "go to"
+    },
+    {
+     "t": "3号",
+     "p": "sān hào",
+     "e": "number 3"
+    },
+    {
+     "t": "诊室",
+     "p": "zhěnshì",
+     "e": "consulting room"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 0.55,
+   "end": 3.68,
+   "en_audio": false
+  },
+  {
+   "i": 1,
+   "s": "医生",
+   "zh": "脸怎么了？",
+   "py": "Liǎn zěnme le?",
+   "en": "What happened to your face?",
+   "tokens": [
+    {
+     "t": "脸",
+     "p": "liǎn",
+     "e": "face"
+    },
+    {
+     "t": "怎么了",
+     "p": "zěnme le",
+     "e": "what happened"
+    },
+    {
+     "t": "？"
+    }
+   ],
+   "start": 4.85,
+   "end": 6.308,
+   "en_audio": false
+  },
+  {
+   "i": 2,
+   "s": "安守仁",
+   "zh": "一个冠军……扇我耳光。",
+   "py": "Yí ge guànjūn… shān wǒ ěrguāng.",
+   "en": "A champion… slapped me.",
+   "tokens": [
+    {
+     "t": "一个",
+     "p": "yí ge",
+     "e": "a"
+    },
+    {
+     "t": "冠军",
+     "p": "guànjūn",
+     "e": "champion"
+    },
+    {
+     "t": "……"
+    },
+    {
+     "t": "扇",
+     "p": "shān",
+     "e": "to slap"
+    },
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "me"
+    },
+    {
+     "t": "耳光",
+     "p": "ěrguāng",
+     "e": "a slap in the face"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 7.13,
+   "end": 9.845,
+   "en_audio": false
+  },
+  {
+   "i": 3,
+   "s": "安守仁",
+   "zh": "两次。",
+   "py": "Liǎng cì.",
+   "en": "Twice.",
+   "tokens": [
+    {
+     "t": "两",
+     "p": "liǎng",
+     "e": "two"
+    },
+    {
+     "t": "次",
+     "p": "cì",
+     "e": "times"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 9.945,
+   "end": 11.406,
+   "en_audio": false
+  },
+  {
+   "i": 4,
+   "s": "表格",
+   "zh": "职业：CEO　受伤原因：钢管 ×1，耳光 ×2",
+   "py": "Zhíyè: CEO   Shòushāng yuányīn: gāngguǎn ×1, ěrguāng ×2",
+   "en": "(the form) Occupation: CEO.  Cause of injury: steel pipe ×1, slaps ×2",
+   "tokens": [
+    {
+     "t": "职业",
+     "p": "zhíyè",
+     "e": "occupation"
+    },
+    {
+     "t": "："
+    },
+    {
+     "t": "CEO"
+    },
+    {
+     "t": "　"
+    },
+    {
+     "t": "受伤",
+     "p": "shòushāng",
+     "e": "injury"
+    },
+    {
+     "t": "原因",
+     "p": "yuányīn",
+     "e": "cause"
+    },
+    {
+     "t": "："
+    },
+    {
+     "t": "钢管",
+     "p": "gāngguǎn",
+     "e": "steel pipe"
+    },
+    {
+     "t": " ×1"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "耳光",
+     "p": "ěrguāng",
+     "e": "slap in the face"
+    },
+    {
+     "t": " ×2"
+    }
+   ],
+   "start": 11.77,
+   "end": 14.37,
+   "en_audio": false
+  },
+  {
+   "i": 5,
+   "s": "医生",
+   "zh": "鼻子没断。肩膀回家冰敷。",
+   "py": "Bízi méi duàn. Jiānbǎng huí jiā bīngfū.",
+   "en": "The nose isn't broken. Ice the shoulder at home.",
+   "tokens": [
+    {
+     "t": "鼻子",
+     "p": "bízi",
+     "e": "nose"
+    },
+    {
+     "t": "没",
+     "p": "méi",
+     "e": "not"
+    },
+    {
+     "t": "断",
+     "p": "duàn",
+     "e": "broken"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "肩膀",
+     "p": "jiānbǎng",
+     "e": "shoulder"
+    },
+    {
+     "t": "回家",
+     "p": "huí jiā",
+     "e": "go home"
+    },
+    {
+     "t": "冰",
+     "p": "bīng",
+     "e": "ice",
+     "target": true
+    },
+    {
+     "t": "敷",
+     "p": "fū",
+     "e": "apply (a compress)"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 16.22,
+   "end": 18.908,
+   "en_audio": false
+  },
+  {
+   "i": 6,
+   "s": "安守仁",
+   "zh": "冰。一声。不是“病”。",
+   "py": "Bīng. Yī shēng. Bú shì \"bìng\".",
+   "en": "Ice. First tone. Not \"disease\".",
+   "tokens": [
+    {
+     "t": "冰",
+     "p": "bīng",
+     "e": "ice",
+     "target": true
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "一声",
+     "p": "yī shēng",
+     "e": "first tone"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "不是",
+     "p": "bú shì",
+     "e": "is not"
+    },
+    {
+     "t": "“"
+    },
+    {
+     "t": "病",
+     "p": "bìng",
+     "e": "illness"
+    },
+    {
+     "t": "”"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 19.521,
+   "end": 22.655,
+   "en_audio": false
+  },
+  {
+   "i": 7,
+   "s": "医生",
+   "zh": "……你有病。",
+   "py": "…Nǐ yǒu bìng.",
+   "en": "…There is something wrong with you.",
+   "tokens": [
+    {
+     "t": "……"
+    },
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "you"
+    },
+    {
+     "t": "有病",
+     "p": "yǒu bìng",
+     "e": "be ill; slang: \"you're nuts\"",
+     "target": true
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 23.641,
+   "end": 25.128,
+   "en_audio": false
+  },
+  {
+   "i": 8,
+   "s": "医生",
+   "zh": "被钢管打的？",
+   "py": "Bèi gāngguǎn dǎ de?",
+   "en": "Hit with a steel pipe?",
+   "tokens": [
+    {
+     "t": "被",
+     "p": "bèi",
+     "e": "by (passive)"
+    },
+    {
+     "t": "钢管",
+     "p": "gāngguǎn",
+     "e": "steel pipe"
+    },
+    {
+     "t": "打",
+     "p": "dǎ",
+     "e": "hit"
+    },
+    {
+     "t": "的",
+     "p": "de",
+     "e": "(it was)"
+    },
+    {
+     "t": "？"
+    }
+   ],
+   "start": 26.451,
+   "end": 27.534,
+   "en_audio": false
+  },
+  {
+   "i": 9,
+   "s": "医生",
+   "zh": "那要打针。打屁股。",
+   "py": "Nà yào dǎ zhēn. Dǎ pìgu.",
+   "en": "Then you get a shot. In the butt.",
+   "tokens": [
+    {
+     "t": "那",
+     "p": "nà",
+     "e": "then"
+    },
+    {
+     "t": "要",
+     "p": "yào",
+     "e": "need to"
+    },
+    {
+     "t": "打针",
+     "p": "dǎ zhēn",
+     "e": "get an injection",
+     "target": true
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "打",
+     "p": "dǎ",
+     "e": "\"hit\" / give (a shot)"
+    },
+    {
+     "t": "屁股",
+     "p": "pìgu",
+     "e": "butt",
+     "target": true
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 27.604,
+   "end": 29.506,
+   "en_audio": false
+  },
+  {
+   "i": 10,
+   "s": "安守仁",
+   "zh": "打……屁股？！",
+   "py": "Dǎ… pìgu?!",
+   "en": "Hit… my butt?!",
+   "tokens": [
+    {
+     "t": "打",
+     "p": "dǎ",
+     "e": "hit"
+    },
+    {
+     "t": "……"
+    },
+    {
+     "t": "屁股",
+     "p": "pìgu",
+     "e": "butt",
+     "target": true
+    },
+    {
+     "t": "？！"
+    }
+   ],
+   "start": 29.914,
+   "end": 31.245,
+   "en_audio": false
+  },
+  {
+   "i": 11,
+   "s": "安守仁",
+   "zh": "丝雨！她要打我的屁股！",
+   "py": "Sīyǔ! Tā yào dǎ wǒ de pìgu!",
+   "en": "Siyu! She's going to SPANK me!",
+   "tokens": [
+    {
+     "t": "丝雨",
+     "p": "Sīyǔ",
+     "e": "Siyu"
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "她",
+     "p": "tā",
+     "e": "she"
+    },
+    {
+     "t": "要",
+     "p": "yào",
+     "e": "is going to"
+    },
+    {
+     "t": "打",
+     "p": "dǎ",
+     "e": "hit"
+    },
+    {
+     "t": "我的",
+     "p": "wǒ de",
+     "e": "my"
+    },
+    {
+     "t": "屁股",
+     "p": "pìgu",
+     "e": "butt",
+     "target": true
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 31.305,
+   "end": 34.044,
+   "en_audio": false
+  },
+  {
+   "i": 12,
+   "s": "医生",
+   "zh": "是打针。针，打在屁股上。",
+   "py": "Shì dǎ zhēn. Zhēn, dǎ zài pìgu shang.",
+   "en": "It's an injection. The needle goes in the butt.",
+   "tokens": [
+    {
+     "t": "是",
+     "p": "shì",
+     "e": "it is"
+    },
+    {
+     "t": "打针",
+     "p": "dǎ zhēn",
+     "e": "an injection",
+     "target": true
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "针",
+     "p": "zhēn",
+     "e": "needle"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "打",
+     "p": "dǎ",
+     "e": "goes"
+    },
+    {
+     "t": "在",
+     "p": "zài",
+     "e": "in"
+    },
+    {
+     "t": "屁股",
+     "p": "pìgu",
+     "e": "butt",
+     "target": true
+    },
+    {
+     "t": "上",
+     "p": "shang",
+     "e": "on"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 34.654,
+   "end": 37.394,
+   "en_audio": false
+  },
+  {
+   "i": 13,
+   "s": "刘丝雨",
+   "zh": "今天打你的人够多了。",
+   "py": "Jīntiān dǎ nǐ de rén gòu duō le.",
+   "en": "Enough people have hit you today.",
+   "tokens": [
+    {
+     "t": "今天",
+     "p": "jīntiān",
+     "e": "today"
+    },
+    {
+     "t": "打",
+     "p": "dǎ",
+     "e": "hit"
+    },
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "you"
+    },
+    {
+     "t": "的",
+     "p": "de",
+     "e": "(who)"
+    },
+    {
+     "t": "人",
+     "p": "rén",
+     "e": "people"
+    },
+    {
+     "t": "够",
+     "p": "gòu",
+     "e": "enough"
+    },
+    {
+     "t": "多",
+     "p": "duō",
+     "e": "many"
+    },
+    {
+     "t": "了",
+     "p": "le",
+     "e": "(already)"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 38.104,
+   "end": 40.238,
+   "en_audio": false
+  },
+  {
+   "i": 14,
+   "s": "医生",
+   "zh": "一个星期不能喝酒，不能吃辣，",
+   "py": "Yí ge xīngqī bù néng hē jiǔ, bù néng chī là,",
+   "en": "One week: no drinking, no spicy food,",
+   "tokens": [
+    {
+     "t": "一个",
+     "p": "yí ge",
+     "e": "one"
+    },
+    {
+     "t": "星期",
+     "p": "xīngqī",
+     "e": "week"
+    },
+    {
+     "t": "不能",
+     "p": "bù néng",
+     "e": "may not"
+    },
+    {
+     "t": "喝酒",
+     "p": "hē jiǔ",
+     "e": "drink alcohol"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "不能",
+     "p": "bù néng",
+     "e": "may not"
+    },
+    {
+     "t": "吃辣",
+     "p": "chī là",
+     "e": "eat spicy food"
+    },
+    {
+     "t": "，"
+    }
+   ],
+   "start": 42.564,
+   "end": 44.653,
+   "en_audio": false
+  },
+  {
+   "i": 15,
+   "s": "医生",
+   "zh": "不能打架。听懂了吗？",
+   "py": "bù néng dǎjià. Tīng dǒng le ma?",
+   "en": "no fighting. Got it?",
+   "tokens": [
+    {
+     "t": "不能",
+     "p": "bù néng",
+     "e": "may not"
+    },
+    {
+     "t": "打架",
+     "p": "dǎjià",
+     "e": "fight"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "听懂",
+     "p": "tīng dǒng",
+     "e": "understand (by ear)",
+     "target": true
+    },
+    {
+     "t": "了",
+     "p": "le",
+     "e": "(done)"
+    },
+    {
+     "t": "吗",
+     "p": "ma",
+     "e": "(question)"
+    },
+    {
+     "t": "？"
+    }
+   ],
+   "start": 44.683,
+   "end": 46.696,
+   "en_audio": false
+  },
+  {
+   "i": 16,
+   "s": "安守仁",
+   "zh": "听懂了！",
+   "py": "Tīng dǒng le!",
+   "en": "Totally got it!",
+   "tokens": [
+    {
+     "t": "听懂",
+     "p": "tīng dǒng",
+     "e": "understand (by ear)",
+     "target": true
+    },
+    {
+     "t": "了",
+     "p": "le",
+     "e": "(done)"
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 47.354,
+   "end": 49.056,
+   "en_audio": false
+  },
+  {
+   "i": 17,
+   "s": "评论",
+   "zh": "今天怎么没更新？",
+   "py": "Jīntiān zěnme méi gēngxīn?",
+   "en": "(comment) Why no upload today?",
+   "tokens": [
+    {
+     "t": "今天",
+     "p": "jīntiān",
+     "e": "today"
+    },
+    {
+     "t": "怎么",
+     "p": "zěnme",
+     "e": "how come"
+    },
+    {
+     "t": "没",
+     "p": "méi",
+     "e": "no"
+    },
+    {
+     "t": "更新",
+     "p": "gēngxīn",
+     "e": "update"
+    },
+    {
+     "t": "？"
+    }
+   ],
+   "start": 51.154,
+   "end": 52.104,
+   "en_audio": false
+  },
+  {
+   "i": 18,
+   "s": "评论",
+   "zh": "老外呢？",
+   "py": "Lǎowài ne?",
+   "en": "(comment) Where's the foreigner?",
+   "tokens": [
+    {
+     "t": "老外",
+     "p": "lǎowài",
+     "e": "foreigner"
+    },
+    {
+     "t": "呢",
+     "p": "ne",
+     "e": "(where is…?)"
+    },
+    {
+     "t": "？"
+    }
+   ],
+   "start": 52.154,
+   "end": 53.104,
+   "en_audio": false
+  },
+  {
+   "i": 19,
+   "s": "评论",
+   "zh": "老外死了吗？",
+   "py": "Lǎowài sǐ le ma?",
+   "en": "(comment) Is the foreigner dead?",
+   "tokens": [
+    {
+     "t": "老外",
+     "p": "lǎowài",
+     "e": "foreigner"
+    },
+    {
+     "t": "死了",
+     "p": "sǐ le",
+     "e": "dead"
+    },
+    {
+     "t": "吗",
+     "p": "ma",
+     "e": "(question)"
+    },
+    {
+     "t": "？"
+    }
+   ],
+   "start": 53.154,
+   "end": 54.104,
+   "en_audio": false
+  },
+  {
+   "i": 20,
+   "s": "评论",
+   "zh": "死了记得发视频。",
+   "py": "Sǐ le jìde fā shìpín.",
+   "en": "(comment) If he's dead, remember to post the video.",
+   "tokens": [
+    {
+     "t": "死了",
+     "p": "sǐ le",
+     "e": "if dead"
+    },
+    {
+     "t": "记得",
+     "p": "jìde",
+     "e": "remember to"
+    },
+    {
+     "t": "发",
+     "p": "fā",
+     "e": "post"
+    },
+    {
+     "t": "视频",
+     "p": "shìpín",
+     "e": "video"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 54.154,
+   "end": 55.254,
+   "en_audio": false
+  },
+  {
+   "i": 21,
+   "s": "手机",
+   "zh": "草稿箱 · 2个视频 · 未发布",
+   "py": "Cǎogǎo xiāng · liǎng ge shìpín · wèi fābù",
+   "en": "(her phone) Drafts · 2 videos · not posted",
+   "tokens": [
+    {
+     "t": "草稿箱",
+     "p": "cǎogǎo xiāng",
+     "e": "drafts folder"
+    },
+    {
+     "t": " · "
+    },
+    {
+     "t": "2个",
+     "p": "liǎng ge",
+     "e": "two"
+    },
+    {
+     "t": "视频",
+     "p": "shìpín",
+     "e": "videos"
+    },
+    {
+     "t": " · "
+    },
+    {
+     "t": "未",
+     "p": "wèi",
+     "e": "not yet"
+    },
+    {
+     "t": "发布",
+     "p": "fābù",
+     "e": "posted"
+    }
+   ],
+   "start": 55.354,
+   "end": 56.854,
+   "en_audio": false
+  },
+  {
+   "i": 22,
+   "s": "安守仁",
+   "zh": "你的粉丝……很关心我。",
+   "py": "Nǐ de fěnsī… hěn guānxīn wǒ.",
+   "en": "Your followers… really care about me.",
+   "tokens": [
+    {
+     "t": "你的",
+     "p": "nǐ de",
+     "e": "your"
+    },
+    {
+     "t": "粉丝",
+     "p": "fěnsī",
+     "e": "followers, fans"
+    },
+    {
+     "t": "……"
+    },
+    {
+     "t": "很",
+     "p": "hěn",
+     "e": "really"
+    },
+    {
+     "t": "关心",
+     "p": "guānxīn",
+     "e": "care about",
+     "target": true
+    },
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "me"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 57.454,
+   "end": 60.383,
+   "en_audio": false
+  },
+  {
+   "i": 23,
+   "s": "刘丝雨",
+   "zh": "那不叫关心。那叫看热闹。",
+   "py": "Nà bú jiào guānxīn. Nà jiào kàn rènao.",
+   "en": "That's not caring. That's rubbernecking.",
+   "tokens": [
+    {
+     "t": "那",
+     "p": "nà",
+     "e": "that"
+    },
+    {
+     "t": "不",
+     "p": "bú",
+     "e": "not"
+    },
+    {
+     "t": "叫",
+     "p": "jiào",
+     "e": "is called"
+    },
+    {
+     "t": "关心",
+     "p": "guānxīn",
+     "e": "caring",
+     "target": true
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "那",
+     "p": "nà",
+     "e": "that"
+    },
+    {
+     "t": "叫",
+     "p": "jiào",
+     "e": "is called"
+    },
+    {
+     "t": "看热闹",
+     "p": "kàn rènao",
+     "e": "watching the trouble for fun",
+     "target": true
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 60.894,
+   "end": 63.866,
+   "en_audio": false
+  },
+  {
+   "i": 24,
+   "s": "安守仁",
+   "zh": "Rex说，这个城市没人会要我们。",
+   "py": "Rex shuō, zhège chéngshì méi rén huì yào wǒmen.",
+   "en": "\"Rex said nobody in this city will touch us.\"",
+   "tokens": [
+    {
+     "t": "Rex"
+    },
+    {
+     "t": "说",
+     "p": "shuō",
+     "e": "said"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "这个",
+     "p": "zhège",
+     "e": "this"
+    },
+    {
+     "t": "城市",
+     "p": "chéngshì",
+     "e": "city"
+    },
+    {
+     "t": "没人",
+     "p": "méi rén",
+     "e": "nobody"
+    },
+    {
+     "t": "会",
+     "p": "huì",
+     "e": "will"
+    },
+    {
+     "t": "要",
+     "p": "yào",
+     "e": "want"
+    },
+    {
+     "t": "我们",
+     "p": "wǒmen",
+     "e": "us"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 68.597,
+   "end": 71.684,
+   "en_audio": true
+  },
+  {
+   "i": 25,
+   "s": "刘丝雨",
+   "zh": "他说了不算。",
+   "py": "Tā shuō le bú suàn.",
+   "en": "He doesn't get to decide that.",
+   "tokens": [
+    {
+     "t": "他",
+     "p": "tā",
+     "e": "he"
+    },
+    {
+     "t": "说了不算",
+     "p": "shuō le bú suàn",
+     "e": "doesn't have the final say"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 72.017,
+   "end": 74.101,
+   "en_audio": false
+  }
+ ]
+}
