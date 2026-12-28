@@ -88,3 +88,34 @@ Logan moved the ¥8,888 offer up to Episode 2 and added three things: Lantern go
 | 7+ | The gym ladder | The wrestling garage, Muay Thai noodles, senior judo and the rest of the original plan, now with the glasses, 白师父 coaching and Rex's goons as a running threat. Ends at the GFC tryout as before. |
 
 **The glasses and the "glasses off" gag.** Logan hands his glasses to 丝雨 before every fight, so once Lantern lives in them he has to choose: fight blind to the predictions, strap them on, or have 丝雨 wear them and call the moves, with the language barrier between what she shouts and what he hears.
+
+## Logan's notes after the first Episode 3 build (Dec 28)
+
+### Wardrobe: three outfits, and only three
+
+| Outfit | When | What it is | Reference |
+|---|---|---|---|
+| Everyday | Meetings, street, home, travel | Brown corduroy jacket with the cream fleece collar, black T-shirt, blue jeans, white sneakers, glasses | `ep01/gen/sheet_logan2.png` (left) |
+| Training | Any gym mat, sparring, a planned fight | Black short-sleeve rashguard with thin gold seams, navy shorts, barefoot, MMA gloves when striking; glasses off | `ep01/gen/sheet_logan2.png` (right) |
+| Running and workouts | Runs, conditioning, lifting, walking to or from a workout | Black hoodie, black sweatpants tucked into his socks, white sneakers | `ep02/ref/logan_ep02_outfit.png` |
+
+Pick the outfit from what he is doing in the scene and say which one in the script's continuity section. Episode 3 has him in the running outfit in the garage (he was coming back from a workout); from Episode 4 on, everyday scenes use the brown jacket.
+
+### Fights have to feel like fights
+
+Logan found the Episode 3 grappling scene too quiet and underwhelming: one man against a giant should be intense. From now on a fight scene gets driving music from the first exchange, breathing and effort sounds, more drawings per second than a talking scene (struggle beats, grip changes, reaction close-ups), impact frames and speed lines. Not overboard, but never silent and static.
+
+Grappling positions are drawn from real technique. Before drawing a hold, study real examples (competition footage, instructionals), write down where every limb goes, build a mannequin pose reference, and generate a handful of candidates to pick from. Real photos are for studying only and are never sent to an image model. Logan trains and will judge these; show him the candidates.
+
+### Famous fighters: stand-ins, on both sides
+
+Logan wants the people Rex sends to be the sport's all-time greats, and wants great grapplers and champions helping him. They appear as renamed stand-ins with their own look, the same way Rex stands in for a promoter: a fan should recognise the fighting style and the legend, but no real name, face, tattoo or nickname is used. Working roster (names to be invented when each is scripted):
+
+- **Rex's side:** the long-limbed heavyweight nobody has really beaten; the stone-faced kickboxer whose left hook ends fights.
+- **Logan's side:** the tiny flyweight great who does everything perfectly (he sides with Logan); the stoic champion who retired on top; a grappling team made of a joker from Australia, a relentless no-gi king, and their soft-spoken professor who explains everything as philosophy.
+
+These belong on the gym ladder (Episode 7 on) and at the GFC tryout, with one or two teased earlier. If a real fighter ever agrees to appear, a consented cameo replaces the stand-in.
+
+### The mid-season cliffhanger: back to the US
+
+Before the first long break in the series, Logan comes close to having to go back to the United States. Seed it from Episode 4 (money running out, a visa date on the calendar, a parent asking when he is coming home) and land it as the last beat before the break: a one-way ticket on his phone, booked or about to be.
