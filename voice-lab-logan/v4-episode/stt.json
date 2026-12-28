@@ -1,0 +1,130 @@
+{
+ "s1r03:zh-CN": {
+  "text": "不卖四升。",
+  "tries": 1
+ },
+ "s1r07:zh-CN": {
+  "text": "不。",
+  "tries": 1
+ },
+ "s1r08:en-US": {
+  "text": "And here's your free hat back.",
+  "tries": 1
+ },
+ "s1r17:zh-CN": {
+  "text": "谢谢，谢谢。",
+  "tries": 1
+ },
+ "s2r10:zh-CN": {
+  "text": "上面面又是面。",
+  "tries": 1
+ },
+ "s2r12:en-US": {
+  "text": "Above sound is up. I knew that one.",
+  "tries": 1
+ },
+ "s2r12:zh-CN": {
+  "text": "Above sound is up。I knew that one。",
+  "tries": 1
+ },
+ "s2r15:en-US": {
+  "text": "Iowa Harvest. Parking Edition.",
+  "tries": 1
+ },
+ "s3r04:en-US": {
+  "text": "He slapped me. Who slaps?",
+  "tries": 1
+ },
+ "s3r08:zh-CN": {
+  "text": "尿尿是哪边？",
+  "tries": 1
+ },
+ "s3r12:zh-CN": {
+  "text": "下面，现在不是吃面的时候。",
+  "tries": 1
+ },
+ "s3r16:en-US": {
+  "text": "Of course you did.",
+  "tries": 1
+ },
+ "s4r01:en-US": {
+  "text": "No lamp, no see you, no glasses. OK, just wrestling then.",
+  "tries": 1
+ },
+ "s4r08:zh-CN": {
+  "text": "认输，这次我听懂了。",
+  "tries": 1
+ },
+ "s5r03:zh-CN": {
+  "text": "谢谢我的眼睛，嗯，眼镜。",
+  "tries": 1
+ },
+ "s5r08:en-US": {
+  "text": "Your guy crushed it with two fingers. Also, he's asleep.",
+  "tries": 1
+ },
+ "s5r13:zh-CN": {
+  "text": "思雨灯死了。",
+  "tries": 1
+ },
+ "s5r15:zh-CN": {
+  "text": "灯坏了。 我们完蛋了。",
+  "tries": 1
+ },
+ "s5r19:zh-CN": {
+  "text": "下面。",
+  "tries": 1
+ },
+ "con_shout_2:zh-CN": {
+  "text": "下面，现在不是吃面的时候。",
+  "tries": 1
+ },
+ "con_shout_3:zh-CN": {
+  "text": "下面，现在不是吃面的时候。",
+  "tries": 1
+ },
+ "con_quiet_2:zh-CN": {
+  "text": "灯坏了。 我们完蛋了。",
+  "tries": 1
+ },
+ "ipa_s3r08:zh-CN": {
+  "text": "又又是哪边？",
+  "tries": 1
+ },
+ "ipa_s5r13:zh-CN": {
+  "text": "思雨曾死了。",
+  "tries": 1
+ },
+ "st_text_s3r08:zh-CN": {
+  "text": "哟，又是哪边？",
+  "tries": 1
+ },
+ "st_ids_s3r08:zh-CN": {
+  "text": "没有，没有，是哪边。",
+  "tries": 1
+ },
+ "st_ids_s3r12:zh-CN": {
+  "text": "下面，现在不是吃面的时候。",
+  "tries": 1
+ },
+ "st_ids_s5r15:zh-CN": {
+  "text": "灯坏了。 我们完蛋了。",
+  "tries": 1
+ },
+ "st_ids_s5r19:zh-CN": {
+  "text": "下面。",
+  "tries": 1
+ },
+ "ipa_s3r08_b:zh-CN": {
+  "text": "又又是哪边？",
+  "tries": 1
+ },
+ "s3r08_b:zh-CN": {
+  "text": "庙庙是哪边？",
+  "tries": 1
+ },
+ "s5r13_b:zh-CN": {
+  "text": "思雨。 灯死了。",
+  "tries": 1
+ }
+}
