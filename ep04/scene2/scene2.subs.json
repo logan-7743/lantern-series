@@ -1,0 +1,1352 @@
+{
+ "id": "ep04-scene2",
+ "kind": "theater-video",
+ "title": "玉米地来的老外 · 第4集 · 第二场 (scene 2)",
+ "duration": 99.93,
+ "targets": [
+  "免费",
+  "坏了",
+  "屁股",
+  "帽子",
+  "惹不起",
+  "没人要",
+  "滚",
+  "着火",
+  "股份"
+ ],
+ "cues": [
+  {
+   "i": 0,
+   "s": "刘丝雨",
+   "zh": "雷总的钱没到。",
+   "py": "Léi zǒng de qián méi dào.",
+   "en": "Mr. Lei's money never came.",
+   "tokens": [
+    {
+     "t": "雷总",
+     "p": "Léi zǒng",
+     "e": "Boss Lei"
+    },
+    {
+     "t": "的",
+     "p": "de",
+     "e": "'s"
+    },
+    {
+     "t": "钱",
+     "p": "qián",
+     "e": "money"
+    },
+    {
+     "t": "没",
+     "p": "méi",
+     "e": "did not"
+    },
+    {
+     "t": "到",
+     "p": "dào",
+     "e": "arrive"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 1.25,
+   "end": 2.705,
+   "en_audio": false
+  },
+  {
+   "i": 1,
+   "s": "刘丝雨",
+   "zh": "六十天，没有了。",
+   "py": "Liùshí tiān, méi yǒu le.",
+   "en": "The sixty days are gone.",
+   "tokens": [
+    {
+     "t": "六十",
+     "p": "liùshí",
+     "e": "sixty"
+    },
+    {
+     "t": "天",
+     "p": "tiān",
+     "e": "days"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "没有",
+     "p": "méi yǒu",
+     "e": "there is none"
+    },
+    {
+     "t": "了",
+     "p": "le",
+     "e": "(now)"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 2.745,
+   "end": 4.563,
+   "en_audio": false
+  },
+  {
+   "i": 2,
+   "s": "刘丝雨",
+   "zh": "还有十九天。",
+   "py": "Hái yǒu shíjiǔ tiān.",
+   "en": "We have nineteen days.",
+   "tokens": [
+    {
+     "t": "还有",
+     "p": "hái yǒu",
+     "e": "still have"
+    },
+    {
+     "t": "十九",
+     "p": "shíjiǔ",
+     "e": "nineteen"
+    },
+    {
+     "t": "天",
+     "p": "tiān",
+     "e": "days"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 4.791,
+   "end": 6.034,
+   "en_audio": false
+  },
+  {
+   "i": 3,
+   "s": "刘丝雨",
+   "zh": "减去你的屁股，十八。",
+   "py": "Jiǎnqù nǐ de pìgu, shíbā.",
+   "en": "Minus your butt: eighteen.",
+   "tokens": [
+    {
+     "t": "减去",
+     "p": "jiǎnqù",
+     "e": "minus"
+    },
+    {
+     "t": "你的",
+     "p": "nǐ de",
+     "e": "your"
+    },
+    {
+     "t": "屁股",
+     "p": "pìgu",
+     "e": "butt",
+     "target": true
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "十八",
+     "p": "shíbā",
+     "e": "eighteen"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 6.074,
+   "end": 8.467,
+   "en_audio": false
+  },
+  {
+   "i": 4,
+   "s": "郑教练",
+   "zh": "我知道你们是谁。",
+   "py": "Wǒ zhīdào nǐmen shì shéi.",
+   "en": "I know who you are.",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "知道",
+     "p": "zhīdào",
+     "e": "know"
+    },
+    {
+     "t": "你们",
+     "p": "nǐmen",
+     "e": "you (plural)"
+    },
+    {
+     "t": "是",
+     "p": "shì",
+     "e": "are"
+    },
+    {
+     "t": "谁",
+     "p": "shéi",
+     "e": "who"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 14.804,
+   "end": 16.33,
+   "en_audio": false
+  },
+  {
+   "i": 5,
+   "s": "郑教练",
+   "zh": "今天早上有人送来这个，还打了个电话。",
+   "py": "Jīntiān zǎoshang yǒu rén sòng lái zhège, hái dǎ le ge diànhuà.",
+   "en": "Somebody dropped this off this morning. And made a phone call.",
+   "tokens": [
+    {
+     "t": "今天",
+     "p": "jīntiān",
+     "e": "today"
+    },
+    {
+     "t": "早上",
+     "p": "zǎoshang",
+     "e": "morning"
+    },
+    {
+     "t": "有人",
+     "p": "yǒu rén",
+     "e": "somebody"
+    },
+    {
+     "t": "送来",
+     "p": "sòng lái",
+     "e": "delivered"
+    },
+    {
+     "t": "这个",
+     "p": "zhège",
+     "e": "this"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "还",
+     "p": "hái",
+     "e": "also"
+    },
+    {
+     "t": "打了",
+     "p": "dǎ le",
+     "e": "made"
+    },
+    {
+     "t": "个",
+     "p": "ge",
+     "e": "a"
+    },
+    {
+     "t": "电话",
+     "p": "diànhuà",
+     "e": "phone call"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 16.37,
+   "end": 19.808,
+   "en_audio": false
+  },
+  {
+   "i": 6,
+   "s": "安守仁",
+   "zh": "那个帽子不是免费的。",
+   "py": "Nàge màozi bú shì miǎnfèi de.",
+   "en": "That hat isn't free.",
+   "tokens": [
+    {
+     "t": "那个",
+     "p": "nàge",
+     "e": "that"
+    },
+    {
+     "t": "帽子",
+     "p": "màozi",
+     "e": "hat",
+     "target": true
+    },
+    {
+     "t": "不是",
+     "p": "bú shì",
+     "e": "is not"
+    },
+    {
+     "t": "免费",
+     "p": "miǎnfèi",
+     "e": "free of charge",
+     "target": true
+    },
+    {
+     "t": "的",
+     "p": "de",
+     "e": "(one)"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 20.238,
+   "end": 23.051,
+   "en_audio": false
+  },
+  {
+   "i": 7,
+   "s": "郑教练",
+   "zh": "我知道。所以我没戴。",
+   "py": "Wǒ zhīdào. Suǒyǐ wǒ méi dài.",
+   "en": "I know. That's why I'm not wearing it.",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "知道",
+     "p": "zhīdào",
+     "e": "know"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "所以",
+     "p": "suǒyǐ",
+     "e": "so"
+    },
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "没",
+     "p": "méi",
+     "e": "did not"
+    },
+    {
+     "t": "戴",
+     "p": "dài",
+     "e": "wear (a hat)"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 23.348,
+   "end": 25.452,
+   "en_audio": false
+  },
+  {
+   "i": 8,
+   "s": "郑教练",
+   "zh": "你们的灯呢？",
+   "py": "Nǐmen de dēng ne?",
+   "en": "Where's your Lantern?",
+   "tokens": [
+    {
+     "t": "你们的",
+     "p": "nǐmen de",
+     "e": "your"
+    },
+    {
+     "t": "灯",
+     "p": "dēng",
+     "e": "Lantern (the lamp)"
+    },
+    {
+     "t": "呢",
+     "p": "ne",
+     "e": "(and... ?)"
+    },
+    {
+     "t": "？"
+    }
+   ],
+   "start": 25.492,
+   "end": 26.75,
+   "en_audio": false
+  },
+  {
+   "i": 9,
+   "s": "安守仁",
+   "zh": "灯……坏了。",
+   "py": "Dēng… huài le.",
+   "en": "Lantern… broke.",
+   "tokens": [
+    {
+     "t": "灯",
+     "p": "dēng",
+     "e": "Lantern (the lamp)"
+    },
+    {
+     "t": "……"
+    },
+    {
+     "t": "坏了",
+     "p": "huài le",
+     "e": "broken",
+     "target": true
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 27.433,
+   "end": 29.403,
+   "en_audio": false
+  },
+  {
+   "i": 10,
+   "s": "郑教练",
+   "zh": "没有产品，还有Rex。",
+   "py": "Méi yǒu chǎnpǐn, hái yǒu Rex.",
+   "en": "No product. And Rex on top of it.",
+   "tokens": [
+    {
+     "t": "没有",
+     "p": "méi yǒu",
+     "e": "no"
+    },
+    {
+     "t": "产品",
+     "p": "chǎnpǐn",
+     "e": "product"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "还有",
+     "p": "hái yǒu",
+     "e": "and also"
+    },
+    {
+     "t": "Rex"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 29.993,
+   "end": 32.021,
+   "en_audio": false
+  },
+  {
+   "i": 11,
+   "s": "郑教练",
+   "zh": "小伙子，我有老婆孩子。",
+   "py": "Xiǎohuǒzi, wǒ yǒu lǎopo háizi.",
+   "en": "Son, I have a wife and a kid.",
+   "tokens": [
+    {
+     "t": "小伙子",
+     "p": "xiǎohuǒzi",
+     "e": "young man"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "有",
+     "p": "yǒu",
+     "e": "have"
+    },
+    {
+     "t": "老婆",
+     "p": "lǎopo",
+     "e": "wife"
+    },
+    {
+     "t": "孩子",
+     "p": "háizi",
+     "e": "child"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 32.061,
+   "end": 34.435,
+   "en_audio": false
+  },
+  {
+   "i": 12,
+   "s": "安守仁",
+   "zh": "等一下！我不要钱！我给你公司的……",
+   "py": "Děng yíxià! Wǒ bú yào qián! Wǒ gěi nǐ gōngsī de…",
+   "en": "Wait! I don't want money! I'll give you… of the company…",
+   "tokens": [
+    {
+     "t": "等一下",
+     "p": "děng yíxià",
+     "e": "wait a second"
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "不要",
+     "p": "bú yào",
+     "e": "do not want"
+    },
+    {
+     "t": "钱",
+     "p": "qián",
+     "e": "money"
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "给",
+     "p": "gěi",
+     "e": "give"
+    },
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "you"
+    },
+    {
+     "t": "公司",
+     "p": "gōngsī",
+     "e": "company"
+    },
+    {
+     "t": "的",
+     "p": "de",
+     "e": "'s"
+    },
+    {
+     "t": "……"
+    }
+   ],
+   "start": 34.766,
+   "end": 37.926,
+   "en_audio": false
+  },
+  {
+   "i": 13,
+   "s": "安守仁",
+   "zh": "Ummm……",
+   "py": "",
+   "en": "",
+   "tokens": [
+    {
+     "t": "Ummm"
+    },
+    {
+     "t": "……"
+    }
+   ],
+   "start": 38.176,
+   "end": 38.702,
+   "en_audio": false
+  },
+  {
+   "i": 14,
+   "s": "安守仁",
+   "zh": "……屁股！百分之十的屁股！",
+   "py": "…pìgu! Bǎi fēn zhī shí de pìgu!",
+   "en": "…butt! Ten percent of the butt!",
+   "tokens": [
+    {
+     "t": "……"
+    },
+    {
+     "t": "屁股",
+     "p": "pìgu",
+     "e": "butt (he means 股份 gǔfèn, shares)",
+     "target": true
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "百分之十",
+     "p": "bǎi fēn zhī shí",
+     "e": "ten percent"
+    },
+    {
+     "t": "的",
+     "p": "de",
+     "e": "of"
+    },
+    {
+     "t": "屁股",
+     "p": "pìgu",
+     "e": "butt",
+     "target": true
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 39.046,
+   "end": 41.823,
+   "en_audio": false
+  },
+  {
+   "i": 15,
+   "s": "郑教练",
+   "zh": "……是“股份”吧。",
+   "py": "…Shì \"gǔfèn\" ba.",
+   "en": "…You mean \"shares\".",
+   "tokens": [
+    {
+     "t": "……"
+    },
+    {
+     "t": "是",
+     "p": "shì",
+     "e": "it is"
+    },
+    {
+     "t": "“"
+    },
+    {
+     "t": "股份",
+     "p": "gǔfèn",
+     "e": "shares, equity",
+     "target": true
+    },
+    {
+     "t": "”"
+    },
+    {
+     "t": "吧",
+     "p": "ba",
+     "e": "(I suppose)"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 43.076,
+   "end": 44.836,
+   "en_audio": false
+  },
+  {
+   "i": 16,
+   "s": "郑教练",
+   "zh": "你的股份，你的屁股，我都不要。",
+   "py": "Nǐ de gǔfèn, nǐ de pìgu, wǒ dōu bú yào.",
+   "en": "Your shares, your butt: I don't want either.",
+   "tokens": [
+    {
+     "t": "你的",
+     "p": "nǐ de",
+     "e": "your"
+    },
+    {
+     "t": "股份",
+     "p": "gǔfèn",
+     "e": "shares, equity",
+     "target": true
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "你的",
+     "p": "nǐ de",
+     "e": "your"
+    },
+    {
+     "t": "屁股",
+     "p": "pìgu",
+     "e": "butt",
+     "target": true
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "都",
+     "p": "dōu",
+     "e": "both, all"
+    },
+    {
+     "t": "不要",
+     "p": "bú yào",
+     "e": "do not want"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 45.826,
+   "end": 48.895,
+   "en_audio": false
+  },
+  {
+   "i": 17,
+   "s": "郑教练",
+   "zh": "对不起。",
+   "py": "Duìbuqǐ.",
+   "en": "I'm sorry.",
+   "tokens": [
+    {
+     "t": "对不起",
+     "p": "duìbuqǐ",
+     "e": "sorry"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 48.935,
+   "end": 50.32,
+   "en_audio": false
+  },
+  {
+   "i": 18,
+   "s": "刘丝雨",
+   "zh": "连屁股都没人要。",
+   "py": "Lián pìgu dōu méi rén yào.",
+   "en": "Nobody even wants the butt.",
+   "tokens": [
+    {
+     "t": "连",
+     "p": "lián",
+     "e": "even"
+    },
+    {
+     "t": "屁股",
+     "p": "pìgu",
+     "e": "butt",
+     "target": true
+    },
+    {
+     "t": "都",
+     "p": "dōu",
+     "e": "(even)"
+    },
+    {
+     "t": "没人要",
+     "p": "méi rén yào",
+     "e": "nobody wants it",
+     "target": true
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 51.548,
+   "end": 53.567,
+   "en_audio": false
+  },
+  {
+   "i": 19,
+   "s": "拳馆老板",
+   "zh": "滚。",
+   "py": "Gǔn.",
+   "en": "Get out.",
+   "tokens": [
+    {
+     "t": "滚",
+     "p": "gǔn",
+     "e": "\"get lost\" / \"roll\"",
+     "target": true
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 55.531,
+   "end": 56.511,
+   "en_audio": false
+  },
+  {
+   "i": 20,
+   "s": "安守仁",
+   "zh": "滚？肩滚的滚？好！",
+   "py": "Gǔn? Jiān gǔn de gǔn? Hǎo!",
+   "en": "\"Roll\"? Like a shoulder roll? Okay!",
+   "tokens": [
+    {
+     "t": "滚",
+     "p": "gǔn",
+     "e": "\"get lost\" / \"roll\"",
+     "target": true
+    },
+    {
+     "t": "？"
+    },
+    {
+     "t": "肩滚",
+     "p": "jiān gǔn",
+     "e": "shoulder roll"
+    },
+    {
+     "t": "的",
+     "p": "de",
+     "e": "as in"
+    },
+    {
+     "t": "滚",
+     "p": "gǔn",
+     "e": "roll",
+     "target": true
+    },
+    {
+     "t": "？"
+    },
+    {
+     "t": "好",
+     "p": "hǎo",
+     "e": "okay"
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 56.961,
+   "end": 59.747,
+   "en_audio": false
+  },
+  {
+   "i": 21,
+   "s": "拳馆老板",
+   "zh": "我是叫你滚出去！",
+   "py": "Wǒ shì jiào nǐ gǔn chūqù!",
+   "en": "I was telling you to GET OUT!",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "是",
+     "p": "shì",
+     "e": "(what I meant)"
+    },
+    {
+     "t": "叫",
+     "p": "jiào",
+     "e": "tell"
+    },
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "you"
+    },
+    {
+     "t": "滚",
+     "p": "gǔn",
+     "e": "\"get lost\" / \"roll\"",
+     "target": true
+    },
+    {
+     "t": "出去",
+     "p": "chūqù",
+     "e": "out"
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 62.691,
+   "end": 64.737,
+   "en_audio": false
+  },
+  {
+   "i": 22,
+   "s": "胖哥",
+   "zh": "您好，这里是GFC。我们给您送了一顶免费的帽子。",
+   "py": "Nín hǎo, zhèlǐ shì GFC. Wǒmen gěi nín sòng le yì dǐng miǎnfèi de màozi.",
+   "en": "Hello, this is GFC. We sent you a free hat.",
+   "tokens": [
+    {
+     "t": "您好",
+     "p": "nín hǎo",
+     "e": "hello (polite)"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "这里",
+     "p": "zhèlǐ",
+     "e": "this"
+    },
+    {
+     "t": "是",
+     "p": "shì",
+     "e": "is"
+    },
+    {
+     "t": "GFC"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "我们",
+     "p": "wǒmen",
+     "e": "we"
+    },
+    {
+     "t": "给",
+     "p": "gěi",
+     "e": "to"
+    },
+    {
+     "t": "您",
+     "p": "nín",
+     "e": "you (polite)"
+    },
+    {
+     "t": "送了",
+     "p": "sòng le",
+     "e": "sent"
+    },
+    {
+     "t": "一顶",
+     "p": "yì dǐng",
+     "e": "one (measure word for hats)"
+    },
+    {
+     "t": "免费",
+     "p": "miǎnfèi",
+     "e": "free of charge",
+     "target": true
+    },
+    {
+     "t": "的",
+     "p": "de",
+     "e": "(describing)"
+    },
+    {
+     "t": "帽子",
+     "p": "màozi",
+     "e": "hat",
+     "target": true
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 67.337,
+   "end": 71.098,
+   "en_audio": false
+  },
+  {
+   "i": 23,
+   "s": "胖哥",
+   "zh": "那个美国人来了，请说“不”。",
+   "py": "Nàge Měiguórén lái le, qǐng shuō \"bù\".",
+   "en": "When the American shows up, please say \"no\".",
+   "tokens": [
+    {
+     "t": "那个",
+     "p": "nàge",
+     "e": "that"
+    },
+    {
+     "t": "美国人",
+     "p": "Měiguórén",
+     "e": "American"
+    },
+    {
+     "t": "来了",
+     "p": "lái le",
+     "e": "comes"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "请",
+     "p": "qǐng",
+     "e": "please"
+    },
+    {
+     "t": "说",
+     "p": "shuō",
+     "e": "say"
+    },
+    {
+     "t": "“"
+    },
+    {
+     "t": "不",
+     "p": "bù",
+     "e": "no"
+    },
+    {
+     "t": "”"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 71.553,
+   "end": 73.81,
+   "en_audio": false
+  },
+  {
+   "i": 24,
+   "s": "胖哥",
+   "zh": "不然，您的拳馆会着火。",
+   "py": "Bùrán, nín de quánguǎn huì zháohuǒ.",
+   "en": "Otherwise your gym will catch fire.",
+   "tokens": [
+    {
+     "t": "不然",
+     "p": "bùrán",
+     "e": "otherwise"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "您的",
+     "p": "nín de",
+     "e": "your (polite)"
+    },
+    {
+     "t": "拳馆",
+     "p": "quánguǎn",
+     "e": "fight gym"
+    },
+    {
+     "t": "会",
+     "p": "huì",
+     "e": "will"
+    },
+    {
+     "t": "着火",
+     "p": "zháohuǒ",
+     "e": "catch fire",
+     "target": true
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 73.85,
+   "end": 75.527,
+   "en_audio": false
+  },
+  {
+   "i": 25,
+   "s": "胖哥",
+   "zh": "祝您生活愉快！",
+   "py": "Zhù nín shēnghuó yúkuài!",
+   "en": "Have a wonderful day!",
+   "tokens": [
+    {
+     "t": "祝",
+     "p": "zhù",
+     "e": "wishing"
+    },
+    {
+     "t": "您",
+     "p": "nín",
+     "e": "you (polite)"
+    },
+    {
+     "t": "生活",
+     "p": "shēnghuó",
+     "e": "life"
+    },
+    {
+     "t": "愉快",
+     "p": "yúkuài",
+     "e": "happy"
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 75.567,
+   "end": 76.808,
+   "en_audio": false
+  },
+  {
+   "i": 26,
+   "s": "瘦哥",
+   "zh": "“着火”要说慢一点。客户听不清。",
+   "py": "\"Zháohuǒ\" yào shuō màn yìdiǎn. Kèhù tīng bu qīng.",
+   "en": "Say \"catch fire\" slower. The customers can't make it out.",
+   "tokens": [
+    {
+     "t": "“"
+    },
+    {
+     "t": "着火",
+     "p": "zháohuǒ",
+     "e": "catch fire",
+     "target": true
+    },
+    {
+     "t": "”"
+    },
+    {
+     "t": "要",
+     "p": "yào",
+     "e": "should"
+    },
+    {
+     "t": "说",
+     "p": "shuō",
+     "e": "say"
+    },
+    {
+     "t": "慢",
+     "p": "màn",
+     "e": "slow"
+    },
+    {
+     "t": "一点",
+     "p": "yìdiǎn",
+     "e": "a bit"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "客户",
+     "p": "kèhù",
+     "e": "customer"
+    },
+    {
+     "t": "听不清",
+     "p": "tīng bu qīng",
+     "e": "cannot hear clearly"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 77.31,
+   "end": 79.828,
+   "en_audio": false
+  },
+  {
+   "i": 27,
+   "s": "何奶奶",
+   "zh": "孩子，走吧。",
+   "py": "Háizi, zǒu ba.",
+   "en": "Go on, child.",
+   "tokens": [
+    {
+     "t": "孩子",
+     "p": "háizi",
+     "e": "child"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "走",
+     "p": "zǒu",
+     "e": "go"
+    },
+    {
+     "t": "吧",
+     "p": "ba",
+     "e": "(go on)"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 83.598,
+   "end": 85.563,
+   "en_audio": false
+  },
+  {
+   "i": 28,
+   "s": "何奶奶",
+   "zh": "那个人，我惹不起。",
+   "py": "Nàge rén, wǒ rě bu qǐ.",
+   "en": "That man… I can't afford to cross him.",
+   "tokens": [
+    {
+     "t": "那个",
+     "p": "nàge",
+     "e": "that"
+    },
+    {
+     "t": "人",
+     "p": "rén",
+     "e": "man"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "惹不起",
+     "p": "rě bu qǐ",
+     "e": "cannot afford to provoke",
+     "target": true
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 85.603,
+   "end": 88.236,
+   "en_audio": false
+  },
+  {
+   "i": 29,
+   "s": "海报",
+   "zh": "GFC · 重量级冠军 · 至今没人真正赢过他 · 门票售完",
+   "py": "GFC · zhòngliàngjí guànjūn · zhìjīn méi rén zhēnzhèng yíng guo tā · ménpiào shòu wán",
+   "en": "(poster) GFC heavyweight champion. To this day nobody has truly beaten him. SOLD OUT.",
+   "tokens": [
+    {
+     "t": "GFC"
+    },
+    {
+     "t": "·"
+    },
+    {
+     "t": "重量级",
+     "p": "zhòngliàngjí",
+     "e": "heavyweight"
+    },
+    {
+     "t": "冠军",
+     "p": "guànjūn",
+     "e": "champion"
+    },
+    {
+     "t": "·"
+    },
+    {
+     "t": "至今",
+     "p": "zhìjīn",
+     "e": "to this day"
+    },
+    {
+     "t": "没人",
+     "p": "méi rén",
+     "e": "nobody"
+    },
+    {
+     "t": "真正",
+     "p": "zhēnzhèng",
+     "e": "truly"
+    },
+    {
+     "t": "赢过",
+     "p": "yíng guo",
+     "e": "has beaten"
+    },
+    {
+     "t": "他",
+     "p": "tā",
+     "e": "him"
+    },
+    {
+     "t": "·"
+    },
+    {
+     "t": "门票",
+     "p": "ménpiào",
+     "e": "tickets"
+    },
+    {
+     "t": "售完",
+     "p": "shòu wán",
+     "e": "sold out"
+    }
+   ],
+   "start": 88.598,
+   "end": 90.548,
+   "en_audio": false
+  },
+  {
+   "i": 30,
+   "s": "安守仁",
+   "zh": "听懂了。这次是真的。",
+   "py": "Tīng dǒng le. Zhè cì shì zhēn de.",
+   "en": "I understood. For real this time.",
+   "tokens": [
+    {
+     "t": "听懂",
+     "p": "tīng dǒng",
+     "e": "understand (by listening)"
+    },
+    {
+     "t": "了",
+     "p": "le",
+     "e": "(done)"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "这次",
+     "p": "zhè cì",
+     "e": "this time"
+    },
+    {
+     "t": "是",
+     "p": "shì",
+     "e": "is"
+    },
+    {
+     "t": "真的",
+     "p": "zhēn de",
+     "e": "real"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 92.048,
+   "end": 95.068,
+   "en_audio": false
+  }
+ ]
+}
