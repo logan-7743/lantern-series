@@ -1,0 +1,281 @@
+{
+ "con_calm_base_1": {
+  "line": "calm",
+  "setting": "base",
+  "f0": 113,
+  "dur": 3.42,
+  "level": -28.7,
+  "range_st": 9.4,
+  "md5": "9263dfda"
+ },
+ "con_calm_base_2": {
+  "line": "calm",
+  "setting": "base",
+  "f0": 96,
+  "dur": 3.3,
+  "level": -26.4,
+  "range_st": 12.0,
+  "md5": "43fce2d8"
+ },
+ "con_calm_base_3": {
+  "line": "calm",
+  "setting": "base",
+  "f0": 105,
+  "dur": 3.75,
+  "level": -29.8,
+  "range_st": 11.9,
+  "md5": "273e4f70"
+ },
+ "con_calm_robust_1": {
+  "line": "calm",
+  "setting": "robust",
+  "f0": 95,
+  "dur": 3.28,
+  "level": -30.5,
+  "range_st": 8.3,
+  "md5": "91588835"
+ },
+ "con_calm_robust_2": {
+  "line": "calm",
+  "setting": "robust",
+  "f0": 98,
+  "dur": 2.84,
+  "level": -26.5,
+  "range_st": 10.3,
+  "md5": "6a89d964"
+ },
+ "con_calm_robust_3": {
+  "line": "calm",
+  "setting": "robust",
+  "f0": 99,
+  "dur": 2.92,
+  "level": -28.8,
+  "range_st": 11.7,
+  "md5": "9c948f57"
+ },
+ "con_calm_seed_1": {
+  "line": "calm",
+  "setting": "seed",
+  "f0": 108,
+  "dur": 4.72,
+  "level": -30.9,
+  "range_st": 9.5,
+  "md5": "e5d47b8b"
+ },
+ "con_calm_seed_2": {
+  "line": "calm",
+  "setting": "seed",
+  "f0": 110,
+  "dur": 3.61,
+  "level": -29.8,
+  "range_st": 9.4,
+  "md5": "302ebc94"
+ },
+ "con_shout_base_1": {
+  "line": "shout",
+  "setting": "base",
+  "f0": 222,
+  "dur": 2.8,
+  "level": -18.5,
+  "range_st": 9.9,
+  "md5": "717fb905"
+ },
+ "con_shout_base_2": {
+  "line": "shout",
+  "setting": "base",
+  "f0": 302,
+  "dur": 2.98,
+  "level": -18.1,
+  "range_st": 12.2,
+  "md5": "a00f03b6"
+ },
+ "con_shout_base_3": {
+  "line": "shout",
+  "setting": "base",
+  "f0": 234,
+  "dur": 2.83,
+  "level": -19.7,
+  "range_st": 11.7,
+  "md5": "7b62b6ab"
+ },
+ "con_shout_robust_1": {
+  "line": "shout",
+  "setting": "robust",
+  "f0": 250,
+  "dur": 2.71,
+  "level": -17.7,
+  "range_st": 8.6,
+  "md5": "ed5ad3d2"
+ },
+ "con_shout_robust_2": {
+  "line": "shout",
+  "setting": "robust",
+  "f0": 216,
+  "dur": 2.51,
+  "level": -17.3,
+  "range_st": 12.9,
+  "md5": "edebd13b"
+ },
+ "con_shout_robust_3": {
+  "line": "shout",
+  "setting": "robust",
+  "f0": 182,
+  "dur": 2.71,
+  "level": -19.1,
+  "range_st": 14.2,
+  "md5": "453e4aba"
+ },
+ "con_shout_seed_1": {
+  "line": "shout",
+  "setting": "seed",
+  "f0": 235,
+  "dur": 2.61,
+  "level": -18.7,
+  "range_st": 13.8,
+  "md5": "835ccf7e"
+ },
+ "con_shout_seed_2": {
+  "line": "shout",
+  "setting": "seed",
+  "f0": 267,
+  "dur": 2.71,
+  "level": -18.1,
+  "range_st": 8.8,
+  "md5": "23bd7c29"
+ },
+ "con_quiet_base_1": {
+  "line": "quiet",
+  "setting": "base",
+  "f0": 82,
+  "dur": 4.73,
+  "level": -32.5,
+  "range_st": 6.7,
+  "md5": "38379f7d"
+ },
+ "con_quiet_base_2": {
+  "line": "quiet",
+  "setting": "base",
+  "f0": 84,
+  "dur": 5.86,
+  "level": -35.2,
+  "range_st": 6.8,
+  "md5": "de2fbced"
+ },
+ "con_quiet_base_3": {
+  "line": "quiet",
+  "setting": "base",
+  "f0": 85,
+  "dur": 4.75,
+  "level": -34.4,
+  "range_st": 5.6,
+  "md5": "968cd1bc"
+ },
+ "con_quiet_robust_1": {
+  "line": "quiet",
+  "setting": "robust",
+  "f0": 85,
+  "dur": 4.9,
+  "level": -35.1,
+  "range_st": 4.4,
+  "md5": "aa1d952a"
+ },
+ "con_quiet_robust_2": {
+  "line": "quiet",
+  "setting": "robust",
+  "f0": 85,
+  "dur": 4.27,
+  "level": -32.0,
+  "range_st": 7.4,
+  "md5": "7f04f52a"
+ },
+ "con_quiet_robust_3": {
+  "line": "quiet",
+  "setting": "robust",
+  "f0": 79,
+  "dur": 4.26,
+  "level": -36.4,
+  "range_st": 5.2,
+  "md5": "58e15e47"
+ },
+ "con_quiet_seed_1": {
+  "line": "quiet",
+  "setting": "seed",
+  "f0": 94,
+  "dur": 4.39,
+  "level": -32.4,
+  "range_st": 7.0,
+  "md5": "1715f235"
+ },
+ "con_quiet_seed_2": {
+  "line": "quiet",
+  "setting": "seed",
+  "f0": 83,
+  "dur": 5.45,
+  "level": -34.3,
+  "range_st": 5.7,
+  "md5": "1a895773"
+ },
+ "con_joined_1:calm": {
+  "line": "calm",
+  "setting": "joined",
+  "f0": 117,
+  "dur": 4.96,
+  "level": -27.8
+ },
+ "con_joined_1:shout": {
+  "line": "shout",
+  "setting": "joined",
+  "f0": 153,
+  "dur": 2.36,
+  "level": -21.4
+ },
+ "con_joined_1:quiet": {
+  "line": "quiet",
+  "setting": "joined",
+  "f0": 86,
+  "dur": 5.94,
+  "level": -33.8
+ },
+ "con_joined_2:calm": {
+  "line": "calm",
+  "setting": "joined",
+  "f0": 99,
+  "dur": 5.2,
+  "level": -27.3
+ },
+ "con_joined_2:shout": {
+  "line": "shout",
+  "setting": "joined",
+  "f0": 163,
+  "dur": 3.96,
+  "level": -20.7
+ },
+ "con_joined_2:quiet": {
+  "line": "quiet",
+  "setting": "joined",
+  "f0": 82,
+  "dur": 4.58,
+  "level": -30.5
+ },
+ "con_joined_3:calm": {
+  "line": "calm",
+  "setting": "joined",
+  "f0": 115,
+  "dur": 4.96,
+  "level": -27.9
+ },
+ "con_joined_3:shout": {
+  "line": "shout",
+  "setting": "joined",
+  "f0": 232,
+  "dur": 2.74,
+  "level": -18.9
+ },
+ "con_joined_3:quiet": {
+  "line": "quiet",
+  "setting": "joined",
+  "f0": 83,
+  "dur": 5.98,
+  "level": -34.4
+ }
+}

@@ -1,0 +1,1166 @@
+{
+ "con_calm_ctx_1": {
+  "request": {
+   "text": "[calm, low voice, strained] 认输？[quiet satisfaction] 这次我听懂了。",
+   "model_id": "eleven_v3",
+   "voice_settings": {
+    "stability": 0.5
+   },
+   "previous_text": "No lamp. No glasses. Okay. Just wrestling, then."
+  },
+  "voice": "Liam",
+  "error": "400 {\"detail\":{\"type\":\"validation_error\",\"code\":\"unsupported_model\",\"message\":\"Providing previous_text or next_text is not yet supported with the 'eleven_v3' model.\",\"status\":\"unsupported_model\",\"request_id\":\"1dbd2a4708c830679ad1910cd9e71d2e\",\"param\":\"model_id\"}}"
+ },
+ "con_shout_ctx_1": {
+  "request": {
+   "text": "[angry] [shouting] 下面？现在不是吃面的时候！",
+   "model_id": "eleven_v3",
+   "voice_settings": {
+    "stability": 0.5
+   },
+   "previous_text": "No lamp. No glasses. Okay. Just wrestling, then."
+  },
+  "voice": "Liam",
+  "error": "400 {\"detail\":{\"type\":\"validation_error\",\"code\":\"unsupported_model\",\"message\":\"Providing previous_text or next_text is not yet supported with the 'eleven_v3' model.\",\"status\":\"unsupported_model\",\"request_id\":\"24a4d0f1d8ff4626b266bc22afa21de9\",\"param\":\"model_id\"}}"
+ },
+ "con_quiet_ctx_1": {
+  "request": {
+   "text": "[quiet, beaten] 灯坏了。[sighs] 我们……完蛋了。",
+   "model_id": "eleven_v3",
+   "voice_settings": {
+    "stability": 0.5
+   },
+   "previous_text": "No lamp. No glasses. Okay. Just wrestling, then."
+  },
+  "voice": "Liam",
+  "error": "400 {\"detail\":{\"type\":\"validation_error\",\"code\":\"unsupported_model\",\"message\":\"Providing previous_text or next_text is not yet supported with the 'eleven_v3' model.\",\"status\":\"unsupported_model\",\"request_id\":\"fae96045e30e571bee1ac8d052bc9807\",\"param\":\"model_id\"}}"
+ },
+ "con_calm_base_1": {
+  "endpoint": "POST https://api.elevenlabs.io/v1/text-to-speech/TX3LPaxmHKxFdv7VOQHJ/with-timestamps?output_format=mp3_44100_128",
+  "voice": "Liam",
+  "request": {
+   "text": "[calm, low voice, strained] 认输？[quiet satisfaction] 这次我听懂了。",
+   "model_id": "eleven_v3",
+   "voice_settings": {
+    "stability": 0.5
+   }
+  },
+  "credits": "59",
+  "request_id": "O5n242ZZwL9n2YMbqBw3"
+ },
+ "con_calm_robust_1": {
+  "endpoint": "POST https://api.elevenlabs.io/v1/text-to-speech/TX3LPaxmHKxFdv7VOQHJ/with-timestamps?output_format=mp3_44100_128",
+  "voice": "Liam",
+  "request": {
+   "text": "[calm, low voice, strained] 认输？[quiet satisfaction] 这次我听懂了。",
+   "model_id": "eleven_v3",
+   "voice_settings": {
+    "stability": 1.0
+   }
+  },
+  "credits": "59",
+  "request_id": "XLW2o2NZ3d5lhVFbvkJ4"
+ },
+ "con_calm_seed_1": {
+  "endpoint": "POST https://api.elevenlabs.io/v1/text-to-speech/TX3LPaxmHKxFdv7VOQHJ/with-timestamps?output_format=mp3_44100_128",
+  "voice": "Liam",
+  "request": {
+   "text": "[calm, low voice, strained] 认输？[quiet satisfaction] 这次我听懂了。",
+   "model_id": "eleven_v3",
+   "voice_settings": {
+    "stability": 0.5
+   },
+   "seed": 7
+  },
+  "credits": "59",
+  "request_id": "mC67rO2CzA09oyIvd6zd"
+ },
+ "con_calm_base_2": {
+  "endpoint": "POST https://api.elevenlabs.io/v1/text-to-speech/TX3LPaxmHKxFdv7VOQHJ/with-timestamps?output_format=mp3_44100_128",
+  "voice": "Liam",
+  "request": {
+   "text": "[calm, low voice, strained] 认输？[quiet satisfaction] 这次我听懂了。",
+   "model_id": "eleven_v3",
+   "voice_settings": {
+    "stability": 0.5
+   }
+  },
+  "credits": "59",
+  "request_id": "IoTlYRfaXnmK36laGia5"
+ },
+ "con_calm_robust_2": {
+  "endpoint": "POST https://api.elevenlabs.io/v1/text-to-speech/TX3LPaxmHKxFdv7VOQHJ/with-timestamps?output_format=mp3_44100_128",
+  "voice": "Liam",
+  "request": {
+   "text": "[calm, low voice, strained] 认输？[quiet satisfaction] 这次我听懂了。",
+   "model_id": "eleven_v3",
+   "voice_settings": {
+    "stability": 1.0
+   }
+  },
+  "credits": "59",
+  "request_id": "xPzJOodztGmYZw6ptgUe"
+ },
+ "con_calm_seed_2": {
+  "endpoint": "POST https://api.elevenlabs.io/v1/text-to-speech/TX3LPaxmHKxFdv7VOQHJ/with-timestamps?output_format=mp3_44100_128",
+  "voice": "Liam",
+  "request": {
+   "text": "[calm, low voice, strained] 认输？[quiet satisfaction] 这次我听懂了。",
+   "model_id": "eleven_v3",
+   "voice_settings": {
+    "stability": 0.5
+   },
+   "seed": 7
+  },
+  "credits": "59",
+  "request_id": "r5KJnoBd7IueC7YJ5ske"
+ },
+ "con_calm_base_3": {
+  "endpoint": "POST https://api.elevenlabs.io/v1/text-to-speech/TX3LPaxmHKxFdv7VOQHJ/with-timestamps?output_format=mp3_44100_128",
+  "voice": "Liam",
+  "request": {
+   "text": "[calm, low voice, strained] 认输？[quiet satisfaction] 这次我听懂了。",
+   "model_id": "eleven_v3",
+   "voice_settings": {
+    "stability": 0.5
+   }
+  },
+  "credits": "59",
+  "request_id": "rAttO5H0DiVvEgLHToMA"
+ },
+ "con_calm_robust_3": {
+  "endpoint": "POST https://api.elevenlabs.io/v1/text-to-speech/TX3LPaxmHKxFdv7VOQHJ/with-timestamps?output_format=mp3_44100_128",
+  "voice": "Liam",
+  "request": {
+   "text": "[calm, low voice, strained] 认输？[quiet satisfaction] 这次我听懂了。",
+   "model_id": "eleven_v3",
+   "voice_settings": {
+    "stability": 1.0
+   }
+  },
+  "credits": "59",
+  "request_id": "gntzzwIVwEoQHY5sSfcf"
+ },
+ "con_shout_base_1": {
+  "endpoint": "POST https://api.elevenlabs.io/v1/text-to-speech/TX3LPaxmHKxFdv7VOQHJ/with-timestamps?output_format=mp3_44100_128",
+  "voice": "Liam",
+  "request": {
+   "text": "[angry] [shouting] 下面？现在不是吃面的时候！",
+   "model_id": "eleven_v3",
+   "voice_settings": {
+    "stability": 0.5
+   }
+  },
+  "credits": "32",
+  "request_id": "bl572TgOyAmZXWlJQw0C"
+ },
+ "con_shout_robust_1": {
+  "endpoint": "POST https://api.elevenlabs.io/v1/text-to-speech/TX3LPaxmHKxFdv7VOQHJ/with-timestamps?output_format=mp3_44100_128",
+  "voice": "Liam",
+  "request": {
+   "text": "[angry] [shouting] 下面？现在不是吃面的时候！",
+   "model_id": "eleven_v3",
+   "voice_settings": {
+    "stability": 1.0
+   }
+  },
+  "credits": "32",
+  "request_id": "bj7YORZlH2lr1M2eNsBY"
+ },
+ "con_shout_seed_1": {
+  "endpoint": "POST https://api.elevenlabs.io/v1/text-to-speech/TX3LPaxmHKxFdv7VOQHJ/with-timestamps?output_format=mp3_44100_128",
+  "voice": "Liam",
+  "request": {
+   "text": "[angry] [shouting] 下面？现在不是吃面的时候！",
+   "model_id": "eleven_v3",
+   "voice_settings": {
+    "stability": 0.5
+   },
+   "seed": 7
+  },
+  "credits": "32",
+  "request_id": "ElnphpMalgnnb0PR2EXs"
+ },
+ "con_shout_base_2": {
+  "endpoint": "POST https://api.elevenlabs.io/v1/text-to-speech/TX3LPaxmHKxFdv7VOQHJ/with-timestamps?output_format=mp3_44100_128",
+  "voice": "Liam",
+  "request": {
+   "text": "[angry] [shouting] 下面？现在不是吃面的时候！",
+   "model_id": "eleven_v3",
+   "voice_settings": {
+    "stability": 0.5
+   }
+  },
+  "credits": "32",
+  "request_id": "OxyNd07XV8xVRbCjtmoW"
+ },
+ "con_shout_robust_2": {
+  "endpoint": "POST https://api.elevenlabs.io/v1/text-to-speech/TX3LPaxmHKxFdv7VOQHJ/with-timestamps?output_format=mp3_44100_128",
+  "voice": "Liam",
+  "request": {
+   "text": "[angry] [shouting] 下面？现在不是吃面的时候！",
+   "model_id": "eleven_v3",
+   "voice_settings": {
+    "stability": 1.0
+   }
+  },
+  "credits": "32",
+  "request_id": "nnUWtY4ugMqnwNhPmAtj"
+ },
+ "con_shout_seed_2": {
+  "endpoint": "POST https://api.elevenlabs.io/v1/text-to-speech/TX3LPaxmHKxFdv7VOQHJ/with-timestamps?output_format=mp3_44100_128",
+  "voice": "Liam",
+  "request": {
+   "text": "[angry] [shouting] 下面？现在不是吃面的时候！",
+   "model_id": "eleven_v3",
+   "voice_settings": {
+    "stability": 0.5
+   },
+   "seed": 7
+  },
+  "credits": "32",
+  "request_id": "Fe3dBUnbPjx7pjoGAIj2"
+ },
+ "con_shout_base_3": {
+  "endpoint": "POST https://api.elevenlabs.io/v1/text-to-speech/TX3LPaxmHKxFdv7VOQHJ/with-timestamps?output_format=mp3_44100_128",
+  "voice": "Liam",
+  "request": {
+   "text": "[angry] [shouting] 下面？现在不是吃面的时候！",
+   "model_id": "eleven_v3",
+   "voice_settings": {
+    "stability": 0.5
+   }
+  },
+  "credits": "32",
+  "request_id": "SE8LERlFmiCbZSdquO8o"
+ },
+ "con_shout_robust_3": {
+  "endpoint": "POST https://api.elevenlabs.io/v1/text-to-speech/TX3LPaxmHKxFdv7VOQHJ/with-timestamps?output_format=mp3_44100_128",
+  "voice": "Liam",
+  "request": {
+   "text": "[angry] [shouting] 下面？现在不是吃面的时候！",
+   "model_id": "eleven_v3",
+   "voice_settings": {
+    "stability": 1.0
+   }
+  },
+  "credits": "32",
+  "request_id": "BySTvoXJnLLneCnOdRqk"
+ },
+ "con_quiet_base_1": {
+  "endpoint": "POST https://api.elevenlabs.io/v1/text-to-speech/TX3LPaxmHKxFdv7VOQHJ/with-timestamps?output_format=mp3_44100_128",
+  "voice": "Liam",
+  "request": {
+   "text": "[quiet, beaten] 灯坏了。[sighs] 我们……完蛋了。",
+   "model_id": "eleven_v3",
+   "voice_settings": {
+    "stability": 0.5
+   }
+  },
+  "credits": "36",
+  "request_id": "VHmCGeKCbA2czcCfguZ5"
+ },
+ "con_quiet_robust_1": {
+  "endpoint": "POST https://api.elevenlabs.io/v1/text-to-speech/TX3LPaxmHKxFdv7VOQHJ/with-timestamps?output_format=mp3_44100_128",
+  "voice": "Liam",
+  "request": {
+   "text": "[quiet, beaten] 灯坏了。[sighs] 我们……完蛋了。",
+   "model_id": "eleven_v3",
+   "voice_settings": {
+    "stability": 1.0
+   }
+  },
+  "credits": "36",
+  "request_id": "2WsuYbJz7DhoayXkO2cp"
+ },
+ "con_quiet_seed_1": {
+  "endpoint": "POST https://api.elevenlabs.io/v1/text-to-speech/TX3LPaxmHKxFdv7VOQHJ/with-timestamps?output_format=mp3_44100_128",
+  "voice": "Liam",
+  "request": {
+   "text": "[quiet, beaten] 灯坏了。[sighs] 我们……完蛋了。",
+   "model_id": "eleven_v3",
+   "voice_settings": {
+    "stability": 0.5
+   },
+   "seed": 7
+  },
+  "credits": "36",
+  "request_id": "ET5Q3siP8EtvFDiqcvdJ"
+ },
+ "con_quiet_base_2": {
+  "endpoint": "POST https://api.elevenlabs.io/v1/text-to-speech/TX3LPaxmHKxFdv7VOQHJ/with-timestamps?output_format=mp3_44100_128",
+  "voice": "Liam",
+  "request": {
+   "text": "[quiet, beaten] 灯坏了。[sighs] 我们……完蛋了。",
+   "model_id": "eleven_v3",
+   "voice_settings": {
+    "stability": 0.5
+   }
+  },
+  "credits": "36",
+  "request_id": "Duw5Qn6SV6LLBnYi7MMQ"
+ },
+ "con_quiet_robust_2": {
+  "endpoint": "POST https://api.elevenlabs.io/v1/text-to-speech/TX3LPaxmHKxFdv7VOQHJ/with-timestamps?output_format=mp3_44100_128",
+  "voice": "Liam",
+  "request": {
+   "text": "[quiet, beaten] 灯坏了。[sighs] 我们……完蛋了。",
+   "model_id": "eleven_v3",
+   "voice_settings": {
+    "stability": 1.0
+   }
+  },
+  "credits": "36",
+  "request_id": "xr3QU6jJtGYiIWCHOu2H"
+ },
+ "con_quiet_seed_2": {
+  "endpoint": "POST https://api.elevenlabs.io/v1/text-to-speech/TX3LPaxmHKxFdv7VOQHJ/with-timestamps?output_format=mp3_44100_128",
+  "voice": "Liam",
+  "request": {
+   "text": "[quiet, beaten] 灯坏了。[sighs] 我们……完蛋了。",
+   "model_id": "eleven_v3",
+   "voice_settings": {
+    "stability": 0.5
+   },
+   "seed": 7
+  },
+  "credits": "36",
+  "request_id": "jo9tm2ulorCJuX4wIZ80"
+ },
+ "con_quiet_base_3": {
+  "endpoint": "POST https://api.elevenlabs.io/v1/text-to-speech/TX3LPaxmHKxFdv7VOQHJ/with-timestamps?output_format=mp3_44100_128",
+  "voice": "Liam",
+  "request": {
+   "text": "[quiet, beaten] 灯坏了。[sighs] 我们……完蛋了。",
+   "model_id": "eleven_v3",
+   "voice_settings": {
+    "stability": 0.5
+   }
+  },
+  "credits": "36",
+  "request_id": "W9cRrBOhWkfQN0tCk506"
+ },
+ "con_quiet_robust_3": {
+  "endpoint": "POST https://api.elevenlabs.io/v1/text-to-speech/TX3LPaxmHKxFdv7VOQHJ/with-timestamps?output_format=mp3_44100_128",
+  "voice": "Liam",
+  "request": {
+   "text": "[quiet, beaten] 灯坏了。[sighs] 我们……完蛋了。",
+   "model_id": "eleven_v3",
+   "voice_settings": {
+    "stability": 1.0
+   }
+  },
+  "credits": "36",
+  "request_id": "WAbk5FRrw9aqMsalbEOU"
+ },
+ "con_joined_1": {
+  "endpoint": "POST https://api.elevenlabs.io/v1/text-to-speech/TX3LPaxmHKxFdv7VOQHJ/with-timestamps?output_format=mp3_44100_128",
+  "voice": "Liam",
+  "request": {
+   "text": "[calm, low voice, strained] 认输？[quiet satisfaction] 这次我听懂了。\n\n[angry] [shouting] 下面？现在不是吃面的时候！\n\n[quiet, beaten] 灯坏了。[sighs] 我们……完蛋了。",
+   "model_id": "eleven_v3",
+   "voice_settings": {
+    "stability": 0.5
+   }
+  },
+  "credits": "131",
+  "request_id": "gUsLBoMrLjNbKX5mRDJV"
+ },
+ "con_joined_2": {
+  "endpoint": "POST https://api.elevenlabs.io/v1/text-to-speech/TX3LPaxmHKxFdv7VOQHJ/with-timestamps?output_format=mp3_44100_128",
+  "voice": "Liam",
+  "request": {
+   "text": "[calm, low voice, strained] 认输？[quiet satisfaction] 这次我听懂了。\n\n[angry] [shouting] 下面？现在不是吃面的时候！\n\n[quiet, beaten] 灯坏了。[sighs] 我们……完蛋了。",
+   "model_id": "eleven_v3",
+   "voice_settings": {
+    "stability": 0.5
+   }
+  },
+  "credits": "131",
+  "request_id": "NBu3sUrXMIs6BSjtQOAH"
+ },
+ "con_joined_3": {
+  "endpoint": "POST https://api.elevenlabs.io/v1/text-to-speech/TX3LPaxmHKxFdv7VOQHJ/with-timestamps?output_format=mp3_44100_128",
+  "voice": "Liam",
+  "request": {
+   "text": "[calm, low voice, strained] 认输？[quiet satisfaction] 这次我听懂了。\n\n[angry] [shouting] 下面？现在不是吃面的时候！\n\n[quiet, beaten] 灯坏了。[sighs] 我们……完蛋了。",
+   "model_id": "eleven_v3",
+   "voice_settings": {
+    "stability": 0.5
+   }
+  },
+  "credits": "131",
+  "request_id": "yVjNEW5nPqtH19w6se5d"
+ },
+ "s4r08": {
+  "endpoint": "POST https://api.elevenlabs.io/v1/text-to-speech/TX3LPaxmHKxFdv7VOQHJ/with-timestamps?output_format=mp3_44100_128",
+  "voice": "Liam",
+  "request": {
+   "text": "[calm, low voice, strained] 认输？[quiet satisfaction] 这次我听懂了。",
+   "model_id": "eleven_v3",
+   "voice_settings": {
+    "stability": 0.5
+   }
+  },
+  "credits": "0",
+  "request_id": "rAttO5H0DiVvEgLHToMA",
+  "copied_from": "con_calm_base_3"
+ },
+ "s3r12": {
+  "endpoint": "POST https://api.elevenlabs.io/v1/text-to-speech/TX3LPaxmHKxFdv7VOQHJ/with-timestamps?output_format=mp3_44100_128",
+  "voice": "Liam",
+  "request": {
+   "text": "[angry] [shouting] 下面？现在不是吃面的时候！",
+   "model_id": "eleven_v3",
+   "voice_settings": {
+    "stability": 0.5
+   }
+  },
+  "credits": "0",
+  "request_id": "SE8LERlFmiCbZSdquO8o",
+  "copied_from": "con_shout_base_3"
+ },
+ "s5r15": {
+  "endpoint": "POST https://api.elevenlabs.io/v1/text-to-speech/TX3LPaxmHKxFdv7VOQHJ/with-timestamps?output_format=mp3_44100_128",
+  "voice": "Liam",
+  "request": {
+   "text": "[quiet, beaten] 灯坏了。[sighs] 我们……完蛋了。",
+   "model_id": "eleven_v3",
+   "voice_settings": {
+    "stability": 0.5
+   }
+  },
+  "credits": "0",
+  "request_id": "W9cRrBOhWkfQN0tCk506",
+  "copied_from": "con_quiet_base_3"
+ },
+ "s1r03": {
+  "endpoint": "POST https://api.elevenlabs.io/v1/text-to-speech/TX3LPaxmHKxFdv7VOQHJ/with-timestamps?output_format=mp3_44100_128",
+  "voice": "Liam",
+  "request": {
+   "text": "[proud] [confident] 不卖。四声。",
+   "model_id": "eleven_v3",
+   "voice_settings": {
+    "stability": 0.5
+   }
+  },
+  "credits": "26",
+  "request_id": "Cm0IUPDOyTpgf8VeXJ1q"
+ },
+ "s1r07": {
+  "endpoint": "POST https://api.elevenlabs.io/v1/text-to-speech/TX3LPaxmHKxFdv7VOQHJ/with-timestamps?output_format=mp3_44100_128",
+  "voice": "Liam",
+  "request": {
+   "text": "[calm, firm] 不卖。",
+   "model_id": "eleven_v3",
+   "voice_settings": {
+    "stability": 0.5
+   }
+  },
+  "credits": "16",
+  "request_id": "jTowaXDuFVKVquonAxIE"
+ },
+ "s1r08": {
+  "endpoint": "POST https://api.elevenlabs.io/v1/text-to-speech/TX3LPaxmHKxFdv7VOQHJ/with-timestamps?output_format=mp3_44100_128",
+  "voice": "Liam",
+  "request": {
+   "text": "[cocky] [smug] And here's your free hat back.",
+   "model_id": "eleven_v3",
+   "voice_settings": {
+    "stability": 0.5
+   }
+  },
+  "credits": "45",
+  "request_id": "S2dXCMnoEQb445ViGeO9"
+ },
+ "s1r17": {
+  "endpoint": "POST https://api.elevenlabs.io/v1/text-to-speech/TX3LPaxmHKxFdv7VOQHJ/with-timestamps?output_format=mp3_44100_128",
+  "voice": "Liam",
+  "request": {
+   "text": "[confused] [hesitant] ……谢谢。",
+   "model_id": "eleven_v3",
+   "voice_settings": {
+    "stability": 0.5
+   }
+  },
+  "credits": "27",
+  "request_id": "DKQN3TLLX76BfZaoo3NQ"
+ },
+ "s2r10": {
+  "endpoint": "POST https://api.elevenlabs.io/v1/text-to-speech/TX3LPaxmHKxFdv7VOQHJ/with-timestamps?output_format=mp3_44100_128",
+  "voice": "Liam",
+  "request": {
+   "text": "[confused] 上面……面？[annoyed, incredulous] 又是面？！",
+   "model_id": "eleven_v3",
+   "voice_settings": {
+    "stability": 0.5
+   }
+  },
+  "credits": "45",
+  "request_id": "eXeMatUGfXdS8ljoCG10"
+ },
+ "s2r12": {
+  "endpoint": "POST https://api.elevenlabs.io/v1/text-to-speech/TX3LPaxmHKxFdv7VOQHJ/with-timestamps?output_format=mp3_44100_128",
+  "voice": "Liam",
+  "request": {
+   "text": "[in pain, through gritted teeth] Above. 上 is up. [frustrated] I KNEW that one.",
+   "model_id": "eleven_v3",
+   "voice_settings": {
+    "stability": 0.5
+   }
+  },
+  "credits": "78",
+  "request_id": "71jC3kKcXKkmrHvZtV5x"
+ },
+ "s2r15": {
+  "endpoint": "POST https://api.elevenlabs.io/v1/text-to-speech/TX3LPaxmHKxFdv7VOQHJ/with-timestamps?output_format=mp3_44100_128",
+  "voice": "Liam",
+  "request": {
+   "text": "[out of breath] [cocky] Iowa Harvest. [exhales] Parking edition.",
+   "model_id": "eleven_v3",
+   "voice_settings": {
+    "stability": 0.5
+   }
+  },
+  "credits": "64",
+  "request_id": "yhEZ2ZAQPcqmsEWJ0DI3"
+ },
+ "s3r04": {
+  "endpoint": "POST https://api.elevenlabs.io/v1/text-to-speech/TX3LPaxmHKxFdv7VOQHJ/with-timestamps?output_format=mp3_44100_128",
+  "voice": "Liam",
+  "request": {
+   "text": "[stunned, indignant] He SLAPPED me. [incredulous] Who SLAPS?",
+   "model_id": "eleven_v3",
+   "voice_settings": {
+    "stability": 0.5
+   }
+  },
+  "credits": "60",
+  "request_id": "EGNZqR6vufRf0dJqVQUm"
+ },
+ "s3r08": {
+  "endpoint": "POST https://api.elevenlabs.io/v1/text-to-speech/TX3LPaxmHKxFdv7VOQHJ/with-timestamps?output_format=mp3_44100_128",
+  "voice": "Liam",
+  "request": {
+   "text": "[panicked] 右……右是哪边？！",
+   "model_id": "eleven_v3",
+   "voice_settings": {
+    "stability": 0.5
+   }
+  },
+  "credits": "20",
+  "request_id": "tungKyzkWEiGG3NdKY7m"
+ },
+ "s3r16": {
+  "endpoint": "POST https://api.elevenlabs.io/v1/text-to-speech/TX3LPaxmHKxFdv7VOQHJ/with-timestamps?output_format=mp3_44100_128",
+  "voice": "Liam",
+  "request": {
+   "text": "[winded, flat, deadpan] …Of course you did.",
+   "model_id": "eleven_v3",
+   "voice_settings": {
+    "stability": 0.5
+   }
+  },
+  "credits": "43",
+  "request_id": "iOWGwPlWfixD0EGCEnz1"
+ },
+ "s4r01": {
+  "endpoint": "POST https://api.elevenlabs.io/v1/text-to-speech/TX3LPaxmHKxFdv7VOQHJ/with-timestamps?output_format=mp3_44100_128",
+  "voice": "Liam",
+  "request": {
+   "text": "[quiet, grim] No lamp. No Siyu. No glasses. [exhales] …Okay. [calm, resolved] Just wrestling, then.",
+   "model_id": "eleven_v3",
+   "voice_settings": {
+    "stability": 0.5
+   }
+  },
+  "credits": "99",
+  "request_id": "zPcQ5Z1Byg3HINSQRCWh"
+ },
+ "s5r03": {
+  "endpoint": "POST https://api.elevenlabs.io/v1/text-to-speech/TX3LPaxmHKxFdv7VOQHJ/with-timestamps?output_format=mp3_44100_128",
+  "voice": "Liam",
+  "request": {
+   "text": "[exhausted] 谢谢。我的眼睛……Ummm……[correcting himself] 眼镜。",
+   "model_id": "eleven_v3",
+   "voice_settings": {
+    "stability": 0.5
+   }
+  },
+  "credits": "51",
+  "request_id": "eLVopJrF379609wRH7Aa"
+ },
+ "s5r08": {
+  "endpoint": "POST https://api.elevenlabs.io/v1/text-to-speech/TX3LPaxmHKxFdv7VOQHJ/with-timestamps?output_format=mp3_44100_128",
+  "voice": "Liam",
+  "request": {
+   "text": "[flat, tired, deadpan] Your guy crushed it. With two fingers. Also, he's asleep.",
+   "model_id": "eleven_v3",
+   "voice_settings": {
+    "stability": 0.5
+   }
+  },
+  "credits": "80",
+  "request_id": "2hDzVb6IkGrmxlaSjE3e"
+ },
+ "s5r13": {
+  "endpoint": "POST https://api.elevenlabs.io/v1/text-to-speech/TX3LPaxmHKxFdv7VOQHJ/with-timestamps?output_format=mp3_44100_128",
+  "voice": "Liam",
+  "request": {
+   "text": "[quiet, defeated] 丝雨……[sad] 灯……死了。",
+   "model_id": "eleven_v3",
+   "voice_settings": {
+    "stability": 0.5
+   }
+  },
+  "credits": "34",
+  "request_id": "gF1SXX8UaQSiuxwjxptl"
+ },
+ "s5r19": {
+  "endpoint": "POST https://api.elevenlabs.io/v1/text-to-speech/TX3LPaxmHKxFdv7VOQHJ/with-timestamps?output_format=mp3_44100_128",
+  "voice": "Liam",
+  "request": {
+   "text": "[tired] [mischievously] ……下面？",
+   "model_id": "eleven_v3",
+   "voice_settings": {
+    "stability": 0.5
+   }
+  },
+  "credits": "29",
+  "request_id": "VzHdAyd7d1pIsKjqIN4f"
+ },
+ "s3r08_take2": {
+  "endpoint": "POST https://api.elevenlabs.io/v1/text-to-speech/TX3LPaxmHKxFdv7VOQHJ/with-timestamps?output_format=mp3_44100_128",
+  "voice": "Liam",
+  "request": {
+   "text": "[panicked] 右……右是哪边？！",
+   "model_id": "eleven_v3",
+   "voice_settings": {
+    "stability": 0.5
+   }
+  },
+  "credits": "20",
+  "request_id": "NM2PI4cLncMJuqaGmSev"
+ },
+ "s5r13_take1": {
+  "endpoint": "POST https://api.elevenlabs.io/v1/text-to-speech/TX3LPaxmHKxFdv7VOQHJ/with-timestamps?output_format=mp3_44100_128",
+  "voice": "Liam",
+  "request": {
+   "text": "[quiet, defeated] 丝雨……[sad] 灯……死了。",
+   "model_id": "eleven_v3",
+   "voice_settings": {
+    "stability": 0.5
+   }
+  },
+  "credits": "34",
+  "request_id": "oOdhJ4dSaszNoWXtNwSE"
+ },
+ "s5r15_take1": {
+  "endpoint": "POST https://api.elevenlabs.io/v1/text-to-speech/TX3LPaxmHKxFdv7VOQHJ/with-timestamps?output_format=mp3_44100_128",
+  "voice": "Liam",
+  "request": {
+   "text": "[quiet, beaten] 灯坏了。[sighs] 我们……完蛋了。",
+   "model_id": "eleven_v3",
+   "voice_settings": {
+    "stability": 0.5
+   }
+  },
+  "credits": "0",
+  "request_id": "Duw5Qn6SV6LLBnYi7MMQ",
+  "copied_from": "con_quiet_base_2"
+ },
+ "lad_zh_01_whispering": {
+  "endpoint": "POST https://api.elevenlabs.io/v1/text-to-speech/TX3LPaxmHKxFdv7VOQHJ/with-timestamps?output_format=mp3_44100_128",
+  "voice": "Liam",
+  "request": {
+   "text": "[whispers] 我们有麻烦了。",
+   "model_id": "eleven_v3",
+   "voice_settings": {
+    "stability": 0.5
+   }
+  },
+  "credits": "18",
+  "request_id": "WPwGk1HEPnmvlY31fv7C"
+ },
+ "lad_zh_02_scared": {
+  "endpoint": "POST https://api.elevenlabs.io/v1/text-to-speech/TX3LPaxmHKxFdv7VOQHJ/with-timestamps?output_format=mp3_44100_128",
+  "voice": "Liam",
+  "request": {
+   "text": "[scared, small voice] 我们有麻烦了。",
+   "model_id": "eleven_v3",
+   "voice_settings": {
+    "stability": 0.5
+   }
+  },
+  "credits": "29",
+  "request_id": "sIGmyXcIjoh9m8wPIbRs"
+ },
+ "lad_zh_03_sad": {
+  "endpoint": "POST https://api.elevenlabs.io/v1/text-to-speech/TX3LPaxmHKxFdv7VOQHJ/with-timestamps?output_format=mp3_44100_128",
+  "voice": "Liam",
+  "request": {
+   "text": "[sad] 我们有麻烦了。",
+   "model_id": "eleven_v3",
+   "voice_settings": {
+    "stability": 0.5
+   }
+  },
+  "credits": "13",
+  "request_id": "QdBNKA3wOgceCbNFCEh5"
+ },
+ "lad_zh_04_tired": {
+  "endpoint": "POST https://api.elevenlabs.io/v1/text-to-speech/TX3LPaxmHKxFdv7VOQHJ/with-timestamps?output_format=mp3_44100_128",
+  "voice": "Liam",
+  "request": {
+   "text": "[tired, exhausted] 我们有麻烦了。",
+   "model_id": "eleven_v3",
+   "voice_settings": {
+    "stability": 0.5
+   }
+  },
+  "credits": "26",
+  "request_id": "uodOrCnej89l8kqcYFJy"
+ },
+ "lad_zh_05_flat": {
+  "endpoint": "POST https://api.elevenlabs.io/v1/text-to-speech/TX3LPaxmHKxFdv7VOQHJ/with-timestamps?output_format=mp3_44100_128",
+  "voice": "Liam",
+  "request": {
+   "text": "[flat, deadpan] 我们有麻烦了。",
+   "model_id": "eleven_v3",
+   "voice_settings": {
+    "stability": 0.5
+   }
+  },
+  "credits": "23",
+  "request_id": "Vgcqfa976CEX0N3vKSsN"
+ },
+ "lad_zh_06_amused": {
+  "endpoint": "POST https://api.elevenlabs.io/v1/text-to-speech/TX3LPaxmHKxFdv7VOQHJ/with-timestamps?output_format=mp3_44100_128",
+  "voice": "Liam",
+  "request": {
+   "text": "[amused] 我们有麻烦了。",
+   "model_id": "eleven_v3",
+   "voice_settings": {
+    "stability": 0.5
+   }
+  },
+  "credits": "16",
+  "request_id": "Q6URlHqlKCTPCdNe9f3v"
+ },
+ "lad_zh_07_cocky": {
+  "endpoint": "POST https://api.elevenlabs.io/v1/text-to-speech/TX3LPaxmHKxFdv7VOQHJ/with-timestamps?output_format=mp3_44100_128",
+  "voice": "Liam",
+  "request": {
+   "text": "[cocky] [smug] 我们有麻烦了。",
+   "model_id": "eleven_v3",
+   "voice_settings": {
+    "stability": 0.5
+   }
+  },
+  "credits": "22",
+  "request_id": "Zv6m3B1gHv4PvY7wl7g1"
+ },
+ "lad_zh_08_annoyed": {
+  "endpoint": "POST https://api.elevenlabs.io/v1/text-to-speech/TX3LPaxmHKxFdv7VOQHJ/with-timestamps?output_format=mp3_44100_128",
+  "voice": "Liam",
+  "request": {
+   "text": "[annoyed] 我们有麻烦了。",
+   "model_id": "eleven_v3",
+   "voice_settings": {
+    "stability": 0.5
+   }
+  },
+  "credits": "17",
+  "request_id": "TWatmcb7TRU4pjziuqWR"
+ },
+ "lad_zh_09_angry": {
+  "endpoint": "POST https://api.elevenlabs.io/v1/text-to-speech/TX3LPaxmHKxFdv7VOQHJ/with-timestamps?output_format=mp3_44100_128",
+  "voice": "Liam",
+  "request": {
+   "text": "[angry] 我们有麻烦了。",
+   "model_id": "eleven_v3",
+   "voice_settings": {
+    "stability": 0.5
+   }
+  },
+  "credits": "15",
+  "request_id": "ZrFQdyN80cTewp05L688"
+ },
+ "lad_zh_10_shouting": {
+  "endpoint": "POST https://api.elevenlabs.io/v1/text-to-speech/TX3LPaxmHKxFdv7VOQHJ/with-timestamps?output_format=mp3_44100_128",
+  "voice": "Liam",
+  "request": {
+   "text": "[shouting] 我们有麻烦了。",
+   "model_id": "eleven_v3",
+   "voice_settings": {
+    "stability": 0.5
+   }
+  },
+  "credits": "18",
+  "request_id": "uIjHcYJad3IixxZ9olQL"
+ },
+ "lad_en_01_whispering": {
+  "endpoint": "POST https://api.elevenlabs.io/v1/text-to-speech/TX3LPaxmHKxFdv7VOQHJ/with-timestamps?output_format=mp3_44100_128",
+  "voice": "Liam",
+  "request": {
+   "text": "[whispers] I knew that one.",
+   "model_id": "eleven_v3",
+   "voice_settings": {
+    "stability": 0.5
+   }
+  },
+  "credits": "27",
+  "request_id": "wxL5heuH3ESpagFCVQau"
+ },
+ "lad_en_02_scared": {
+  "endpoint": "POST https://api.elevenlabs.io/v1/text-to-speech/TX3LPaxmHKxFdv7VOQHJ/with-timestamps?output_format=mp3_44100_128",
+  "voice": "Liam",
+  "request": {
+   "text": "[scared, small voice] I knew that one.",
+   "model_id": "eleven_v3",
+   "voice_settings": {
+    "stability": 0.5
+   }
+  },
+  "credits": "38",
+  "request_id": "7vR14onryAYSgzGdIKJ9"
+ },
+ "lad_en_03_sad": {
+  "endpoint": "POST https://api.elevenlabs.io/v1/text-to-speech/TX3LPaxmHKxFdv7VOQHJ/with-timestamps?output_format=mp3_44100_128",
+  "voice": "Liam",
+  "request": {
+   "text": "[sad] I knew that one.",
+   "model_id": "eleven_v3",
+   "voice_settings": {
+    "stability": 0.5
+   }
+  },
+  "credits": "22",
+  "request_id": "G3eZmElVs15Es4SxGlyB"
+ },
+ "lad_en_04_tired": {
+  "endpoint": "POST https://api.elevenlabs.io/v1/text-to-speech/TX3LPaxmHKxFdv7VOQHJ/with-timestamps?output_format=mp3_44100_128",
+  "voice": "Liam",
+  "request": {
+   "text": "[tired, exhausted] I knew that one.",
+   "model_id": "eleven_v3",
+   "voice_settings": {
+    "stability": 0.5
+   }
+  },
+  "credits": "35",
+  "request_id": "JlA2YaZKS9ZBGOxOt6ry"
+ },
+ "lad_en_05_flat": {
+  "endpoint": "POST https://api.elevenlabs.io/v1/text-to-speech/TX3LPaxmHKxFdv7VOQHJ/with-timestamps?output_format=mp3_44100_128",
+  "voice": "Liam",
+  "request": {
+   "text": "[flat, deadpan] I knew that one.",
+   "model_id": "eleven_v3",
+   "voice_settings": {
+    "stability": 0.5
+   }
+  },
+  "credits": "32",
+  "request_id": "apSU4qMeCXJtOlXe6mfJ"
+ },
+ "lad_en_06_amused": {
+  "endpoint": "POST https://api.elevenlabs.io/v1/text-to-speech/TX3LPaxmHKxFdv7VOQHJ/with-timestamps?output_format=mp3_44100_128",
+  "voice": "Liam",
+  "request": {
+   "text": "[amused] I knew that one.",
+   "model_id": "eleven_v3",
+   "voice_settings": {
+    "stability": 0.5
+   }
+  },
+  "credits": "25",
+  "request_id": "qb6F5PPwZQcGw8XrshY1"
+ },
+ "lad_en_07_cocky": {
+  "endpoint": "POST https://api.elevenlabs.io/v1/text-to-speech/TX3LPaxmHKxFdv7VOQHJ/with-timestamps?output_format=mp3_44100_128",
+  "voice": "Liam",
+  "request": {
+   "text": "[cocky] [smug] I knew that one.",
+   "model_id": "eleven_v3",
+   "voice_settings": {
+    "stability": 0.5
+   }
+  },
+  "credits": "31",
+  "request_id": "QPeU0VVm8ziYd9Ve4Rdi"
+ },
+ "lad_en_08_annoyed": {
+  "endpoint": "POST https://api.elevenlabs.io/v1/text-to-speech/TX3LPaxmHKxFdv7VOQHJ/with-timestamps?output_format=mp3_44100_128",
+  "voice": "Liam",
+  "request": {
+   "text": "[annoyed] I knew that one.",
+   "model_id": "eleven_v3",
+   "voice_settings": {
+    "stability": 0.5
+   }
+  },
+  "credits": "26",
+  "request_id": "vzn1KAfrebJGDDdDPqE3"
+ },
+ "lad_en_09_angry": {
+  "endpoint": "POST https://api.elevenlabs.io/v1/text-to-speech/TX3LPaxmHKxFdv7VOQHJ/with-timestamps?output_format=mp3_44100_128",
+  "voice": "Liam",
+  "request": {
+   "text": "[angry] I knew that one.",
+   "model_id": "eleven_v3",
+   "voice_settings": {
+    "stability": 0.5
+   }
+  },
+  "credits": "24",
+  "request_id": "ScycpNcG4VWrG24iTx4P"
+ },
+ "lad_en_10_shouting": {
+  "endpoint": "POST https://api.elevenlabs.io/v1/text-to-speech/TX3LPaxmHKxFdv7VOQHJ/with-timestamps?output_format=mp3_44100_128",
+  "voice": "Liam",
+  "request": {
+   "text": "[shouting] I knew that one.",
+   "model_id": "eleven_v3",
+   "voice_settings": {
+    "stability": 0.5
+   }
+  },
+  "credits": "27",
+  "request_id": "OFBHshFc2hg15MvUh6S4"
+ },
+ "alt_s1r03": {
+  "endpoint": "POST https://api.elevenlabs.io/v1/text-to-speech/bIHbv24MWmeRgasZH58o/with-timestamps?output_format=mp3_44100_128",
+  "voice": "Will",
+  "request": {
+   "text": "[proud] [confident] 不卖。四声。",
+   "model_id": "eleven_v3",
+   "voice_settings": {
+    "stability": 0.5
+   }
+  },
+  "credits": "26",
+  "request_id": "1IlJKwMGZQP1zQNpF1JH"
+ },
+ "alt_s1r07": {
+  "endpoint": "POST https://api.elevenlabs.io/v1/text-to-speech/bIHbv24MWmeRgasZH58o/with-timestamps?output_format=mp3_44100_128",
+  "voice": "Will",
+  "request": {
+   "text": "[calm, firm] 不卖。",
+   "model_id": "eleven_v3",
+   "voice_settings": {
+    "stability": 0.5
+   }
+  },
+  "credits": "16",
+  "request_id": "GRtgNYfMS3dDxhWl08B9"
+ },
+ "alt_s1r08": {
+  "endpoint": "POST https://api.elevenlabs.io/v1/text-to-speech/bIHbv24MWmeRgasZH58o/with-timestamps?output_format=mp3_44100_128",
+  "voice": "Will",
+  "request": {
+   "text": "[cocky] [smug] And here's your free hat back.",
+   "model_id": "eleven_v3",
+   "voice_settings": {
+    "stability": 0.5
+   }
+  },
+  "credits": "45",
+  "request_id": "PvO1UzdsoaapQds2h9xn"
+ },
+ "alt_s1r17": {
+  "endpoint": "POST https://api.elevenlabs.io/v1/text-to-speech/bIHbv24MWmeRgasZH58o/with-timestamps?output_format=mp3_44100_128",
+  "voice": "Will",
+  "request": {
+   "text": "[confused] [hesitant] ……谢谢。",
+   "model_id": "eleven_v3",
+   "voice_settings": {
+    "stability": 0.5
+   }
+  },
+  "credits": "27",
+  "request_id": "WDLUbjEk3ktrIGmOu23N"
+ },
+ "alt_s2r10": {
+  "endpoint": "POST https://api.elevenlabs.io/v1/text-to-speech/bIHbv24MWmeRgasZH58o/with-timestamps?output_format=mp3_44100_128",
+  "voice": "Will",
+  "request": {
+   "text": "[confused] 上面……面？[annoyed, incredulous] 又是面？！",
+   "model_id": "eleven_v3",
+   "voice_settings": {
+    "stability": 0.5
+   }
+  },
+  "credits": "45",
+  "request_id": "iLIu1HOFEIpNxbqUxb04"
+ },
+ "alt_s2r12": {
+  "endpoint": "POST https://api.elevenlabs.io/v1/text-to-speech/bIHbv24MWmeRgasZH58o/with-timestamps?output_format=mp3_44100_128",
+  "voice": "Will",
+  "request": {
+   "text": "[in pain, through gritted teeth] Above. 上 is up. [frustrated] I KNEW that one.",
+   "model_id": "eleven_v3",
+   "voice_settings": {
+    "stability": 0.5
+   }
+  },
+  "credits": "78",
+  "request_id": "tGeX6L0HBTvrBTzHG4Ht"
+ },
+ "alt_s2r15": {
+  "endpoint": "POST https://api.elevenlabs.io/v1/text-to-speech/bIHbv24MWmeRgasZH58o/with-timestamps?output_format=mp3_44100_128",
+  "voice": "Will",
+  "request": {
+   "text": "[out of breath] [cocky] Iowa Harvest. [exhales] Parking edition.",
+   "model_id": "eleven_v3",
+   "voice_settings": {
+    "stability": 0.5
+   }
+  },
+  "credits": "64",
+  "request_id": "QRHoOvoiwoniYCFXnLvH"
+ },
+ "alt_s3r04": {
+  "endpoint": "POST https://api.elevenlabs.io/v1/text-to-speech/bIHbv24MWmeRgasZH58o/with-timestamps?output_format=mp3_44100_128",
+  "voice": "Will",
+  "request": {
+   "text": "[stunned, indignant] He SLAPPED me. [incredulous] Who SLAPS?",
+   "model_id": "eleven_v3",
+   "voice_settings": {
+    "stability": 0.5
+   }
+  },
+  "credits": "60",
+  "request_id": "8QNzavgkcZSsJ6MIuQBD"
+ },
+ "alt_s3r08": {
+  "endpoint": "POST https://api.elevenlabs.io/v1/text-to-speech/bIHbv24MWmeRgasZH58o/with-timestamps?output_format=mp3_44100_128",
+  "voice": "Will",
+  "request": {
+   "text": "[panicked] 右……右是哪边？！",
+   "model_id": "eleven_v3",
+   "voice_settings": {
+    "stability": 0.5
+   }
+  },
+  "credits": "20",
+  "request_id": "dFh74dORot9PQNglGIBr"
+ },
+ "alt_s3r12": {
+  "endpoint": "POST https://api.elevenlabs.io/v1/text-to-speech/bIHbv24MWmeRgasZH58o/with-timestamps?output_format=mp3_44100_128",
+  "voice": "Will",
+  "request": {
+   "text": "[angry] [shouting] 下面？现在不是吃面的时候！",
+   "model_id": "eleven_v3",
+   "voice_settings": {
+    "stability": 0.5
+   }
+  },
+  "credits": "32",
+  "request_id": "ooG1JzZRfKCaER2R2CrX"
+ },
+ "alt_s3r16": {
+  "endpoint": "POST https://api.elevenlabs.io/v1/text-to-speech/bIHbv24MWmeRgasZH58o/with-timestamps?output_format=mp3_44100_128",
+  "voice": "Will",
+  "request": {
+   "text": "[winded, flat, deadpan] …Of course you did.",
+   "model_id": "eleven_v3",
+   "voice_settings": {
+    "stability": 0.5
+   }
+  },
+  "credits": "43",
+  "request_id": "gLAjXufta9zMQb6xIHhG"
+ },
+ "alt_s4r01": {
+  "endpoint": "POST https://api.elevenlabs.io/v1/text-to-speech/bIHbv24MWmeRgasZH58o/with-timestamps?output_format=mp3_44100_128",
+  "voice": "Will",
+  "request": {
+   "text": "[quiet, grim] No lamp. No Siyu. No glasses. [exhales] …Okay. [calm, resolved] Just wrestling, then.",
+   "model_id": "eleven_v3",
+   "voice_settings": {
+    "stability": 0.5
+   }
+  },
+  "credits": "99",
+  "request_id": "FgviU6EfVjpLuDz6jLCK"
+ },
+ "alt_s4r08": {
+  "endpoint": "POST https://api.elevenlabs.io/v1/text-to-speech/bIHbv24MWmeRgasZH58o/with-timestamps?output_format=mp3_44100_128",
+  "voice": "Will",
+  "request": {
+   "text": "[calm, low voice, strained] 认输？[quiet satisfaction] 这次我听懂了。",
+   "model_id": "eleven_v3",
+   "voice_settings": {
+    "stability": 0.5
+   }
+  },
+  "credits": "59",
+  "request_id": "3C92M1DddL3odGr5gxUs"
+ },
+ "alt_s5r03": {
+  "endpoint": "POST https://api.elevenlabs.io/v1/text-to-speech/bIHbv24MWmeRgasZH58o/with-timestamps?output_format=mp3_44100_128",
+  "voice": "Will",
+  "request": {
+   "text": "[exhausted] 谢谢。我的眼睛……Ummm……[correcting himself] 眼镜。",
+   "model_id": "eleven_v3",
+   "voice_settings": {
+    "stability": 0.5
+   }
+  },
+  "credits": "51",
+  "request_id": "thi33JBHiMjJZHM7V7sU"
+ },
+ "alt_s5r08": {
+  "endpoint": "POST https://api.elevenlabs.io/v1/text-to-speech/bIHbv24MWmeRgasZH58o/with-timestamps?output_format=mp3_44100_128",
+  "voice": "Will",
+  "request": {
+   "text": "[flat, tired, deadpan] Your guy crushed it. With two fingers. Also, he's asleep.",
+   "model_id": "eleven_v3",
+   "voice_settings": {
+    "stability": 0.5
+   }
+  },
+  "credits": "80",
+  "request_id": "9nRKhpHuQABaT3wozYPt"
+ },
+ "alt_s5r13": {
+  "endpoint": "POST https://api.elevenlabs.io/v1/text-to-speech/bIHbv24MWmeRgasZH58o/with-timestamps?output_format=mp3_44100_128",
+  "voice": "Will",
+  "request": {
+   "text": "[quiet, defeated] 丝雨……[sad] 灯……死了。",
+   "model_id": "eleven_v3",
+   "voice_settings": {
+    "stability": 0.5
+   }
+  },
+  "credits": "34",
+  "request_id": "N2sPVzIj70y3icor6lSe"
+ },
+ "alt_s5r15": {
+  "endpoint": "POST https://api.elevenlabs.io/v1/text-to-speech/bIHbv24MWmeRgasZH58o/with-timestamps?output_format=mp3_44100_128",
+  "voice": "Will",
+  "request": {
+   "text": "[quiet, beaten] 灯坏了。[sighs] 我们……完蛋了。",
+   "model_id": "eleven_v3",
+   "voice_settings": {
+    "stability": 0.5
+   }
+  },
+  "credits": "36",
+  "request_id": "CYlJNbuwsDQGYHBIOlYC"
+ },
+ "alt_s5r19": {
+  "endpoint": "POST https://api.elevenlabs.io/v1/text-to-speech/bIHbv24MWmeRgasZH58o/with-timestamps?output_format=mp3_44100_128",
+  "voice": "Will",
+  "request": {
+   "text": "[tired] [mischievously] ……下面？",
+   "model_id": "eleven_v3",
+   "voice_settings": {
+    "stability": 0.5
+   }
+  },
+  "credits": "29",
+  "request_id": "lS3CkQapG3nS2QY8hv0p"
+ }
+}

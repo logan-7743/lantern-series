@@ -1,0 +1,254 @@
+{
+ "s1r03:zh-CN": {
+  "text": "不卖四升。",
+  "tries": 1
+ },
+ "s1r07:zh-CN": {
+  "text": "不卖。",
+  "tries": 1
+ },
+ "s1r08:en-US": {
+  "text": "And here's your free hat back.",
+  "tries": 1
+ },
+ "s1r17:zh-CN": {
+  "text": "谢谢。",
+  "tries": 1
+ },
+ "s2r10:zh-CN": {
+  "text": "上面面。 又是面。",
+  "tries": 1
+ },
+ "s2r12:en-US": {
+  "text": "Above, Shang is up. I knew that one.",
+  "tries": 1
+ },
+ "s2r12:zh-CN": {
+  "text": "Above shang is up。I knew that one。",
+  "tries": 1
+ },
+ "s2r15:en-US": {
+  "text": "Iowa Harvest Parking Edition.",
+  "tries": 1
+ },
+ "s3r04:en-US": {
+  "text": "He slapped me. Who slaps?",
+  "tries": 1
+ },
+ "s3r12:zh-CN": {
+  "text": "下面，现在不是吃面的时候。",
+  "tries": 1
+ },
+ "s3r16:en-US": {
+  "text": "Of course you did.",
+  "tries": 1
+ },
+ "s4r01:en-US": {
+  "text": "No lamp. No, see you. No glasses. OK, just wrestling then.",
+  "tries": 1
+ },
+ "s4r08:zh-CN": {
+  "text": "认输，这次我听懂了。",
+  "tries": 1
+ },
+ "s5r03:zh-CN": {
+  "text": "谢谢我的眼睛，嗯，眼镜。",
+  "tries": 1
+ },
+ "s5r08:en-US": {
+  "text": "Your guy crushed it with two fingers. Also, he's asleep.",
+  "tries": 1
+ },
+ "s5r15:zh-CN": {
+  "text": "灯坏了。 我们。 完蛋了。",
+  "tries": 1
+ },
+ "s5r19:zh-CN": {
+  "text": "下面。",
+  "tries": 1
+ },
+ "s3r08:zh-CN": {
+  "text": "没有，没有，是哪边。",
+  "tries": 1
+ },
+ "s5r13:zh-CN": {
+  "text": "思雨。 冻死了。",
+  "tries": 1
+ },
+ "con_quiet_base_1:zh-CN": {
+  "text": "灯坏了。 我们。 完蛋了。",
+  "tries": 1
+ },
+ "con_quiet_base_3:zh-CN": {
+  "text": "灯坏了。 我们。 完蛋了。",
+  "tries": 1
+ },
+ "con_quiet_robust_2:zh-CN": {
+  "text": "冻坏了。 我们完蛋了。",
+  "tries": 1
+ },
+ "s3r08_take2:zh-CN": {
+  "text": "米米是哪边？",
+  "tries": 1
+ },
+ "s5r13_take1:zh-CN": {
+  "text": "思宇东死了。",
+  "tries": 1
+ },
+ "s5r15_take1:zh-CN": {
+  "text": "冻坏了。 我们。 完蛋了。",
+  "tries": 1
+ },
+ "alt_s1r03:zh-CN": {
+  "text": "不卖四升。",
+  "tries": 1
+ },
+ "alt_s1r07:zh-CN": {
+  "text": "不卖。",
+  "tries": 1
+ },
+ "alt_s1r08:en-US": {
+  "text": "And here's your free hat back.",
+  "tries": 1
+ },
+ "alt_s1r17:zh-CN": {
+  "text": "谢谢。",
+  "tries": 1
+ },
+ "alt_s2r10:zh-CN": {
+  "text": "上面面。 又是面。",
+  "tries": 1
+ },
+ "alt_s2r12:en-US": {
+  "text": "Above, Sheng is up. I knew that one.",
+  "tries": 1
+ },
+ "alt_s2r15:en-US": {
+  "text": "Iowa Harvest. Parking Edition.",
+  "tries": 1
+ },
+ "alt_s3r04:en-US": {
+  "text": "He slapped me. Who slaps?",
+  "tries": 1
+ },
+ "alt_s3r08:zh-CN": {
+  "text": "Miu Miu是哪边？",
+  "tries": 1
+ },
+ "alt_s3r12:zh-CN": {
+  "text": "下面，现在不是吃面的时候。",
+  "tries": 1
+ },
+ "alt_s3r16:en-US": {
+  "text": "Of course you did.",
+  "tries": 1
+ },
+ "alt_s4r01:en-US": {
+  "text": "No lamp. No, see you. No glasses. OK. Just wrestling then.",
+  "tries": 1
+ },
+ "alt_s4r08:zh-CN": {
+  "text": "认输，这次我听懂了。",
+  "tries": 1
+ },
+ "alt_s5r03:zh-CN": {
+  "text": "谢谢我的眼睛，嗯，眼镜。",
+  "tries": 1
+ },
+ "alt_s5r08:en-US": {
+  "text": "Your guy crushed it with two fingers. Also, he's asleep.",
+  "tries": 1
+ },
+ "alt_s5r13:zh-CN": {
+  "text": "词语。 等死了。",
+  "tries": 1
+ },
+ "alt_s5r15:zh-CN": {
+  "text": "灯坏了。 我们完蛋了。",
+  "tries": 1
+ },
+ "alt_s5r19:zh-CN": {
+  "text": "下面。",
+  "tries": 1
+ },
+ "lad_zh_01_whispering:zh-CN": {
+  "text": "我们有麻烦了。",
+  "tries": 1
+ },
+ "lad_zh_02_scared:zh-CN": {
+  "text": "我们有麻烦了。",
+  "tries": 1
+ },
+ "lad_zh_03_sad:zh-CN": {
+  "text": "我们有麻烦了。",
+  "tries": 1
+ },
+ "lad_zh_04_tired:zh-CN": {
+  "text": "我们有麻烦了。",
+  "tries": 1
+ },
+ "lad_zh_05_flat:zh-CN": {
+  "text": "我们有麻烦了。",
+  "tries": 1
+ },
+ "lad_zh_06_amused:zh-CN": {
+  "text": "我们又麻烦了。",
+  "tries": 1
+ },
+ "lad_zh_07_cocky:zh-CN": {
+  "text": "我们有麻烦了。",
+  "tries": 1
+ },
+ "lad_zh_08_annoyed:zh-CN": {
+  "text": "我们又麻烦了。",
+  "tries": 1
+ },
+ "lad_zh_09_angry:zh-CN": {
+  "text": "我们有麻烦了。",
+  "tries": 1
+ },
+ "lad_zh_10_shouting:zh-CN": {
+  "text": "我们有麻烦了。",
+  "tries": 1
+ },
+ "lad_en_01_whispering:en-US": {
+  "text": "I knew that one.",
+  "tries": 1
+ },
+ "lad_en_02_scared:en-US": {
+  "text": "I knew that one.",
+  "tries": 1
+ },
+ "lad_en_03_sad:en-US": {
+  "text": "I knew that one.",
+  "tries": 1
+ },
+ "lad_en_04_tired:en-US": {
+  "text": "I knew that one.",
+  "tries": 1
+ },
+ "lad_en_05_flat:en-US": {
+  "text": "I knew that one.",
+  "tries": 1
+ },
+ "lad_en_06_amused:en-US": {
+  "text": "I knew that one.",
+  "tries": 1
+ },
+ "lad_en_07_cocky:en-US": {
+  "text": "I knew that one.",
+  "tries": 1
+ },
+ "lad_en_08_annoyed:en-US": {
+  "text": "I knew that one.",
+  "tries": 1
+ },
+ "lad_en_09_angry:en-US": {
+  "text": "I knew that one.",
+  "tries": 1
+ },
+ "lad_en_10_shouting:en-US": {
+  "text": "I knew that one.",
+  "tries": 1
+ }
+}
