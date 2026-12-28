@@ -1,0 +1,874 @@
+{
+ "1_A": {
+  "file": "1_A.mp3",
+  "dur": 4.44,
+  "speech": 3.87,
+  "pauses": [
+   0.71,
+   0.79
+  ],
+  "f0_med": 129,
+  "range_st": 11.8,
+  "sd_st": 4.86,
+  "final_st": -1.4,
+  "loud_range_db": 15.5,
+  "rms_db": -20.7,
+  "stt": "对胸毛，我有很大的胸毛。",
+  "words": 8,
+  "visemes": 41,
+  "el_chars_timed": null
+ },
+ "1_B": {
+  "file": "1_B.mp3",
+  "dur": 3.43,
+  "speech": 3.01,
+  "pauses": [
+   0.19,
+   0.44
+  ],
+  "f0_med": 145,
+  "range_st": 11.9,
+  "sd_st": 4.68,
+  "final_st": -2.3,
+  "loud_range_db": 16.3,
+  "rms_db": -18.6,
+  "stt": "对胸毛，我有很大的胸毛。",
+  "words": 8,
+  "visemes": 41,
+  "el_chars_timed": null
+ },
+ "1_C": {
+  "file": "1_C.mp3",
+  "dur": 2.9,
+  "speech": 2.68,
+  "pauses": [
+   0.19
+  ],
+  "f0_med": 130,
+  "range_st": 12.1,
+  "sd_st": 4.71,
+  "final_st": -3.3,
+  "loud_range_db": 18.0,
+  "rms_db": -18.9,
+  "stt": "对熊猫我有很大的胸毛。",
+  "words": 8,
+  "visemes": 41,
+  "el_chars_timed": null
+ },
+ "1_C2": {
+  "file": "1_C2.mp3",
+  "dur": 3.24,
+  "speech": 3.04,
+  "pauses": [
+   0.2
+  ],
+  "f0_med": 170,
+  "range_st": 11.0,
+  "sd_st": 4.18,
+  "final_st": -2.9,
+  "loud_range_db": 16.6,
+  "rms_db": -19.4,
+  "stt": "对熊猫，我有很大的熊猫。",
+  "words": 8,
+  "visemes": 41,
+  "el_chars_timed": null
+ },
+ "1_D": {
+  "file": "1_D.mp3",
+  "dur": 3.28,
+  "speech": 2.97,
+  "pauses": [
+   0.18,
+   0.42
+  ],
+  "f0_med": 216,
+  "range_st": 14.2,
+  "sd_st": 5.06,
+  "final_st": -0.8,
+  "loud_range_db": 18.0,
+  "rms_db": -18.7,
+  "stt": "对胸毛，我有很大的胸毛。",
+  "words": null,
+  "visemes": null,
+  "el_chars_timed": 34
+ },
+ "1_D2": {
+  "file": "1_D2.mp3",
+  "dur": 4.16,
+  "speech": 3.77,
+  "pauses": [
+   0.58
+  ],
+  "f0_med": 144,
+  "range_st": 16.6,
+  "sd_st": 6.42,
+  "final_st": -2.0,
+  "loud_range_db": 18.6,
+  "rms_db": -19.7,
+  "stt": "对胸毛，我有很大的胸毛。",
+  "words": null,
+  "visemes": null,
+  "el_chars_timed": 59
+ },
+ "2_A": {
+  "file": "2_A.mp3",
+  "dur": 3.53,
+  "speech": 2.94,
+  "pauses": [
+   0.92,
+   0.68
+  ],
+  "f0_med": 113,
+  "range_st": 9.2,
+  "sd_st": 3.61,
+  "final_st": -0.8,
+  "loud_range_db": 21.2,
+  "rms_db": -21.9,
+  "stt": "没有。 我害怕。",
+  "words": 3,
+  "visemes": 21,
+  "el_chars_timed": null
+ },
+ "2_B": {
+  "file": "2_B.mp3",
+  "dur": 3.43,
+  "speech": 3.06,
+  "pauses": [
+   0.69,
+   0.9
+  ],
+  "f0_med": 120,
+  "range_st": 10.4,
+  "sd_st": 3.7,
+  "final_st": -1.6,
+  "loud_range_db": 19.9,
+  "rms_db": -24.8,
+  "stt": "没有我。 害怕。",
+  "words": 3,
+  "visemes": 21,
+  "el_chars_timed": null
+ },
+ "2_C": {
+  "file": "2_C.mp3",
+  "dur": 3.38,
+  "speech": 3.14,
+  "pauses": [
+   0.53,
+   0.7
+  ],
+  "f0_med": 101,
+  "range_st": 12.0,
+  "sd_st": 4.77,
+  "final_st": 0.9,
+  "loud_range_db": 21.5,
+  "rms_db": -25.9,
+  "stt": "没有。 我害怕。",
+  "words": 3,
+  "visemes": 21,
+  "el_chars_timed": null
+ },
+ "2_C2": {
+  "file": "2_C2.mp3",
+  "dur": 3.38,
+  "speech": 3.14,
+  "pauses": [
+   0.55,
+   0.81
+  ],
+  "f0_med": 97,
+  "range_st": 16.6,
+  "sd_st": 5.63,
+  "final_st": 2.1,
+  "loud_range_db": 24.0,
+  "rms_db": -26.2,
+  "stt": "没有我。 害怕。",
+  "words": 3,
+  "visemes": 21,
+  "el_chars_timed": null
+ },
+ "2_D": {
+  "file": "2_D.mp3",
+  "dur": 3.28,
+  "speech": 3.02,
+  "pauses": [
+   0.62,
+   0.43
+  ],
+  "f0_med": 163,
+  "range_st": 4.2,
+  "sd_st": 2.12,
+  "final_st": -0.2,
+  "loud_range_db": 19.8,
+  "rms_db": -28.9,
+  "stt": "没有，我害怕。",
+  "words": null,
+  "visemes": null,
+  "el_chars_timed": 42
+ },
+ "2_D2": {
+  "file": "2_D2.mp3",
+  "dur": 4.0,
+  "speech": 3.78,
+  "pauses": [
+   0.74,
+   0.71
+  ],
+  "f0_med": 118,
+  "range_st": 7.0,
+  "sd_st": 2.8,
+  "final_st": -0.7,
+  "loud_range_db": 18.2,
+  "rms_db": -29.1,
+  "stt": "没有，我害怕。",
+  "words": null,
+  "visemes": null,
+  "el_chars_timed": 67
+ },
+ "3_A": {
+  "file": "3_A.mp3",
+  "dur": 4.13,
+  "speech": 3.65,
+  "pauses": [
+   0.84,
+   0.29,
+   0.51
+  ],
+  "f0_med": 122,
+  "range_st": 8.5,
+  "sd_st": 3.27,
+  "final_st": -3.4,
+  "loud_range_db": 19.8,
+  "rms_db": -21.3,
+  "stt": "Above. Shang is up. I knew that one.",
+  "words": 8,
+  "visemes": 30,
+  "el_chars_timed": null
+ },
+ "3_B": {
+  "file": "3_B.mp3",
+  "dur": 4.1,
+  "speech": 3.83,
+  "pauses": [
+   0.62,
+   0.29,
+   0.66
+  ],
+  "f0_med": 113,
+  "range_st": 8.3,
+  "sd_st": 3.22,
+  "final_st": -2.7,
+  "loud_range_db": 22.3,
+  "rms_db": -20.6,
+  "stt": "Above song is up. I knew that one.",
+  "words": 8,
+  "visemes": 31,
+  "el_chars_timed": null
+ },
+ "3_C": {
+  "file": "3_C.mp3",
+  "dur": 3.55,
+  "speech": 3.3,
+  "pauses": [
+   0.55,
+   0.16,
+   0.57
+  ],
+  "f0_med": 127,
+  "range_st": 14.7,
+  "sd_st": 5.17,
+  "final_st": -7.9,
+  "loud_range_db": 21.1,
+  "rms_db": -20.0,
+  "stt": "Above, Shao is up. I knew that one.",
+  "words": 8,
+  "visemes": 31,
+  "el_chars_timed": null
+ },
+ "3_C2": {
+  "file": "3_C2.mp3",
+  "dur": 4.22,
+  "speech": 4.01,
+  "pauses": [
+   0.46,
+   0.33,
+   0.51
+  ],
+  "f0_med": 100,
+  "range_st": 10.0,
+  "sd_st": 3.49,
+  "final_st": -1.1,
+  "loud_range_db": 18.9,
+  "rms_db": -21.4,
+  "stt": "Above, Xiang is up. I knew that one.",
+  "words": 8,
+  "visemes": 31,
+  "el_chars_timed": null
+ },
+ "3_D": {
+  "file": "3_D.mp3",
+  "dur": 5.04,
+  "speech": 4.21,
+  "pauses": [
+   0.63,
+   0.61
+  ],
+  "f0_med": 101,
+  "range_st": 12.7,
+  "sd_st": 4.72,
+  "final_st": -1.5,
+  "loud_range_db": 22.5,
+  "rms_db": -23.1,
+  "stt": "Above, Shang is up. I knew that one.",
+  "words": null,
+  "visemes": null,
+  "el_chars_timed": 78
+ },
+ "3_D2": {
+  "file": "3_D2.mp3",
+  "dur": 5.36,
+  "speech": 4.83,
+  "pauses": [
+   0.32,
+   0.98
+  ],
+  "f0_med": 122,
+  "range_st": 12.8,
+  "sd_st": 4.98,
+  "final_st": -4.5,
+  "loud_range_db": 20.5,
+  "rms_db": -23.6,
+  "stt": "Above. Sheng is up. I knew that one.",
+  "words": null,
+  "visemes": null,
+  "el_chars_timed": 78
+ },
+ "4_A": {
+  "file": "4_A.mp3",
+  "dur": 1.87,
+  "speech": 0.43,
+  "pauses": [],
+  "f0_med": 136,
+  "range_st": 11.9,
+  "sd_st": 4.33,
+  "final_st": -5.8,
+  "loud_range_db": 14.6,
+  "rms_db": -17.5,
+  "stt": "不卖。",
+  "words": 2,
+  "visemes": 9,
+  "el_chars_timed": null
+ },
+ "4_B": {
+  "file": "4_B.mp3",
+  "dur": 0.86,
+  "speech": 0.51,
+  "pauses": [],
+  "f0_med": 130,
+  "range_st": 12.0,
+  "sd_st": 4.45,
+  "final_st": -6.4,
+  "loud_range_db": 14.7,
+  "rms_db": -13.7,
+  "stt": "不卖。",
+  "words": 2,
+  "visemes": 9,
+  "el_chars_timed": null
+ },
+ "4_C": {
+  "file": "4_C.mp3",
+  "dur": 0.84,
+  "speech": 0.58,
+  "pauses": [],
+  "f0_med": 158,
+  "range_st": 12.6,
+  "sd_st": 4.98,
+  "final_st": -4.8,
+  "loud_range_db": 22.1,
+  "rms_db": -15.1,
+  "stt": "不卖。",
+  "words": 2,
+  "visemes": 9,
+  "el_chars_timed": null
+ },
+ "4_C2": {
+  "file": "4_C2.mp3",
+  "dur": 0.84,
+  "speech": 0.63,
+  "pauses": [],
+  "f0_med": 107,
+  "range_st": 13.5,
+  "sd_st": 4.59,
+  "final_st": -7.4,
+  "loud_range_db": 13.7,
+  "rms_db": -16.5,
+  "stt": "不卖。",
+  "words": 2,
+  "visemes": 9,
+  "el_chars_timed": null
+ },
+ "4_D": {
+  "file": "4_D.mp3",
+  "dur": 0.96,
+  "speech": 0.56,
+  "pauses": [],
+  "f0_med": 302,
+  "range_st": 7.5,
+  "sd_st": 3.89,
+  "final_st": -0.1,
+  "loud_range_db": 10.3,
+  "rms_db": -15.6,
+  "stt": "不卖。",
+  "words": null,
+  "visemes": null,
+  "el_chars_timed": 22
+ },
+ "4_D2": {
+  "file": "4_D2.mp3",
+  "dur": 1.12,
+  "speech": 0.7,
+  "pauses": [],
+  "f0_med": 267,
+  "range_st": 10.1,
+  "sd_st": 3.8,
+  "final_st": -2.6,
+  "loud_range_db": 16.4,
+  "rms_db": -15.7,
+  "stt": "不卖。",
+  "words": null,
+  "visemes": null,
+  "el_chars_timed": 47
+ },
+ "5_A": {
+  "file": "5_A.mp3",
+  "dur": 1.87,
+  "speech": 1.28,
+  "pauses": [
+   0.6
+  ],
+  "f0_med": 107,
+  "range_st": 10.7,
+  "sd_st": 4.16,
+  "final_st": -1.7,
+  "loud_range_db": 19.3,
+  "rms_db": -21.9,
+  "stt": "听懂。",
+  "words": 1,
+  "visemes": 11,
+  "el_chars_timed": null
+ },
+ "5_B": {
+  "file": "5_B.mp3",
+  "dur": 2.23,
+  "speech": 1.86,
+  "pauses": [
+   0.93
+  ],
+  "f0_med": 89,
+  "range_st": 11.7,
+  "sd_st": 4.51,
+  "final_st": -2.0,
+  "loud_range_db": 17.7,
+  "rms_db": -25.1,
+  "stt": "听懂。",
+  "words": 1,
+  "visemes": 11,
+  "el_chars_timed": null
+ },
+ "5_C": {
+  "file": "5_C.mp3",
+  "dur": 2.14,
+  "speech": 1.82,
+  "pauses": [
+   0.84
+  ],
+  "f0_med": 112,
+  "range_st": 8.3,
+  "sd_st": 3.44,
+  "final_st": -4.7,
+  "loud_range_db": 21.8,
+  "rms_db": -24.4,
+  "stt": "King Dome。",
+  "words": 1,
+  "visemes": 11,
+  "el_chars_timed": null
+ },
+ "5_C2": {
+  "file": "5_C2.mp3",
+  "dur": 2.3,
+  "speech": 2.06,
+  "pauses": [
+   0.86
+  ],
+  "f0_med": 78,
+  "range_st": 5.0,
+  "sd_st": 2.05,
+  "final_st": -0.8,
+  "loud_range_db": 18.4,
+  "rms_db": -23.4,
+  "stt": "",
+  "words": 1,
+  "visemes": 11,
+  "el_chars_timed": null
+ },
+ "5_D": {
+  "file": "5_D.mp3",
+  "dur": 4.0,
+  "speech": 2.6,
+  "pauses": [
+   0.93
+  ],
+  "f0_med": 122,
+  "range_st": 5.8,
+  "sd_st": 2.53,
+  "final_st": -0.9,
+  "loud_range_db": 23.2,
+  "rms_db": -29.5,
+  "stt": "Ting Dong。",
+  "words": null,
+  "visemes": null,
+  "el_chars_timed": 27
+ },
+ "5_D2": {
+  "file": "5_D2.mp3",
+  "dur": 3.6,
+  "speech": 2.1,
+  "pauses": [
+   0.63
+  ],
+  "f0_med": 97,
+  "range_st": 12.2,
+  "sd_st": 5.35,
+  "final_st": -1.2,
+  "loud_range_db": 24.8,
+  "rms_db": -24.4,
+  "stt": "Ting Dong。",
+  "words": null,
+  "visemes": null,
+  "el_chars_timed": 52
+ },
+ "6_A": {
+  "file": "6_A.mp3",
+  "dur": 2.54,
+  "speech": 2.0,
+  "pauses": [
+   0.59
+  ],
+  "f0_med": 143,
+  "range_st": 12.0,
+  "sd_st": 4.58,
+  "final_st": 1.3,
+  "loud_range_db": 20.4,
+  "rms_db": -19.9,
+  "stt": "右右是哪边？",
+  "words": 4,
+  "visemes": 20,
+  "el_chars_timed": null
+ },
+ "6_B": {
+  "file": "6_B.mp3",
+  "dur": 1.87,
+  "speech": 1.45,
+  "pauses": [
+   0.34
+  ],
+  "f0_med": 167,
+  "range_st": 11.8,
+  "sd_st": 4.37,
+  "final_st": -0.5,
+  "loud_range_db": 19.4,
+  "rms_db": -17.0,
+  "stt": "右右是哪边？",
+  "words": 4,
+  "visemes": 20,
+  "el_chars_timed": null
+ },
+ "6_C": {
+  "file": "6_C.mp3",
+  "dur": 1.87,
+  "speech": 1.44,
+  "pauses": [
+   0.3
+  ],
+  "f0_med": 155,
+  "range_st": 14.9,
+  "sd_st": 5.28,
+  "final_st": -5.0,
+  "loud_range_db": 21.3,
+  "rms_db": -18.9,
+  "stt": "Yo，yo，去哪边？",
+  "words": 4,
+  "visemes": 20,
+  "el_chars_timed": null
+ },
+ "6_C2": {
+  "file": "6_C2.mp3",
+  "dur": 2.04,
+  "speech": 1.64,
+  "pauses": [
+   0.29
+  ],
+  "f0_med": 170,
+  "range_st": 8.3,
+  "sd_st": 4.02,
+  "final_st": -1.8,
+  "loud_range_db": 17.4,
+  "rms_db": -21.5,
+  "stt": "Yo，yo，tsunami。",
+  "words": 4,
+  "visemes": 20,
+  "el_chars_timed": null
+ },
+ "6_D": {
+  "file": "6_D.mp3",
+  "dur": 2.88,
+  "speech": 1.74,
+  "pauses": [
+   0.18
+  ],
+  "f0_med": 208,
+  "range_st": 8.2,
+  "sd_st": 3.75,
+  "final_st": -1.4,
+  "loud_range_db": 21.9,
+  "rms_db": -16.4,
+  "stt": "Miu Miu是哪边？",
+  "words": null,
+  "visemes": null,
+  "el_chars_timed": 20
+ },
+ "6_D2": {
+  "file": "6_D2.mp3",
+  "dur": 2.32,
+  "speech": 1.62,
+  "pauses": [
+   0.28
+  ],
+  "f0_med": 267,
+  "range_st": 8.5,
+  "sd_st": 3.41,
+  "final_st": -1.5,
+  "loud_range_db": 19.8,
+  "rms_db": -17.5,
+  "stt": "没有，又是哪边？",
+  "words": null,
+  "visemes": null,
+  "el_chars_timed": 45
+ },
+ "7_A": {
+  "file": "7_A.mp3",
+  "dur": 3.31,
+  "speech": 2.66,
+  "pauses": [
+   0.58,
+   0.63
+  ],
+  "f0_med": 127,
+  "range_st": 13.3,
+  "sd_st": 4.83,
+  "final_st": 1.1,
+  "loud_range_db": 19.0,
+  "rms_db": -21.5,
+  "stt": "思雨down死了。",
+  "words": 4,
+  "visemes": 19,
+  "el_chars_timed": null
+ },
+ "7_B": {
+  "file": "7_B.mp3",
+  "dur": 4.25,
+  "speech": 3.71,
+  "pauses": [
+   0.85,
+   1.08
+  ],
+  "f0_med": 107,
+  "range_st": 13.4,
+  "sd_st": 4.81,
+  "final_st": 0.7,
+  "loud_range_db": 16.8,
+  "rms_db": -24.9,
+  "stt": "思雨灯。 死了。",
+  "words": 4,
+  "visemes": 19,
+  "el_chars_timed": null
+ },
+ "7_C": {
+  "file": "7_C.mp3",
+  "dur": 3.65,
+  "speech": 3.37,
+  "pauses": [
+   0.73,
+   0.86
+  ],
+  "f0_med": 95,
+  "range_st": 12.3,
+  "sd_st": 4.59,
+  "final_st": -5.1,
+  "loud_range_db": 20.1,
+  "rms_db": -24.2,
+  "stt": "Sue you don't。 Sula。",
+  "words": 4,
+  "visemes": 19,
+  "el_chars_timed": null
+ },
+ "7_C2": {
+  "file": "7_C2.mp3",
+  "dur": 3.77,
+  "speech": 3.55,
+  "pauses": [
+   0.74,
+   0.85
+  ],
+  "f0_med": 95,
+  "range_st": 13.2,
+  "sd_st": 4.78,
+  "final_st": -3.3,
+  "loud_range_db": 15.7,
+  "rms_db": -23.8,
+  "stt": "四月灯sula。",
+  "words": 4,
+  "visemes": 19,
+  "el_chars_timed": null
+ },
+ "7_D": {
+  "file": "7_D.mp3",
+  "dur": 4.8,
+  "speech": 4.71,
+  "pauses": [
+   0.88,
+   0.7,
+   0.95
+  ],
+  "f0_med": 89,
+  "range_st": 5.1,
+  "sd_st": 2.42,
+  "final_st": 0.4,
+  "loud_range_db": 19.6,
+  "rms_db": -33.3,
+  "stt": "思雨。 东死了。",
+  "words": null,
+  "visemes": null,
+  "el_chars_timed": 33
+ },
+ "7_D2": {
+  "file": "7_D2.mp3",
+  "dur": 4.72,
+  "speech": 4.59,
+  "pauses": [
+   1.11,
+   1.13
+  ],
+  "f0_med": 98,
+  "range_st": 8.5,
+  "sd_st": 2.95,
+  "final_st": -5.1,
+  "loud_range_db": 17.1,
+  "rms_db": -28.5,
+  "stt": "是当死了。",
+  "words": null,
+  "visemes": null,
+  "el_chars_timed": 58
+ },
+ "8_A": {
+  "file": "8_A.mp3",
+  "dur": 2.06,
+  "speech": 1.49,
+  "pauses": [],
+  "f0_med": 122,
+  "range_st": 7.9,
+  "sd_st": 2.92,
+  "final_st": -3.6,
+  "loud_range_db": 15.0,
+  "rms_db": -18.8,
+  "stt": "And here's your free hat back.",
+  "words": 6,
+  "visemes": 20,
+  "el_chars_timed": null
+ },
+ "8_B": {
+  "file": "8_B.mp3",
+  "dur": 2.38,
+  "speech": 2.05,
+  "pauses": [
+   0.3
+  ],
+  "f0_med": 133,
+  "range_st": 7.6,
+  "sd_st": 2.93,
+  "final_st": -3.5,
+  "loud_range_db": 18.5,
+  "rms_db": -18.6,
+  "stt": "And here's your free hat back.",
+  "words": 6,
+  "visemes": 21,
+  "el_chars_timed": null
+ },
+ "8_C": {
+  "file": "8_C.mp3",
+  "dur": 1.94,
+  "speech": 1.63,
+  "pauses": [
+   0.26
+  ],
+  "f0_med": 177,
+  "range_st": 14.2,
+  "sd_st": 5.15,
+  "final_st": -8.1,
+  "loud_range_db": 19.0,
+  "rms_db": -18.7,
+  "stt": "And here's your free hat back.",
+  "words": 6,
+  "visemes": 21,
+  "el_chars_timed": null
+ },
+ "8_C2": {
+  "file": "8_C2.mp3",
+  "dur": 2.04,
+  "speech": 1.82,
+  "pauses": [
+   0.23
+  ],
+  "f0_med": 182,
+  "range_st": 10.4,
+  "sd_st": 3.83,
+  "final_st": -7.6,
+  "loud_range_db": 21.7,
+  "rms_db": -22.2,
+  "stt": "And here's your free hat back.",
+  "words": 6,
+  "visemes": 21,
+  "el_chars_timed": null
+ },
+ "8_D": {
+  "file": "8_D.mp3",
+  "dur": 2.08,
+  "speech": 1.88,
+  "pauses": [],
+  "f0_med": 120,
+  "range_st": 11.5,
+  "sd_st": 4.22,
+  "final_st": -8.4,
+  "loud_range_db": 19.8,
+  "rms_db": -24.4,
+  "stt": "And here's your free hat back.",
+  "words": null,
+  "visemes": null,
+  "el_chars_timed": 45
+ },
+ "8_D2": {
+  "file": "8_D2.mp3",
+  "dur": 2.24,
+  "speech": 1.73,
+  "pauses": [],
+  "f0_med": 125,
+  "range_st": 11.5,
+  "sd_st": 4.52,
+  "final_st": -6.3,
+  "loud_range_db": 23.0,
+  "rms_db": -26.3,
+  "stt": "And here's your free hat back.",
+  "words": null,
+  "visemes": null,
+  "el_chars_timed": 45
+ }
+}

@@ -886,14 +886,14 @@
      "id": "s6_endcard",
      "style": "theme",
      "start": 69.93,
-     "end": 78.21,
+     "end": 78.17,
      "start_anchor": "var:TITLE0+0.15",
      "end_anchor": "scene:end-0.25",
      "used_fallback": false,
      "end_mode": "fade",
      "marks": {},
      "desc": "End card: main theme, short bells + e-piano version (G major), final chord rings out.",
-     "gap_seconds": 8.28,
+     "gap_seconds": 8.23,
      "gap_level_db": -17.6,
      "speech_level_db": null,
      "after_end_db": null
@@ -906,10 +906,10 @@
    "lines_total": 17,
    "music_coverage": 0.77,
    "silence_seconds": 17.7,
-   "stem_dc": 3.788915819313843e-06,
-   "stem_frac_below_20hz": 2.7903633963433094e-05,
-   "stem_frac_below_120hz": 0.4147771894931793,
-   "stem_frac_above_16khz": 3.340974944876507e-05,
+   "stem_dc": 3.789034508372424e-06,
+   "stem_frac_below_20hz": 2.7953205062658526e-05,
+   "stem_frac_below_120hz": 0.4148557782173157,
+   "stem_frac_above_16khz": 3.331446714582853e-05,
    "stem_peak_db": -5.0,
    "mix_peak_db": -2.7,
    "mix_clipped_samples": 0,
@@ -923,7 +923,7 @@
    "capped_lines": 4,
    "audio_source": "scene6/scene6.mp4",
    "times_py_trusted": true,
-   "duration": 78.458333
+   "duration": 78.416667
   }
  ],
  "warnings": [
@@ -931,12 +931,12 @@
  ],
  "outputs": {
   "captions": {
-   "frames": 13430,
+   "frames": 13429,
    "path": "/Users/loganbishop/Documents/Personal/lantern-series/ep01/ep01-full-music.mp4",
    "video": "copy",
-   "duration": 559.583333,
-   "audio_duration": 559.583292,
-   "expected": 559.583332,
+   "duration": 559.541667,
+   "audio_duration": 559.541667,
+   "expected": 559.541666,
    "lufs": -16.1,
    "true_peak": -1.9
   },
@@ -945,8 +945,8 @@
    "path": "/Users/loganbishop/Documents/Personal/lantern-series/ep01/ep01-full-music.clean.mp4",
    "video": "copy",
    "duration": 559.541667,
-   "audio_duration": 559.583292,
-   "expected": 559.583332,
+   "audio_duration": 559.541667,
+   "expected": 559.541666,
    "lufs": -16.1,
    "true_peak": -1.9
   }

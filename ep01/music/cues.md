@@ -71,7 +71,7 @@ Main theme: G major, opens G-C-D-G (the same figure as the scene 1 title SFX). I
 | s5_holo | wonder | 53.21 | 54.79 | fade | `var:HO` | `shot:tapc` | Lantern hologram of the locked triangle: short shimmer. Then silence for the whole 认输 / 认识 gag. |
 | s5_release | theme | 65.42 | 71.12 | fade | `shot:release+0.3` | `scene:end` | Release and hug: main theme, soft, starting the warm resolve. |
 
-## Scene 6 (78.46 s, music on 77%, 17.7 s without music)
+## Scene 6 (78.42 s, music on 77%, 17.7 s without music)
 
 | cue | style | in | out | ends | start anchor | end anchor | what it is |
 |---|---|---|---|---|---|---|---|
@@ -80,6 +80,6 @@ Main theme: G major, opens G-C-D-G (the same figure as the scene 1 title SFX). I
 | s6_pharmacy | comedy | 28.85 | 32.57 | cut | `var:PHARM0` | `var:AYI0` | Pharmacy: small marimba bounce (F major). Stops for the pharmacist's correction. |
 | s6_van | sneak | 37.06 | 50.26 | cut | `var:VAN0` | `var:REX0` | Spy van reprise: sneak theme, low. |
 | s6_rex | drone | 50.26 | 69.08 | cut | `var:REX0` | `var:BLACK0` | Rex reveal to doorbell: ominous drone, rising cluster and an accelerating heartbeat, dipping for the doorbell. Hard cut to SILENCE on black. |
-| s6_endcard | theme | 69.93 | 78.21 | fade | `var:TITLE0+0.15` | `scene:end-0.25` | End card: main theme, short bells + e-piano version (G major), final chord rings out. |
+| s6_endcard | theme | 69.93 | 78.17 | fade | `var:TITLE0+0.15` | `scene:end-0.25` | End card: main theme, short bells + e-piano version (G major), final chord rings out. |
 
 Cues skipped in the last build: s5_shoot

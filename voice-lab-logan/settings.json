@@ -1,0 +1,562 @@
+{
+ "1_A": {
+  "engine": "Azure Speech",
+  "voice": "en-US-BrianMultilingualNeural",
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"en-US\"><voice name=\"en-US-BrianMultilingualNeural\"><lang xml:lang=\"zh-CN\"><prosody rate=\"-7%\">对！</prosody></lang><break time=\"200ms\"/><lang xml:lang=\"zh-CN\"><prosody rate=\"-7%\">胸毛！</prosody></lang><break time=\"250ms\"/><lang xml:lang=\"zh-CN\"><prosody rate=\"-7%\">我有很大的胸毛！</prosody></lang></voice></speak>",
+  "line": 1,
+  "version": "A",
+  "text": "对！胸毛！我有很大的胸毛！",
+  "mood": "proud, cheerful"
+ },
+ "1_B": {
+  "engine": "Azure Speech",
+  "voice": "en-US-BrianMultilingualNeural",
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"en-US\"><voice name=\"en-US-BrianMultilingualNeural\"><mstts:silence type=\"Sentenceboundary-exact\" value=\"0ms\"/><mstts:silence type=\"Tailing-exact\" value=\"80ms\"/><lang xml:lang=\"zh-CN\"><prosody rate=\"+6%\" pitch=\"+10%\" volume=\"+15%\">对！</prosody></lang><break time=\"120ms\"/><lang xml:lang=\"zh-CN\"><prosody rate=\"+0%\" pitch=\"+15%\" volume=\"+22%\">胸毛！</prosody></lang><break time=\"220ms\"/><lang xml:lang=\"zh-CN\"><prosody rate=\"-4%\" pitch=\"+8%\" volume=\"+15%\">我有<prosody rate=\"-22%\">很大</prosody>的胸毛！</prosody></lang></voice></speak>",
+  "line": 1,
+  "version": "B",
+  "text": "对！胸毛！我有很大的胸毛！",
+  "mood": "proud, cheerful"
+ },
+ "1_C": {
+  "engine": "Azure Speech",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"en-US\"><voice name=\"en-US-AndrewMultilingualNeural\"><mstts:silence type=\"Sentenceboundary-exact\" value=\"0ms\"/><mstts:silence type=\"Tailing-exact\" value=\"80ms\"/><mstts:express-as style=\"excited\" styledegree=\"2\"><lang xml:lang=\"zh-CN\"><prosody rate=\"+4%\" pitch=\"+4%\" volume=\"+10%\">对！</prosody></lang><break time=\"120ms\"/><lang xml:lang=\"zh-CN\"><prosody rate=\"-2%\" pitch=\"+6%\" volume=\"+15%\">胸毛！</prosody></lang><break time=\"220ms\"/><lang xml:lang=\"zh-CN\"><prosody rate=\"-6%\" pitch=\"+3%\" volume=\"+10%\">我有<prosody rate=\"-20%\">很大</prosody>的胸毛！</prosody></lang></mstts:express-as></voice></speak>",
+  "line": 1,
+  "version": "C",
+  "text": "对！胸毛！我有很大的胸毛！",
+  "mood": "proud, cheerful"
+ },
+ "1_C2": {
+  "engine": "Azure Speech",
+  "voice": "en-US-DerekMultilingualNeural",
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"en-US\"><voice name=\"en-US-DerekMultilingualNeural\"><mstts:silence type=\"Sentenceboundary-exact\" value=\"0ms\"/><mstts:silence type=\"Tailing-exact\" value=\"80ms\"/><mstts:express-as style=\"excited\" styledegree=\"2\"><lang xml:lang=\"zh-CN\"><prosody rate=\"+4%\" pitch=\"+4%\" volume=\"+10%\">对！</prosody></lang><break time=\"120ms\"/><lang xml:lang=\"zh-CN\"><prosody rate=\"-2%\" pitch=\"+6%\" volume=\"+15%\">胸毛！</prosody></lang><break time=\"220ms\"/><lang xml:lang=\"zh-CN\"><prosody rate=\"-6%\" pitch=\"+3%\" volume=\"+10%\">我有<prosody rate=\"-20%\">很大</prosody>的胸毛！</prosody></lang></mstts:express-as></voice></speak>",
+  "line": 1,
+  "version": "C2",
+  "text": "对！胸毛！我有很大的胸毛！",
+  "mood": "proud, cheerful"
+ },
+ "1_D": {
+  "engine": "ElevenLabs",
+  "endpoint": "POST https://api.elevenlabs.io/v1/text-to-speech/TX3LPaxmHKxFdv7VOQHJ/with-timestamps?output_format=mp3_44100_128",
+  "voice": "Liam - Energetic, Social Media Creator (premade, young American male)",
+  "request": {
+   "text": "[cheerful] 对！胸毛！[proudly] 我有很大的胸毛！",
+   "model_id": "eleven_v3",
+   "voice_settings": {
+    "stability": 0.5
+   }
+  },
+  "credits": "34",
+  "line": 1,
+  "version": "D",
+  "text": "对！胸毛！我有很大的胸毛！",
+  "mood": "proud, cheerful"
+ },
+ "1_D2": {
+  "engine": "ElevenLabs",
+  "endpoint": "POST https://api.elevenlabs.io/v1/text-to-speech/TX3LPaxmHKxFdv7VOQHJ/with-timestamps?output_format=mp3_44100_128",
+  "voice": "Liam - Energetic, Social Media Creator (premade, young American male)",
+  "request": {
+   "text": "[strong American accent] [cheerful] 对！胸毛！[proudly] 我有很大的胸毛！",
+   "model_id": "eleven_v3",
+   "voice_settings": {
+    "stability": 0.5
+   }
+  },
+  "credits": "59",
+  "line": 1,
+  "version": "D2",
+  "text": "对！胸毛！我有很大的胸毛！",
+  "mood": "proud, cheerful"
+ },
+ "2_A": {
+  "engine": "Azure Speech",
+  "voice": "en-US-BrianMultilingualNeural",
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"en-US\"><voice name=\"en-US-BrianMultilingualNeural\"><lang xml:lang=\"zh-CN\"><prosody rate=\"-7%\">没有。</prosody></lang><break time=\"400ms\"/><lang xml:lang=\"zh-CN\"><prosody rate=\"-7%\">我</prosody></lang><break time=\"500ms\"/><lang xml:lang=\"zh-CN\"><prosody rate=\"-7%\">害怕。</prosody></lang></voice></speak>",
+  "line": 2,
+  "version": "A",
+  "text": "没有。我……害怕。",
+  "mood": "scared, small"
+ },
+ "2_B": {
+  "engine": "Azure Speech",
+  "voice": "en-US-BrianMultilingualNeural",
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"en-US\"><voice name=\"en-US-BrianMultilingualNeural\"><mstts:silence type=\"Sentenceboundary-exact\" value=\"0ms\"/><mstts:silence type=\"Tailing-exact\" value=\"80ms\"/><lang xml:lang=\"zh-CN\"><prosody rate=\"-8%\" pitch=\"+7%\" volume=\"-25%\">没有。</prosody></lang><break time=\"550ms\"/><lang xml:lang=\"zh-CN\"><prosody rate=\"-22%\" pitch=\"+9%\" volume=\"-35%\">我</prosody></lang><break time=\"700ms\"/><lang xml:lang=\"zh-CN\"><prosody rate=\"-26%\" pitch=\"+4%\" volume=\"-42%\">害怕。</prosody></lang></voice></speak>",
+  "line": 2,
+  "version": "B",
+  "text": "没有。我……害怕。",
+  "mood": "scared, small"
+ },
+ "2_C": {
+  "engine": "Azure Speech",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"en-US\"><voice name=\"en-US-AndrewMultilingualNeural\"><mstts:silence type=\"Sentenceboundary-exact\" value=\"0ms\"/><mstts:silence type=\"Tailing-exact\" value=\"80ms\"/><lang xml:lang=\"zh-CN\"><prosody rate=\"-8%\" pitch=\"+6%\" volume=\"-25%\">没有。</prosody></lang><break time=\"550ms\"/><lang xml:lang=\"zh-CN\"><prosody rate=\"-22%\" pitch=\"+8%\" volume=\"-35%\">我</prosody></lang><break time=\"700ms\"/><lang xml:lang=\"zh-CN\"><prosody rate=\"-26%\" pitch=\"+3%\" volume=\"-42%\">害怕。</prosody></lang></voice></speak>",
+  "line": 2,
+  "version": "C",
+  "text": "没有。我……害怕。",
+  "mood": "scared, small"
+ },
+ "2_C2": {
+  "engine": "Azure Speech",
+  "voice": "en-US-DerekMultilingualNeural",
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"en-US\"><voice name=\"en-US-DerekMultilingualNeural\"><mstts:silence type=\"Sentenceboundary-exact\" value=\"0ms\"/><mstts:silence type=\"Tailing-exact\" value=\"80ms\"/><mstts:express-as style=\"shy\" styledegree=\"2\"><lang xml:lang=\"zh-CN\"><prosody rate=\"-8%\" pitch=\"+6%\" volume=\"-25%\">没有。</prosody></lang><break time=\"550ms\"/><lang xml:lang=\"zh-CN\"><prosody rate=\"-22%\" pitch=\"+8%\" volume=\"-35%\">我</prosody></lang><break time=\"700ms\"/><lang xml:lang=\"zh-CN\"><prosody rate=\"-26%\" pitch=\"+3%\" volume=\"-42%\">害怕。</prosody></lang></mstts:express-as></voice></speak>",
+  "line": 2,
+  "version": "C2",
+  "text": "没有。我……害怕。",
+  "mood": "scared, small"
+ },
+ "2_D": {
+  "engine": "ElevenLabs",
+  "endpoint": "POST https://api.elevenlabs.io/v1/text-to-speech/TX3LPaxmHKxFdv7VOQHJ/with-timestamps?output_format=mp3_44100_128",
+  "voice": "Liam - Energetic, Social Media Creator (premade, young American male)",
+  "request": {
+   "text": "[scared, small voice] 没有。[hesitant] 我……害怕。",
+   "model_id": "eleven_v3",
+   "voice_settings": {
+    "stability": 0.5
+   }
+  },
+  "credits": "42",
+  "line": 2,
+  "version": "D",
+  "text": "没有。我……害怕。",
+  "mood": "scared, small"
+ },
+ "2_D2": {
+  "engine": "ElevenLabs",
+  "endpoint": "POST https://api.elevenlabs.io/v1/text-to-speech/TX3LPaxmHKxFdv7VOQHJ/with-timestamps?output_format=mp3_44100_128",
+  "voice": "Liam - Energetic, Social Media Creator (premade, young American male)",
+  "request": {
+   "text": "[strong American accent] [scared, small voice] 没有。[hesitant] 我……害怕。",
+   "model_id": "eleven_v3",
+   "voice_settings": {
+    "stability": 0.5
+   }
+  },
+  "credits": "67",
+  "line": 2,
+  "version": "D2",
+  "text": "没有。我……害怕。",
+  "mood": "scared, small"
+ },
+ "3_A": {
+  "engine": "Azure Speech",
+  "voice": "en-US-BrianMultilingualNeural",
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"en-US\"><voice name=\"en-US-BrianMultilingualNeural\"><lang xml:lang=\"en-US\">Above.</lang><break time=\"250ms\"/><lang xml:lang=\"zh-CN\"><prosody rate=\"-7%\">上</prosody></lang><break time=\"150ms\"/><lang xml:lang=\"en-US\">is up. I KNEW that one.</lang></voice></speak>",
+  "line": 3,
+  "version": "A",
+  "text": "Above. 上 is up. I KNEW that one.",
+  "mood": "in pain, through gritted teeth"
+ },
+ "3_B": {
+  "engine": "Azure Speech",
+  "voice": "en-US-BrianMultilingualNeural",
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"en-US\"><voice name=\"en-US-BrianMultilingualNeural\"><mstts:silence type=\"Sentenceboundary-exact\" value=\"0ms\"/><mstts:silence type=\"Tailing-exact\" value=\"80ms\"/><lang xml:lang=\"en-US\"><prosody rate=\"-14%\" pitch=\"-8%\" volume=\"-12%\">Above.</prosody></lang><break time=\"450ms\"/><lang xml:lang=\"zh-CN\"><prosody rate=\"-14%\" pitch=\"-6%\" volume=\"-8%\">上</prosody></lang><break time=\"140ms\"/><lang xml:lang=\"en-US\"><prosody rate=\"-12%\" pitch=\"-9%\" volume=\"-8%\">is up.</prosody></lang><break time=\"520ms\"/><lang xml:lang=\"en-US\"><prosody rate=\"-8%\" pitch=\"-3%\" volume=\"+18%\">I <emphasis level=\"strong\">knew</emphasis> that one.</prosody></lang></voice></speak>",
+  "line": 3,
+  "version": "B",
+  "text": "Above. 上 is up. I KNEW that one.",
+  "mood": "in pain, through gritted teeth"
+ },
+ "3_C": {
+  "engine": "Azure Speech",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"en-US\"><voice name=\"en-US-AndrewMultilingualNeural\"><mstts:silence type=\"Sentenceboundary-exact\" value=\"0ms\"/><mstts:silence type=\"Tailing-exact\" value=\"80ms\"/><lang xml:lang=\"en-US\"><prosody rate=\"-14%\" pitch=\"-8%\" volume=\"-12%\">Above.</prosody></lang><break time=\"450ms\"/><lang xml:lang=\"zh-CN\"><prosody rate=\"-14%\" pitch=\"-6%\" volume=\"-8%\">上</prosody></lang><break time=\"140ms\"/><lang xml:lang=\"en-US\"><prosody rate=\"-12%\" pitch=\"-9%\" volume=\"-8%\">is up.</prosody></lang><break time=\"520ms\"/><lang xml:lang=\"en-US\"><prosody rate=\"-8%\" pitch=\"-3%\" volume=\"+18%\">I <emphasis level=\"strong\">knew</emphasis> that one.</prosody></lang></voice></speak>",
+  "line": 3,
+  "version": "C",
+  "text": "Above. 上 is up. I KNEW that one.",
+  "mood": "in pain, through gritted teeth"
+ },
+ "3_C2": {
+  "engine": "Azure Speech",
+  "voice": "en-US-DerekMultilingualNeural",
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"en-US\"><voice name=\"en-US-DerekMultilingualNeural\"><mstts:silence type=\"Sentenceboundary-exact\" value=\"0ms\"/><mstts:silence type=\"Tailing-exact\" value=\"80ms\"/><lang xml:lang=\"en-US\"><prosody rate=\"-14%\" pitch=\"-8%\" volume=\"-12%\">Above.</prosody></lang><break time=\"450ms\"/><lang xml:lang=\"zh-CN\"><prosody rate=\"-14%\" pitch=\"-6%\" volume=\"-8%\">上</prosody></lang><break time=\"140ms\"/><lang xml:lang=\"en-US\"><prosody rate=\"-12%\" pitch=\"-9%\" volume=\"-8%\">is up.</prosody></lang><break time=\"520ms\"/><lang xml:lang=\"en-US\"><prosody rate=\"-8%\" pitch=\"-3%\" volume=\"+18%\">I <emphasis level=\"strong\">knew</emphasis> that one.</prosody></lang></voice></speak>",
+  "line": 3,
+  "version": "C2",
+  "text": "Above. 上 is up. I KNEW that one.",
+  "mood": "in pain, through gritted teeth"
+ },
+ "3_D": {
+  "engine": "ElevenLabs",
+  "endpoint": "POST https://api.elevenlabs.io/v1/text-to-speech/TX3LPaxmHKxFdv7VOQHJ/with-timestamps?output_format=mp3_44100_128",
+  "voice": "Liam - Energetic, Social Media Creator (premade, young American male)",
+  "request": {
+   "text": "[in pain, through gritted teeth] Above. 上 is up. [frustrated] I KNEW that one.",
+   "model_id": "eleven_v3",
+   "voice_settings": {
+    "stability": 0.5
+   }
+  },
+  "credits": "78",
+  "line": 3,
+  "version": "D",
+  "text": "Above. 上 is up. I KNEW that one.",
+  "mood": "in pain, through gritted teeth"
+ },
+ "3_D2": {
+  "engine": "ElevenLabs",
+  "endpoint": "POST https://api.elevenlabs.io/v1/text-to-speech/TX3LPaxmHKxFdv7VOQHJ/with-timestamps?output_format=mp3_44100_128",
+  "voice": "Liam - Energetic, Social Media Creator (premade, young American male)",
+  "request": {
+   "text": "[in pain, through gritted teeth] Above. 上 is up. [frustrated] I KNEW that one.",
+   "model_id": "eleven_v3",
+   "voice_settings": {
+    "stability": 0.5
+   }
+  },
+  "credits": "78",
+  "line": 3,
+  "version": "D2",
+  "text": "Above. 上 is up. I KNEW that one.",
+  "mood": "in pain, through gritted teeth"
+ },
+ "4_A": {
+  "engine": "Azure Speech",
+  "voice": "en-US-BrianMultilingualNeural",
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"en-US\"><voice name=\"en-US-BrianMultilingualNeural\"><lang xml:lang=\"zh-CN\"><prosody rate=\"-7%\">不卖！</prosody></lang></voice></speak>",
+  "line": 4,
+  "version": "A",
+  "text": "不卖！",
+  "mood": "angry, defiant"
+ },
+ "4_B": {
+  "engine": "Azure Speech",
+  "voice": "en-US-BrianMultilingualNeural",
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"en-US\"><voice name=\"en-US-BrianMultilingualNeural\"><mstts:silence type=\"Sentenceboundary-exact\" value=\"0ms\"/><mstts:silence type=\"Tailing-exact\" value=\"80ms\"/><lang xml:lang=\"zh-CN\"><prosody pitch=\"-9%\" volume=\"+45%\"><prosody rate=\"+4%\">不</prosody><prosody rate=\"-28%\">卖</prosody>！</prosody></lang></voice></speak>",
+  "line": 4,
+  "version": "B",
+  "text": "不卖！",
+  "mood": "angry, defiant"
+ },
+ "4_C": {
+  "engine": "Azure Speech",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"en-US\"><voice name=\"en-US-AndrewMultilingualNeural\"><mstts:silence type=\"Sentenceboundary-exact\" value=\"0ms\"/><mstts:silence type=\"Tailing-exact\" value=\"80ms\"/><lang xml:lang=\"zh-CN\"><prosody pitch=\"-9%\" volume=\"+45%\"><prosody rate=\"+4%\">不</prosody><prosody rate=\"-28%\">卖</prosody>！</prosody></lang></voice></speak>",
+  "line": 4,
+  "version": "C",
+  "text": "不卖！",
+  "mood": "angry, defiant"
+ },
+ "4_C2": {
+  "engine": "Azure Speech",
+  "voice": "en-US-DerekMultilingualNeural",
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"en-US\"><voice name=\"en-US-DerekMultilingualNeural\"><mstts:silence type=\"Sentenceboundary-exact\" value=\"0ms\"/><mstts:silence type=\"Tailing-exact\" value=\"80ms\"/><lang xml:lang=\"zh-CN\"><prosody pitch=\"-9%\" volume=\"+45%\"><prosody rate=\"+4%\">不</prosody><prosody rate=\"-28%\">卖</prosody>！</prosody></lang></voice></speak>",
+  "line": 4,
+  "version": "C2",
+  "text": "不卖！",
+  "mood": "angry, defiant"
+ },
+ "4_D": {
+  "engine": "ElevenLabs",
+  "endpoint": "POST https://api.elevenlabs.io/v1/text-to-speech/TX3LPaxmHKxFdv7VOQHJ/with-timestamps?output_format=mp3_44100_128",
+  "voice": "Liam - Energetic, Social Media Creator (premade, young American male)",
+  "request": {
+   "text": "[angry] [shouting] 不卖！",
+   "model_id": "eleven_v3",
+   "voice_settings": {
+    "stability": 0.5
+   }
+  },
+  "credits": "22",
+  "line": 4,
+  "version": "D",
+  "text": "不卖！",
+  "mood": "angry, defiant"
+ },
+ "4_D2": {
+  "engine": "ElevenLabs",
+  "endpoint": "POST https://api.elevenlabs.io/v1/text-to-speech/TX3LPaxmHKxFdv7VOQHJ/with-timestamps?output_format=mp3_44100_128",
+  "voice": "Liam - Energetic, Social Media Creator (premade, young American male)",
+  "request": {
+   "text": "[strong American accent] [angry] [shouting] 不卖！",
+   "model_id": "eleven_v3",
+   "voice_settings": {
+    "stability": 0.5
+   }
+  },
+  "credits": "47",
+  "line": 4,
+  "version": "D2",
+  "text": "不卖！",
+  "mood": "angry, defiant"
+ },
+ "5_A": {
+  "engine": "Azure Speech",
+  "voice": "en-US-BrianMultilingualNeural",
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"en-US\"><voice name=\"en-US-BrianMultilingualNeural\"><lang xml:lang=\"zh-CN\"><prosody rate=\"-7%\">听</prosody></lang><break time=\"500ms\"/><lang xml:lang=\"zh-CN\"><prosody rate=\"-7%\">懂</prosody></lang></voice></speak>",
+  "line": 5,
+  "version": "A",
+  "text": "听……懂……",
+  "mood": "exhausted, fading"
+ },
+ "5_B": {
+  "engine": "Azure Speech",
+  "voice": "en-US-BrianMultilingualNeural",
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"en-US\"><voice name=\"en-US-BrianMultilingualNeural\"><mstts:silence type=\"Sentenceboundary-exact\" value=\"0ms\"/><mstts:silence type=\"Tailing-exact\" value=\"80ms\"/><lang xml:lang=\"zh-CN\"><prosody rate=\"-30%\" pitch=\"-10%\" volume=\"-15%\">听</prosody></lang><break time=\"850ms\"/><lang xml:lang=\"zh-CN\"><prosody rate=\"-42%\" pitch=\"-18%\" volume=\"-48%\">懂</prosody></lang></voice></speak>",
+  "line": 5,
+  "version": "B",
+  "text": "听……懂……",
+  "mood": "exhausted, fading"
+ },
+ "5_C": {
+  "engine": "Azure Speech",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"en-US\"><voice name=\"en-US-AndrewMultilingualNeural\"><mstts:silence type=\"Sentenceboundary-exact\" value=\"0ms\"/><mstts:silence type=\"Tailing-exact\" value=\"80ms\"/><mstts:express-as style=\"relieved\" styledegree=\"2\"><lang xml:lang=\"zh-CN\"><prosody rate=\"-28%\" pitch=\"-6%\" volume=\"-15%\">听</prosody></lang><break time=\"850ms\"/><lang xml:lang=\"zh-CN\"><prosody rate=\"-40%\" pitch=\"-12%\" volume=\"-48%\">懂</prosody></lang></mstts:express-as></voice></speak>",
+  "line": 5,
+  "version": "C",
+  "text": "听……懂……",
+  "mood": "exhausted, fading"
+ },
+ "5_C2": {
+  "engine": "Azure Speech",
+  "voice": "en-US-DerekMultilingualNeural",
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"en-US\"><voice name=\"en-US-DerekMultilingualNeural\"><mstts:silence type=\"Sentenceboundary-exact\" value=\"0ms\"/><mstts:silence type=\"Tailing-exact\" value=\"80ms\"/><mstts:express-as style=\"relieved\" styledegree=\"2\"><lang xml:lang=\"zh-CN\"><prosody rate=\"-28%\" pitch=\"-6%\" volume=\"-15%\">听</prosody></lang><break time=\"850ms\"/><lang xml:lang=\"zh-CN\"><prosody rate=\"-40%\" pitch=\"-12%\" volume=\"-48%\">懂</prosody></lang></mstts:express-as></voice></speak>",
+  "line": 5,
+  "version": "C2",
+  "text": "听……懂……",
+  "mood": "exhausted, fading"
+ },
+ "5_D": {
+  "engine": "ElevenLabs",
+  "endpoint": "POST https://api.elevenlabs.io/v1/text-to-speech/TX3LPaxmHKxFdv7VOQHJ/with-timestamps?output_format=mp3_44100_128",
+  "voice": "Liam - Energetic, Social Media Creator (premade, young American male)",
+  "request": {
+   "text": "[exhausted] [fading] 听……懂……",
+   "model_id": "eleven_v3",
+   "voice_settings": {
+    "stability": 0.5
+   }
+  },
+  "credits": "27",
+  "line": 5,
+  "version": "D",
+  "text": "听……懂……",
+  "mood": "exhausted, fading"
+ },
+ "5_D2": {
+  "engine": "ElevenLabs",
+  "endpoint": "POST https://api.elevenlabs.io/v1/text-to-speech/TX3LPaxmHKxFdv7VOQHJ/with-timestamps?output_format=mp3_44100_128",
+  "voice": "Liam - Energetic, Social Media Creator (premade, young American male)",
+  "request": {
+   "text": "[strong American accent] [exhausted] [fading] 听……懂……",
+   "model_id": "eleven_v3",
+   "voice_settings": {
+    "stability": 0.5
+   }
+  },
+  "credits": "52",
+  "line": 5,
+  "version": "D2",
+  "text": "听……懂……",
+  "mood": "exhausted, fading"
+ },
+ "6_A": {
+  "engine": "Azure Speech",
+  "voice": "en-US-BrianMultilingualNeural",
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"en-US\"><voice name=\"en-US-BrianMultilingualNeural\"><lang xml:lang=\"zh-CN\"><prosody rate=\"-4%\">右</prosody></lang><break time=\"450ms\"/><lang xml:lang=\"zh-CN\"><prosody rate=\"-4%\">右是哪边？</prosody></lang></voice></speak>",
+  "line": 6,
+  "version": "A",
+  "text": "右……右是哪边？！",
+  "mood": "panicked"
+ },
+ "6_B": {
+  "engine": "Azure Speech",
+  "voice": "en-US-BrianMultilingualNeural",
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"en-US\"><voice name=\"en-US-BrianMultilingualNeural\"><mstts:silence type=\"Sentenceboundary-exact\" value=\"0ms\"/><mstts:silence type=\"Tailing-exact\" value=\"80ms\"/><lang xml:lang=\"zh-CN\"><prosody rate=\"+10%\" pitch=\"+14%\" volume=\"+15%\">右</prosody></lang><break time=\"260ms\"/><lang xml:lang=\"zh-CN\"><prosody rate=\"+20%\" pitch=\"+20%\" volume=\"+30%\">右是<prosody rate=\"+10%\">哪边</prosody>？！</prosody></lang></voice></speak>",
+  "line": 6,
+  "version": "B",
+  "text": "右……右是哪边？！",
+  "mood": "panicked"
+ },
+ "6_C": {
+  "engine": "Azure Speech",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"en-US\"><voice name=\"en-US-AndrewMultilingualNeural\"><mstts:silence type=\"Sentenceboundary-exact\" value=\"0ms\"/><mstts:silence type=\"Tailing-exact\" value=\"80ms\"/><mstts:express-as style=\"excited\" styledegree=\"2\"><lang xml:lang=\"zh-CN\"><prosody rate=\"+8%\" pitch=\"+8%\" volume=\"+15%\">右</prosody></lang><break time=\"260ms\"/><lang xml:lang=\"zh-CN\"><prosody rate=\"+16%\" pitch=\"+12%\" volume=\"+30%\">右是<prosody rate=\"+10%\">哪边</prosody>？！</prosody></lang></mstts:express-as></voice></speak>",
+  "line": 6,
+  "version": "C",
+  "text": "右……右是哪边？！",
+  "mood": "panicked"
+ },
+ "6_C2": {
+  "engine": "Azure Speech",
+  "voice": "en-US-DerekMultilingualNeural",
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"en-US\"><voice name=\"en-US-DerekMultilingualNeural\"><mstts:silence type=\"Sentenceboundary-exact\" value=\"0ms\"/><mstts:silence type=\"Tailing-exact\" value=\"80ms\"/><mstts:express-as style=\"excited\" styledegree=\"2\"><lang xml:lang=\"zh-CN\"><prosody rate=\"+8%\" pitch=\"+8%\" volume=\"+15%\">右</prosody></lang><break time=\"260ms\"/><lang xml:lang=\"zh-CN\"><prosody rate=\"+16%\" pitch=\"+12%\" volume=\"+30%\">右是<prosody rate=\"+10%\">哪边</prosody>？！</prosody></lang></mstts:express-as></voice></speak>",
+  "line": 6,
+  "version": "C2",
+  "text": "右……右是哪边？！",
+  "mood": "panicked"
+ },
+ "6_D": {
+  "engine": "ElevenLabs",
+  "endpoint": "POST https://api.elevenlabs.io/v1/text-to-speech/TX3LPaxmHKxFdv7VOQHJ/with-timestamps?output_format=mp3_44100_128",
+  "voice": "Liam - Energetic, Social Media Creator (premade, young American male)",
+  "request": {
+   "text": "[panicked] 右……右是哪边？！",
+   "model_id": "eleven_v3",
+   "voice_settings": {
+    "stability": 0.5
+   }
+  },
+  "credits": "20",
+  "line": 6,
+  "version": "D",
+  "text": "右……右是哪边？！",
+  "mood": "panicked"
+ },
+ "6_D2": {
+  "engine": "ElevenLabs",
+  "endpoint": "POST https://api.elevenlabs.io/v1/text-to-speech/TX3LPaxmHKxFdv7VOQHJ/with-timestamps?output_format=mp3_44100_128",
+  "voice": "Liam - Energetic, Social Media Creator (premade, young American male)",
+  "request": {
+   "text": "[strong American accent] [panicked] 右……右是哪边？！",
+   "model_id": "eleven_v3",
+   "voice_settings": {
+    "stability": 0.5
+   }
+  },
+  "credits": "45",
+  "line": 6,
+  "version": "D2",
+  "text": "右……右是哪边？！",
+  "mood": "panicked"
+ },
+ "7_A": {
+  "engine": "Azure Speech",
+  "voice": "en-US-BrianMultilingualNeural",
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"en-US\"><voice name=\"en-US-BrianMultilingualNeural\"><lang xml:lang=\"zh-CN\"><prosody rate=\"-7%\">丝雨</prosody></lang><break time=\"450ms\"/><lang xml:lang=\"zh-CN\"><prosody rate=\"-7%\">灯</prosody></lang><break time=\"450ms\"/><lang xml:lang=\"zh-CN\"><prosody rate=\"-7%\">死了。</prosody></lang></voice></speak>",
+  "line": 7,
+  "version": "A",
+  "text": "丝雨……灯……死了。",
+  "mood": "flat, beaten, sad"
+ },
+ "7_B": {
+  "engine": "Azure Speech",
+  "voice": "en-US-BrianMultilingualNeural",
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"en-US\"><voice name=\"en-US-BrianMultilingualNeural\"><mstts:silence type=\"Sentenceboundary-exact\" value=\"0ms\"/><mstts:silence type=\"Tailing-exact\" value=\"80ms\"/><lang xml:lang=\"zh-CN\"><prosody rate=\"-18%\" pitch=\"-10%\" volume=\"-20%\">丝雨</prosody></lang><break time=\"750ms\"/><lang xml:lang=\"zh-CN\"><prosody rate=\"-26%\" pitch=\"-14%\" volume=\"-28%\">灯</prosody></lang><break time=\"850ms\"/><lang xml:lang=\"zh-CN\"><prosody rate=\"-30%\" pitch=\"-18%\" volume=\"-36%\">死了。</prosody></lang></voice></speak>",
+  "line": 7,
+  "version": "B",
+  "text": "丝雨……灯……死了。",
+  "mood": "flat, beaten, sad"
+ },
+ "7_C": {
+  "engine": "Azure Speech",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"en-US\"><voice name=\"en-US-AndrewMultilingualNeural\"><mstts:silence type=\"Sentenceboundary-exact\" value=\"0ms\"/><mstts:silence type=\"Tailing-exact\" value=\"80ms\"/><mstts:express-as style=\"empathetic\" styledegree=\"2\"><lang xml:lang=\"zh-CN\"><prosody rate=\"-16%\" pitch=\"-6%\" volume=\"-20%\">丝雨</prosody></lang><break time=\"750ms\"/><lang xml:lang=\"zh-CN\"><prosody rate=\"-24%\" pitch=\"-9%\" volume=\"-28%\">灯</prosody></lang><break time=\"850ms\"/><lang xml:lang=\"zh-CN\"><prosody rate=\"-28%\" pitch=\"-12%\" volume=\"-36%\">死了。</prosody></lang></mstts:express-as></voice></speak>",
+  "line": 7,
+  "version": "C",
+  "text": "丝雨……灯……死了。",
+  "mood": "flat, beaten, sad"
+ },
+ "7_C2": {
+  "engine": "Azure Speech",
+  "voice": "en-US-DerekMultilingualNeural",
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"en-US\"><voice name=\"en-US-DerekMultilingualNeural\"><mstts:silence type=\"Sentenceboundary-exact\" value=\"0ms\"/><mstts:silence type=\"Tailing-exact\" value=\"80ms\"/><mstts:express-as style=\"empathetic\" styledegree=\"2\"><lang xml:lang=\"zh-CN\"><prosody rate=\"-16%\" pitch=\"-6%\" volume=\"-20%\">丝雨</prosody></lang><break time=\"750ms\"/><lang xml:lang=\"zh-CN\"><prosody rate=\"-24%\" pitch=\"-9%\" volume=\"-28%\">灯</prosody></lang><break time=\"850ms\"/><lang xml:lang=\"zh-CN\"><prosody rate=\"-28%\" pitch=\"-12%\" volume=\"-36%\">死了。</prosody></lang></mstts:express-as></voice></speak>",
+  "line": 7,
+  "version": "C2",
+  "text": "丝雨……灯……死了。",
+  "mood": "flat, beaten, sad"
+ },
+ "7_D": {
+  "engine": "ElevenLabs",
+  "endpoint": "POST https://api.elevenlabs.io/v1/text-to-speech/TX3LPaxmHKxFdv7VOQHJ/with-timestamps?output_format=mp3_44100_128",
+  "voice": "Liam - Energetic, Social Media Creator (premade, young American male)",
+  "request": {
+   "text": "[flat, defeated] 丝雨……[sad] 灯……死了。",
+   "model_id": "eleven_v3",
+   "voice_settings": {
+    "stability": 0.5
+   }
+  },
+  "credits": "33",
+  "line": 7,
+  "version": "D",
+  "text": "丝雨……灯……死了。",
+  "mood": "flat, beaten, sad"
+ },
+ "7_D2": {
+  "engine": "ElevenLabs",
+  "endpoint": "POST https://api.elevenlabs.io/v1/text-to-speech/TX3LPaxmHKxFdv7VOQHJ/with-timestamps?output_format=mp3_44100_128",
+  "voice": "Liam - Energetic, Social Media Creator (premade, young American male)",
+  "request": {
+   "text": "[strong American accent] [flat, defeated] 丝雨……[sad] 灯……死了。",
+   "model_id": "eleven_v3",
+   "voice_settings": {
+    "stability": 0.5
+   }
+  },
+  "credits": "58",
+  "line": 7,
+  "version": "D2",
+  "text": "丝雨……灯……死了。",
+  "mood": "flat, beaten, sad"
+ },
+ "8_A": {
+  "engine": "Azure Speech",
+  "voice": "en-US-BrianMultilingualNeural",
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"en-US\"><voice name=\"en-US-BrianMultilingualNeural\"><lang xml:lang=\"en-US\"><prosody rate=\"+0%\">And here's your free hat back.</prosody></lang></voice></speak>",
+  "line": 8,
+  "version": "A",
+  "text": "And here's your free hat back.",
+  "mood": "cocky trash talk"
+ },
+ "8_B": {
+  "engine": "Azure Speech",
+  "voice": "en-US-BrianMultilingualNeural",
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"en-US\"><voice name=\"en-US-BrianMultilingualNeural\"><mstts:silence type=\"Sentenceboundary-exact\" value=\"0ms\"/><mstts:silence type=\"Tailing-exact\" value=\"80ms\"/><lang xml:lang=\"en-US\"><prosody rate=\"-4%\" pitch=\"+5%\">And here's your</prosody></lang><break time=\"220ms\"/><lang xml:lang=\"en-US\"><prosody rate=\"-6%\" pitch=\"+5%\" volume=\"+10%\"><prosody rate=\"-22%\"><emphasis level=\"strong\">free</emphasis></prosody> <prosody rate=\"-14%\">hat</prosody> back.</prosody></lang></voice></speak>",
+  "line": 8,
+  "version": "B",
+  "text": "And here's your free hat back.",
+  "mood": "cocky trash talk"
+ },
+ "8_C": {
+  "engine": "Azure Speech",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"en-US\"><voice name=\"en-US-AndrewMultilingualNeural\"><mstts:silence type=\"Sentenceboundary-exact\" value=\"0ms\"/><mstts:silence type=\"Tailing-exact\" value=\"80ms\"/><mstts:express-as style=\"excited\" styledegree=\"1\"><lang xml:lang=\"en-US\"><prosody rate=\"-4%\" pitch=\"+3%\">And here's your</prosody></lang><break time=\"220ms\"/><lang xml:lang=\"en-US\"><prosody rate=\"-6%\" pitch=\"+3%\" volume=\"+10%\"><prosody rate=\"-22%\"><emphasis level=\"strong\">free</emphasis></prosody> <prosody rate=\"-14%\">hat</prosody> back.</prosody></lang></mstts:express-as></voice></speak>",
+  "line": 8,
+  "version": "C",
+  "text": "And here's your free hat back.",
+  "mood": "cocky trash talk"
+ },
+ "8_C2": {
+  "engine": "Azure Speech",
+  "voice": "en-US-DerekMultilingualNeural",
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"en-US\"><voice name=\"en-US-DerekMultilingualNeural\"><mstts:silence type=\"Sentenceboundary-exact\" value=\"0ms\"/><mstts:silence type=\"Tailing-exact\" value=\"80ms\"/><mstts:express-as style=\"excited\" styledegree=\"1\"><lang xml:lang=\"en-US\"><prosody rate=\"-4%\" pitch=\"+3%\">And here's your</prosody></lang><break time=\"220ms\"/><lang xml:lang=\"en-US\"><prosody rate=\"-6%\" pitch=\"+3%\" volume=\"+10%\"><prosody rate=\"-22%\"><emphasis level=\"strong\">free</emphasis></prosody> <prosody rate=\"-14%\">hat</prosody> back.</prosody></lang></mstts:express-as></voice></speak>",
+  "line": 8,
+  "version": "C2",
+  "text": "And here's your free hat back.",
+  "mood": "cocky trash talk"
+ },
+ "8_D": {
+  "engine": "ElevenLabs",
+  "endpoint": "POST https://api.elevenlabs.io/v1/text-to-speech/TX3LPaxmHKxFdv7VOQHJ/with-timestamps?output_format=mp3_44100_128",
+  "voice": "Liam - Energetic, Social Media Creator (premade, young American male)",
+  "request": {
+   "text": "[cocky] [smug] And here's your free hat back.",
+   "model_id": "eleven_v3",
+   "voice_settings": {
+    "stability": 0.5
+   }
+  },
+  "credits": "45",
+  "line": 8,
+  "version": "D",
+  "text": "And here's your free hat back.",
+  "mood": "cocky trash talk"
+ },
+ "8_D2": {
+  "engine": "ElevenLabs",
+  "endpoint": "POST https://api.elevenlabs.io/v1/text-to-speech/TX3LPaxmHKxFdv7VOQHJ/with-timestamps?output_format=mp3_44100_128",
+  "voice": "Liam - Energetic, Social Media Creator (premade, young American male)",
+  "request": {
+   "text": "[cocky] [smug] And here's your free hat back.",
+   "model_id": "eleven_v3",
+   "voice_settings": {
+    "stability": 0.5
+   }
+  },
+  "credits": "45",
+  "line": 8,
+  "version": "D2",
+  "text": "And here's your free hat back.",
+  "mood": "cocky trash talk"
+ }
+}

@@ -77,6 +77,8 @@
 
 Rex Calloway speaks English, and his few Chinese words are terrible. For once Logan is the one correcting somebody.
 
+**v5 (Logan's note, Dec 27):** 丝雨 calling while Rex was still in the room was too much going on. Now Logan turns Rex down in English, Rex leaves, and then Logan calls 丝雨 and they talk. Rows marked [v5] changed.
+
 | # | Who | Chinese | Pinyin | English | Picture |
 |---|---|---|---|---|---|
 | 1 | SFX | (灯管的嗡嗡声) | — | (buzzing light) | Night. The hallway outside Logan's apartment, one flickering light. Logan trudges up in the black hoodie and grey cap, a noodle stuck to the cap, backpack with the Lantern puck glowing faintly. |
@@ -97,14 +99,15 @@ Rex Calloway speaks English, and his few Chinese words are terrible. For once Lo
 | 15 | Rex (EN) | 还有一顶帽子。 | — | "AND a hat." | Points at the cap. |
 | 15a | Rex (EN) | 小子，你在一个脚臭味的拳馆里赢了一个叫阿彪的。一千两百块，比你现在值的多。 | — | "Kid, you beat a guy named A-Biao in a gym that smells like feet. Twelve hundred bucks is more than your ass is worth." | **[voice]** Stay on Rex in the chair; cut to Logan's face for the second half. |
 | 16 | SFX | (扫描声) | — | (scan) | The Lantern scans Rex: gold wireframe over his grin. HUD: 预测：先笑 · 然后威胁 · 97% ("prediction: smile first, then threaten"). |
-| 17 | SFX | (手机响) | — | (phone rings) | Logan's phone: 丝雨. He answers on speaker without taking his eyes off Rex. |
-| 18 | 丝雨 | 你打开了吗？里面是什么？ | Nǐ dǎkāi le ma? Lǐmiàn shì shénme? | Did you open it? What's inside? | Her voice from the phone (phone filter). Insert of the phone on the desk: 刘丝雨 · 免提. |
-| 19 | 安守仁 | 他想买我们的公司。我……我不买！ | Tā xiǎng mǎi wǒmen de gōngsī. Wǒ… wǒ bù mǎi! | He wants to buy our company. I… I'm not BUYING! | Standing tall, finger pointed at Rex. Wrong tone. |
-| 20 | 丝雨 | 是"不卖"！四声！ | Shì "bú mài"! Sì shēng! | It's "bú MÀI"! Fourth tone! | From the speaker, instantly. CARD: 卖 mài (4th tone) = to sell ✓ / 买 mǎi (3rd tone) = to buy ✗. |
-| 21 | 安守仁 | 不卖！ | Bú mài! | Not for sale! | Same pose, said again, correctly. |
+| 17 | 安守仁 (EN) | 不卖。 | — | "It's not for sale." | **[v5]** Logan looking up from the cheque at Rex (existing drawing). No phone call while Rex is in the room. |
 | 22 | Rex (EN) | 每个人都会卖的，小子。聪明人趁十根手指都还在的时候卖。你有时间，到星期五。 | — | "Everybody sells, kid. The smart ones do it while they've still got all ten fingers. You've got till Friday." | The grin is gone. He stands; the chair squeaks. The Lantern HUD ticks: 威胁 ✓. |
 | 23 | Rex (EN) | 帽子你留着。 | — | "Keep the hat." | In the doorway, back to camera. He leaves. Down the hall, 胖哥 and 瘦哥 peek around the corner and fall in behind him; 胖哥 draws a thumb across his throat at Logan, 瘦哥 slaps his hand down. **[new]** if the existing hallway drawing can't take the gesture. |
-| 24 | 丝雨 | 守仁？谁在你家？！ | Shǒurén? Shéi zài nǐ jiā?! | Shouren? Who's in your apartment?! | Phone on the desk next to the cheque. |
+| 23a | SFX | (拨号声) | — | (dial tone, ringing) | **[v5]** Rex is gone. Logan alone at the desk; insert of his phone next to the cheque: 刘丝雨 · 呼叫中, then 通话中 · 免提. HE calls HER. |
+| 18 | 丝雨 | 你打开了吗？里面是什么？ | Nǐ dǎkāi le ma? Lǐmiàn shì shénme? | Did you open it? What's inside? | Her voice from the phone (phone filter), answering on the first ring. |
+| 19 | 安守仁 | Rex Calloway刚才在我家。他想买我们的公司。我说：我不买！ | Rex Calloway gāngcái zài wǒ jiā. Tā xiǎng mǎi wǒmen de gōngsī. Wǒ shuō: wǒ bù mǎi! | Rex Calloway was just in my apartment. He wants to buy our company. I said: I'm not BUYING! | **[v5]** He acts it out for her: standing tall, finger pointed at the empty doorway (the existing pointing drawing). Wrong tone. |
+| 20 | 丝雨 | 是"不卖"！四声！ | Shì "bú mài"! Sì shēng! | It's "bú MÀI"! Fourth tone! | From the speaker, instantly. CARD: 卖 mài (4th tone) = to sell ✓ / 买 mǎi (3rd tone) = to buy ✗. |
+| 21 | 安守仁 | 不卖！……没事，我跟他说的是英文。 | Bú mài! …Méi shì, wǒ gēn tā shuō de shì Yīngwén. | Not for sale! …It's fine, I said it to him in English. | **[v5]** Same pose, said again, correctly, then a small shrug. |
+| 24 | 丝雨 | 等一下。Rex Calloway去你家了？！ | Děng yíxià. Rex Calloway qù nǐ jiā le?! | Wait. Rex Calloway came to your APARTMENT?! | **[v5]** Phone on the desk next to the cheque. |
 | 25 | 安守仁 | 丝雨……我觉得……我们有麻烦了。 | Sīyǔ… wǒ juéde… wǒmen yǒu máfan le. | Siyu… I think… we're in trouble. | He takes the cap off and looks at it. Lantern HUD: 预测：麻烦 · 100%. CARD: 麻烦 máfan = trouble. |
 | 25a | 丝雨 | 那不叫麻烦。那叫完蛋了。 | Nà bú jiào máfan. Nà jiào wándàn le. | That's not "trouble". That's "screwed". | **[voice]** The phone on the desk next to the cheque. CARD: 完蛋 wándàn = done for, screwed. Hard cut. |
 

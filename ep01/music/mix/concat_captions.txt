@@ -9,4 +9,4 @@ duration 85.000000
 file '/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene5/scene5.mp4'
 duration 71.125000
 file '/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene6/scene6.mp4'
-duration 78.458333
+duration 78.416667
