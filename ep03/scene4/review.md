@@ -147,3 +147,85 @@ Prompts for the drawings in use: `prompts/back_take_t3.txt` (back take), `prompt
 ## Rebuild
 
 `tts.mjs` → `prep_audio.py` → `times.py` → `mkjobs4.py <name> <keys>` + `img.py jobs_<name>.json` → `prep_crops.py`, `mkjobs4.py e lcl_open`, `img.py`, `prep_patches.py` → `audio.py audio/scene4.wav` → `subs.py scene4.subs.json` → `render.py <video>` (under the shared render lock) → mux `audio/scene4.wav` → `captions.py` → `qc_frames.py scene4.mp4 fin`. Camera values are in `scripts/cams.py`. Pose guides: `blender -b -P poseref/scripts/build.py`. Python is the temp venv used by the other scenes; temp files go to this session's scratch folder.
+
+---
+
+# v2 (Dec 28 rework after the owner's notes)
+
+Notes answered: the fight was too quiet and under-animated; the rear naked chokes were bad and must be grounded in real technique with a handful of candidates; then, on the candidate sheet, "H is probably best but still not great, hand is coming from the wrong angle, the hand should be horizontal because it's coming across from the left."
+
+## Files
+
+- `scene4.mp4` (captions), `scene4.clean.mp4`, `scene4.subs.json`: v2, 54.9 s (v1 was 49.1 s). v1 kept as `scene4.v1.mp4`, `scene4.v1.clean.mp4`, `scene4.v1.subs.json`; v1 scripts as `scripts/*.bak_v1`; v1 audio in `audio/v1/`; replaced drawings in `gen/v1_replaced/`.
+- `technique.md`: the technique sheet every grappling drawing was judged against.
+- `qc/candidates_rnc.jpg`, `qc/candidates_backtake.jpg`, `qc/candidates_armdrag.jpg`: every candidate, labelled, picks in green. All candidates are kept in `gen/cand/`.
+- `audio/scene4.wav`, `audio/scene4.sfx_dialogue.wav` (music-free stem), `audio/scene4.music.wav`, `audio/scene4.report.json`.
+- `qc/v2fin_*.jpg`: contact sheets cut from the final file.
+
+## Technique (short form; the full sheet is technique.md)
+
+- Arm drag: level change first (knees bend, head below his arm), two hands on one arm (wrist and triceps), pull it across and step behind.
+- Back: seatbelt, Logan's right arm over 大山's right shoulder, left arm under the left armpit, hands locked on the chest, hooks in and NOT crossed, Logan's head on 大山's LEFT.
+- Rear naked choke: right arm strangles with the elbow under the chin on the centre line; right hand on his own left biceps; left forearm folded HORIZONTAL behind the head, hand flat on the back of the skull, fingers pointing ACROSS toward 大山's right ear, never up; Logan's head tight on 大山's left. Defence drawn: chin tuck and two hands on the forearm.
+
+## Picks, and where each still falls short
+
+| Hold | Pick | Why | Still wrong |
+|---|---|---|---|
+| Arm drag | C | Only one with a real level change and two hands on one arm | The chalk puff is on the wrong hand; Logan ends beside him more than behind him |
+| Back take, main | D | Seatbelt reads (over/under), hooks in and uncrossed, head on the correct side | The seatbelt sits low and wide on the chest |
+| Back take, climb beat | C | Shows the climb from behind | Logan's hands are hidden |
+| Back take, struggle beat | B | Same hold, 大山 fighting the hands | Close to D, so it reads as a held pose with a shake |
+| Choke, wide lock | C | Elbow under the chin, two-on-one defence, hooks visible | The support hand is only a fingertip glimpse behind the ear |
+| Choke, front close | G | Elbow V on the centre line under the chin | Support hand is four fingertips behind 大山's right ear; the grip on his own biceps is partly covered by 大山's hand |
+| Choke, side | J (replaced H) | Support hand lies horizontal at ear height, fingers pointing across to the near ear, Logan's forehead pressed on the back of it | The fingertips overlap the ear instead of stopping behind it; the wrist runs into the black of the other sleeve so the second forearm is not separately readable; the nosebleed is hidden |
+
+How the support hand is drawn in each choke shot of the final cut:
+
+- Lock, wide (30.1 s, C): a small glimpse of fingertips behind 大山's right ear. Not upright, but too small to teach anything.
+- Front close and front squeeze (31.6 s and 42.1 s, G): four fingertips stacked behind his right ear, which is what a flat hand arriving across from the other side looks like from the front. No palm or forearm visible.
+- Side and side squeeze (33.4 s and 43.2 s, J): hand horizontal, back of the hand to camera, four fingers side by side pointing to the right of the picture onto the near ear, forehead on the hand. This replaces H's upright hand.
+- Knees (45.1 s, knees_B, replaces v1 `knees.png`): v1 had both hands clasped at the collar (no figure-four at all). Now the arm is a V under the chin, Logan's hand grips his own sleeve, and fingertips show behind 大山's right ear.
+- 大山's face close-ups, the hands insert, the fall and the wide shot show no support hand.
+
+Mannequin: `poseref/scripts/poses.py` `_rnc2` now puts the support elbow out to Logan's left and the forearm level behind the head with the hand pointing across. On the mannequin the bar sits at nape height, a little lower than the sheet asks. Mannequin renders were attached as pose references for candidates rnc_D, rnc_E/E2, drag_B and back_D (back_D is the main back-take pick); the other picks came from text and edits of earlier tries. No photo of a real person was sent to the image model or saved in the repo.
+
+## Intensity
+
+- Shots: 17 in 49.1 s before; 34 in 54.9 s now. Fight section (windup to the wide shot): 12 shots averaging about 2.96 s before; 29 shots averaging 1.44 s now.
+- New drawings: duck under the slap, 大山's eyes, climb, hooks insert, grip insert, stagger, feet, run-up to the pillar, Logan gritting through the slam, hand fight, arm sliding under the chin, wide lock, front lock, side lock.
+- The choke is now a sequence: hand fight, arm slides under the chin with the forehead pulled back, lock, squeeze.
+- Code effects: two-frame whip blurs on the duck and drag, black-and-white impact frames on the back take, the pillar, the lock and the fall, radial burst on the pillar, camera shake, speed bands in the run, concrete chips and dust, a zoom pulse on the squeezes. Whole-frame moves and rigid cutouts only; no warps.
+- Cards stay up across cuts: 拿背 2.55 s, 裸绞 3.05 s. Counter second row up 2.9 s.
+- Sound: percussion from the first exchange, accelerating into the duck, full drive with brass hits through drag, back take and stagger, dead stop on the pillar, half-time build through the hand fight, drive a tone higher on the lock, one dying low note under 大山's line, nothing under Logan's line, soft theme after. Added effort sounds (synthesised, no voice text), cloth, shoe squeaks, heavy steps, body and pillar impacts, heartbeat.
+
+## Departures
+
+- Opening insert uses scene 3's crushed disc as a cutout on this scene's floor (`gen/disc_v2.png`).
+- The knees drawing was replaced so the grip matches the lock.
+- Script lines, cards and the counter are unchanged.
+
+## Weak spots
+
+- Side choke J: see the table. It answers the note about the hand's direction but is not a clean textbook picture.
+- Run-up to the pillar: he still reads a little as walking forward rather than driving backwards.
+- 大山's eyes insert: pupils slightly walleyed; the drawing came with baked letterbox bars, so it is framed inside them.
+- Arm-slide drawing: a brown fur-like patch at 大山's shoulder on the right (Logan's hair, badly placed).
+- Opening disc is soft (enlarged cutout).
+- Stagger and main back take are near-identical drawings.
+- Front squeeze and side squeeze reuse the lock drawings with a red flush and a zoom pulse.
+- Logan's bruise and nosebleed are hidden in the side choke; the left-cheek handprint is hidden wherever his left cheek is against 大山.
+
+## Sound (measured; I cannot hear)
+
+Integrated -16.1 LUFS, true peak -1.8 dBFS, loudness range 9.3 LU. Dialogue and effects over music at each line: line 1 24.8 dB, 大山's line 25.1 dB, Logan's last line has no music under it. Speech-to-text on the music-free stem: line 1 correct except "Siyu" heard as "seal"; 我 / 不 / 认 heard (认 as its homophone 任); "认输 这次我听懂了" correct.
+
+Listen for: whether the drums feel driving or just busy from 9 s to 24 s; the dead stop at the pillar hit (24.0 s); whether the synthesised grunts sound like effort or like noise bursts; the heartbeat between 大山's syllables (35.3 to 38.1 s); the silence under "认输？这次我听懂了" (38.7 s); whether the music re-entry at the counter feels like a release; the body fall at 47.3 s.
+
+## Image spend
+
+v2: US$2.758 logged of the US$4.50 cap, 28 paid calls (one more was refused by the input filter at no charge). One call for candidate J hung for over 20 minutes and was killed and re-sent; if the service billed the hung call it is not in the log (about US$0.10 at most).
+
+## Rebuild
+
+`scripts/mkjobs_v2.py <name> <keys>` then `scripts/img.py scripts/jobs_<name>.json` for drawings; `scripts/audio.py` for sound; `scripts/full_v2.sh <tag>` renders under the shared lock, muxes, burns captions and writes the `qc/v2fin_*` sheets.

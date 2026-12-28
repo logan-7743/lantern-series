@@ -126,3 +126,54 @@ def _rnc():
     return dict(A=A, B=B, cams=cams, contacts=contacts)
 
 POSES = {'arm_drag': _arm_drag, 'back_take': _back_take, 'rnc': _rnc}
+
+
+# ================================================================== v2 (Dec 28 rework, see ../../technique.md)
+def _rnc2():
+    """Rear naked choke per technique.md: RIGHT arm strangles, elbow under the chin on the centre line, right hand on his own LEFT biceps, LEFT palm on the
+    back of the skull (occiput, not the crown), Logan's head on Da Shan's LEFT side over his own choking hand.  Da Shan defends: both hands pull on the forearm."""
+    import rig
+    A, B, contacts = _on_back('rnc')
+    A['neck_dir'] = V(0.35, 0.55, 1); A['head_up'] = V(0.15, 0.25, 1); A['head_fwd'] = V(1, -0.1, -0.05)
+    tb = rig.Body('t', COLORS['B'], B); jb = tb.j
+    nb = jb['neck_base']; hb = jb['head_base']; nmid = (nb + hb) / 2 + V(0, 0, 0.03)
+    hc_b = hb + tb.hframe[0] * 0.115 * BS
+    occ = hc_b - tb.hframe[1] * 0.11 * BB + V(0, 0.0, -0.03)
+    A['arm_L']['wrist_at'] = occ + V(-0.03, 0.08, -0.05)
+    # owner's note (Dec 28): the support forearm lies HORIZONTAL behind the head, elbow out to Logan's left at ear height, hand flat, fingers pointing ACROSS
+    # toward Da Shan's right ear (-y), never up.
+    A['arm_L']['elbow_at'] = occ + V(-0.16, 0.24, -0.16)
+    A['arm_L']['hand_dir'] = V(0.05, -1, 0.03)
+    A['arm_L'].pop('elbow', None)
+    # the defence: two hands on the strangling forearm, pulling it down off the neck
+    B['arm_L'] = dict(elbow_at=jb['shoulder_L'] + V(0.30, 0.16, -0.26), wrist_at=nmid + V(0.16, 0.14, -0.06), hand_dir=V(-0.6, -0.5, 0.6), palm=V(-1, 0, 0), style='fist')
+    B['arm_R'] = dict(elbow_at=jb['shoulder_R'] + V(0.32, -0.10, -0.28), wrist_at=nmid + V(0.20, 0.02, -0.08), hand_dir=V(-0.6, 0.4, 0.7), palm=V(-1, 0, 0), style='fist')
+    c = (0.0, 0, 1.5)
+    cams = [cam('front34', (3.2, -1.3, 1.9), c, 45), cam('side_supp', (0.2, 3.4, 1.85), (0.0, 0, 1.6), 50), cam('rear_supp', (-2.2, 2.4, 2.1), (0.0, 0, 1.65), 50),
+            cam('close_front', (1.9, -0.6, 1.95), (0.0, 0.0, 1.72), 45, fit=False),
+            cam('side_right', (0.5, -3.4, 1.9), (0.0, 0, 1.6), 50)]
+    return dict(A=A, B=B, cams=cams, contacts=contacts + [('B.hand_L', 'A.forearm_R'), ('B.hand_R', 'A.forearm_R')])
+
+def _arm_drag2():
+    """Arm drag with a visible level change: Logan's hips and head have dropped under the swinging arm; his RIGHT hand cups the back of the triceps and
+    pulls it across, his LEFT arm already reaches round the back of the waist, his outside (left) foot has stepped behind Da Shan's right heel."""
+    import rig
+    d = _arm_drag(); B = d['B']
+    tb = rig.Body('t', COLORS['B'], B); jb = tb.j
+    up = jb['elbow_R'] - jb['shoulder_R']; out = V(0.25, -1, -0.15).normalized()
+    h2 = jb['shoulder_R'] + up * 0.78 + out * 0.085
+    A = dict(
+        pelvis=V(-0.22, -0.58, 0.70), pelvis_up=V(0.10, 0.30, 1), pelvis_fwd=V(0.45, 1, 0),
+        chest_up=V(0.20, 0.55, 1), chest_fwd=V(0.45, 1, -0.5),
+        neck_dir=V(0.2, 0.55, 1), head_up=V(0.1, 0.3, 1), head_fwd=V(0.6, 1, 0.1),
+        sh_off={'R': (0, 0, -0.04)},
+        leg_L=dict(ankle=V(-0.62, -0.30, 0.07), knee=V(-0.52, -0.22, 0.46), toe_dir=V(0.6, 1, 0)),
+        leg_R=dict(ankle=V(0.10, -0.95, 0.07), knee=V(0.22, -0.66, 0.44), toe_dir=V(0.5, 1, 0)),
+        arm_R=dict(wrist=h2 + out * 0.03, elbow=h2 + V(0.05, -0.30, -0.30), hand_dir=V(0.1, 0.6, 1), palm=-out),
+        arm_L=dict(wrist=jb['pelvis'] + V(-0.24, 0.10, 0.10), elbow=jb['pelvis'] + V(-0.38, -0.28, 0.16), hand_dir=V(0.2, 1, 0), palm=V(1, 0, 0)),
+    )
+    c = (0.0, -0.3, 1.05)
+    cams = [cam('front', (4.2, -0.9, 1.35), c, 40), cam('front_right', (3.4, -2.6, 1.45), c, 40), cam('side_right', (0.3, -4.4, 1.2), c, 40)]
+    return dict(A=A, B=B, cams=cams, contacts=[('A.hand_R', 'B.upper_arm_R')])
+
+POSES.update({'rnc2': _rnc2, 'arm_drag2': _arm_drag2})

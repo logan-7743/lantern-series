@@ -314,46 +314,92 @@ for d_, g_ in ((0.07, 0.10), (0.13, 0.06), (0.21, 0.03)):
 SPOKEN = np.interp(tt, [L['07'] - 0.1, L['07'], T_END], [0, 1, 1]).astype(np.float32)     # not on the inner voice
 voice = voice + onepole(rv, 3000) * SPOKEN
 
-# ---------------------------------------------------------------- ambience: the garage after the alarm has stopped: dim and still
+# ================================================================ v2 (Dec 28): fight foley.  Effort sounds are synthesised here; nothing non-verbal goes to the voice service.
+def grunt(t0, f0=118, d=0.22, g=0.07, pan=0.0, strain=0.0):
+    """a short closed-mouth effort sound: a falling glottal pulse train through two low formants plus a puff of breath (not a word, no vowel glide)."""
+    n, t = tq(d); f = f0 * (1.08 - 0.22 * t / d) * (1 + 0.02 * np.sin(2 * np.pi * 31 * t))
+    ph = np.cumsum(f) / SR; pulses = (np.diff(np.floor(ph), prepend=0) > 0).astype(np.float32)
+    src = lfilter([1], [1, -0.985], pulses) + noise(n) * (0.02 + 0.05 * strain)
+    y = bp(src, 380, 760) + 0.45 * bp(src, 950, 1350) + 0.12 * bp(noise(n), 1500, 4200) * np.exp(-t * 14)
+    y = y * np.minimum(t / 0.012, 1) * np.exp(-np.maximum(t - d * 0.35, 0) / (d * 0.3))
+    add((y / max(1e-6, np.abs(y).max()) * g).astype(np.float32), t0, 1, pan)
+def strain(t0, d=1.0, g=0.03, pan=0.0, f=46):
+    """held effort through the teeth: a slow irregular creak plus hissed air."""
+    fry(t0, d, g, f); n, t = tq(d); add(bp(noise(n), 2200, 6500) * np.sin(np.pi * t / d) ** 0.6 * g * 0.5, t0, 1, pan)
+def shoe(t0, g=0.05, pan=0.0, up=True):
+    """rubber sole on painted concrete: a short pitched chirp with a gritty edge."""
+    n, t = tq(0.13); f = (1500 + 900 * t / 0.13) if up else (2300 - 900 * t / 0.13)
+    y = np.tanh(np.sin(2 * np.pi * np.cumsum(f) / SR) * 2.5) * np.sin(np.pi * t / 0.13) ** 0.7 * (0.7 + 0.3 * np.sin(2 * np.pi * 140 * t))
+    add((bp(y.astype(np.float32), 900, 5200) * g).astype(np.float32), t0, 1, pan)
+def bigstep(t0, g=1.0, pan=0.0): step(t0, 0.16 * g, pan, 80); thud(t0, 0.5 * g, pan); scuff(t0 + 0.04, 0.05 * g, pan)
+def grip(t0, g=0.06, pan=0.0): cloth(t0, 0.16, g, pan); tok(t0 + 0.03, g * 0.6, 240, pan)      # a hand clamping on cloth
+
+# ---------------------------------------------------------------- ambience: the garage after the alarm has stopped
 room = onepole(noise(N), 90) * 0.045 + bp(noise(N), 200, 900) * 0.0024 + hp(sum(np.sin(2 * np.pi * 100 * k * tt + k) / k for k in (1, 2, 3, 5)).astype(np.float32), 150) * 0.0011
 add((room * np.clip(tt / 0.4, 0, 1)).astype(np.float32), 0, 1, 0)
-for d_ in (1.9, 5.2, 10.6, 16.4, 23.9, 27.6, 33.2, 40.2, 44.1, 47.9): drip(d_, 0.014, 0.5)
+for d_ in (1.9, 5.2, WIDE0 + 1.6, WIDE0 + 3.5): drip(d_, 0.014, 0.5)
 
-# ---------------------------------------------------------------- cue sheet (no music until row 8: room tone, breathing, cloth, impacts)
-tok(DISC0 + 0.25, 0.03, 900, 0.0); clink(DISC0 + 0.3, 0.012, 0.0)                                 # the flat disc settles on the concrete
-crunch(PHONE0 + 0.1, 0.5, 0.1); clink(PHONE0 + 0.22, 0.012, 0.2)                                    # a crumb of glass
-cloth(WIPE0 + 0.15, 0.4, 0.04, 0.0); sniff(WIPE0 + 0.75, 1.0, 0.16, 0.0); breath(WIPE0 + 1.2, 0.7, 0.05, True)       # he wipes his mouth, sniffs, breathes out
-cloth(STANCE0 - 0.12, 0.3, 0.05); scuff(STANCE0 + 0.05, 0.07, 0.2); scuff(STANCE0 + 0.4, 0.05, 0.3); breath(STANCE0 + 1.5, 0.6, 0.04, True)
-slowwind(WIND0 + 0.1, PALM0 - WIND0 - 0.1, 0.07); cloth(WIND0 + 0.3, 0.9, 0.035, -0.3)               # 2: slow-motion wind as the arm goes back
-heartbeat(EYES0 + 0.15, 1, 0.16)
-slowwind(PALM0, DRAG0 - PALM0, 0.12)
-whoosh(DRAG0 - 0.22, 0.5, 0.2, 250, 5000, 0.0); whoosh(DRAG0 - 0.05, 0.3, 0.14, 1200, 9000, 0.4)     # 3: the slap goes past (hits nothing)
-scuff(DRAG0 + 0.08, 0.08, -0.3); cloth(DRAG0 + 0.15, 0.25, 0.07, -0.2); thud(DRAG0 + 0.2, 0.5, -0.2)   # he ducks under; two hands land on the sleeve
-breath(DRAG0 + 0.9, 0.5, 0.05, True, -0.2)
-cloth(BACK0 - 0.1, 0.35, 0.09); thud(BACK0 + 0.03, 0.8, 0.0); scuff(BACK0 + 0.2, 0.07, 0.1)           # 4: he lands on the back
-pop(CARDB, 0.06, -0.4)
-cloth(BACK0 + 1.3, 0.5, 0.05, 0.1); breath(BACK0 + 1.7, 0.5, 0.05, True)
-for i, st_ in enumerate((RUN0 + 0.05, RUN0 + 0.36, RUN0 + 0.62, RUN0 + 0.82)): step(st_, 0.14 + 0.05 * i, 0.3 - 0.2 * i, 85); thud(st_, 0.35 + 0.12 * i, 0.3 - 0.2 * i)   # he runs backwards
-whoosh(SLAM0 - 0.28, 0.3, 0.16, 200, 3000, -0.3)
-bodyslam(SLAM0, 0.8, -0.2); crack(SLAM0 + 0.03, 0.34, -0.3); crack(SLAM0 + 0.32, 0.14, -0.4)       # 5: the pillar
-for i in range(7): crunch(SLAM0 + 0.5 + i * 0.13 + rng.uniform(0, 0.05), 0.7 - 0.07 * i, -0.4 + 0.1 * rng.uniform(-1, 1))
-breath(SLAM0 + 0.2, 0.45, 0.11, True, -0.2, 400, 2200); breath(SLAM0 + 1.5, 0.5, 0.05, False, -0.2); breath(SLAM0 + 2.1, 0.6, 0.05, True, -0.2)
-cloth(RNC0 - 0.05, 0.5, 0.08); cloth(RNC0 + 0.6, 0.7, 0.05); thud(RNC0 + 0.05, 0.4, 0.0)               # 6: the arm goes round the neck and locks
-pop(CARDR, 0.06, -0.4)
-cloth(RNC0 + 2.2, 0.8, 0.04); scuff(RNC0 + 1.6, 0.06, 0.3); scuff(RNC0 + 2.5, 0.05, -0.3)            # the giant staggering
-heartbeat(FACE0 + 0.1, 1, 0.14); heartbeat(FACE0 + 1.45, 1, 0.12); heartbeat(FACE0 + 3.0, 1, 0.1)    # 7: his pulse, slowing
-fry(L['07'] + 0.38, 0.5, 0.03); fry(L['07'] + 1.4, 0.5, 0.03); fry(L['07'] + 2.45, 0.7, 0.035, 30)
+# ---------------------------------------------------------------- cue sheet
+tok(DISC0 + 0.25, 0.03, 900, 0.0); clink(DISC0 + 0.3, 0.012, 0.0)                                 # the flat disc on the concrete
+crunch(PHONE0 + 0.1, 0.5, 0.1); clink(PHONE0 + 0.22, 0.012, 0.2)
+cloth(WIPE0 + 0.15, 0.4, 0.04, 0.0); sniff(WIPE0 + 0.75, 1.0, 0.16, 0.0); breath(WIPE0 + 1.2, 0.7, 0.05, True)
+cloth(STANCE0 - 0.12, 0.3, 0.05); shoe(STANCE0 + 0.05, 0.035, 0.2); scuff(STANCE0 + 0.4, 0.05, 0.3); breath(STANCE0 + 1.3, 0.6, 0.05, True)
+# 2: the wind-up
+slowwind(WIND0 + 0.1, PALM0 - WIND0 - 0.1, 0.07); cloth(WIND0 + 0.3, 0.9, 0.04, -0.3); bigstep(WIND0 + 0.5, 0.7, -0.3)
+heartbeat(EYES0 + 0.1, 1, 0.16); breath(EYES0 + 0.45, 0.4, 0.05, False)
+slowwind(PALM0, DUCK0 - PALM0, 0.13)
+# level change + arm drag
+whoosh(DUCK0 - 0.2, 0.55, 0.24, 220, 5000, 0.0); whoosh(DUCK0 + 0.0, 0.3, 0.16, 1200, 9000, 0.4)       # the slap goes over his head
+shoe(DUCK0 + 0.06, 0.06, -0.2); cloth(DUCK0 + 0.1, 0.25, 0.07, -0.2); grunt(DUCK0 + 0.3, 124, 0.16, 0.05, -0.1)
+shoe(DRAG0 - 0.08, 0.06, -0.3, False); grip(DRAG0 + 0.02, 0.09, -0.2); thud(DRAG0 + 0.05, 0.7, -0.2); whoosh(DRAG0 + 0.05, 0.3, 0.1, 400, 4000, -0.3)
+grunt(DRAG0 + 0.3, 120, 0.22, 0.07, -0.2, 0.3); bigstep(DRAG0 + 0.55, 0.8, 0.2); scuff(DRAG0 + 1.0, 0.07, -0.3); shoe(DRAG0 + 1.25, 0.05, -0.3)
+hit(DEYES0, 0.14, 150)                                                                                # his eyes
+# climbing on
+whoosh(CLIMB0 - 0.12, 0.3, 0.14, 300, 4000, 0.0); cloth(CLIMB0, 0.4, 0.1); thud(CLIMB0 + 0.08, 0.9, 0.0); grunt(CLIMB0 + 0.15, 82, 0.3, 0.08, 0.15, 0.2)
+shoe(CLIMB0 + 0.45, 0.05, 0.2); cloth(CLIMB0 + 0.6, 0.4, 0.07, -0.1); bigstep(CLIMB0 + 0.8, 0.8, 0.2)
+# 4: back take, hooks, grip fight
+thud(BACK0, 0.9, 0.0); grip(BACK0 + 0.03, 0.1, 0.0); pop(CARDB, 0.06, -0.4)
+breath(BACK0 + 0.5, 0.35, 0.07, False, 0.2); breath(BACK0 + 0.95, 0.4, 0.07, True, 0.2); bigstep(BACK0 + 1.2, 0.7, -0.2)
+cloth(HOOK0 - 0.05, 0.3, 0.1, -0.2); thud(HOOK0 + 0.05, 0.5, -0.3); thud(HOOK0 + 0.3, 0.5, 0.3); cloth(HOOK0 + 0.3, 0.25, 0.08, 0.3)      # two heels dig in
+grip(GRIP0, 0.12, 0.0); grunt(GRIP0 + 0.1, 80, 0.3, 0.09, 0.1, 0.5); cloth(GRIP0 + 0.5, 0.3, 0.09); grip(GRIP0 + 0.55, 0.12, 0.0); grunt(GRIP0 + 0.62, 122, 0.2, 0.06, -0.1, 0.6)
+for i, st_ in enumerate((STAG0, STAG0 + 0.45, STAG0 + 0.85)): bigstep(st_, 0.8 + 0.1 * i, 0.3 - 0.3 * i)
+grunt(STAG0 + 0.2, 78, 0.35, 0.09, 0.1, 0.6); cloth(STAG0 + 0.3, 0.7, 0.07); breath(STAG0 + 0.7, 0.3, 0.07, False, -0.1); shoe(STAG0 + 1.05, 0.05, 0.2)
+# the run
+for i, st_ in enumerate((FEET0 + 0.02, FEET0 + 0.24, FEET0 + 0.46, RUN0 + 0.02, RUN0 + 0.3, RUN0 + 0.55, RUN0 + 0.78)):
+    bigstep(st_, 0.8 + 0.09 * i, 0.5 - 0.15 * i); crunch(st_ + 0.03, 0.3, 0.3 - 0.1 * i)
+breath(RUN0 + 0.25, 0.35, 0.08, False, -0.2)                                                           # Logan sees it coming
+whoosh(SLAM0 - 0.3, 0.32, 0.2, 200, 3000, -0.3)
+# 5: the pillar
+bodyslam(SLAM0, 1.0, -0.2); crack(SLAM0 + 0.03, 0.4, -0.3); boom(SLAM0 + 0.02, 0.3, 48); crack(SLAM0 + 0.35, 0.16, -0.4)
+for i in range(8): crunch(SLAM0 + 0.45 + i * 0.12 + rng.uniform(0, 0.05), 0.7 - 0.06 * i, -0.4 + 0.1 * rng.uniform(-1, 1))
+breath(SLAM0 + 0.16, 0.5, 0.13, True, -0.2, 400, 2200)                                                 # the air goes out of him
+strain(GRIT0 + 0.05, 1.0, 0.035, 0.0); breath(GRIT0 + 0.15, 0.3, 0.07, False); breath(GRIT0 + 0.6, 0.45, 0.08, True)
+# 6: hand fight -> slide -> lock
+for i, st_ in enumerate((FIGHT0, FIGHT0 + 0.6, FIGHT0 + 1.15)): grip(st_, 0.11, 0.2 - 0.2 * i); cloth(st_ + 0.1, 0.3, 0.07)
+grunt(FIGHT0 + 0.25, 80, 0.3, 0.08, 0.1, 0.5); grunt(FIGHT0 + 0.85, 124, 0.2, 0.06, -0.1, 0.6); bigstep(FIGHT0 + 1.4, 0.6, 0.2)
+cloth(SLIDE0 - 0.05, 0.45, 0.1, -0.1); whoosh(SLIDE0, 0.25, 0.1, 800, 6000, -0.2); grunt(SLIDE0 + 0.2, 76, 0.4, 0.08, 0.1, 0.8); cloth(SLIDE0 + 0.7, 0.5, 0.08)
+thud(LOCK0, 0.8, 0.0); grip(LOCK0 + 0.02, 0.13, 0.0); hit(LOCK0 + 0.01, 0.16, 96); pop(CARDR, 0.06, -0.4)
+strain(LOCK0 + 0.3, 1.1, 0.03, 0.0); bigstep(LOCK0 + 0.7, 0.6, -0.2); bigstep(LOCK0 + 1.2, 0.6, 0.3)
+heartbeat(RNC0 + 0.05, 2, 0.13); cloth(RNC0 + 0.3, 0.8, 0.06); strain(RNC0 + 0.5, 1.2, 0.03, 0.0); shoe(RNC0 + 1.1, 0.04, 0.3)
+heartbeat(RNCS0 + 0.1, 2, 0.15); strain(RNCS0 + 0.2, 1.1, 0.03, -0.1); bigstep(RNCS0 + 0.9, 0.5, 0.2)
+# 7: near-silence: his pulse, slowing
+heartbeat(L['07'] - 0.35, 1, 0.13); heartbeat(L['07'] + 1.55, 1, 0.12); heartbeat(L['07'] + 2.6, 1, 0.11)       # between his syllables, never on them
+fry(L['07'] + 0.38, 0.5, 0.03); fry(L['07'] + 2.45, 0.7, 0.035, 30)
+cloth(HANDS0 + 0.2, 0.6, 0.035)
 pop(CNT0, 0.05, 0.4)
 ding(CNT1 + 0.06, 0.06); chime(CNT1 + 0.1, 0.025, notes=(1568.0, 2093.0, 2637.0), pan=0.4)           # 8: 真的听懂: 1
-heartbeat(SQZ0 + 0.2, 1, 0.1); heartbeat(SQZ0 + 1.6, 1, 0.07); cloth(SQZ0 + 0.3, 0.9, 0.04)
-thud(KNEES0 + 0.02, 0.9, -0.1); thud(KNEES0 + 0.14, 0.8, 0.1); scuff(KNEES0 + 0.1, 0.06)             # 9: knees on the concrete
-creak(DOWN0 - 0.95, 0.9, 0.05)                                                                       # a tree going over...
+# the squeeze
+heartbeat(SQZ0 + 0.0, 1, 0.14); heartbeat(SQZ0 + 0.9, 1, 0.12); heartbeat(SQZ2 + 0.7, 1, 0.09); heartbeat(EYER0 + 0.55, 1, 0.06)
+strain(SQZ0 + 0.1, 1.0, 0.03); cloth(SQZ0 + 0.3, 0.9, 0.05); strain(SQZ2 + 0.1, 0.9, 0.03)
+breath(EYER0 + 0.1, 0.7, 0.05, True, 0.1, 300, 1500)                                                   # the last of his air
+thud(KNEES0 + 0.02, 1.0, -0.1); thud(KNEES0 + 0.14, 0.9, 0.1); scuff(KNEES0 + 0.1, 0.06)             # 9: knees on the concrete
+creak(DOWN0 - 0.95, 0.9, 0.05)
 whoosh(DOWN0 - 0.3, 0.3, 0.14, 150, 2500, 0.0)
-bodyslam(DOWN0, 0.9, 0.0); crack(DOWN0 + 0.05, 0.1, 0.2)                                              # ...and landing
+bodyslam(DOWN0, 0.9, 0.0); crack(DOWN0 + 0.05, 0.1, 0.2)
 for i in range(4): crunch(DOWN0 + 0.45 + i * 0.16, 0.4, rng.uniform(-0.4, 0.4))
-pant(DOWN0 + 1.0, 3, 1.0, 0.075, 0.25)                                                                # Logan on his back, chest heaving
+pant(DOWN0 + 0.9, 2, 1.0, 0.08, 0.25)                                                                 # Logan on his back, chest heaving
 SNORES = [WIDE0 + 0.7, WIDE0 + 0.7 + 2.6]
-for s_ in SNORES: snore(s_, 0.13, -0.1)                                                               # 10: snoring
+for s_ in SNORES: snore(s_, 0.13, -0.1)
 breath(WIDE0 + 0.25, 0.5, 0.03, True, 0.2)
 # ---------------------------------------------------------------- premix: limit FX vs speech
 def rms_win(x, w=0.4):
@@ -388,10 +434,72 @@ def place(x, t0, dur, level, fade_in=0.4, end='cut', tail=0.0):
     x = x * np.clip(t / max(fade_in, 0.005), 0, 1)[:, None]
     k0 = int(t0 * SR); n = min(len(x), NT - k0); music[k0:k0 + n] += x[:n]
 D_LVL = lvl(dry)                                           # reference: the dry mix sits at D_LVL; cue levels are relative to it
-# NO music for rows 1-7.  Row 8: the series theme comes back in, soft (electric piano), as he says he understood; it rings out when the giant lands.
-M0 = L['08'] + wt('08', '这次') - 0.1
-place(SC.st_theme(DOWN0 - 0.25 - M0, {'variant': 'soft'}, {}), M0, DOWN0 - 0.25 - M0, D_LVL - 9.0, fade_in=0.5, end='cut')
-# Row 10: the same tune as a music box over the sleeping giant, to the hard cut.
+# v2: fight music from the first exchange.  Percussion-led (taiko, kick, snare, low strings ostinato), built in three waves, written to the cut:
+#   0 .. WIND0      a low drone and a slow drum under the inner voice (tension, not silence)
+#   WIND0 .. DUCK0  the drum speeds up into the slap
+#   DUCK0 .. SLAM0  full drive; brass stabs on the drag, the back take and the stagger; everything stops dead on the pillar
+#   GRIT0 .. LOCK0  half-time, climbing (the hand fight)
+#   LOCK0 .. FACE0  full drive again, a tone higher
+#   FACE0 .. CNT1   near-silence: one low held note fading out; nothing at all under 认输？这次我听懂了
+#   CNT1  ..        release: the series theme, soft, as 真的听懂: 1 lands; music box over the sleeping giant
+BPM = 152.0; BT = 60 / BPM
+def drive(dur, root='D2', level=1.0, lift=0, half=False, cres=False, hits=()):
+    B = SY.Buf(dur, 1.5); r = SY.P(root) + lift; nb = int(dur / BT) + 1
+    for i in range(nb * 4):                                            # sixteenths
+        t = i * BT / 4
+        if t > dur - 0.02: break
+        u = t / dur; g = (0.45 + 0.55 * u) if cres else 1.0; b16 = i % 16
+        if half:
+            if b16 in (0, 6, 8, 14): B.add(SY.taiko(58.0, 1.2, 0.5), t, 0.7 * g, -0.15)
+            if b16 % 2 == 0: B.add(SY.hat(), t, 0.10 * g, 0.3)
+            if b16 in (0, 8): B.add(SC.bassn(r, BT * 1.6, 900.0), t, 0.5 * g)
+            if b16 == 12: B.add(SY.rim(), t, 0.3 * g, -0.3)
+        else:
+            if b16 in (0, 3, 6, 8, 11, 14): B.add(SY.taiko(62.0, 0.9, 0.6), t, (0.8 if b16 in (0, 8) else 0.5) * g, -0.15)
+            if b16 in (0, 6, 8): B.add(SY.kick(), t, 0.7 * g)
+            if b16 in (4, 12): B.add(SY.snare(), t, 0.45 * g, 0.05)
+            if b16 in (10, 13, 15): B.add(SY.taiko(96.0, 0.5, 0.7), t, 0.35 * g, 0.35)                 # a higher drum answering
+            B.add(SY.hat(), t, (0.16 if b16 % 2 == 0 else 0.08) * g, 0.3)
+            if b16 % 2 == 0: B.add(SC.bassn(r + (12 if b16 in (6, 14) else 0), BT * 0.42, 1500.0), t, 0.42 * g)
+            if b16 in (0, 6): 
+                for m_ in (r + 24, r + 31): B.add(SY.tone(SY.hz(m_), BT * 0.5, 'saw', fc0=1800.0, a=0.01, d=0.12, s=0.4, r=0.05, det=10.0, voices=2), t, 0.07 * g, -0.3)
+    if cres:                                                            # a rising string line under the build
+        n = int(dur * SR); t = np.arange(n) / SR; f = SY.hz(r + 24) * 2 ** (t / dur * 5 / 12); ph = 2 * np.pi * np.cumsum(f) / SR
+        B.add(((np.sin(ph) + 0.5 * np.sin(2 * ph) + 0.3 * np.sin(3 * ph)) * (t / dur) ** 1.3 * (0.75 + 0.25 * np.sin(2 * np.pi * BPM / 60 * 2 * t)) * np.clip((dur - t) / 0.02, 0, 1)).astype(np.float32), 0, 0.16)
+    for th in hits:
+        if 0 <= th < dur:
+            B.add(SY.taiko(50.0, 1.6, 0.8), th, 1.1); B.add(SY.crash(1.0), th, 0.14)
+            for m_ in (r + 12, r + 19, r + 24): B.add(SC.brass(m_, 0.32), th, 0.2, 0.1)
+    return SY.reverb(B.x * level, 0.9, 0.12)
+def slowdrum(dur):
+    B = SY.Buf(dur, 2.0); n = int(dur * SR); t = np.arange(n) / SR; u = t / dur
+    low = SY.tone(SY.hz('D2'), dur, 'saw', fc0=240.0, a=0.8, d=1.0, s=1.0, r=0.3, det=18.0, voices=3)[:n] * 0.5 + SY.tone(SY.hz('A2'), dur, 'saw', fc0=280.0, a=1.2, d=1.0, s=1.0, r=0.3, det=14.0, voices=3)[:n] * 0.22
+    B.add((low * (0.5 + 0.5 * u) * np.clip(t / 1.0, 0, 1)).astype(np.float32), 0, 1.0)
+    tt_ = 0.6
+    while tt_ < dur - 0.2:
+        g = 0.35 + 0.65 * tt_ / dur; B.add(SY.taiko(52.0, 1.4, 0.3), tt_, 0.55 * g); B.add(SY.taiko(52.0, 1.4, 0.3), tt_ + 0.24, 0.3 * g); tt_ += 1.58
+    return SY.reverb(B.x, 2.2, 0.28)
+def accel(dur):
+    B = SY.Buf(dur, 1.0); t_ = 0.0; k = 0
+    while t_ < dur - 0.03:
+        u = t_ / dur; B.add(SY.taiko(58.0 + 10 * u, 1.0, 0.5), t_, 0.4 + 0.6 * u, -0.1 if k % 2 == 0 else 0.2)
+        if u > 0.5: B.add(SY.snare(22.0, 0.3, 0.2), t_ + 0.05, 0.25 * u)
+        t_ += 0.62 - 0.5 * u; k += 1
+    B.add(SY.riser(round(dur, 3), 1200.0, 2.2), 0, 0.3)
+    low = SY.tone(SY.hz('D2'), dur, 'saw', fc0=300.0, a=0.3, d=1.0, s=1.0, r=0.1, det=18.0, voices=3)[:int(dur * SR)] * 0.5
+    B.add(low.astype(np.float32), 0, 0.9)
+    return SY.reverb(B.x, 0.9, 0.14)
+place(slowdrum(WIND0), 0.0, WIND0, D_LVL - 10.0, fade_in=0.8, end='cut')
+place(accel(DUCK0 - WIND0), WIND0, DUCK0 - WIND0, D_LVL - 6.0, fade_in=0.05, end='cut')
+place(drive(SLAM0 - DUCK0, 'D2', hits=(0.0, DRAG0 - DUCK0, BACK0 - DUCK0, STAG0 - DUCK0)), DUCK0, SLAM0 - DUCK0, D_LVL - 2.5, fade_in=0.01, end='cut')
+place(drive(LOCK0 - GRIT0 - 0.1, 'D2', half=True, cres=True), GRIT0 + 0.1, LOCK0 - GRIT0 - 0.1, D_LVL - 6.0, fade_in=0.15, end='cut')
+place(drive(FACE0 - LOCK0, 'D2', lift=2, hits=(0.0, RNC0 - LOCK0, RNCS0 - LOCK0)), LOCK0, FACE0 - LOCK0, D_LVL - 2.0, fade_in=0.01, end='cut')
+_n = int((LCL0 - FACE0) * SR); _t = np.arange(_n) / SR                                              # one low note, dying away
+_h = (SY.tone(SY.hz('D2'), LCL0 - FACE0, 'saw', fc0=220.0, a=0.05, d=1.0, s=1.0, r=0.2, det=16.0, voices=3)[:_n] * np.exp(-_t / 1.6)).astype(np.float32)
+place(np.stack([_h, _h], 1), FACE0, LCL0 - FACE0, D_LVL - 20.0, fade_in=0.05, end='cut')
+# nothing from LCL0 to CNT1.  Release: the series theme, soft, on the counter; it stops when the giant lands.
+M0 = CNT1 - 0.05
+place(SC.st_theme(DOWN0 - 0.2 - M0, {'variant': 'soft'}, {}), M0, DOWN0 - 0.2 - M0, D_LVL - 9.0, fade_in=0.35, end='cut')
 M1 = WIDE0 - 0.6
 place(SC.st_theme(T_END - M1, {'variant': 'musicbox'}, {}), M1, T_END - M1, D_LVL - 11.0, fade_in=0.3, end='cut')
 music = SY.shelf(music, 2500.0, -3.0, 1.0)
@@ -425,7 +533,7 @@ gain = 10 ** ((-16.0 - float(js['input_i'])) / 20)
 pk = np.abs(mix).max() * gain; ceil_ = 10 ** (-3.6 / 20)
 def soft(x):   # look-ahead peak limiter (ep03 scene 4: a quiet scene with a few big hits needs ~11 dB of make-up gain; a tanh clip overshot in true peak)
     from scipy.ndimage import maximum_filter1d, uniform_filter1d
-    c = 10 ** (-2.6 / 20); k = int(0.004 * SR) | 1
+    c = 10 ** (-3.0 / 20); k = int(0.004 * SR) | 1
     a = np.abs(x).max(1) if x.ndim == 2 else np.abs(x)
     env = maximum_filter1d(a, 2 * k + 1)                       # peak over +-4 ms
     g = np.minimum(1.0, c / np.maximum(env, 1e-9))
@@ -446,4 +554,8 @@ os.remove(tmp)
 print('audio', out, round(T_END, 2), 's; pre-gain peak', round(20 * math.log10(pk), 1), 'dBFS')
 print(' '.join(x.strip() for x in s_.splitlines() if 'I:' in x or 'Peak:' in x or 'LRA:' in x))
 print('dialogue+SFX minus music, dB, per line:', rep, ' min', min(r[1] for r in rep))
-json.dump({'lufs_target': -16, 'gain_db': round(20 * math.log10(gain), 2), 'margin_db_per_line': rep, 'summary': s_}, open(base + '.report.json', 'w'), ensure_ascii=False, indent=1)
+sec = []
+for nm, a_, b_ in (('open', 0.5, WIND0), ('windup', WIND0, DUCK0), ('drive1', DUCK0, SLAM0), ('pillar', SLAM0, GRIT0), ('handfight', GRIT0, LOCK0), ('drive2', LOCK0, FACE0), ('face', FACE0, LCL0), ('line8', LCL0, CNT1), ('squeeze', CNT1, KNEES0), ('fall', KNEES0, WIDE0), ('wide', WIDE0, T_END)):
+    ka, kb = int(a_ * SR), int(b_ * SR); sec.append((nm, round(lvl(music[ka:kb] * gain), 1), round(lvl(dry[ka:kb] * gain), 1)))
+print('section levels dB (music, dialogue+SFX):', sec)
+json.dump({'sections_music_vs_dry_db': sec, 'lufs_target': -16, 'gain_db': round(20 * math.log10(gain), 2), 'margin_db_per_line': rep, 'summary': s_}, open(base + '.report.json', 'w'), ensure_ascii=False, indent=1)

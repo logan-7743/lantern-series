@@ -1,0 +1,37 @@
+[
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep03/scene4/gen/cand/rnc_I.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep03/scene4/prompts/v2_rnc_I.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep03/scene4/gen/cand/rnc_H.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep03/ref/dashan.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep03/ref/logan_ep03_hurt.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep03/scene4/gen/cand/rnc_J.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep03/scene4/prompts/v2_rnc_J.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep03/scene4/gen/cand/rnc_H.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep03/ref/dashan.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep03/ref/logan_ep03_hurt.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep03/scene4/gen/cand/rnc_K.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep03/scene4/prompts/v2_rnc_K.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep03/ref/dashan.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep03/ref/logan_ep03_hurt.png"
+  ],
+  "fidelity": "high"
+ }
+]

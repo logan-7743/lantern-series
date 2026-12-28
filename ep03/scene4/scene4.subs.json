@@ -2,7 +2,7 @@
  "id": "ep03-scene4",
  "kind": "theater-video",
  "title": "玉米地来的老外 · 第3集 · 第四场 (scene 4)",
- "duration": 49.12,
+ "duration": 54.92,
  "targets": [
   "听懂",
   "拿背",
@@ -153,8 +153,8 @@
      "t": "……"
     }
    ],
-   "start": 28.88,
-   "end": 31.654,
+   "start": 35.33,
+   "end": 38.104,
    "en_audio": false
   },
   {
@@ -198,8 +198,8 @@
      "t": "。"
     }
    ],
-   "start": 32.433,
-   "end": 35.77,
+   "start": 38.733,
+   "end": 42.07,
    "en_audio": false
   }
  ]

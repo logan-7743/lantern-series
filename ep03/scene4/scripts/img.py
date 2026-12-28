@@ -17,11 +17,12 @@ def cost(u):
     d = u.get('input_tokens_details', {})
     return d.get('text_tokens', 0) * 5e-6 + d.get('image_tokens', 0) * 10e-6 + u.get('output_tokens', 0) * 40e-6
 
-CAP = 3.00   # ep03 scene 4 image budget (US$)
+CAP = 4.50   # v2 rework image budget (US$); v1 calls are tagged e3s4, v2 calls e3s4v2
+TAG = 'e3s4v2'
 EST = {'low': 0.03, 'medium': 0.10, 'high': 0.25}
 def spent():
     p = CT + 'gen/spend.log'
-    return sum(d.get('usd', 0) for d in map(json.loads, open(p)) if d.get('scene') == 'e3s4') if os.path.exists(p) else 0.0
+    return sum(d.get('usd', 0) for d in map(json.loads, open(p)) if d.get('scene') == TAG) if os.path.exists(p) else 0.0
 PENDING = [0.0]
 
 def pick():
@@ -75,7 +76,7 @@ def _run(job, out, prompt):
     open(out, 'wb').write(base64.b64decode(j['data'][0]['b64_json']))
     u = j.get('usage', {})
     log = {'out': os.path.basename(out), 'size': job.get('size'), 'q': job.get('quality', 'medium'), 'edit': bool(job.get('refs')),
-           'nrefs': len(job.get('refs') or []), 'usage': u, 'usd': round(cost(u), 4), 'scene': 'e3s4', 'sec': round(time.time() - t0), 'ep': pfx}
+           'nrefs': len(job.get('refs') or []), 'usage': u, 'usd': round(cost(u), 4), 'scene': TAG, 'sec': round(time.time() - t0), 'ep': pfx}
     with LOCK:
         open(CT + 'gen/spend.log', 'a').write(json.dumps(log) + '\n')
     print('ok', os.path.basename(out), round(cost(u), 3), round(time.time() - t0), flush=True)
@@ -86,4 +87,4 @@ if __name__ == '__main__':
     with ThreadPoolExecutor(4) as ex: list(ex.map(run, jobs))
     tot = sum(json.loads(l).get('usd', 0) for l in open(CT + 'gen/spend.log')) if os.path.exists(CT + 'gen/spend.log') else 0
     n = sum(1 for _ in open(CT + 'gen/spend.log')) if os.path.exists(CT + 'gen/spend.log') else 0
-    print(f'TOTAL images {n}  est ${tot:.2f}  e3s4 ${spent():.3f}')
+    print(f'TOTAL images {n}  est ${tot:.2f}  v2 ${spent():.3f} of ${CAP:.2f}')

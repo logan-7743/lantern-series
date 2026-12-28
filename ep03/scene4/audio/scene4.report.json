@@ -1,19 +1,76 @@
 {
+ "sections_music_vs_dry_db": [
+  [
+   "open",
+   -31.4,
+   -9.6
+  ],
+  [
+   "windup",
+   -20.0,
+   -19.5
+  ],
+  [
+   "drive1",
+   -16.4,
+   -19.7
+  ],
+  [
+   "pillar",
+   -120.0,
+   -7.5
+  ],
+  [
+   "handfight",
+   -20.0,
+   -25.6
+  ],
+  [
+   "drive2",
+   -15.9,
+   -21.7
+  ],
+  [
+   "face",
+   -39.5,
+   -20.3
+  ],
+  [
+   "line8",
+   -67.6,
+   -7.3
+  ],
+  [
+   "squeeze",
+   -22.8,
+   -24.8
+  ],
+  [
+   "fall",
+   -27.7,
+   -14.0
+  ],
+  [
+   "wide",
+   -27.3,
+   -30.1
+  ]
+ ],
  "lufs_target": -16,
- "gain_db": 11.66,
+ "gain_db": 12.76,
  "margin_db_per_line": [
   [
    "01",
-   98.1
+   24.8
   ],
   [
    "07",
-   87.8
+   25.1
   ],
   [
    "08",
-   27.3
+   100.8
   ]
  ],
- "summary": "Summary:\n\n  Integrated loudness:\n    I:         -16.5 LUFS\n    Threshold: -28.5 LUFS\n\n  Loudness range:\n    LRA:        13.6 LU\n    Threshold: -38.5 LUFS\n    LRA low:   -27.6 LUFS\n    LRA high:  -14.0 LUFS\n\n  True peak:\n    Peak:       -1.6 dBFS\n[out#0/null @ 0x87cc38180] video:0KiB audio:9210KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown\nsize=N/A time=00:00:49.12 bitrate=N/A speed=35.2x elapsed=0:00:01.39    \n"
+ "summary": "Summary:\n\n  Integrated loudness:\n    I:         -16.1 LUFS\n    Threshold: -26.9 LUFS\n\n  Loudness range:\n    LRA:         9.3 LU\n    Threshold: -36.9 LUFS\n    LRA low:   -23.0 LUFS\n    LRA high:  -13.7 LUFS\n\n  True peak:\n    Peak:       -1.8 dBFS\n[out#0/null @ 0xbb8c30180] video:0KiB audio:10298KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown\nsize=N/A time=00:00:54.92 bitrate=N/A speed=14.8x elapsed=0:00:03.72    \n"
 }

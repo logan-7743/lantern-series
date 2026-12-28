@@ -15,13 +15,15 @@ for lid in L:
     while t < end(lid) and k < 4:
         if flap(lid, t): ts.append((t + 0.01, f'L{lid}_flap{k}')); k += 1; t += 0.5
         t += 1 / 24
-ts += [(CARDB + 0.6, 'cardNabei'), (RUN0 + 0.4, 'run'), (SLAM0 + 0.001, 'slam_f0'), (SLAM0 + 1 / 24 + 0.001, 'slam_f1'), (SLAM0 + 2 / 24 + 0.001, 'slam_f2'), (SLAM0 + 0.3, 'slam_chips'),
-       (CARDR + 0.6, 'cardLuojiao'), (CNT0 + 0.5, 'counter3'), (CNT1 + 0.12, 'counter_pop'), (CNT1 + 0.8, 'counter2'), (CNT_END - 0.1, 'counter_last'), (DOWN0 + 0.001, 'down_f0'),
-       (DOWN0 + 2 / 24 + 0.001, 'down_f2'), (DOWN0 + 0.4, 'down_dust'), (WIDE0 + 1.5, 'zzz1'), (WIDE0 + 4.0, 'zzz2'), (T_END - 0.05, 'last')]
+ts += [(CARDB + 0.6, 'cardNabei'), (CARDB_END - 0.05, 'cardNabei_last'), (DUCK0 + 0.001, 'duck_f0'), (DRAG0 + 0.001, 'drag_f0'), (BACK0 + 0.001, 'back_f0'),
+       (SLAM0 + 0.001, 'slam_f0'), (SLAM0 + 1 / 24 + 0.001, 'slam_f1'), (SLAM0 + 2 / 24 + 0.001, 'slam_f2'), (SLAM0 + 3 / 24 + 0.001, 'slam_f3'), (SLAM0 + 0.35, 'slam_chips'),
+       (LOCK0 + 0.001, 'lock_f0'), (CARDR + 0.6, 'cardLuojiao'), (CARDR_END - 0.05, 'cardLuojiao_last'), (CNT0 + 0.5, 'counter3'), (CNT1 + 0.12, 'counter_pop'),
+       (CNT1 + 0.8, 'counter2'), (CNT_END - 0.1, 'counter_last'), (DOWN0 + 0.001, 'down_f0'), (DOWN0 + 2 / 24 + 0.001, 'down_f2'), (DOWN0 + 0.4, 'down_dust'),
+       (WIDE0 + 1.5, 'zzz1'), (WIDE0 + 4.0, 'zzz2'), (T_END - 0.05, 'last')]
 ts = [(min(t, T_END - 0.25), n) for t, n in ts]; ts.sort()
 fs = []
 for i, (t, nm) in enumerate(ts):
     p = f'{Q}{i:03d}_{t:05.2f}_{nm}.jpg'; fs.append(p)
     subprocess.run(['ffmpeg', '-y', '-v', 'error', '-ss', f'{t:.3f}', '-i', mp4, '-frames:v', '1', '-q:v', '3', p], check=True)
-subprocess.run([sys.executable, S3 + 'scripts/sheet.py', S3 + 'qc/' + pre, '3', '3'] + fs, check=True)
+subprocess.run([sys.executable, S3 + 'scripts/sheet.py', S3 + 'qc/' + pre, '4', '4'] + fs, check=True)
 print(len(fs), 'frames')
