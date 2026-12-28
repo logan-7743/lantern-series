@@ -1,0 +1,1156 @@
+{
+ "id": "ep04-scene5",
+ "kind": "theater-video",
+ "title": "玉米地来的老外 · 第4集 · 第五场 (scene 5)",
+ "duration": 111.61,
+ "targets": [
+  "休息",
+  "城市",
+  "戴",
+  "拖鞋",
+  "摘",
+  "穿",
+  "签证",
+  "素材"
+ ],
+ "cues": [
+  {
+   "i": 0,
+   "s": "刘丝雨",
+   "zh": "你没睡。你眼镜上是什么？",
+   "py": "Nǐ méi shuì. Nǐ yǎnjìng shang shì shénme?",
+   "en": "You didn't sleep. What's that on your glasses?",
+   "tokens": [
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "you"
+    },
+    {
+     "t": "没",
+     "p": "méi",
+     "e": "did not"
+    },
+    {
+     "t": "睡",
+     "p": "shuì",
+     "e": "sleep"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "your"
+    },
+    {
+     "t": "眼镜",
+     "p": "yǎnjìng",
+     "e": "glasses"
+    },
+    {
+     "t": "上",
+     "p": "shang",
+     "e": "on"
+    },
+    {
+     "t": "是",
+     "p": "shì",
+     "e": "is"
+    },
+    {
+     "t": "什么",
+     "p": "shénme",
+     "e": "what"
+    },
+    {
+     "t": "？"
+    }
+   ],
+   "start": 6.3,
+   "end": 8.904,
+   "en_audio": false
+  },
+  {
+   "i": 1,
+   "s": "安守仁",
+   "zh": "是灯！我修好了！我现在穿着它！",
+   "py": "Shì Dēng! Wǒ xiū hǎo le! Wǒ xiànzài chuānzhe tā!",
+   "en": "It's Lantern! I fixed it! I'm wearing it right now!",
+   "tokens": [
+    {
+     "t": "是",
+     "p": "shì",
+     "e": "it is"
+    },
+    {
+     "t": "灯",
+     "p": "Dēng",
+     "e": "Lantern (the lamp)"
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "修好了",
+     "p": "xiū hǎo le",
+     "e": "fixed it"
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "现在",
+     "p": "xiànzài",
+     "e": "right now"
+    },
+    {
+     "t": "穿",
+     "p": "chuān",
+     "e": "wear (clothes): the wrong verb here",
+     "target": true
+    },
+    {
+     "t": "着",
+     "p": "zhe",
+     "e": "(-ing)"
+    },
+    {
+     "t": "它",
+     "p": "tā",
+     "e": "it"
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 9.386,
+   "end": 13.402,
+   "en_audio": false
+  },
+  {
+   "i": 2,
+   "s": "刘丝雨",
+   "zh": "眼镜是“戴”。衣服才是“穿”。",
+   "py": "Yǎnjìng shì \"dài\". Yīfu cái shì \"chuān\".",
+   "en": "Glasses take \"dài\". Only clothes take \"chuān\".",
+   "tokens": [
+    {
+     "t": "眼镜",
+     "p": "yǎnjìng",
+     "e": "glasses"
+    },
+    {
+     "t": "是",
+     "p": "shì",
+     "e": "is"
+    },
+    {
+     "t": "“"
+    },
+    {
+     "t": "戴",
+     "p": "dài",
+     "e": "wear (glasses, hats, watches)",
+     "target": true
+    },
+    {
+     "t": "”"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "衣服",
+     "p": "yīfu",
+     "e": "clothes"
+    },
+    {
+     "t": "才",
+     "p": "cái",
+     "e": "only then"
+    },
+    {
+     "t": "是",
+     "p": "shì",
+     "e": "is"
+    },
+    {
+     "t": "“"
+    },
+    {
+     "t": "穿",
+     "p": "chuān",
+     "e": "wear (clothes, shoes)",
+     "target": true
+    },
+    {
+     "t": "”"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 14.576,
+   "end": 17.297,
+   "en_audio": false
+  },
+  {
+   "i": 3,
+   "s": "安守仁",
+   "zh": "戴：帽子、手表、口罩、安全……",
+   "py": "Dài: màozi, shǒubiǎo, kǒuzhào, ānquán…",
+   "en": "Dài: hats, watches, face masks, safety…",
+   "tokens": [
+    {
+     "t": "戴",
+     "p": "dài",
+     "e": "wear (glasses, hats, watches)",
+     "target": true
+    },
+    {
+     "t": "："
+    },
+    {
+     "t": "帽子",
+     "p": "màozi",
+     "e": "hat"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "手表",
+     "p": "shǒubiǎo",
+     "e": "watch"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "口罩",
+     "p": "kǒuzhào",
+     "e": "face mask"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "安全",
+     "p": "ānquán",
+     "e": "safety"
+    },
+    {
+     "t": "……"
+    }
+   ],
+   "start": 18.088,
+   "end": 22.84,
+   "en_audio": false
+  },
+  {
+   "i": 4,
+   "s": "安守仁",
+   "zh": "安全什么？",
+   "py": "Ānquán shénme?",
+   "en": "Safety what?",
+   "tokens": [
+    {
+     "t": "安全",
+     "p": "ānquán",
+     "e": "safety"
+    },
+    {
+     "t": "什么",
+     "p": "shénme",
+     "e": "what"
+    },
+    {
+     "t": "？"
+    }
+   ],
+   "start": 22.91,
+   "end": 24.239,
+   "en_audio": false
+  },
+  {
+   "i": 5,
+   "s": "刘丝雨",
+   "zh": "别念了！",
+   "py": "Bié niàn le!",
+   "en": "Stop reading!",
+   "tokens": [
+    {
+     "t": "别",
+     "p": "bié",
+     "e": "do not"
+    },
+    {
+     "t": "念",
+     "p": "niàn",
+     "e": "read aloud"
+    },
+    {
+     "t": "了",
+     "p": "le",
+     "e": "(any more)"
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 24.318,
+   "end": 25.627,
+   "en_audio": false
+  },
+  {
+   "i": 6,
+   "s": "安守仁",
+   "zh": "……安全帽。你以为是什么？",
+   "py": "…Ānquánmào. Nǐ yǐwéi shì shénme?",
+   "en": "…Hard hat. What did you think it was?",
+   "tokens": [
+    {
+     "t": "……"
+    },
+    {
+     "t": "安全帽",
+     "p": "ānquánmào",
+     "e": "hard hat"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "you"
+    },
+    {
+     "t": "以为",
+     "p": "yǐwéi",
+     "e": "(wrongly) thought"
+    },
+    {
+     "t": "是",
+     "p": "shì",
+     "e": "was"
+    },
+    {
+     "t": "什么",
+     "p": "shénme",
+     "e": "what"
+    },
+    {
+     "t": "？"
+    }
+   ],
+   "start": 26.688,
+   "end": 30.082,
+   "en_audio": false
+  },
+  {
+   "i": 7,
+   "s": "刘丝雨",
+   "zh": "它真的能用吗？",
+   "py": "Tā zhēn de néng yòng ma?",
+   "en": "Does it actually work?",
+   "tokens": [
+    {
+     "t": "它",
+     "p": "tā",
+     "e": "it"
+    },
+    {
+     "t": "真的",
+     "p": "zhēn de",
+     "e": "really"
+    },
+    {
+     "t": "能",
+     "p": "néng",
+     "e": "can"
+    },
+    {
+     "t": "用",
+     "p": "yòng",
+     "e": "be used"
+    },
+    {
+     "t": "吗",
+     "p": "ma",
+     "e": "(question)"
+    },
+    {
+     "t": "？"
+    }
+   ],
+   "start": 30.588,
+   "end": 32.118,
+   "en_audio": false
+  },
+  {
+   "i": 8,
+   "s": "安守仁",
+   "zh": "打我。",
+   "py": "Dǎ wǒ.",
+   "en": "Hit me.",
+   "tokens": [
+    {
+     "t": "打",
+     "p": "dǎ",
+     "e": "hit"
+    },
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "me"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 33.018,
+   "end": 34.247,
+   "en_audio": false
+  },
+  {
+   "i": 9,
+   "s": "安守仁",
+   "zh": "它能用！",
+   "py": "Tā néng yòng!",
+   "en": "It works!",
+   "tokens": [
+    {
+     "t": "它",
+     "p": "tā",
+     "e": "it"
+    },
+    {
+     "t": "能",
+     "p": "néng",
+     "e": "can"
+    },
+    {
+     "t": "用",
+     "p": "yòng",
+     "e": "be used"
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 37.21,
+   "end": 38.552,
+   "en_audio": false
+  },
+  {
+   "i": 10,
+   "s": "刘丝雨",
+   "zh": "再来。",
+   "py": "Zài lái.",
+   "en": "Again.",
+   "tokens": [
+    {
+     "t": "再",
+     "p": "zài",
+     "e": "again"
+    },
+    {
+     "t": "来",
+     "p": "lái",
+     "e": "come"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 39.01,
+   "end": 40.236,
+   "en_audio": false
+  },
+  {
+   "i": 11,
+   "s": "刘丝雨",
+   "zh": "……你把灯给我了。",
+   "py": "…Nǐ bǎ Dēng gěi wǒ le.",
+   "en": "…You handed me the Lantern.",
+   "tokens": [
+    {
+     "t": "……"
+    },
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "you"
+    },
+    {
+     "t": "把",
+     "p": "bǎ",
+     "e": "(took it and)"
+    },
+    {
+     "t": "灯",
+     "p": "Dēng",
+     "e": "Lantern (the lamp)"
+    },
+    {
+     "t": "给",
+     "p": "gěi",
+     "e": "gave"
+    },
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "me"
+    },
+    {
+     "t": "了",
+     "p": "le",
+     "e": "(done)"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 47.11,
+   "end": 48.813,
+   "en_audio": false
+  },
+  {
+   "i": 12,
+   "s": "安守仁",
+   "zh": "……这是个问题。",
+   "py": "…Zhè shì ge wèntí.",
+   "en": "\"…That's gonna be a problem.\"",
+   "tokens": [
+    {
+     "t": "……"
+    },
+    {
+     "t": "这",
+     "p": "zhè",
+     "e": "this"
+    },
+    {
+     "t": "是",
+     "p": "shì",
+     "e": "is"
+    },
+    {
+     "t": "个",
+     "p": "ge",
+     "e": "a"
+    },
+    {
+     "t": "问题",
+     "p": "wèntí",
+     "e": "problem"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 49.48,
+   "end": 51.496,
+   "en_audio": true
+  },
+  {
+   "i": 13,
+   "s": "刘丝雨",
+   "zh": "它看不懂你。……跟我一样。",
+   "py": "Tā kàn bu dǒng nǐ. …Gēn wǒ yíyàng.",
+   "en": "It can't read you. …That makes two of us.",
+   "tokens": [
+    {
+     "t": "它",
+     "p": "tā",
+     "e": "it"
+    },
+    {
+     "t": "看不懂",
+     "p": "kàn bu dǒng",
+     "e": "cannot read / understand"
+    },
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "you"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "……"
+    },
+    {
+     "t": "跟",
+     "p": "gēn",
+     "e": "with, like"
+    },
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "me"
+    },
+    {
+     "t": "一样",
+     "p": "yíyàng",
+     "e": "the same"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 58.58,
+   "end": 61.355,
+   "en_audio": false
+  },
+  {
+   "i": 14,
+   "s": "刘丝雨",
+   "zh": "签证，四十六天。钱，八天。",
+   "py": "Qiānzhèng, sìshíliù tiān. Qián, bā tiān.",
+   "en": "Visa: forty-six days. Money: eight.",
+   "tokens": [
+    {
+     "t": "签证",
+     "p": "qiānzhèng",
+     "e": "visa",
+     "target": true
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "四十六",
+     "p": "sìshíliù",
+     "e": "46"
+    },
+    {
+     "t": "天",
+     "p": "tiān",
+     "e": "days"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "钱",
+     "p": "qián",
+     "e": "money"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "八",
+     "p": "bā",
+     "e": "8"
+    },
+    {
+     "t": "天",
+     "p": "tiān",
+     "e": "days"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 62.185,
+   "end": 66.419,
+   "en_audio": false
+  },
+  {
+   "i": 15,
+   "s": "安守仁",
+   "zh": "我妈找到一张单程票。九百美元。",
+   "py": "Wǒ mā zhǎodào yì zhāng dānchéng piào. Jiǔbǎi měiyuán.",
+   "en": "\"My mom found a one-way ticket. Nine hundred bucks.\"",
+   "tokens": [
+    {
+     "t": "我妈",
+     "p": "wǒ mā",
+     "e": "my mom"
+    },
+    {
+     "t": "找到",
+     "p": "zhǎodào",
+     "e": "found"
+    },
+    {
+     "t": "一张",
+     "p": "yì zhāng",
+     "e": "one (flat thing)"
+    },
+    {
+     "t": "单程",
+     "p": "dānchéng",
+     "e": "one-way"
+    },
+    {
+     "t": "票",
+     "p": "piào",
+     "e": "ticket"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "九百",
+     "p": "jiǔbǎi",
+     "e": "900"
+    },
+    {
+     "t": "美元",
+     "p": "měiyuán",
+     "e": "US dollars"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 67.294,
+   "end": 71.318,
+   "en_audio": true
+  },
+  {
+   "i": 16,
+   "s": "刘丝雨",
+   "zh": "你想回去吗？",
+   "py": "Nǐ xiǎng huíqù ma?",
+   "en": "Do you want to go back?",
+   "tokens": [
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "you"
+    },
+    {
+     "t": "想",
+     "p": "xiǎng",
+     "e": "want to"
+    },
+    {
+     "t": "回去",
+     "p": "huíqù",
+     "e": "go back"
+    },
+    {
+     "t": "吗",
+     "p": "ma",
+     "e": "(question)"
+    },
+    {
+     "t": "？"
+    }
+   ],
+   "start": 71.984,
+   "end": 73.595,
+   "en_audio": false
+  },
+  {
+   "i": 17,
+   "s": "安守仁",
+   "zh": "……不想。",
+   "py": "…Bù xiǎng.",
+   "en": "…No.",
+   "tokens": [
+    {
+     "t": "……"
+    },
+    {
+     "t": "不",
+     "p": "bù",
+     "e": "not"
+    },
+    {
+     "t": "想",
+     "p": "xiǎng",
+     "e": "want to"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 74.494,
+   "end": 75.974,
+   "en_audio": false
+  },
+  {
+   "i": 18,
+   "s": "安守仁",
+   "zh": "那个视频，发吧。",
+   "py": "Nàge shìpín, fā ba.",
+   "en": "That video. Post it.",
+   "tokens": [
+    {
+     "t": "那个",
+     "p": "nàge",
+     "e": "that"
+    },
+    {
+     "t": "视频",
+     "p": "shìpín",
+     "e": "video"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "发",
+     "p": "fā",
+     "e": "post, send"
+    },
+    {
+     "t": "吧",
+     "p": "ba",
+     "e": "(go on)"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 76.844,
+   "end": 78.969,
+   "en_audio": false
+  },
+  {
+   "i": 19,
+   "s": "安守仁",
+   "zh": "软件没人看。打架有人看。",
+   "py": "Ruǎnjiàn méi rén kàn. Dǎjià yǒu rén kàn.",
+   "en": "Nobody watches software. Everybody watches fights.",
+   "tokens": [
+    {
+     "t": "软件",
+     "p": "ruǎnjiàn",
+     "e": "software"
+    },
+    {
+     "t": "没人",
+     "p": "méi rén",
+     "e": "nobody"
+    },
+    {
+     "t": "看",
+     "p": "kàn",
+     "e": "watches"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "打架",
+     "p": "dǎjià",
+     "e": "fighting"
+    },
+    {
+     "t": "有人",
+     "p": "yǒu rén",
+     "e": "people do"
+    },
+    {
+     "t": "看",
+     "p": "kàn",
+     "e": "watch"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 79.039,
+   "end": 82.646,
+   "en_audio": false
+  },
+  {
+   "i": 20,
+   "s": "刘丝雨",
+   "zh": "……那是我说的。",
+   "py": "…Nà shì wǒ shuō de.",
+   "en": "…That's my line.",
+   "tokens": [
+    {
+     "t": "……"
+    },
+    {
+     "t": "那",
+     "p": "nà",
+     "e": "that"
+    },
+    {
+     "t": "是",
+     "p": "shì",
+     "e": "is"
+    },
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "说",
+     "p": "shuō",
+     "e": "said"
+    },
+    {
+     "t": "的",
+     "p": "de",
+     "e": "(what)"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 83.024,
+   "end": 84.362,
+   "en_audio": false
+  },
+  {
+   "i": 21,
+   "s": "手机",
+   "zh": "我的合伙人被四个人打了。我只拍到一半。",
+   "py": "Wǒ de héhuǒrén bèi sì ge rén dǎ le. Wǒ zhǐ pāi dào yíbàn.",
+   "en": "(video title) My business partner got beaten up by four guys. I only filmed half.",
+   "tokens": [
+    {
+     "t": "我的",
+     "p": "wǒ de",
+     "e": "my"
+    },
+    {
+     "t": "合伙人",
+     "p": "héhuǒrén",
+     "e": "business partner"
+    },
+    {
+     "t": "被",
+     "p": "bèi",
+     "e": "(by)"
+    },
+    {
+     "t": "四个人",
+     "p": "sì ge rén",
+     "e": "four people"
+    },
+    {
+     "t": "打了",
+     "p": "dǎ le",
+     "e": "got hit"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "只",
+     "p": "zhǐ",
+     "e": "only"
+    },
+    {
+     "t": "拍到",
+     "p": "pāi dào",
+     "e": "got on film"
+    },
+    {
+     "t": "一半",
+     "p": "yíbàn",
+     "e": "half"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 84.904,
+   "end": 87.404,
+   "en_audio": false
+  },
+  {
+   "i": 22,
+   "s": "刘丝雨",
+   "zh": "Rex说，这个城市没人要我们。",
+   "py": "Rex shuō, zhège chéngshì méi rén yào wǒmen.",
+   "en": "Rex said nobody in this city wants us.",
+   "tokens": [
+    {
+     "t": "Rex"
+    },
+    {
+     "t": "说",
+     "p": "shuō",
+     "e": "said"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "这个",
+     "p": "zhège",
+     "e": "this"
+    },
+    {
+     "t": "城市",
+     "p": "chéngshì",
+     "e": "city",
+     "target": true
+    },
+    {
+     "t": "没人",
+     "p": "méi rén",
+     "e": "nobody"
+    },
+    {
+     "t": "要",
+     "p": "yào",
+     "e": "wants"
+    },
+    {
+     "t": "我们",
+     "p": "wǒmen",
+     "e": "us"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 88.654,
+   "end": 91.697,
+   "en_audio": false
+  },
+  {
+   "i": 23,
+   "s": "刘丝雨",
+   "zh": "他说的是“这个”城市。",
+   "py": "Tā shuō de shì \"zhège\" chéngshì.",
+   "en": "He said THIS city.",
+   "tokens": [
+    {
+     "t": "他",
+     "p": "tā",
+     "e": "he"
+    },
+    {
+     "t": "说的",
+     "p": "shuō de",
+     "e": "what (he) said"
+    },
+    {
+     "t": "是",
+     "p": "shì",
+     "e": "was"
+    },
+    {
+     "t": "“"
+    },
+    {
+     "t": "这个",
+     "p": "zhège",
+     "e": "THIS"
+    },
+    {
+     "t": "”"
+    },
+    {
+     "t": "城市",
+     "p": "chéngshì",
+     "e": "city",
+     "target": true
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 91.797,
+   "end": 94.836,
+   "en_audio": false
+  },
+  {
+   "i": 24,
+   "s": "刘丝雨",
+   "zh": "你需要休息。我需要素材。",
+   "py": "Nǐ xūyào xiūxi. Wǒ xūyào sùcái.",
+   "en": "You need rest. I need content.",
+   "tokens": [
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "you"
+    },
+    {
+     "t": "需要",
+     "p": "xūyào",
+     "e": "need"
+    },
+    {
+     "t": "休息",
+     "p": "xiūxi",
+     "e": "rest",
+     "target": true
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "需要",
+     "p": "xūyào",
+     "e": "need"
+    },
+    {
+     "t": "素材",
+     "p": "sùcái",
+     "e": "footage, material",
+     "target": true
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 95.59,
+   "end": 98.418,
+   "en_audio": false
+  },
+  {
+   "i": 25,
+   "s": "安守仁",
+   "zh": "……完了。",
+   "py": "…Wán le.",
+   "en": "\"…Oh no.\"",
+   "tokens": [
+    {
+     "t": "……"
+    },
+    {
+     "t": "完了",
+     "p": "wán le",
+     "e": "it's over, we're done for"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 100.418,
+   "end": 101.497,
+   "en_audio": true
+  }
+ ]
+}
