@@ -13,8 +13,9 @@ for lid in L:
     while t < end(lid) and k < 2:
         if flap(lid, t): ts.append((t + 0.01, f'L{lid}_flap{k}')); k += 1; t += 0.5
         t += 1 / 24
-ts += [(CARDQ + 0.5, 'cardQ'), (CARDP + 0.6, 'cardP'), (CARDZ + 0.5, 'cardZ'), (LP0 + 0.12, 'wipe'), (SPLIT0 + 0.14, 'slide'), (CARDY + 0.5, 'cardY'), (DING + 0.6, 'paid'), (HUD0 + 0.6, 'hud')]
-ts.sort()
+ts += [(CARDX + 0.5, 'cardX'), (CARDX + 2.0, 'cardX2'), (CARDB + 0.5, 'cardB'), (KIDBYE0 + 0.4, 'kidbye'), (CARDT + 0.5, 'cardT'), (TMD16 + 0.3, 'tmd16'), (CARDZ + 3.6, 'cardZgone'),
+       (CARDQ + 0.5, 'cardQ'), (CARDP + 0.6, 'cardP'), (CARDZ + 0.5, 'cardZ'), (LP0 + 0.12, 'wipe'), (SPLIT0 + 0.14, 'slide'), (CARDY + 0.5, 'cardY'), (DING + 0.6, 'paid'), (HUD0 + 0.6, 'hud')]
+ts = [(min(t, T_END - 0.13), nm) for t, nm in ts]; ts.sort()
 fs = []
 for i, (t, nm) in enumerate(ts):
     p = f'{Q}{i:03d}_{t:05.2f}_{nm}.jpg'; fs.append(p)

@@ -27,7 +27,9 @@ LQ0 = end('03') + 1.0                         # 4 (EN): ...How did you get in my
 L['04'] = LQ0 + 0.55
 KEYS0 = end('04') + 0.35                      # 5 (EN): I own the building. Bought it this morning.  (keys)
 L['05'] = KEYS0 + 0.3
-POINT0 = end('05') + 0.55                     # 6 (EN): You're wearing my hat.
+KREACT0 = L['05'] + wt('05', 'Your') - 0.15   # v3: Your landlord cried.  (Logan, not amused)
+KEYS2_0 = L['05'] + wt('05', 'liked') - 0.25  # v3: I liked that.  (Rex's grin, closer; keys jingle after)
+POINT0 = end('05') + 0.75                     # 6 (EN): You're wearing my hat.
 L['06'] = POINT0 + 0.25
 CAPT0 = L['06'] + wt('06', 'But') - 0.12      # But you didn't open my envelope.  (his hand goes up to the cap)
 L['07'] = end('06') + 0.6                     # 7 (EN): ...This is YOUR hat?
@@ -54,9 +56,13 @@ CARD8 = BLANK0 + 0.12
 CHK0 = end('13b') + 1.25                      # 14 (EN): Eight thousand eight... that's like twelve hundred dollars.
 L['14'] = CHK0 + 0.45
 CARD8_END = CHK0 + 0.75
+LAP0 = L['14'] + wt('14', 'My') - 0.15         # v3: My laptop cost more than that.  (deadpan, at Rex)
 AND0 = end('14') + 0.45                       # 15 (EN): AND a hat.
 L['15'] = AND0 + 0.15
-SCAN0 = end('15') + 0.85                      # 16: the Lantern scans Rex.  HUD 预测：先笑 · 然后威胁 · 97%
+L['15a'] = end('15') + 0.45                   # v3 15a (EN): Kid, (still pointing) ...
+SIT2_0 = L['15a'] + wt('15a', 'you') - 0.12   # ...you beat a guy named A-Biao in a gym that smells like feet.  (Rex in the chair)
+HURT0 = L['15a'] + wt('15a', 'Twelve') - 0.3  # Twelve hundred bucks is more than your ass is worth.  (Logan's face)
+SCAN0 = end('15a') + 0.75                      # 16: the Lantern scans Rex.  HUD 预测：先笑 · 然后威胁 · 97%
 HUD1 = SCAN0 + 1.15
 RING0 = SCAN0 + 4.0                           # 17: phone rings: 丝雨
 ANS0 = RING0 + 1.9                            # he answers on speaker without looking away
@@ -72,27 +78,35 @@ CARDM = L['20'] + wt('20', '不') - 0.05
 PT21_0 = max(end('20') + 0.9, CARDM + 2.7)    # 21: Not for sale!
 L['21'] = PT21_0 + 0.35
 COLD0 = end('21') + 0.9                       # 22 (EN): Everybody sells, kid.  (the grin is gone; he stands, the chair squeaks)
-L['22'] = COLD0 + 0.7
-COLD2_0 = L['22'] + wt('22', "You've") - 0.15 # You've got till Friday.
-HUD2 = L['22'] + wt('22', 'Friday') + 0.45    # HUD tick: 威胁 ✓ (stays over the next shot)
+L['22'] = COLD0 + 0.6
+FING0 = L['22'] + wt('22', 'while') - 0.1     # v3: ...while they've still got all ten fingers.  (Logan's pointing hand)
+COLD2_0 = L['22'] + wt('22', "You've") - 0.2 # You've got till Friday.
+HUD2 = L['22'] + wt('22', 'all') - 0.05    # HUD tick: 威胁 ✓ (stays over the next shot)
 DOOR0 = end('22') + 0.7                       # 23 (EN): Keep the hat.  (in the doorway, back to camera)
 L['23'] = DOOR0 + 0.55
 HUD2_END = HUD2 + 2.7
 SPY0 = max(end('23') + 0.8, HUD2_END)         # the two spies peek round the corner
-PH24_0 = SPY0 + 2.6                           # 24: Shouren? Who's in your apartment?!
+import os as _os
+GESTURE = _os.path.exists(G + 'spies_gesture.png')   # v3 optional: fat bro's thumb across the throat, thin bro slaps it down (a separate complete drawing)
+SPY2_0 = SPY0 + 2.3
+SLAP = SPY2_0 + 0.9
+PH24_0 = SPY2_0 + 2.4 if GESTURE else SPY0 + 2.6                           # 24: Shouren? Who's in your apartment?!
 L['24'] = PH24_0 + 0.25
 OFF0 = end('24') + 0.45                       # 25: Siyu... I think...  (cap off, looks at it)
 L['25'] = OFF0 + 0.5
 POV0 = L['25'] + wt('25', '我们') - 0.12       # ...we're in trouble.  HUD 预测：麻烦 · 100%   CARD 麻烦
 HUD3 = POV0 + 0.15
 CARDT = L['25'] + wt('25', '麻烦') - 0.05
-T_END = max(end('25') + 1.0, CARDT + 2.7, HUD3 + 2.9)   # hard cut
+PH25A_0 = max(end('25') + 0.55, CARDT + 2.7, HUD3 + 2.9)   # v3 25a: That's not "trouble". That's "screwed".  (phone next to the cheque)   CARD 完蛋
+L['25a'] = PH25A_0 + 0.3
+CARDW = L['25a'] + wt('25a', '那', 1) - 0.05
+T_END = max(end('25a') + 0.9, CARDW + 2.6)   # hard cut
 
-SHOTS = [('hall', HALL0), ('stop', STOP0), ('sil', SIL0), ('arms', ARMS0), ('lq', LQ0), ('keys', KEYS0), ('point', POINT0), ('capt', CAPT0),
+SHOTS = [('hall', HALL0), ('stop', STOP0), ('sil', SIL0), ('arms', ARMS0), ('lq', LQ0), ('keys', KEYS0), ('kreact', KREACT0), ('keys2', KEYS2_0), ('point', POINT0), ('capt', CAPT0),
          ('in', IN0), ('tear', TEAR0), ('sit', SIT0), ('pset', PSET0), ('buy', BUY0), ('tap', TAP0), ('slide', SLIDE0), ('chq', CHQ0),
-         ('thumb', THUMB0), ('react', REACT0), ('corr', CORR0), ('blank', BLANK0), ('chk', CHK0), ('and', AND0), ('scan', SCAN0), ('ring', RING0),
-         ('ans', ANS0), ('ph18', PH18_0), ('l19', L19_0), ('pt', PT0), ('ph20', PH20_0), ('pt21', PT21_0), ('cold', COLD0), ('cold2', COLD2_0),
-         ('door', DOOR0), ('spy', SPY0), ('ph24', PH24_0), ('off', OFF0), ('pov', POV0)]
+         ('thumb', THUMB0), ('react', REACT0), ('corr', CORR0), ('blank', BLANK0), ('chk', CHK0), ('lap', LAP0), ('and', AND0), ('sit2', SIT2_0), ('hurt', HURT0), ('scan', SCAN0), ('ring', RING0),
+         ('ans', ANS0), ('ph18', PH18_0), ('l19', L19_0), ('pt', PT0), ('ph20', PH20_0), ('pt21', PT21_0), ('cold', COLD0), ('fing', FING0), ('cold2', COLD2_0),
+         ('door', DOOR0), ('spy', SPY0)] + ([('spy2', SPY2_0)] if GESTURE else []) + [('ph24', PH24_0), ('off', OFF0), ('pov', POV0), ('ph25a', PH25A_0)]
 def shot_at(t):
     cur = SHOTS[0]
     for s in SHOTS:

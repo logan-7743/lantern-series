@@ -22,11 +22,12 @@ def patch_on(img, k, d=None):
 
 KEYS = ['m_first', 'm_fifth', 'm_tenth', 'arrive', 'o_fork', 'l_trophy', 'o_flat', 's_clink', 'l_slump', 's_talk', 'l_rich', 's_eat', 'l_rect', 'l_yes',
         's_choke', 's_grab', 'l_small', 's_point', 'l_nod', 'l_plant', 's_yell', 's_film', 'o_towel',
+        'l_xia', 'p_live',                                               # v3 pass (Dec 27): script rows 5a and 21a
         'e1_napkin', 'e1_panic2', 'e1_fly_freeze', 'env_flash_src']       # the last four are existing drawings (Ep 1 scenes 2 and 5, Ep 2 scene 1)
 IM = {k: rd(G + k + '.png') if os.path.exists(G + k + '.png') else np.zeros((1024, 1536, 3), np.float32) for k in KEYS}
 OPEN = {'l_trophy': 'trophy_open', 'o_flat': 'oflat_open', 's_clink': 'clink_open', 'l_slump': 'slump_open', 's_talk': 'talk_open',
         's_eat': 'eat_open', 'l_rect': 'rect_open', 'l_yes': 'yes_open', 's_grab': 'grab_open', 'l_small': 'small_open', 's_point': 'point_open',
-        'l_nod': 'nod_open', 's_yell': 'yell_open', 's_film': 'film_open', 'e1_panic2': 'panic2_open'}
+        'l_nod': 'nod_open', 'l_xia': 'xia_open', 's_yell': 'yell_open', 's_film': 'film_open', 'e1_panic2': 'panic2_open'}
 def talk(key, lid, t):
     return IM[key + '_o'] if flap(lid, t) else IM[key]
 def U(name, t): return ease_io((t - shot_start(name)) / max(0.05, shot_end(name) - shot_start(name)))
@@ -133,6 +134,103 @@ CARD_XIN = pair_card(1130, 70, 730, '信封', 'xìnfēng', 'envelope', '信袋�
 CARD_HAI = word_card(70, 70, 590, '害怕', 'hàipà', 'scared', hsz=104)
 CARD_YOU = two_card(60, 50, 800, [('又', 'yòu', 'again (it already happened)', '你又睡觉了', (220, 160, 30, 255)),
                                   ('再', 'zài', 'again (not yet)', '再抱一次', (70, 120, 190, 255))])
+# ---- v3 pass cards
+def stack_card(x, y, w, good, good_py, good_en, bad, bad_py, bad_en, gsz=96, bsz=80):
+    """learner card for a phrase too long for pair_card: the right phrase (gold, tick) with pinyin + meaning on the line under it,
+    then the wrong one (grey, struck, cross) the same way.  Ticks, crosses and the separator dot are drawn shapes."""
+    h = 384
+    def sub(d, xx, yy, py, en, c1, c2):
+        d.text((xx, yy), py, font=font('song', 40), fill=c1, anchor='lm')
+        x2 = xx + d.textlength(py, font=font('song', 40)) + 20
+        dot(d, x2, yy + 2, 5, c2); d.text((x2 + 20, yy + 2), en, font=font('song', 32), fill=c2, anchor='lm')
+    def dr(im, d):
+        d.rounded_rectangle([x + 6, y + 8, x + w + 6, y + h + 8], 24, fill=(10, 5, 5, 110))
+        d.rounded_rectangle([x, y, x + w, y + h], 24, fill=(255, 250, 242, 244), outline=(230, 180, 70, 255), width=5)
+        d.text((x + 36, y + 74), good, font=font('heavy', gsz), fill=(220, 160, 30, 255), anchor='lm')
+        _check(d, x + w - 92, y + 44, 58)
+        sub(d, x + 38, y + 158, good_py, good_en, DARK, MID)
+        d.line([(x + 30, y + 196), (x + w - 30, y + 196)], fill=(225, 215, 200, 255), width=3)
+        grey = (150, 140, 135, 255)
+        d.text((x + 36, y + 262), bad, font=font('heavy', bsz), fill=grey, anchor='lm')
+        bw = d.textlength(bad, font=font('heavy', bsz))
+        d.line([(x + 30, y + 264), (x + 42 + bw, y + 264)], fill=(215, 60, 50, 255), width=7)
+        _cross(d, x + w - 86, y + 238, 48)
+        sub(d, x + 38, y + 338, bad_py, bad_en, grey, grey)
+    return rgba_layer(dr)
+CARD_XIA = stack_card(1130, 60, 730, '你下的面', 'nǐ xià de miàn', 'the noodles you cooked', '你下面', 'nǐ xiàmiàn', 'your "down there"')
+def _card_wc():
+    x, y, w, h = 70, 70, 620, 190
+    def dr(im, d):
+        d.rounded_rectangle([x + 6, y + 8, x + w + 6, y + h + 8], 24, fill=(10, 5, 5, 110))
+        d.rounded_rectangle([x, y, x + w, y + h], 24, fill=(255, 250, 242, 244), outline=(230, 180, 70, 255), width=5)
+        d.text((x + 34, y + h / 2 - 4), '卧槽', font=font('heavy', 104), fill=(220, 160, 30, 255), anchor='lm')
+        tx = x + 34 + d.textlength('卧槽', font=font('heavy', 104)) + 28
+        d.text((tx, y + h / 2 - 34), 'wòcào', font=font('song', 50), fill=DARK, anchor='lm')
+        f = font('song', 34); yy = y + h / 2 + 34
+        d.text((tx, yy), '"holy sh', font=f, fill=MID, anchor='lm'); x2 = tx + d.textlength('"holy sh', font=f)
+        d.line([(x2 + 3, yy + 3), (x2 + 31, yy + 3)], fill=MID, width=3)                       # the cut-off dash, drawn as a shape
+        d.text((x2 + 35, yy), '"', font=f, fill=MID, anchor='lm'); x3 = x2 + 35 + d.textlength('"', font=f) + 14
+        d.rounded_rectangle([x3, yy - 20, x3 + 92, yy + 22], 12, fill=(215, 60, 50, 255))      # red tag: rude
+        d.text((x3 + 46, yy), 'rude', font=font('song', 30), fill=(255, 250, 242, 255), anchor='mm')
+    return rgba_layer(dr)
+CARD_WC = _card_wc()
+
+# ---- v3 pass, row 21a: the livestream on her phone.  The drawing has a blank black screen; the feed, badge, comments and like button are drawn here and
+# mapped into the screen's four measured corners (source px of p_live), opaque, with a hard edge.  Hearts are shapes that rise out of the like button.
+LIVE_Q = [(968, 407), (1157, 410), (1097, 886), (905, 846)]         # screen glass TL, TR, BR, BL, measured on the key at 2x and inset 2-3 px
+LCW, LCH = 440, 1060
+LIKE_C = (366, 930)                                                  # like button centre on the UI canvas
+def _live_ui(raw):
+    feed = Image.fromarray((np.clip(raw[120:987, 380:740] * 1.12, 0, 1) * 255).astype(np.uint8)).resize((LCW, LCH), Image.LANCZOS).convert('RGBA')
+    lay = Image.new('RGBA', (LCW, LCH), (0, 0, 0, 0)); d = ImageDraw.Draw(lay)
+    for i in range(150): d.line([(0, i), (LCW, i)], fill=(0, 0, 0, int(120 * (1 - i / 150))))
+    for i in range(260): d.line([(0, LCH - 1 - i), (LCW, LCH - 1 - i)], fill=(0, 0, 0, int(140 * (1 - i / 260))))
+    d.rounded_rectangle([20, 36, 236, 108], 36, fill=(226, 44, 60, 255))
+    dot(d, 56, 72, 11, (255, 255, 255, 255)); d.text((80, 72), '直播中', font=font('hei', 44), fill=(255, 255, 255, 255), anchor='lm')
+    for i, (txt, col) in enumerate((('他还活着吗？', (120, 200, 255, 255)), ('面都凉了！', (255, 200, 110, 255)))):
+        yy = 668 + i * 92; f = font('hei', 44); tw = d.textlength(txt, font=f)
+        d.rounded_rectangle([16, yy, 16 + 70 + tw + 24, yy + 76], 38, fill=(24, 20, 28, 240))
+        dot(d, 54, yy + 38, 23, col); d.text((90, yy + 38), txt, font=f, fill=(255, 255, 255, 255), anchor='lm')
+    cx, cy = LIKE_C
+    d.ellipse([cx - 46, cy - 46, cx + 46, cy + 46], fill=(255, 92, 128, 255), outline=(255, 255, 255, 255), width=4)
+    d.polygon([tuple(p) for p in heart_poly(cx, cy + 2, 25)], fill=(255, 255, 255, 255))
+    ui = np.array(Image.alpha_composite(feed, lay).convert('RGB')).astype(np.float32) / 255
+    m = Image.new('L', (LCW, LCH), 0); ImageDraw.Draw(m).rounded_rectangle([0, 0, LCW - 1, LCH - 1], 34, fill=255)
+    return ui, np.array(m).astype(np.float32) / 255
+def _bake_live(raw):
+    ui, m = _live_ui(raw)
+    Hm = cv2.getPerspectiveTransform(np.float32([[0, 0], [LCW, 0], [LCW, LCH], [0, LCH]]), np.float32(LIVE_Q))
+    h, w = raw.shape[:2]
+    wu = cv2.warpPerspective(ui, Hm, (w, h), flags=cv2.INTER_AREA); wm = cv2.warpPerspective(m, Hm, (w, h), flags=cv2.INTER_AREA)
+    a = _bin_alpha(wm > 0.5, 0.7)
+    p = Hm @ np.array([LIKE_C[0], LIKE_C[1], 1.0]); return raw * (1 - a) + wu * a, (p[0] / p[2], p[1] / p[2])
+IM['p_live'], LIKE_S = _bake_live(IM['p_live'])
+HCOL = ((1.0, 0.36, 0.52), (1.0, 0.56, 0.68), (0.93, 0.22, 0.36))
+def live_hearts(img, M, t):
+    """opaque hearts rising from the like button, on twos: fill + dark outline + a small white glint; each pops off at the end of its rise."""
+    tb = twos(t); k = M[0, 0] / 1.25; r = np.random.default_rng(77)
+    ms = [np.zeros((H, W), np.float32) for _ in HCOL]; hi = np.zeros((H, W), np.float32)
+    for i, t0 in enumerate(HEART_T):
+        life, rise, sway, s0, ph, dx = r.uniform(1.3, 1.9), r.uniform(400, 680), r.uniform(14, 40), r.uniform(20, 38), r.uniform(0, 6.28), r.uniform(-60, 110)
+        u = (tb - t0) / life
+        if u < 0 or u > 1: continue
+        xs = LIKE_S[0] + dx * u + sway * math.sin(ph + u * 5.0); ys = LIKE_S[1] - rise * ease_out(u * 0.9)
+        x, y = pt(M, xs, ys); s = s0 * k * (0.45 + 0.75 * min(1.0, u * 3.5))
+        cv2.fillPoly(ms[i % 3], [heart_poly(x, y, s, 0.25 * math.sin(ph + u * 4))], 1.0, cv2.LINE_AA)
+        cv2.circle(hi, (int(x - s * 0.36), int(y - s * 0.3)), max(2, int(s * 0.15)), 1.0, -1, cv2.LINE_AA)
+    allm = np.maximum.reduce(ms)
+    img = over(img, np.array([0.35, 0.05, 0.12], np.float32), cv2.GaussianBlur(cv2.dilate(allm, np.ones((7, 7), np.uint8)), (0, 0), 0.8))
+    for m, c in zip(ms, HCOL): img = over(img, np.array(c, np.float32), cv2.GaussianBlur(m, (0, 0), 0.7))
+    return over(img, np.ones(3, np.float32), hi * (allm > 0.5))
+def dots3(img, t, t0, x, y, r=13, gap=56, step=0.4):
+    """a drawn '...' (three circles with a dark edge), one dot at a time."""
+    for i in range(3):
+        if t < t0 + i * step: break
+        cx_ = int(x + i * gap); m = np.zeros((H, W), np.float32); e = np.zeros((H, W), np.float32)
+        cv2.circle(e, (cx_, int(y)), r + 5, 1.0, -1, cv2.LINE_AA); cv2.circle(m, (cx_, int(y)), r, 1.0, -1, cv2.LINE_AA)
+        img = over(over(img, np.array([0.16, 0.1, 0.08], np.float32), e), np.array([1.0, 0.98, 0.94], np.float32), m)
+    return img
+
 def mk_counter(n):
     def dr(im, d):
         x, y, w, h = 1330, 70, 520, 120
@@ -266,6 +364,29 @@ def S_oflat(t, t0):
     u = U('oflat', t)
     img, M = view(talk('o_flat', '05', t), lerp(735, 690, u), lerp(335, 330, u), lerp(1.3, 1.36, u))
     return card_in(img, CARD_WANG, t, CARDW, (1475, 165))
+# ---- v3 pass: rows 5a / 5b / 5c
+def S_xia(t, t0):
+    u = U('xia', t)
+    img, M = view(talk('l_xia', '05a', t), lerp(700, 715, u), lerp(345, 335, u), lerp(1.16, 1.23, u), sh=shake(t, L['05a'], 7, 0.25, 3))
+    img = steam(img, t, *pt(M, 800, 760), 80, 170, 0.2, 5)
+    if 0 <= t - L['05a'] < 0.35: img = emph_marks(img, *pt(M, 985, 150), 70, t, 1.0, col=(1, 1, 1))
+    return img
+def S_hush(t, t0):
+    u = U('hush', t)      # row 3's drawing, framed on his face only (the fork and bowls of that drawing stay out of frame); dead silence, a slow push-in
+    img, M = view(IM['o_fork'], lerp(722, 720, u), 240, lerp(1.82, 1.96, u))
+    img = vig(img, 0.5)
+    return dots3(img, t, t0 + 0.45, 1290, 250)
+def S_fix(t, t0):
+    u = UL(FIX0, FROZE0, t)
+    img, M = view(talk('s_eat', '05c', t), lerp(905, 900, u), lerp(455, 450, u), lerp(1.22, 1.26, u))
+    img = steam(img, t, *pt(M, 690, 720), 70, 150, 0.2, 8)
+    return card_in(img, CARD_XIA, t, CARDF, (1495, 252))
+def S_froze(t, t0):
+    u = U('froze', t)     # he is still mid-cheer, frozen: the same drawing as 5a, mouth shut, a sweat drop, while her card stays up
+    img, M = view(IM['l_xia'], lerp(905, 900, u), lerp(335, 330, u), lerp(1.3, 1.36, u))
+    img = gloom_lines(img, t, t0, a=0.25, avoid=(150, 1100))
+    img = sweat_drop(img, *pt(M, 668, 215), 46, 1.0)
+    return comp(img, CARD_XIA, 1.0)
 def S_clink(t, t0):
     u = U('clink', t)
     img, M = view(talk('s_clink', '06', t), lerp(740, 720, u), lerp(480, 470, u), lerp(1.08, 1.14, u), sh=shake(t, CLINK, 7, 0.2, 4))
@@ -341,12 +462,13 @@ def S_choke(t, t0):
     tt = t - t0; u = U('choke', t)
     img, M = view(IM['s_choke'], lerp(780, 785, u), lerp(420, 410, u), lerp(1.2, 1.28, ease_out(tt / 0.3)), sh=shake(t, t0 + 0.05, 16, 0.5, 9))
     if tt < 0.5: m_, c_ = focus_lines(t, alpha=0.5 * (1 - tt / 0.5), seed=4, inner=(0.8, 0.72)); img = over(img, c_, m_)
-    return sweat_drop(img, *pt(M, 925, 230), 44, 1.0)
+    img = sweat_drop(img, *pt(M, 925, 230), 44, 1.0)
+    return card_in(img, CARD_WC, t, CARDWC, (380, 165))
 def S_grab(t, t0):
     tt = t - t0; u = U('grab', t)
     img, M = view(talk('s_grab', '13', t), lerp(770, 765, u), lerp(455, 430, u), lerp(1.05, 1.2, ease_out(tt / 0.35)) + 0.05 * u, sh=shake(t, t0, 14, 0.3, 5))
     if tt < 0.4: m_, c_ = focus_lines(t, alpha=0.45 * (1 - tt / 0.4), seed=14, inner=(0.82, 0.74)); img = over(img, c_, m_)
-    return img
+    return comp(img, CARD_WC, 1.0 if t < CARDWC + 3.0 else 0.0)          # v3: the 卧槽 card carries over from the choke (3.0 s in all)
 def S_small(t, t0):
     u = UL(SMALL0, SMALLB0, t)
     img, M = view(talk('l_small', '14', t), lerp(650, 640, u), lerp(455, 450, u), lerp(1.06, 1.0, u))                 # he shrinks: a slow pull-back
@@ -425,11 +547,18 @@ def S_towel(t, t0):
     img = steam(img, t, *pt(M, 1130, 730), 80, 170, 0.3, 8)
     img = zzz(img, t, t0 + 0.9, *pt(M, 1030, 470), 1.1)
     return img
+def S_live(t, t0):
+    tt = t - t0; u = U('live', t)
+    img, M = view(IM['p_live'], lerp(790, 815, u), lerp(592, 606, u), lerp(1.0, 1.05, u))
+    img = steam(img, t, *pt(M, 800, 440), 70, 150, 0.22, 8)
+    img = zzz(img, t, t0 - 0.6, *pt(M, 735, 345), 1.0)
+    return live_hearts(img, M, t)
 
 FN = {'m1': S_m1, 'm5': S_m5, 'm10': S_m10, 'arrive': S_arrive, 'ofork': S_ofork, 'trophy': S_trophy, 'oflat': S_oflat, 'clink': S_clink, 'slump': S_slump,
       'slumpb': S_slumpb, 'talk': S_talk, 'nap': S_nap, 'rich': S_rich, 'sl2': S_sl2, 'eat': S_eat, 'rect': S_rect, 'eat2': S_eat2, 'yes': S_yes, 'envf': S_envf,
       'choke': S_choke, 'grab': S_grab, 'small': S_small, 'smallb': S_smallb, 'fly': S_fly, 'grab2': S_grab2, 'small2': S_small2, 'point': S_point,
-      'nodc': S_nodc, 'point2': S_point, 'nod': S_nod, 'plant': S_plant, 'yell': S_yell, 'panic': S_panic, 'film': S_film, 'towel': S_towel}
+      'nodc': S_nodc, 'point2': S_point, 'nod': S_nod, 'plant': S_plant, 'yell': S_yell, 'panic': S_panic, 'film': S_film, 'towel': S_towel,
+      'xia': S_xia, 'hush': S_hush, 'fix': S_fix, 'froze': S_froze, 'live': S_live}
 
 def frame(t):
     name, t0 = shot_at(t)

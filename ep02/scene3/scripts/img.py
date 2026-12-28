@@ -17,7 +17,7 @@ def cost(u):
     d = u.get('input_tokens_details', {})
     return d.get('text_tokens', 0) * 5e-6 + d.get('image_tokens', 0) * 10e-6 + u.get('output_tokens', 0) * 40e-6
 
-CAP = 7.88   # $4.88 spent before the wardrobe round + $3.00 allowed for it
+CAP = 4.54   # v3 pass: $3.544 spent on the v2 build + $1.00 allowed for the v3 script revision
 EST = {'low': 0.03, 'medium': 0.10, 'high': 0.25}
 def spent():
     p = CT + 'gen/spend.log'

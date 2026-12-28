@@ -156,3 +156,92 @@ Weak spots from this round:
 - The cap crown is cropped at the top of frame in the side-on run and the two eye-touch shots.
 - cap_on shows the back of the cap with its strap opening; the cap is worn forward.
 - Full QC set (`qc/fin_0..12.jpg`, 113 frames) viewed after this render. `qc_resid.py` was not re-run; no new motion types were added.
+
+
+## v3 pass (Dec 27)
+
+Script revision applied from `ep02-script.md` draft v3 (the scene was built from `ep02-script.v2-backup.md`). Every line, drawing, voice and beat not listed here is as built.
+
+- `scene1.mp4`: 81.8 s (was 67.8), 1920x1080, 24 fps, H.264 + AAC, captions burned in. `scene1.clean.mp4`: same without captions. `scene1.subs.json`: 20 cues; gold words now include 胸毛 and 变态.
+- Previous version kept as `scene1.v2.mp4`, `scene1.v2.clean.mp4`, `scene1.v2.subs.json`. Replaced audio (lines 12, 12b, 16, both line tables, the four mix stems, the report) is in `audio/v2_replaced/`. Edited scripts have `.bak_v2` copies. v2 review frames are in `qc/fin_v2/` and `qc/v2_sheets/`. Nothing was deleted.
+- Audio: -15.9 LUFS integrated, true peak -3.4 dBTP, LRA 11.8 LU. Music is at least 21.2 dB under dialogue + SFX in every spoken line.
+
+### What changed (times in the new file)
+
+| Script row | Time (s) | What |
+|---|---|---|
+| 2a (new) | 4.65-5.85 | Logan, English: "Son of a bitch." on the head-lift drawing (shot 3.40-6.30). New mouth patch `lift_open`. Caption 他妈的。 / Tā mā de. / Son of a bitch. |
+| 5 | 16.03-19.05 | unchanged; the side-on run that follows is now 19.05-20.35 (was 1.6 s, now 1.3 s) |
+| 5a (new) | 20.55-23.09 | Auntie: 哎哟，这眼睛！被老婆打的吧？ Closer framing of the auntie drawing 20.35-21.91 ("哎哟，这眼睛！"), then the side-on run again 21.91-23.44 for "被老婆打的吧？", with a code sweat drop. |
+| 11 | 38.37-41.14 | unchanged, but the 1.5 s flat reaction that followed it has moved to after Mum's line |
+| 11a (new) | 41.79-44.84 | Logan: 对！胸毛！我有很大的胸毛！ on the grin drawing from line 7 (shot 41.49-45.14, existing `grin_open` mouth). Card 熊猫 xióngmāo panda ✓ / 胸毛 xiōngmáo chest hair ✗ from 42.29 to 45.14 (2.84 s). |
+| 12 (changed) | 45.44-47.60 | Mum: 走了走了！别跟变态说话！ Card 变态 biàntài = pervert 46.56-49.09 (2.52 s). |
+| 12, kid | 47.74-49.04 | Caption only, no voice: 胸毛叔叔再见！ / Bye, Uncle Chest Hair! over the same drawing (he is waving in it). Small emphasis marks by his hand. |
+| 12, "Logan, flat" | 49.09-50.59 | the existing eye-touch drawing with gloom lines, now after Mum's line as the script has it |
+| 16 (changed) | 59.30-61.76 | Logan: 今天？！十家？！他马得！ ("他马得" starts 60.85). Caption keeps 他马得 / Tā mǎ dé / Damn it! |
+| 16a (new) | 62.41-65.66 | 丝雨: "他妈的"，三个字，你错了两个声调。 on the desk drawing (shot 62.11-65.96). Card 他妈的 tā mā de = "damn it", with the note "rude: know it, don't say it to your boss", 62.51-65.96 (3.45 s). |
+| (added) | 65.96-67.16 | silent 1.2 s reaction of Logan on the phone drawing with a sweat drop |
+| 17-20 | 67.16-81.83 | unchanged content, shifted later |
+
+Other card timings after the retime: 青 / 黑色 39.2-42.3 (3.1 s); 熊猫眼 40.2-45.1 (stays under the new 熊猫 / 胸毛 card); 装 57.0-60.3 (3.3 s, now fades out before the swear); 越快越好 2.65 s; HUD and 支付成功 unchanged.
+
+Longest holds: eye-touch line 10, 4.06 s (as in v2); Mum shot 3.94 s; 丝雨 16a 3.85 s; grin 11a 3.65 s.
+
+### Voices
+
+Same cast entries as v2 (`scripts/tts.mjs`, unchanged). New and changed lines only were synthesised: 02a, 05a, 11a, 12, 16, 16a (and 12b, not used). All other voice files are the v2 takes.
+
+Checked by transcription and pitch measurement only. Nobody has listened.
+
+- whisper large-v3-turbo on the final mix (`qc/whisper_v3_final.txt`): every Chinese line came back as scripted, including 对 胸毛 我有很大的胸毛 and 走了走了 别跟变态说话. Homophone spellings: 守人 for 守仁; 塔玛德 for both 他马得 and 他妈的 (whisper does not mark tone). English: "Son of a bitch!" and "No, run first!". After the last line whisper repeats line 19 over the closing music; that is a transcription loop, there is no speech there.
+- Azure speech-to-text on the tightened files: as scripted, but it masks swear words with asterisks (02a entirely, 变态, 他妈的), so those three rely on whisper.
+- Pitch (autocorrelation f0 per syllable, `v3` numbers from the raw takes):
+  - 11a 胸毛, first: 胸 188-203 Hz level, 毛 110 falling to 97 then rising to 119. Second: 胸 165-170 level, 毛 101 to 96 then rising to 129. So first syllable high and flat, second low and rising: xiōngmáo. A control take of the same sentence with 熊猫 gave 熊 123 rising to 195 and 猫 flat at 195 (and 110 rising to 145, then flat 145), the opposite shape. The rise on 毛 is modest (about 4-5 semitones from a low start); it is clearly not a high flat māo, but it could be heard as a low third-tone-like syllable. The phoneme tags are per syllable (`xiong 1`, `mao 2`); with or without tags the voice produced the same contour.
+  - 16 他马得: 他 190-198 level (1st), 马 122 falling to 98 (low 3rd), 得 98 rising to 155 (2nd). tā mǎ dé as written. Forced with a phoneme tag.
+  - 16a 他妈的: 他 250-262, 妈 225-246 level, 的 falling to 174. tā mā de, correct.
+- 哎哟 in 5a is a spoken interjection, not a sound effect; it came back as 哎哟 / 哎呦 from both recognisers. No laugh, sigh or yawn words in any voice text.
+
+### Departures from the script, and why
+
+1. 2a plays before the envelope insert, on the head-lift shot (lift, "Son of a bitch.", envelope + HUD, "Nope. Run first."). The script lists it after the HUD row. Kept this way so "Nope" still answers the envelope directly. The drawing shows him looking toward the laptop; the reflection of his eye is not drawn.
+2. 5a is split across two shots as the script asks, but the side-on run is used twice: once before 5a (the existing "tempted" beat, shortened to 1.3 s) and once under the second half of 5a. This avoids 6 s on the auntie drawing.
+3. The 1.5 s flat reaction after line 11 was removed from there (he now answers happily with 11a) and used after Mum's line, where the script puts "Logan, flat".
+4. The 青 / 黑色 card stays up over the first 0.8 s of the 11a shot and the 熊猫眼 card stays for all of it, so both keep their reading time; the new 熊猫 / 胸毛 card replaces 青 / 黑色 when he says 胸毛.
+5. The kid's goodbye is a caption with no voice, as scripted. A voiced take exists as `audio/12b.mp3` (same child voice, 胸毛叔叔再见！) and is not in the mix.
+6. A silent 1.2 s Logan reaction was added between 16a and 17, because both are 丝雨 on the same drawing (7 s otherwise).
+7. The 装 card now leaves at 60.3 s, part-way through the longer line 16 shot, instead of staying to the cut.
+8. Line 16a is on the stressed desk drawing as instructed; her face there is worried, not deadpan.
+
+### Review (anime-review checklist)
+
+- 143 frames from the final captioned file (in, middle and out of each of the 30 shots, two mouth-open frames per line, every card) on `qc/fin_0.jpg` to `qc/fin_15.jpg`; all 16 sheets were looked at. Video and audio streams present, 81.79 s and 81.83 s.
+- New mouth patch `lift_open`: closed line measured at 10x (`qc/v3_mz_lift2.jpg`, corners (635,517) and (694,493)), rotated ellipse centred on it; closed vs open at 3x in `qc/v3_psheet_0.jpg`: one mouth, no leftover closed line, nose unchanged, lower lip inside the mask. Ring error 0.011.
+- Black eye on his left eye, bandage, glasses and grey cap consistent in every reused Logan drawing; phone at his right ear throughout the call.
+- Card text checked against the script: 熊猫 xióngmāo panda ✓ / 胸毛 xiōngmáo chest hair ✗; 变态 biàntài pervert; 他妈的 tā mā de "damn it" + the rude note. No card covers a face. Captions do not cover a face or a card.
+- No new motion types (camera moves, mouth patches, code effects only), so `qc_resid.py` was not re-run.
+
+### Weak spots
+
+- The 胸毛 joke rests on a tone the voice renders as low-rising rather than a strong rise (see pitch above). Listen at 42.4 s and 44.1 s.
+- 47.7-49.0: the kid's goodbye has a caption and no sound. It may read as a missing voice.
+- 2a: the mouth patch opens fairly wide for a groggy mutter, and his head is still on his arm while he says it.
+- 5a: the auntie is masked, so there is no lip movement (as in line 5); the side-on run drawing appears twice within 4 s.
+- 16a: 丝雨 looks stressed rather than deadpan.
+- 57-60 s: the 装 card still touches the edge of 丝雨's hair in the split screen (unchanged from v2).
+- Line 10's shot is still 4.06 s; the Mum shot is now 3.94 s.
+- Loudness range 11.8 LU (alarm and ringtone against the quiet apartment), as before.
+
+### Lines to listen to
+
+02a "Son of a bitch." (4.7 s; tone of voice, and whether it suits the series), 05a (20.6 s; does 小瑞 sound teasing), 11a (41.8 s; the two 胸毛), 12 (45.4 s), 16 (59.3 s; 他马得 at 60.9 s should sound wrong in a funny way), 16a (62.4 s; deadpan or not). Also the two wrong-answer buzzes at 44.9 s and 61.8 s and the card pops.
+
+### Image spend this pass
+
+$0.082: one call, `lift_open` mouth patch (gpt-image-2, medium, 1024x1024 masked edit), logged in `gen/spend.log` and `qc/img_v3.log`. Budget was $1.00. No new drawings. Scene total is now $6.44 for 77 calls.
+
+### Build notes
+
+- Order used: `tts.mjs 02a 05a 11a 12 12b 16 16a`, `prep_audio.py`, `prep_crops.py lift_open` + `img.py jobs_v3.json` + `prep_patches.py lift_open`, `times.py`, `audio.py`, `subs.py`, `render.py`, `captions.py`, `qc_frames.py`. One render, under the shared `ep02/.render.lock`.
+- `captions.py` used a temp folder shared by all scene agents for its cue images (`.../e2/caps/cueNN.png`). It now uses its own folder. If scenes 2 and 3 burn captions at the same moment with the old path they can pick up each other's cue images.
+- `qc_frames.py` asked for a frame past the end of the file; clamped.
+- The Python environment is still the temp-folder one named above.

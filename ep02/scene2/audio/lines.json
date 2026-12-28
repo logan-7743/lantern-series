@@ -1,10 +1,10 @@
 {
  "10": {
   "file": "10.mp3",
-  "speaker": "安守仁",
+  "speaker": "\u5b89\u5b88\u4ec1",
   "voice": "en-US-BrianMultilingualNeural",
-  "text": "丝雨，昨天晚上，有人在我门口放了一个 Ummm... 信袋子？",
-  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"en-US\"><voice name=\"en-US-BrianMultilingualNeural\"><lang xml:lang=\"zh-CN\"><prosody rate=\"-7%\">丝雨，</prosody></lang><break time=\"350ms\"/><lang xml:lang=\"zh-CN\"><prosody rate=\"-7%\">昨天晚上，</prosody></lang><break time=\"150ms\"/><lang xml:lang=\"zh-CN\"><prosody rate=\"-7%\">有人在我门口放了一个</prosody></lang><break time=\"350ms\"/><lang xml:lang=\"en-US\">Ummm...</lang><break time=\"300ms\"/><lang xml:lang=\"zh-CN\"><prosody rate=\"-7%\">信</prosody></lang><break time=\"450ms\"/><lang xml:lang=\"zh-CN\"><prosody rate=\"-7%\">袋子？</prosody></lang></voice></speak>",
+  "text": "\u4e1d\u96e8\uff0c\u6628\u5929\u665a\u4e0a\uff0c\u6709\u4eba\u5728\u6211\u95e8\u53e3\u653e\u4e86\u4e00\u4e2a Ummm... \u4fe1\u888b\u5b50\uff1f",
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"en-US\"><voice name=\"en-US-BrianMultilingualNeural\"><lang xml:lang=\"zh-CN\"><prosody rate=\"-7%\">\u4e1d\u96e8\uff0c</prosody></lang><break time=\"350ms\"/><lang xml:lang=\"zh-CN\"><prosody rate=\"-7%\">\u6628\u5929\u665a\u4e0a\uff0c</prosody></lang><break time=\"150ms\"/><lang xml:lang=\"zh-CN\"><prosody rate=\"-7%\">\u6709\u4eba\u5728\u6211\u95e8\u53e3\u653e\u4e86\u4e00\u4e2a</prosody></lang><break time=\"350ms\"/><lang xml:lang=\"en-US\">Ummm...</lang><break time=\"300ms\"/><lang xml:lang=\"zh-CN\"><prosody rate=\"-7%\">\u4fe1</prosody></lang><break time=\"450ms\"/><lang xml:lang=\"zh-CN\"><prosody rate=\"-7%\">\u888b\u5b50\uff1f</prosody></lang></voice></speak>",
   "dur": 8.152,
   "visemes": [
    [
@@ -320,52 +320,52 @@
    [
     0.081,
     0.557,
-    "丝雨"
+    "\u4e1d\u96e8"
    ],
    [
     1.086,
     0.511,
-    "昨天"
+    "\u6628\u5929"
    ],
    [
     1.596,
     0.659,
-    "晚上"
+    "\u665a\u4e0a"
    ],
    [
     2.526,
     0.538,
-    "有人"
+    "\u6709\u4eba"
    ],
    [
     3.077,
     0.175,
-    "在"
+    "\u5728"
    ],
    [
     3.252,
     0.148,
-    "我"
+    "\u6211"
    ],
    [
     3.413,
     0.47,
-    "门口"
+    "\u95e8\u53e3"
    ],
    [
     3.883,
     0.242,
-    "放"
+    "\u653e"
    ],
    [
     4.125,
     0.081,
-    "了"
+    "\u4e86"
    ],
    [
     4.219,
     0.47,
-    "一个Ummm...信袋子？"
+    "\u4e00\u4e2aUmmm...\u4fe1\u888b\u5b50\uff1f"
    ],
    [
     5.122,
@@ -375,21 +375,21 @@
    [
     5.998,
     0.565,
-    "信袋子？"
+    "\u4fe1\u888b\u5b50\uff1f"
    ],
    [
     7.147,
     0.699,
-    "袋子"
+    "\u888b\u5b50"
    ]
   ]
  },
  "11": {
   "file": "11.mp3",
-  "speaker": "丝雨",
+  "speaker": "\u4e1d\u96e8",
   "voice": "zh-CN-XiaochenNeural",
-  "text": "信封。",
-  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"zh-CN\"><voice name=\"zh-CN-XiaochenNeural\"><mstts:silence type=\"Sentenceboundary-exact\" value=\"0ms\"/><mstts:silence type=\"Tailing-exact\" value=\"80ms\"/><prosody rate=\"-6%\">信封。</prosody></voice></speak>",
+  "text": "\u4fe1\u5c01\u3002",
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"zh-CN\"><voice name=\"zh-CN-XiaochenNeural\"><mstts:silence type=\"Sentenceboundary-exact\" value=\"0ms\"/><mstts:silence type=\"Tailing-exact\" value=\"80ms\"/><prosody rate=\"-6%\">\u4fe1\u5c01\u3002</prosody></voice></speak>",
   "dur": 0.865,
   "visemes": [
    [
@@ -433,16 +433,16 @@
    [
     0.053,
     0.731,
-    "信封"
+    "\u4fe1\u5c01"
    ]
   ]
  },
  "12": {
   "file": "12.mp3",
-  "speaker": "安守仁",
+  "speaker": "\u5b89\u5b88\u4ec1",
   "voice": "en-US-BrianMultilingualNeural",
-  "text": "对！信封。金色的。上面写着 G F C.",
-  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"en-US\"><voice name=\"en-US-BrianMultilingualNeural\"><lang xml:lang=\"zh-CN\"><prosody rate=\"-7%\">对！</prosody></lang><break time=\"200ms\"/><lang xml:lang=\"zh-CN\"><prosody rate=\"-7%\">信封。</prosody></lang><break time=\"300ms\"/><lang xml:lang=\"zh-CN\"><prosody rate=\"-7%\">金色的。</prosody></lang><break time=\"250ms\"/><lang xml:lang=\"zh-CN\"><prosody rate=\"-7%\">上面写着</prosody></lang><lang xml:lang=\"en-US\">G F C.</lang></voice></speak>",
+  "text": "\u5bf9\uff01\u4fe1\u5c01\u3002\u91d1\u8272\u7684\u3002\u4e0a\u9762\u5199\u7740 G F C.",
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"en-US\"><voice name=\"en-US-BrianMultilingualNeural\"><lang xml:lang=\"zh-CN\"><prosody rate=\"-7%\">\u5bf9\uff01</prosody></lang><break time=\"200ms\"/><lang xml:lang=\"zh-CN\"><prosody rate=\"-7%\">\u4fe1\u5c01\u3002</prosody></lang><break time=\"300ms\"/><lang xml:lang=\"zh-CN\"><prosody rate=\"-7%\">\u91d1\u8272\u7684\u3002</prosody></lang><break time=\"250ms\"/><lang xml:lang=\"zh-CN\"><prosody rate=\"-7%\">\u4e0a\u9762\u5199\u7740</prosody></lang><lang xml:lang=\"en-US\">G F C.</lang></voice></speak>",
   "dur": 6.283,
   "visemes": [
    [
@@ -674,37 +674,37 @@
    [
     0.094,
     0.363,
-    "对"
+    "\u5bf9"
    ],
    [
     1.043,
     0.847,
-    "信封"
+    "\u4fe1\u5c01"
    ],
    [
     2.58,
     0.632,
-    "金色"
+    "\u91d1\u8272"
    ],
    [
     3.211,
     0.282,
-    "的"
+    "\u7684"
    ],
    [
     4.171,
     0.45,
-    "上面"
+    "\u4e0a\u9762"
    ],
    [
     4.621,
     0.238,
-    "写"
+    "\u5199"
    ],
    [
     4.858,
     0.175,
-    "着"
+    "\u7740"
    ],
    [
     5.033,
@@ -725,11 +725,11 @@
  },
  "13": {
   "file": "13.mp3",
-  "speaker": "丝雨",
+  "speaker": "\u4e1d\u96e8",
   "voice": "zh-CN-XiaochenNeural",
-  "text": "GFC？全球格斗冠军赛？你打开了吗？",
-  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"zh-CN\"><voice name=\"zh-CN-XiaochenNeural\"><mstts:silence type=\"Sentenceboundary-exact\" value=\"0ms\"/><mstts:silence type=\"Tailing-exact\" value=\"80ms\"/><prosody rate=\"+6%\">GFC？<break time=\"200ms\"/>全球格斗冠军赛？<break time=\"250ms\"/>你打开了吗？</prosody></voice></speak>",
-  "dur": 3.962,
+  "text": "\u5367\u69fd\uff01GFC\uff1f\u5168\u7403\u683c\u6597\u51a0\u519b\u8d5b\uff1f\u4f60\u6253\u5f00\u4e86\u5417\uff1f",
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"zh-CN\"><voice name=\"zh-CN-XiaochenNeural\"><mstts:silence type=\"Sentenceboundary-exact\" value=\"0ms\"/><mstts:silence type=\"Tailing-exact\" value=\"80ms\"/><prosody rate=\"+6%\">\u5367\u69fd\uff01<break time=\"180ms\"/>GFC\uff1f<break time=\"200ms\"/>\u5168\u7403\u683c\u6597\u51a0\u519b\u8d5b\uff1f<break time=\"250ms\"/>\u4f60\u6253\u5f00\u4e86\u5417\uff1f</prosody></voice></speak>",
+  "dur": 4.697,
   "visemes": [
    [
     0.05,
@@ -737,274 +737,315 @@
    ],
    [
     0.097,
-    19
+    7
    ],
    [
-    0.156,
-    16
+    0.168,
+    8
    ],
    [
     0.215,
+    8
+   ],
+   [
+    0.286,
+    15
+   ],
+   [
+    0.427,
+    2
+   ],
+   [
+    0.557,
+    8
+   ],
+   [
+    0.674,
+    0
+   ],
+   [
+    0.805,
+    0
+   ],
+   [
+    0.805,
+    0
+   ],
+   [
+    0.932,
+    19
+   ],
+   [
+    0.991,
+    16
+   ],
+   [
+    1.05,
     6
    ],
    [
-    0.368,
+    1.203,
     4
    ],
    [
-    0.463,
+    1.298,
     18
    ],
    [
-    0.522,
+    1.357,
     15
    ],
    [
-    0.663,
+    1.498,
     6
    ],
    [
-    0.993,
+    1.828,
     0
    ],
    [
-    1.167,
+    1.981,
     0
    ],
    [
-    1.167,
+    1.981,
     0
    ],
    [
-    1.294,
+    2.028,
     16
    ],
    [
-    1.365,
+    2.099,
     7
    ],
    [
-    1.436,
+    2.17,
     2
    ],
    [
-    1.518,
+    2.252,
     19
    ],
    [
-    1.624,
+    2.359,
     16
    ],
    [
-    1.672,
+    2.406,
     6
    ],
    [
-    1.719,
+    2.453,
     8
    ],
    [
-    1.801,
+    2.535,
     7
    ],
    [
-    1.907,
+    2.642,
     20
    ],
    [
-    1.99,
+    2.724,
     1
    ],
    [
-    2.061,
+    2.795,
     1
    ],
    [
-    2.12,
+    2.854,
     19
    ],
    [
-    2.179,
+    2.913,
     8
    ],
    [
-    2.249,
+    2.984,
     7
    ],
    [
-    2.32,
+    3.054,
     20
    ],
    [
-    2.35,
+    3.084,
     7
    ],
    [
-    2.379,
+    3.113,
     2
    ],
    [
-    2.45,
+    3.184,
     19
    ],
    [
-    2.532,
+    3.267,
     16
    ],
    [
-    2.562,
+    3.296,
     7
    ],
    [
-    2.591,
+    3.326,
     1
    ],
    [
-    2.638,
+    3.373,
     19
    ],
    [
-    2.697,
+    3.432,
     15
    ],
    [
-    2.768,
+    3.502,
     2
    ],
    [
-    2.851,
+    3.585,
     4
    ],
    [
-    2.921,
+    3.655,
     0
    ],
    [
-    3.136,
+    3.87,
     0
    ],
    [
-    3.136,
+    3.87,
     0
    ],
    [
-    3.183,
+    3.918,
     19
    ],
    [
-    3.213,
+    3.947,
     6
    ],
    [
-    3.242,
+    3.977,
     6
    ],
    [
-    3.266,
+    4,
     6
    ],
    [
-    3.301,
+    4.035,
     19
    ],
    [
-    3.348,
+    4.083,
     2
    ],
    [
-    3.407,
+    4.142,
     2
    ],
    [
-    3.455,
+    4.189,
     20
    ],
    [
-    3.561,
+    4.295,
     2
    ],
    [
-    3.631,
+    4.366,
     4
    ],
    [
-    3.679,
+    4.413,
     14
    ],
    [
-    3.702,
+    4.436,
     1
    ],
    [
-    3.726,
+    4.46,
     1
    ],
    [
-    3.761,
+    4.495,
     21
    ],
    [
-    3.808,
+    4.543,
     2
    ],
    [
-    3.926,
+    4.66,
     2
    ],
    [
-    4.044,
+    4.778,
     0
    ]
   ],
   "words": [
    [
     0.047,
-    0.896,
+    0.578,
+    "\u5367\u69fd"
+   ],
+   [
+    0.876,
+    0.802,
     "GFC"
    ],
    [
-    1.226,
+    1.96,
     0.531,
-    "全球"
+    "\u5168\u7403"
    ],
    [
-    1.768,
+    2.503,
     0.401,
-    "格斗"
+    "\u683c\u6597"
    ],
    [
-    2.181,
+    2.915,
     0.601,
-    "冠军赛"
+    "\u51a0\u519b\u8d5b"
    ],
    [
-    3.115,
+    3.849,
     0.047,
-    "你"
+    "\u4f60"
    ],
    [
-    3.162,
+    3.897,
     0.377,
-    "打开"
+    "\u6253\u5f00"
    ],
    [
-    3.54,
+    4.274,
     0.083,
-    "了"
+    "\u4e86"
    ],
    [
-    3.622,
+    4.356,
     0.271,
-    "吗"
+    "\u5417"
    ]
   ]
  },
  "14": {
   "file": "14.mp3",
-  "speaker": "安守仁",
+  "speaker": "\u5b89\u5b88\u4ec1",
   "voice": "en-US-BrianMultilingualNeural",
-  "text": "没有。我害怕。",
-  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"en-US\"><voice name=\"en-US-BrianMultilingualNeural\"><lang xml:lang=\"zh-CN\"><prosody rate=\"-10%\">没有。</prosody></lang><break time=\"400ms\"/><lang xml:lang=\"zh-CN\"><prosody rate=\"-10%\">我</prosody></lang><break time=\"450ms\"/><lang xml:lang=\"zh-CN\"><prosody rate=\"-10%\">害怕。</prosody></lang></voice></speak>",
+  "text": "\u6ca1\u6709\u3002\u6211\u5bb3\u6015\u3002",
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"en-US\"><voice name=\"en-US-BrianMultilingualNeural\"><lang xml:lang=\"zh-CN\"><prosody rate=\"-10%\">\u6ca1\u6709\u3002</prosody></lang><break time=\"400ms\"/><lang xml:lang=\"zh-CN\"><prosody rate=\"-10%\">\u6211</prosody></lang><break time=\"450ms\"/><lang xml:lang=\"zh-CN\"><prosody rate=\"-10%\">\u5bb3\u6015\u3002</prosody></lang></voice></speak>",
   "dur": 3.506,
   "visemes": [
    [
@@ -1096,26 +1137,26 @@
    [
     0.051,
     0.708,
-    "没有"
+    "\u6ca1\u6709"
    ],
    [
     1.608,
     0.389,
-    "我害怕。"
+    "\u6211\u5bb3\u6015\u3002"
    ],
    [
     2.531,
     0.625,
-    "害怕"
+    "\u5bb3\u6015"
    ]
   ]
  },
  "15": {
   "file": "15.mp3",
-  "speaker": "丝雨",
+  "speaker": "\u4e1d\u96e8",
   "voice": "zh-CN-XiaochenNeural",
-  "text": "你飞身三角都不怕，怕一个信封？",
-  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"zh-CN\"><voice name=\"zh-CN-XiaochenNeural\"><mstts:silence type=\"Sentenceboundary-exact\" value=\"0ms\"/><mstts:silence type=\"Tailing-exact\" value=\"80ms\"/><prosody rate=\"+4%\">你飞身三角都不怕，<break time=\"200ms\"/>怕一个信封？</prosody></voice></speak>",
+  "text": "\u4f60\u98de\u8eab\u4e09\u89d2\u90fd\u4e0d\u6015\uff0c\u6015\u4e00\u4e2a\u4fe1\u5c01\uff1f",
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"zh-CN\"><voice name=\"zh-CN-XiaochenNeural\"><mstts:silence type=\"Sentenceboundary-exact\" value=\"0ms\"/><mstts:silence type=\"Tailing-exact\" value=\"80ms\"/><prosody rate=\"+4%\">\u4f60\u98de\u8eab\u4e09\u89d2\u90fd\u4e0d\u6015\uff0c<break time=\"200ms\"/>\u6015\u4e00\u4e2a\u4fe1\u5c01\uff1f</prosody></voice></speak>",
   "dur": 2.633,
   "visemes": [
    [
@@ -1311,51 +1352,51 @@
    [
     0.048,
     0.12,
-    "你"
+    "\u4f60"
    ],
    [
     0.18,
     0.421,
-    "飞身"
+    "\u98de\u8eab"
    ],
    [
     0.613,
     0.385,
-    "三角"
+    "\u4e09\u89d2"
    ],
    [
     1.01,
     0.108,
-    "都"
+    "\u90fd"
    ],
    [
     1.118,
     0.397,
-    "不怕"
+    "\u4e0d\u6015"
    ],
    [
     1.738,
     0.168,
-    "怕"
+    "\u6015"
    ],
    [
     1.919,
     0.156,
-    "一个"
+    "\u4e00\u4e2a"
    ],
    [
     2.075,
     0.481,
-    "信封"
+    "\u4fe1\u5c01"
    ]
   ]
  },
  "16": {
   "file": "16.mp3",
-  "speaker": "安守仁",
+  "speaker": "\u5b89\u5b88\u4ec1",
   "voice": "en-US-BrianMultilingualNeural",
-  "text": "对。",
-  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"en-US\"><voice name=\"en-US-BrianMultilingualNeural\"><lang xml:lang=\"zh-CN\"><prosody rate=\"-12%\">对。</prosody></lang></voice></speak>",
+  "text": "\u5bf9\u3002",
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"en-US\"><voice name=\"en-US-BrianMultilingualNeural\"><lang xml:lang=\"zh-CN\"><prosody rate=\"-12%\">\u5bf9\u3002</prosody></lang></voice></speak>",
   "dur": 0.852,
   "visemes": [
    [
@@ -1387,16 +1428,16 @@
    [
     0.099,
     0.398,
-    "对"
+    "\u5bf9"
    ]
   ]
  },
  "17": {
   "file": "17.mp3",
-  "speaker": "丝雨",
+  "speaker": "\u4e1d\u96e8",
   "voice": "zh-CN-XiaochenNeural",
-  "text": "回家马上打开！然后给我打电话！听懂了吗？",
-  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"zh-CN\"><voice name=\"zh-CN-XiaochenNeural\"><mstts:silence type=\"Sentenceboundary-exact\" value=\"0ms\"/><mstts:silence type=\"Tailing-exact\" value=\"80ms\"/><prosody rate=\"+4%\">回家马上打开！<break time=\"200ms\"/>然后给我打电话！<break time=\"300ms\"/>听懂了吗？</prosody></voice></speak>",
+  "text": "\u56de\u5bb6\u9a6c\u4e0a\u6253\u5f00\uff01\u7136\u540e\u7ed9\u6211\u6253\u7535\u8bdd\uff01\u542c\u61c2\u4e86\u5417\uff1f",
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"zh-CN\"><voice name=\"zh-CN-XiaochenNeural\"><mstts:silence type=\"Sentenceboundary-exact\" value=\"0ms\"/><mstts:silence type=\"Tailing-exact\" value=\"80ms\"/><prosody rate=\"+4%\">\u56de\u5bb6\u9a6c\u4e0a\u6253\u5f00\uff01<break time=\"200ms\"/>\u7136\u540e\u7ed9\u6211\u6253\u7535\u8bdd\uff01<break time=\"300ms\"/>\u542c\u61c2\u4e86\u5417\uff1f</prosody></voice></speak>",
   "dur": 3.832,
   "visemes": [
    [
@@ -1672,66 +1713,66 @@
    [
     0.048,
     0.397,
-    "回家"
+    "\u56de\u5bb6"
    ],
    [
     0.469,
     0.397,
-    "马上"
+    "\u9a6c\u4e0a"
    ],
    [
     0.865,
     0.469,
-    "打开"
+    "\u6253\u5f00"
    ],
    [
     1.594,
     0.228,
-    "然后"
+    "\u7136\u540e"
    ],
    [
     1.835,
     0.072,
-    "给"
+    "\u7ed9"
    ],
    [
     1.907,
     0.108,
-    "我"
+    "\u6211"
    ],
    [
     2.015,
     0.577,
-    "打电话"
+    "\u6253\u7535\u8bdd"
    ],
    [
     2.976,
     0.192,
-    "听"
+    "\u542c"
    ],
    [
     3.168,
     0.192,
-    "懂"
+    "\u61c2"
    ],
    [
     3.361,
     0.072,
-    "了"
+    "\u4e86"
    ],
    [
     3.433,
     0.325,
-    "吗"
+    "\u5417"
    ]
   ]
  },
  "18": {
   "file": "18.mp3",
-  "speaker": "安守仁",
+  "speaker": "\u5b89\u5b88\u4ec1",
   "voice": "en-US-BrianMultilingualNeural",
-  "text": "听懂。",
-  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"en-US\"><voice name=\"en-US-BrianMultilingualNeural\"><lang xml:lang=\"zh-CN\"><prosody rate=\"-30%\">听</prosody></lang><break time=\"700ms\"/><lang xml:lang=\"zh-CN\"><prosody rate=\"-30%\">懂。</prosody></lang></voice></speak>",
+  "text": "\u542c\u61c2\u3002",
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"en-US\"><voice name=\"en-US-BrianMultilingualNeural\"><lang xml:lang=\"zh-CN\"><prosody rate=\"-30%\">\u542c</prosody></lang><break time=\"700ms\"/><lang xml:lang=\"zh-CN\"><prosody rate=\"-30%\">\u61c2\u3002</prosody></lang></voice></speak>",
   "dur": 2.435,
   "visemes": [
    [
@@ -1783,21 +1824,21 @@
    [
     0.125,
     0.388,
-    "听懂。"
+    "\u542c\u61c2\u3002"
    ],
    [
     1.486,
     0.5,
-    "懂"
+    "\u61c2"
    ]
   ]
  },
  "19": {
   "file": "19.mp3",
-  "speaker": "丝雨",
+  "speaker": "\u4e1d\u96e8",
   "voice": "zh-CN-XiaochenNeural",
-  "text": "你又在面里睡觉了！",
-  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"zh-CN\"><voice name=\"zh-CN-XiaochenNeural\"><mstts:silence type=\"Sentenceboundary-exact\" value=\"0ms\"/><mstts:silence type=\"Tailing-exact\" value=\"80ms\"/><prosody rate=\"+0%\">你<prosody rate=\"-28%\" volume=\"+12%\"><phoneme alphabet=\"sapi\" ph=\"you 4\">又</phoneme></prosody>在面里睡觉了！</prosody></voice></speak>",
+  "text": "\u4f60\u53c8\u5728\u9762\u91cc\u7761\u89c9\u4e86\uff01",
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"zh-CN\"><voice name=\"zh-CN-XiaochenNeural\"><mstts:silence type=\"Sentenceboundary-exact\" value=\"0ms\"/><mstts:silence type=\"Tailing-exact\" value=\"80ms\"/><prosody rate=\"+0%\">\u4f60<prosody rate=\"-28%\" volume=\"+12%\"><phoneme alphabet=\"sapi\" ph=\"you 4\">\u53c8</phoneme></prosody>\u5728\u9762\u91cc\u7761\u89c9\u4e86\uff01</prosody></voice></speak>",
   "dur": 1.518,
   "visemes": [
    [
@@ -1929,46 +1970,46 @@
    [
     0.05,
     0.125,
-    "你"
+    "\u4f60"
    ],
    [
     0.188,
     0.225,
-    "又"
+    "\u53c8"
    ],
    [
     0.413,
     0.125,
-    "在"
+    "\u5728"
    ],
    [
     0.55,
     0.163,
-    "面"
+    "\u9762"
    ],
    [
     0.713,
     0.088,
-    "里"
+    "\u91cc"
    ],
    [
     0.813,
     0.438,
-    "睡觉"
+    "\u7761\u89c9"
    ],
    [
     1.25,
     0.175,
-    "了"
+    "\u4e86"
    ]
   ]
  },
  "20": {
   "file": "20.mp3",
-  "speaker": "面馆老板",
+  "speaker": "\u9762\u9986\u8001\u677f",
   "voice": "zh-CN-liaoning-YunbiaoNeural",
-  "text": "要不要叫救护车？",
-  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"zh-CN\"><voice name=\"zh-CN-liaoning-YunbiaoNeural\"><mstts:silence type=\"Sentenceboundary-exact\" value=\"0ms\"/><mstts:silence type=\"Tailing-exact\" value=\"80ms\"/><prosody rate=\"+0%\" pitch=\"-2%\">要不要叫救护车？</prosody></voice></speak>",
+  "text": "\u8981\u4e0d\u8981\u53eb\u6551\u62a4\u8f66\uff1f",
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"zh-CN\"><voice name=\"zh-CN-liaoning-YunbiaoNeural\"><mstts:silence type=\"Sentenceboundary-exact\" value=\"0ms\"/><mstts:silence type=\"Tailing-exact\" value=\"80ms\"/><prosody rate=\"+0%\" pitch=\"-2%\">\u8981\u4e0d\u8981\u53eb\u6551\u62a4\u8f66\uff1f</prosody></voice></speak>",
   "dur": 1.665,
   "visemes": [
    [
@@ -2088,26 +2129,26 @@
    [
     0.05,
     0.513,
-    "要不要"
+    "\u8981\u4e0d\u8981"
    ],
    [
     0.563,
     0.188,
-    "叫"
+    "\u53eb"
    ],
    [
     0.75,
     0.725,
-    "救护车"
+    "\u6551\u62a4\u8f66"
    ]
   ]
  },
  "21": {
   "file": "21.mp3",
-  "speaker": "丝雨",
+  "speaker": "\u4e1d\u96e8",
   "voice": "zh-CN-XiaochenNeural",
-  "text": "不用。跟上次一样。",
-  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"zh-CN\"><voice name=\"zh-CN-XiaochenNeural\"><mstts:silence type=\"Sentenceboundary-exact\" value=\"0ms\"/><mstts:silence type=\"Tailing-exact\" value=\"80ms\"/><prosody rate=\"-4%\">不用。<break time=\"300ms\"/>跟上次一样。</prosody></voice></speak>",
+  "text": "\u4e0d\u7528\u3002\u8ddf\u4e0a\u6b21\u4e00\u6837\u3002",
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"zh-CN\"><voice name=\"zh-CN-XiaochenNeural\"><mstts:silence type=\"Sentenceboundary-exact\" value=\"0ms\"/><mstts:silence type=\"Tailing-exact\" value=\"80ms\"/><prosody rate=\"-4%\">\u4e0d\u7528\u3002<break time=\"300ms\"/>\u8ddf\u4e0a\u6b21\u4e00\u6837\u3002</prosody></voice></speak>",
   "dur": 2.072,
   "visemes": [
    [
@@ -2223,31 +2264,31 @@
    [
     0.052,
     0.625,
-    "不用"
+    "\u4e0d\u7528"
    ],
    [
     1.055,
     0.091,
-    "跟"
+    "\u8ddf"
    ],
    [
     1.146,
     0.443,
-    "上次"
+    "\u4e0a\u6b21"
    ],
    [
     1.589,
     0.378,
-    "一样"
+    "\u4e00\u6837"
    ]
   ]
  },
  "04": {
   "file": "04.mp3",
-  "speaker": "安守仁",
+  "speaker": "\u5b89\u5b88\u4ec1",
   "voice": "en-US-BrianMultilingualNeural",
-  "text": "老板！你记得我！",
-  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"en-US\"><voice name=\"en-US-BrianMultilingualNeural\"><lang xml:lang=\"zh-CN\"><prosody rate=\"-4%\">老板！</prosody></lang><break time=\"250ms\"/><lang xml:lang=\"zh-CN\"><prosody rate=\"-4%\">你记得我！</prosody></lang></voice></speak>",
+  "text": "\u8001\u677f\uff01\u4f60\u8bb0\u5f97\u6211\uff01",
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"en-US\"><voice name=\"en-US-BrianMultilingualNeural\"><lang xml:lang=\"zh-CN\"><prosody rate=\"-4%\">\u8001\u677f\uff01</prosody></lang><break time=\"250ms\"/><lang xml:lang=\"zh-CN\"><prosody rate=\"-4%\">\u4f60\u8bb0\u5f97\u6211\uff01</prosody></lang></voice></speak>",
   "dur": 2.607,
   "visemes": [
    [
@@ -2355,31 +2396,31 @@
    [
     0.065,
     0.677,
-    "老板"
+    "\u8001\u677f"
    ],
    [
     1.37,
     0.195,
-    "你"
+    "\u4f60"
    ],
    [
     1.565,
     0.326,
-    "记得"
+    "\u8bb0\u5f97"
    ],
    [
     1.891,
     0.391,
-    "我"
+    "\u6211"
    ]
   ]
  },
  "05": {
   "file": "05.mp3",
-  "speaker": "面馆老板",
+  "speaker": "\u9762\u9986\u8001\u677f",
   "voice": "zh-CN-liaoning-YunbiaoNeural",
-  "text": "忘不了。",
-  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"zh-CN\"><voice name=\"zh-CN-liaoning-YunbiaoNeural\"><mstts:silence type=\"Sentenceboundary-exact\" value=\"0ms\"/><mstts:silence type=\"Tailing-exact\" value=\"80ms\"/><prosody rate=\"-10%\" pitch=\"-2%\">忘不了。</prosody></voice></speak>",
+  "text": "\u5fd8\u4e0d\u4e86\u3002",
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"zh-CN\"><voice name=\"zh-CN-liaoning-YunbiaoNeural\"><mstts:silence type=\"Sentenceboundary-exact\" value=\"0ms\"/><mstts:silence type=\"Tailing-exact\" value=\"80ms\"/><prosody rate=\"-10%\" pitch=\"-2%\">\u5fd8\u4e0d\u4e86\u3002</prosody></voice></speak>",
   "dur": 1.011,
   "visemes": [
    [
@@ -2439,21 +2480,21 @@
    [
     0.05,
     0.292,
-    "忘"
+    "\u5fd8"
    ],
    [
     0.342,
     0.458,
-    "不了"
+    "\u4e0d\u4e86"
    ]
   ]
  },
  "06": {
   "file": "06.mp3",
-  "speaker": "丝雨",
+  "speaker": "\u4e1d\u96e8",
   "voice": "zh-CN-XiaochenNeural",
-  "text": "十家店，一天。我们做到了。",
-  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"zh-CN\"><voice name=\"zh-CN-XiaochenNeural\"><mstts:silence type=\"Sentenceboundary-exact\" value=\"0ms\"/><mstts:silence type=\"Tailing-exact\" value=\"80ms\"/><prosody rate=\"+0%\">十家店，<break time=\"150ms\"/>一天。<break time=\"300ms\"/>我们做到了。</prosody></voice></speak>",
+  "text": "\u5341\u5bb6\u5e97\uff0c\u4e00\u5929\u3002\u6211\u4eec\u505a\u5230\u4e86\u3002",
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"zh-CN\"><voice name=\"zh-CN-XiaochenNeural\"><mstts:silence type=\"Sentenceboundary-exact\" value=\"0ms\"/><mstts:silence type=\"Tailing-exact\" value=\"80ms\"/><prosody rate=\"+0%\">\u5341\u5bb6\u5e97\uff0c<break time=\"150ms\"/>\u4e00\u5929\u3002<break time=\"300ms\"/>\u6211\u4eec\u505a\u5230\u4e86\u3002</prosody></voice></speak>",
   "dur": 2.93,
   "visemes": [
    [
@@ -2625,31 +2666,31 @@
    [
     0.05,
     0.45,
-    "十家"
+    "\u5341\u5bb6"
    ],
    [
     0.5,
     0.288,
-    "店"
+    "\u5e97"
    ],
    [
     0.95,
     0.575,
-    "一天"
+    "\u4e00\u5929"
    ],
    [
     1.888,
     0.938,
-    "我们做到了"
+    "\u6211\u4eec\u505a\u5230\u4e86"
    ]
   ]
  },
  "07": {
   "file": "07.mp3",
-  "speaker": "安守仁",
+  "speaker": "\u5b89\u5b88\u4ec1",
   "voice": "en-US-BrianMultilingualNeural",
-  "text": "我的腿，我的眼睛，我的全部，都疼。",
-  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"en-US\"><voice name=\"en-US-BrianMultilingualNeural\"><lang xml:lang=\"zh-CN\"><prosody rate=\"-10%\">我的腿，</prosody></lang><break time=\"350ms\"/><lang xml:lang=\"zh-CN\"><prosody rate=\"-10%\">我的眼睛，</prosody></lang><break time=\"350ms\"/><lang xml:lang=\"zh-CN\"><prosody rate=\"-10%\">我的全部，</prosody></lang><break time=\"300ms\"/><lang xml:lang=\"zh-CN\"><prosody rate=\"-10%\">都疼。</prosody></lang></voice></speak>",
+  "text": "\u6211\u7684\u817f\uff0c\u6211\u7684\u773c\u775b\uff0c\u6211\u7684\u5168\u90e8\uff0c\u90fd\u75bc\u3002",
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"en-US\"><voice name=\"en-US-BrianMultilingualNeural\"><lang xml:lang=\"zh-CN\"><prosody rate=\"-10%\">\u6211\u7684\u817f\uff0c</prosody></lang><break time=\"350ms\"/><lang xml:lang=\"zh-CN\"><prosody rate=\"-10%\">\u6211\u7684\u773c\u775b\uff0c</prosody></lang><break time=\"350ms\"/><lang xml:lang=\"zh-CN\"><prosody rate=\"-10%\">\u6211\u7684\u5168\u90e8\uff0c</prosody></lang><break time=\"300ms\"/><lang xml:lang=\"zh-CN\"><prosody rate=\"-10%\">\u90fd\u75bc\u3002</prosody></lang></voice></speak>",
   "dur": 5.177,
   "visemes": [
    [
@@ -2861,66 +2902,66 @@
    [
     0.097,
     0.153,
-    "我"
+    "\u6211"
    ],
    [
     0.25,
     0.153,
-    "的"
+    "\u7684"
    ],
    [
     0.403,
     0.36,
-    "腿"
+    "\u817f"
    ],
    [
     1.235,
     0.236,
-    "我"
+    "\u6211"
    ],
    [
     1.471,
     0.111,
-    "的"
+    "\u7684"
    ],
    [
     1.582,
     0.722,
-    "眼睛"
+    "\u773c\u775b"
    ],
    [
     2.742,
     0.139,
-    "我"
+    "\u6211"
    ],
    [
     2.881,
     0.111,
-    "的"
+    "\u7684"
    ],
    [
     3.006,
     0.708,
-    "全部"
+    "\u5168\u90e8"
    ],
    [
     4.106,
     0.292,
-    "都"
+    "\u90fd"
    ],
    [
     4.397,
     0.472,
-    "疼"
+    "\u75bc"
    ]
   ]
  },
  "08": {
   "file": "08.mp3",
-  "speaker": "丝雨",
+  "speaker": "\u4e1d\u96e8",
   "voice": "zh-CN-XiaochenNeural",
-  "text": "雷总很满意。现在我们的钱够两个月了。",
-  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"zh-CN\"><voice name=\"zh-CN-XiaochenNeural\"><mstts:silence type=\"Sentenceboundary-exact\" value=\"0ms\"/><mstts:silence type=\"Tailing-exact\" value=\"80ms\"/><prosody rate=\"+0%\">雷总很满意。<break time=\"250ms\"/>现在我们的钱够两个月了。</prosody></voice></speak>",
+  "text": "\u96f7\u603b\u5f88\u6ee1\u610f\u3002\u73b0\u5728\u6211\u4eec\u7684\u94b1\u591f\u4e24\u4e2a\u6708\u4e86\u3002",
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"zh-CN\"><voice name=\"zh-CN-XiaochenNeural\"><mstts:silence type=\"Sentenceboundary-exact\" value=\"0ms\"/><mstts:silence type=\"Tailing-exact\" value=\"80ms\"/><prosody rate=\"+0%\">\u96f7\u603b\u5f88\u6ee1\u610f\u3002<break time=\"250ms\"/>\u73b0\u5728\u6211\u4eec\u7684\u94b1\u591f\u4e24\u4e2a\u6708\u4e86\u3002</prosody></voice></speak>",
   "dur": 3.305,
   "visemes": [
    [
@@ -3164,63 +3205,63 @@
    [
     0.05,
     0.238,
-    "雷"
+    "\u96f7"
    ],
    [
     0.288,
     0.225,
-    "总"
+    "\u603b"
    ],
    [
     0.538,
     0.163,
-    "很"
+    "\u5f88"
    ],
    [
     0.7,
     0.475,
-    "满意"
+    "\u6ee1\u610f"
    ],
    [
     1.5,
     0.275,
-    "现在"
+    "\u73b0\u5728"
    ],
    [
     1.775,
     0.2,
-    "我们"
+    "\u6211\u4eec"
    ],
    [
     1.975,
     0.088,
-    "的"
+    "\u7684"
    ],
    [
     2.063,
     0.3,
-    "钱"
+    "\u94b1"
    ],
    [
     2.388,
     0.163,
-    "够"
+    "\u591f"
    ],
    [
     2.55,
     0.475,
-    "两个月"
+    "\u4e24\u4e2a\u6708"
    ],
    [
     3.025,
     0.2,
-    "了"
+    "\u4e86"
    ]
   ]
  },
  "09": {
   "file": "09.mp3",
-  "speaker": "安守仁",
+  "speaker": "\u5b89\u5b88\u4ec1",
   "voice": "en-US-BrianMultilingualNeural",
   "text": "Sixty days.We're rich.",
   "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"en-US\"><voice name=\"en-US-BrianMultilingualNeural\"><lang xml:lang=\"en-US\"><prosody rate=\"-6%\">Sixty days.<break time=\"450ms\"/>We're rich.</prosody></lang></voice></speak>",
@@ -3335,6 +3376,637 @@
     2.046,
     0.465,
     "rich"
+   ]
+  ]
+ },
+ "05a": {
+  "file": "05a.mp3",
+  "speaker": "\u5b89\u5b88\u4ec1",
+  "voice": "en-US-BrianMultilingualNeural",
+  "text": "\u8001\u677f\uff01\u4f60\u4e0b\u9762\u771f\u597d\u5403\uff01",
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"en-US\"><voice name=\"en-US-BrianMultilingualNeural\"><lang xml:lang=\"zh-CN\"><prosody rate=\"-4%\">\u8001\u677f\uff01</prosody></lang><break time=\"250ms\"/><lang xml:lang=\"zh-CN\"><prosody rate=\"-4%\">\u4f60\u4e0b\u9762\u771f\u597d\u5403\uff01</prosody></lang></voice></speak>",
+  "dur": 3.304,
+  "visemes": [
+   [
+    0,
+    0
+   ],
+   [
+    0.052,
+    14
+   ],
+   [
+    0.156,
+    2
+   ],
+   [
+    0.247,
+    8
+   ],
+   [
+    0.352,
+    21
+   ],
+   [
+    0.417,
+    2
+   ],
+   [
+    0.586,
+    19
+   ],
+   [
+    0.742,
+    0
+   ],
+   [
+    1.318,
+    0
+   ],
+   [
+    1.318,
+    0
+   ],
+   [
+    1.42,
+    19
+   ],
+   [
+    1.459,
+    6
+   ],
+   [
+    1.498,
+    6
+   ],
+   [
+    1.55,
+    6
+   ],
+   [
+    1.602,
+    16
+   ],
+   [
+    1.654,
+    6
+   ],
+   [
+    1.706,
+    2
+   ],
+   [
+    1.771,
+    2
+   ],
+   [
+    1.836,
+    21
+   ],
+   [
+    1.882,
+    6
+   ],
+   [
+    1.928,
+    2
+   ],
+   [
+    2.032,
+    19
+   ],
+   [
+    2.11,
+    0
+   ],
+   [
+    2.162,
+    19
+   ],
+   [
+    2.195,
+    15
+   ],
+   [
+    2.227,
+    1
+   ],
+   [
+    2.279,
+    19
+   ],
+   [
+    2.357,
+    12
+   ],
+   [
+    2.461,
+    2
+   ],
+   [
+    2.501,
+    8
+   ],
+   [
+    2.592,
+    19
+   ],
+   [
+    2.663,
+    15
+   ],
+   [
+    2.735,
+    6
+   ],
+   [
+    2.8,
+    6
+   ],
+   [
+    2.969,
+    0
+   ]
+  ],
+  "words": [
+   [
+    0.065,
+    0.677,
+    "\u8001\u677f"
+   ],
+   [
+    1.368,
+    0.234,
+    "\u4f60"
+   ],
+   [
+    1.602,
+    0.508,
+    "\u4e0b\u9762"
+   ],
+   [
+    2.162,
+    0.195,
+    "\u771f"
+   ],
+   [
+    2.357,
+    0.612,
+    "\u597d\u5403"
+   ]
+  ]
+ },
+ "05c": {
+  "file": "05c.mp3",
+  "speaker": "\u4e1d\u96e8",
+  "voice": "zh-CN-XiaochenNeural",
+  "text": "\u662f\u4f60\u4e0b\u7684\u9762\u3002\u5dee\u4e00\u4e2a\u5b57\uff0c\u5dee\u5f88\u591a\u3002",
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"zh-CN\"><voice name=\"zh-CN-XiaochenNeural\"><mstts:silence type=\"Sentenceboundary-exact\" value=\"0ms\"/><mstts:silence type=\"Tailing-exact\" value=\"80ms\"/><prosody rate=\"-6%\">\u662f\u4f60\u4e0b\u7684\u9762\u3002<break time=\"450ms\"/>\u5dee\u4e00\u4e2a\u5b57\uff0c<break time=\"200ms\"/>\u5dee\u5f88\u591a\u3002</prosody></voice></speak>",
+  "dur": 3.914,
+  "visemes": [
+   [
+    0.05,
+    0
+   ],
+   [
+    0.103,
+    15
+   ],
+   [
+    0.276,
+    6
+   ],
+   [
+    0.396,
+    6
+   ],
+   [
+    0.502,
+    19
+   ],
+   [
+    0.555,
+    6
+   ],
+   [
+    0.609,
+    6
+   ],
+   [
+    0.648,
+    6
+   ],
+   [
+    0.702,
+    16
+   ],
+   [
+    0.735,
+    6
+   ],
+   [
+    0.768,
+    2
+   ],
+   [
+    0.861,
+    2
+   ],
+   [
+    0.914,
+    19
+   ],
+   [
+    0.941,
+    1
+   ],
+   [
+    0.968,
+    1
+   ],
+   [
+    0.994,
+    21
+   ],
+   [
+    1.047,
+    6
+   ],
+   [
+    1.101,
+    2
+   ],
+   [
+    1.194,
+    19
+   ],
+   [
+    1.353,
+    0
+   ],
+   [
+    1.7,
+    0
+   ],
+   [
+    1.7,
+    0
+   ],
+   [
+    1.833,
+    19
+   ],
+   [
+    1.946,
+    15
+   ],
+   [
+    2.059,
+    2
+   ],
+   [
+    2.152,
+    2
+   ],
+   [
+    2.245,
+    6
+   ],
+   [
+    2.312,
+    6
+   ],
+   [
+    2.339,
+    6
+   ],
+   [
+    2.378,
+    20
+   ],
+   [
+    2.418,
+    1
+   ],
+   [
+    2.445,
+    1
+   ],
+   [
+    2.511,
+    15
+   ],
+   [
+    2.631,
+    6
+   ],
+   [
+    2.671,
+    6
+   ],
+   [
+    2.79,
+    0
+   ],
+   [
+    2.924,
+    0
+   ],
+   [
+    2.924,
+    19
+   ],
+   [
+    3.004,
+    15
+   ],
+   [
+    3.084,
+    2
+   ],
+   [
+    3.203,
+    2
+   ],
+   [
+    3.283,
+    12
+   ],
+   [
+    3.363,
+    1
+   ],
+   [
+    3.416,
+    19
+   ],
+   [
+    3.536,
+    19
+   ],
+   [
+    3.576,
+    7
+   ],
+   [
+    3.616,
+    8
+   ],
+   [
+    3.775,
+    8
+   ],
+   [
+    3.908,
+    0
+   ]
+  ],
+  "words": [
+   [
+    0.053,
+    0.399,
+    "\u662f"
+   ],
+   [
+    0.452,
+    0.199,
+    "\u4f60"
+   ],
+   [
+    0.652,
+    0.213,
+    "\u4e0b"
+   ],
+   [
+    0.864,
+    0.08,
+    "\u7684"
+   ],
+   [
+    0.944,
+    0.293,
+    "\u9762"
+   ],
+   [
+    1.767,
+    0.332,
+    "\u5dee"
+   ],
+   [
+    2.099,
+    0.266,
+    "\u4e00\u4e2a"
+   ],
+   [
+    2.365,
+    0.279,
+    "\u5b57"
+   ],
+   [
+    2.857,
+    0.346,
+    "\u5dee"
+   ],
+   [
+    3.203,
+    0.625,
+    "\u5f88\u591a"
+   ]
+  ]
+ },
+ "21a": {
+  "file": "21a.mp3",
+  "speaker": "\u4e1d\u96e8",
+  "voice": "zh-CN-XiaochenNeural",
+  "text": "\u5bb6\u4eba\u4eec\uff0c\u4ed6\u6ca1\u6b7b\u3002\u70b9\u4e2a\u8d5e\u3002",
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"zh-CN\"><voice name=\"zh-CN-XiaochenNeural\"><mstts:silence type=\"Sentenceboundary-exact\" value=\"0ms\"/><mstts:silence type=\"Tailing-exact\" value=\"80ms\"/><prosody rate=\"-4%\">\u5bb6\u4eba\u4eec\uff0c<break time=\"200ms\"/>\u4ed6\u6ca1\u6b7b\u3002<break time=\"350ms\"/>\u70b9\u4e2a\u8d5e\u3002</prosody></voice></speak>",
+  "dur": 2.797,
+  "visemes": [
+   [
+    0.05,
+    0
+   ],
+   [
+    0.102,
+    16
+   ],
+   [
+    0.148,
+    6
+   ],
+   [
+    0.193,
+    2
+   ],
+   [
+    0.258,
+    2
+   ],
+   [
+    0.349,
+    15
+   ],
+   [
+    0.402,
+    1
+   ],
+   [
+    0.428,
+    19
+   ],
+   [
+    0.48,
+    21
+   ],
+   [
+    0.558,
+    1
+   ],
+   [
+    0.662,
+    19
+   ],
+   [
+    0.701,
+    0
+   ],
+   [
+    0.851,
+    0
+   ],
+   [
+    0.851,
+    19
+   ],
+   [
+    0.942,
+    2
+   ],
+   [
+    0.968,
+    2
+   ],
+   [
+    1.02,
+    21
+   ],
+   [
+    1.085,
+    4
+   ],
+   [
+    1.151,
+    6
+   ],
+   [
+    1.268,
+    15
+   ],
+   [
+    1.463,
+    6
+   ],
+   [
+    1.541,
+    6
+   ],
+   [
+    1.632,
+    0
+   ],
+   [
+    1.982,
+    0
+   ],
+   [
+    1.982,
+    0
+   ],
+   [
+    2.114,
+    19
+   ],
+   [
+    2.16,
+    6
+   ],
+   [
+    2.206,
+    2
+   ],
+   [
+    2.297,
+    19
+   ],
+   [
+    2.401,
+    20
+   ],
+   [
+    2.44,
+    1
+   ],
+   [
+    2.466,
+    1
+   ],
+   [
+    2.518,
+    15
+   ],
+   [
+    2.622,
+    2
+   ],
+   [
+    2.778,
+    19
+   ],
+   [
+    2.882,
+    0
+   ]
+  ],
+  "words": [
+   [
+    0.052,
+    0.378,
+    "\u5bb6\u4eba"
+   ],
+   [
+    0.43,
+    0.221,
+    "\u4eec"
+   ],
+   [
+    0.864,
+    0.143,
+    "\u4ed6"
+   ],
+   [
+    1.02,
+    0.247,
+    "\u6ca1"
+   ],
+   [
+    1.268,
+    0.365,
+    "\u6b7b"
+   ],
+   [
+    2.06,
+    0.182,
+    "\u70b9"
+   ],
+   [
+    2.243,
+    0.117,
+    "\u4e2a"
+   ],
+   [
+    2.36,
+    0.352,
+    "\u8d5e"
    ]
   ]
  }

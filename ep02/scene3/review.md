@@ -156,3 +156,84 @@ An early run of my job-list script wrote into `ep02/scene1` by mistake: it overw
 ## How it was built
 
 `tts.mjs` → `prep_audio.py` → `times.py` → `mkjobs3.py` + `img.py` → `prep_crops.py`, `mkjobs3.py <patch keys>`, `img.py`, `prep_patches.py` → `audio.py` → `subs.py` → `render.py` → `captions.py` → `qc_frames.py`.
+
+---
+
+## v3 pass (Dec 27)
+
+Script revision DRAFT v3 applied to the built scene. Nobody has listened to it or watched it at speed; everything below is from extracted frames (`qc/v3_0.jpg` … `qc/v3_23.jpg`, 208 frames, all looked at), speech-to-text and loudness measurement.
+
+- `scene3.mp4` / `scene3.clean.mp4`: 116.42 s (was 93.47 s), 1920x1080, 24 fps, video and audio streams the same length (116.42 / 116.45 s). `scene3.subs.json`: 29 cues, targets now include 完蛋.
+- Previous version kept as `scene3.v2.mp4`, `scene3.v2.clean.mp4`, `scene3.v2.subs.json`. Replaced voice files and the v2 mix are in `audio/v2_replaced/`. Edited scripts have `*.bak_v2` copies.
+- Mix: -16.1 LUFS, true peak -1.3 dBTP (wav), music at least 18.1 dB under every line.
+
+### What changed (times in the new file)
+
+| Line | Time (s) | Change | Picture |
+|---|---|---|---|
+| 4 | 12.0-14.1 | "…How the hell did you get in my building?" | hall_stop, as before |
+| 5 | 14.8-20.0 | "I own the building. Bought it this morning. Your landlord cried. I liked that." | keys (14.5) → Logan, hall_stop, on "Your landlord cried" (17.4) → Rex closer with the key ring on "I liked that" (19.2), keys jingle after |
+| 14 | 54.8-59.7 | "Eight thousand eight… that's twelve hundred bucks. My laptop cost more than that." | logan_cheque (54.3) → logan_flat, looking up at Rex, on "My laptop…" (57.7) |
+| 15a new | 61.5-69.2 | "Kid, you beat a guy named A-Biao in a gym that smells like feet. Twelve hundred bucks is more than your ass is worth." | "Kid," over the end of the pointing shot → Rex in the chair, slow push-in (62.3) → Logan's face over the cheque (66.2) |
+| 22 | 89.5-96.5 | "Everybody sells, kid. The smart ones do it while they've still got all ten fingers. You've got till Friday." | rex_cold push-in (88.9) → Logan's pointing hand on "while they've still got all ten fingers" (92.6) → rex_cold closer (94.9). HUD 威胁 ✓ pops at "all ten" (93.7), up 2.7 s |
+| 23 | 101.6-104.0 | gesture added | NEW drawing `gen/spies_gesture.png`: 胖哥's thumb at his throat, 瘦哥's hand clamped on his arm; hard cut after the existing peek shot; slap sound and a frame jolt at 102.5 |
+| 25a new | 112.6-114.9 | 丝雨 (phone filter): 那不叫麻烦。那叫完蛋了。 | phone next to the cheque (112.2); CARD 完蛋 wándàn = done for, screwed from 113.85 to the hard cut at 116.42 (2.6 s) |
+
+Everything else (drawings, voices, order of beats, other cards) is as built; later shots moved by the added time. Longest held framings: phone at the end 4.2 s (meter and card moving), cap touch 4.0 s, scan 4.0 s, Rex in the chair 3.9 s (push-in), Logan's face under the insult 3.75 s.
+
+### Voices
+
+Same cast entries (Rex `en-US-Davis:DragonHDLatestNeural` with the same pitch-down, Logan `en-US-BrianMultilingualNeural`, 丝雨 `zh-CN-XiaochenNeural` through the speaker filter). Regenerated: 04, 05, 14, 22. New: 15a, 25a.
+
+"A-Biao": the voice read "A-Biao" as the letter A plus "bee-oh" (speech-to-text: "A.B.L."). Six spellings were tested by viseme sequence; "Ah-Biao" gave ah + b + short ee + ow with no odd pause, so that is what is sent to the voice. The caption still says A-Biao / 阿彪.
+
+Speech-to-text of every line, cut from the music-free stem of the new mix (Azure):
+
+| Line | Heard as | Verdict |
+|---|---|---|
+| 4 | How the hell did you get in my building? | ok |
+| 5 | I own the building, bought it this morning. Your landlord cried. I like that. | "liked" heard as "like" (the d runs into "that"); listen |
+| 14 | 8008 that's 1200 bucks. My laptop cost more than that. | ok |
+| 15a | Kid, you beat a guy named Abya in a gym that smells like feet. 1200 bucks is more than your ***** worth. | name: listen. Azure masks "ass is"; whisper on the raw file heard "Ah Bio … more than your ass is worth" |
+| 22 | Everybody sells, kid. The smart ones do it while they've still got all 10 fingers you've got till Friday. | ok |
+| 25a | 那不叫麻烦，那叫完蛋了。 | ok |
+| unchanged lines | same results as the v2 table above (3, 6, 7, 9, 10, 12, 13, 13b, 15 "And ahead", 18, 19, 19b, 20 "士不卖次生", 21, 23, 24, 25) | as before |
+
+### Sound
+
+Added: a low hit on the cut to the pointing hand, a soft gloom note when the insult lands on Logan, whoosh + slap + small boing for the gesture, card pop + small buzz for 完蛋, heartbeats moved to just before 25a and before the cut. Corridor tube flicker list extended to cover the longer corridor section. The envelope-tear effect was turned down (0.32 → 0.2) because it alone pushed the true peak to -0.1 dBTP in the longer mix. No music under 15a (as under 14 and 15 before).
+
+### Checks on the frames
+
+- New drawing, counted at full size: 胖哥 two arms (one at his throat, one hanging), 瘦哥 two arms (one on 胖哥's arm, one hanging), five fingers where hands show, navy overalls, grey t-shirts, headsets, rolled sleeves as in the Ep 1 reference; Rex small, from behind, far down the corridor. No text in it.
+- Mouths: every speaking shot uses a patch that already existed (keys_open, flat_open, sit_open, cold_open); one mouth in each open frame.
+- Logan: cap, glasses, black eye and bandage on his left in every reused shot. Rex's whole head is in frame in the three rex_cold / rex_sit reframings (the first previews cut it off; fixed before rendering).
+- Cards: 完蛋 card 2.6 s, clear of the phone and the cheque (it covers part of the lamp). HUD 威胁 ✓ moved from top right to top left so it does not sit on Logan's face in the pointing-hand shot; the last Rex shot is framed with him right of centre so it clears his head too.
+- Numbers: ¥8,888, "eight thousand eight", "twelve hundred bucks" (lines 14 and 15a), 八千八 agree in voice, captions, card and cheque.
+
+### Departures from the script (v3)
+
+1. Line 15a: "Kid," is spoken over the last half second of the pointing shot (mouth drawn open there), then the cut to Rex in the chair, so the chair shot stays under 4 s.
+2. Line 14: the laptop sentence is on a different existing drawing of Logan (looking up at Rex) instead of staying on the cheque shot.
+3. Line 22: the fingers sentence is split, first half on Rex, "while they've still got all ten fingers" over Logan's own pointing hand. HUD tick moved to the left side.
+4. Line 23: the gesture is a held drawing with the hand already on the arm; the slap is sound, a jolt and impact marks, not two drawings. The spies are still not shown falling in behind Rex.
+5. Voice text spells the name "Ah-Biao"; breaks added between sentences.
+
+### Weak spots
+
+- 101.6-104.0: in the new drawing 胖哥's head faces the camera but his eyes look to the side, not straight at Logan; the two are drawn larger and more detailed than in the peek shot before it, and Rex has jumped from the foreground to far down the corridor across the cut.
+- 62.3-66.2: Rex's talking mouth in the chair is the existing big-grin patch; it reads as amused rather than contemptuous.
+- 19.2-20.8 and 94.9-97.2: a return to the same drawing as two shots earlier at a closer framing (another shot sits between them each time).
+- 66.2-69.9: Logan does not react during the insult; it is a held drawing with a slow push-in.
+- 112.2-116.4: the last phone shot is 4.2 s.
+- Line 5 "I liked that" and the name in 15a are the two readings to check by ear.
+
+### Image spend (v3)
+
+1 call, medium, $0.090 of the $1.00 allowance (`gen/spend.log`, `spies_gesture_try1.png`; the first try was used, copied to `gen/spies_gesture.png`). Scene total $3.633. References sent: `ep01/scene3/gen/v_int.png` and this scene's `gen/spies.png` (drawings only). `img.py` cap lowered to 4.54.
+
+### Rebuild
+
+`tts.mjs 04 05 14 15a 22 25a` → `prep_audio.py` → `audio.py audio/scene3.wav` → `subs.py scene3.subs.json` → `render.py scene3.clean.mp4` → `captions.py` → mux `audio/scene3.wav` into the clean file → `qc_frames.py scene3.mp4 v3`. Python is still the temp venv noted in scene 1's review. `captions.py` and `qc_frames.py` now use this session's scratch folder. If `gen/spies_gesture.png` is removed, `times.py` drops the gesture shot and the scene rebuilds without it.
+
+Not done: no new rule was added to `ep01/qc-lessons.md` (outside this scene's folder).

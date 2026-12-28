@@ -16,5 +16,6 @@ MOUTH.update({
     'nod_open': "Logan is mumbling in his sleep: his slack mouth hanging a little open, a small soft dark opening, no teeth showing, the same skin and line weight. The bandage on his cheek stays exactly as it is",
     'film_open': "Siyu is speaking in a dry, flat, deadpan way: her mouth only slightly open mid-word, " + SI,
     'rect_open': "Logan is speaking hesitantly, searching for a word: his mouth half open mid-word, pulled a little to one side, " + LO,
+    'xia_open': "Logan is calling out happily to someone: his mouth open mid-word in a big open smile, the corners still turned up exactly where they are, " + LO + ". The nose above and the bandage on his cheek stay exactly as they are",
     'yell_open': "Siyu is shouting in exasperation: her mouth open wide mid-shout, " + SI,
 })

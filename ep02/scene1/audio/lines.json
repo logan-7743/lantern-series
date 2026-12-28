@@ -350,9 +350,9 @@
   "file": "12.mp3",
   "speaker": "妈妈",
   "voice": "zh-CN-XiaoqiuNeural",
-  "text": "走了走了。别跟打架的人说话。",
-  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"zh-CN\"><voice name=\"zh-CN-XiaoqiuNeural\"><mstts:silence type=\"Sentenceboundary-exact\" value=\"0ms\"/><mstts:silence type=\"Tailing-exact\" value=\"80ms\"/><prosody rate=\"+4%\">走了走了。<break time=\"250ms\"/>别跟打架的人说话。</prosody></voice></speak>",
-  "dur": 2.598,
+  "text": "走了走了！别跟变态说话！",
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"zh-CN\"><voice name=\"zh-CN-XiaoqiuNeural\"><mstts:silence type=\"Sentenceboundary-exact\" value=\"0ms\"/><mstts:silence type=\"Tailing-exact\" value=\"80ms\"/><prosody rate=\"+4%\">走了走了！<break time=\"200ms\"/>别跟变态说话！</prosody></voice></speak>",
+  "dur": 2.288,
   "visemes": [
    [
     0.05,
@@ -411,131 +411,107 @@
     0
    ],
    [
-    1.043,
+    0.993,
     0
    ],
    [
-    1.043,
+    0.993,
     0
    ],
    [
-    1.183,
+    1.121,
     21
    ],
    [
-    1.225,
+    1.163,
     6
    ],
    [
-    1.268,
+    1.205,
     4
    ],
    [
-    1.34,
+    1.29,
     4
    ],
    [
-    1.4,
+    1.35,
     20
    ],
    [
-    1.448,
+    1.398,
     1
    ],
    [
-    1.508,
+    1.458,
     19
    ],
    [
-    1.567,
+    1.517,
     0
    ],
    [
-    1.568,
-    19
+    1.518,
+    21
    ],
    [
-    1.628,
-    2
-   ],
-   [
-    1.724,
-    2
-   ],
-   [
-    1.784,
-    16
-   ],
-   [
-    1.826,
+    1.548,
     6
    ],
    [
-    1.868,
+    1.578,
     2
    ],
    [
-    1.953,
+    1.662,
+    19
+   ],
+   [
+    1.722,
+    19
+   ],
+   [
+    1.782,
     2
    ],
    [
-    1.989,
-    19
+    1.855,
+    4
    ],
    [
-    2.025,
-    1
-   ],
-   [
-    2.049,
-    1
-   ],
-   [
-    2.073,
+    1.903,
     15
    ],
    [
-    2.121,
-    1
-   ],
-   [
-    2.181,
-    19
-   ],
-   [
-    2.229,
-    15
-   ],
-   [
-    2.277,
+    1.951,
     7
    ],
    [
-    2.325,
+    1.999,
     8
    ],
    [
-    2.373,
+    2.059,
     8
    ],
    [
-    2.433,
+    2.119,
     12
    ],
    [
-    2.475,
+    2.161,
     7
    ],
    [
-    2.517,
+    2.203,
     2
    ],
    [
-    2.614,
+    2.299,
     2
    ],
    [
-    2.721,
+    2.407,
     0
    ]
   ],
@@ -561,33 +537,23 @@
     "了"
    ],
    [
-    1.151,
-    0.06,
+    1.089,
+    0.084,
     "别"
    ],
    [
-    1.212,
+    1.174,
     0.168,
     "跟"
    ],
    [
-    1.38,
-    0.421,
-    "打架"
+    1.342,
+    0.385,
+    "变态"
    ],
    [
-    1.801,
-    0.084,
-    "的"
-   ],
-   [
-    1.885,
-    0.156,
-    "人"
-   ],
-   [
-    2.041,
-    0.481,
+    1.726,
+    0.493,
     "说话"
    ]
   ]
@@ -1092,9 +1058,9 @@
   "file": "16.mp3",
   "speaker": "安守仁",
   "voice": "en-US-BrianMultilingualNeural",
-  "text": "今天？十家？",
-  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"en-US\"><voice name=\"en-US-BrianMultilingualNeural\"><lang xml:lang=\"zh-CN\"><prosody rate=\"+0%\">今天？</prosody></lang><break time=\"300ms\"/><lang xml:lang=\"zh-CN\"><prosody rate=\"+0%\">十家？</prosody></lang></voice></speak>",
-  "dur": 2.35,
+  "text": "今天？十家？他马得！",
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"en-US\"><voice name=\"en-US-BrianMultilingualNeural\"><lang xml:lang=\"zh-CN\"><prosody rate=\"+0%\">今天？</prosody></lang><break time=\"300ms\"/><lang xml:lang=\"zh-CN\"><prosody rate=\"+0%\">十家？</prosody></lang><break time=\"350ms\"/><lang xml:lang=\"zh-CN\"><prosody rate=\"+0%\"><phoneme alphabet=\"sapi\" ph=\"ta 1 ma 3 de 2\">他马得</phoneme>！</prosody></lang></voice></speak>",
+  "dur": 3.888,
   "visemes": [
    [
     0,
@@ -1175,6 +1141,54 @@
    [
     2.037,
     0
+   ],
+   [
+    2.75,
+    0
+   ],
+   [
+    2.75,
+    0
+   ],
+   [
+    2.788,
+    19
+   ],
+   [
+    2.9,
+    2
+   ],
+   [
+    2.95,
+    2
+   ],
+   [
+    3,
+    21
+   ],
+   [
+    3.05,
+    2
+   ],
+   [
+    3.125,
+    2
+   ],
+   [
+    3.2,
+    19
+   ],
+   [
+    3.263,
+    1
+   ],
+   [
+    3.425,
+    1
+   ],
+   [
+    3.575,
+    0
    ]
   ],
   "words": [
@@ -1187,6 +1201,11 @@
     1.35,
     0.688,
     "十家"
+   ],
+   [
+    2.75,
+    0.825,
+    "他马得"
    ]
   ]
  },
@@ -2602,9 +2621,9 @@
   "file": "12b.mp3",
   "speaker": "小孩",
   "voice": "zh-CN-XiaoshuangNeural",
-  "text": "熊猫叔叔再见！",
-  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"zh-CN\"><voice name=\"zh-CN-XiaoshuangNeural\"><mstts:silence type=\"Sentenceboundary-exact\" value=\"0ms\"/><mstts:silence type=\"Tailing-exact\" value=\"80ms\"/><prosody rate=\"+0%\">熊猫叔叔再见！</prosody></voice></speak>",
-  "dur": 1.643,
+  "text": "胸毛叔叔再见！",
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"zh-CN\"><voice name=\"zh-CN-XiaoshuangNeural\"><mstts:silence type=\"Sentenceboundary-exact\" value=\"0ms\"/><mstts:silence type=\"Tailing-exact\" value=\"80ms\"/><prosody rate=\"+0%\"><phoneme alphabet=\"sapi\" ph=\"xiong 1 mao 2\">胸毛</phoneme>叔叔再见！</prosody></voice></speak>",
+  "dur": 1.705,
   "visemes": [
    [
     0.05,
@@ -2615,109 +2634,901 @@
     16
    ],
    [
-    0.194,
+    0.2,
     7
    ],
    [
-    0.288,
+    0.3,
     7
    ],
    [
-    0.363,
+    0.388,
     20
    ],
    [
-    0.425,
+    0.45,
     21
    ],
    [
-    0.475,
+    0.5,
     2
    ],
    [
-    0.55,
+    0.625,
     8
    ],
    [
-    0.638,
+    0.713,
     15
    ],
    [
-    0.694,
+    0.775,
     7
    ],
    [
-    0.75,
+    0.838,
     7
    ],
    [
-    0.8,
-    7
-   ],
-   [
-    0.863,
-    15
-   ],
-   [
-    0.906,
+    0.888,
     7
    ],
    [
     0.95,
-    7
-   ],
-   [
-    1,
-    7
-   ],
-   [
-    1.063,
     15
    ],
    [
+    0.994,
+    7
+   ],
+   [
+    1.038,
+    7
+   ],
+   [
+    1.075,
+    7
+   ],
+   [
     1.125,
-    2
+    15
    ],
    [
     1.188,
-    4
-   ],
-   [
-    1.275,
-    16
-   ],
-   [
-    1.331,
-    6
-   ],
-   [
-    1.388,
     2
    ],
    [
-    1.538,
+    1.25,
+    4
+   ],
+   [
+    1.338,
+    16
+   ],
+   [
+    1.394,
+    6
+   ],
+   [
+    1.45,
+    2
+   ],
+   [
+    1.588,
     19
    ],
    [
-    1.612,
+    1.662,
     0
    ]
   ],
   "words": [
    [
     0.05,
-    0.538,
-    "熊猫"
+    0.6,
+    "胸毛"
    ],
    [
-    0.588,
-    0.413,
+    0.663,
+    0.4,
     "叔叔"
    ],
    [
-    1.013,
-    0.55,
+    1.075,
+    0.538,
     "再见"
+   ]
+  ]
+ },
+ "02a": {
+  "file": "02a.mp3",
+  "speaker": "安守仁",
+  "voice": "en-US-BrianMultilingualNeural",
+  "text": "Son of a bitch.",
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"en-US\"><voice name=\"en-US-BrianMultilingualNeural\"><lang xml:lang=\"en-US\"><prosody rate=\"-6%\">Son of a bitch.</prosody></lang></voice></speak>",
+  "dur": 1.49,
+  "visemes": [
+   [
+    0.013,
+    0
+   ],
+   [
+    0.066,
+    15
+   ],
+   [
+    0.212,
+    1
+   ],
+   [
+    0.318,
+    19
+   ],
+   [
+    0.385,
+    1
+   ],
+   [
+    0.438,
+    18
+   ],
+   [
+    0.505,
+    1
+   ],
+   [
+    0.624,
+    21
+   ],
+   [
+    0.691,
+    6
+   ],
+   [
+    0.837,
+    19
+   ],
+   [
+    0.997,
+    16
+   ],
+   [
+    1.156,
+    0
+   ]
+  ],
+  "words": [
+   [
+    0.052,
+    0.319,
+    "Son"
+   ],
+   [
+    0.385,
+    0.106,
+    "of"
+   ],
+   [
+    0.505,
+    0.106,
+    "a"
+   ],
+   [
+    0.624,
+    0.532,
+    "bitch"
+   ]
+  ]
+ },
+ "05a": {
+  "file": "05a.mp3",
+  "speaker": "阿姨",
+  "voice": "zh-CN-XiaoruiNeural",
+  "text": "哎哟，这眼睛！被老婆打的吧？",
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"zh-CN\"><voice name=\"zh-CN-XiaoruiNeural\"><mstts:silence type=\"Sentenceboundary-exact\" value=\"0ms\"/><mstts:silence type=\"Tailing-exact\" value=\"80ms\"/><prosody rate=\"+4%\">哎哟，<break time=\"100ms\"/>这眼睛！<break time=\"300ms\"/>被老婆打的吧？</prosody></voice></speak>",
+  "dur": 2.72,
+  "visemes": [
+   [
+    0.05,
+    0
+   ],
+   [
+    0.098,
+    19
+   ],
+   [
+    0.17,
+    2
+   ],
+   [
+    0.218,
+    4
+   ],
+   [
+    0.29,
+    6
+   ],
+   [
+    0.375,
+    8
+   ],
+   [
+    0.483,
+    8
+   ],
+   [
+    0.542,
+    0
+   ],
+   [
+    0.605,
+    0
+   ],
+   [
+    0.605,
+    19
+   ],
+   [
+    0.629,
+    15
+   ],
+   [
+    0.653,
+    1
+   ],
+   [
+    0.713,
+    1
+   ],
+   [
+    0.761,
+    6
+   ],
+   [
+    0.845,
+    2
+   ],
+   [
+    0.953,
+    19
+   ],
+   [
+    1.038,
+    16
+   ],
+   [
+    1.074,
+    6
+   ],
+   [
+    1.11,
+    1
+   ],
+   [
+    1.206,
+    20
+   ],
+   [
+    1.29,
+    0
+   ],
+   [
+    1.614,
+    0
+   ],
+   [
+    1.614,
+    0
+   ],
+   [
+    1.742,
+    21
+   ],
+   [
+    1.79,
+    4
+   ],
+   [
+    1.85,
+    6
+   ],
+   [
+    1.898,
+    14
+   ],
+   [
+    1.958,
+    2
+   ],
+   [
+    2.043,
+    8
+   ],
+   [
+    2.103,
+    21
+   ],
+   [
+    2.145,
+    7
+   ],
+   [
+    2.187,
+    8
+   ],
+   [
+    2.211,
+    8
+   ],
+   [
+    2.259,
+    19
+   ],
+   [
+    2.307,
+    2
+   ],
+   [
+    2.403,
+    2
+   ],
+   [
+    2.487,
+    19
+   ],
+   [
+    2.523,
+    1
+   ],
+   [
+    2.547,
+    1
+   ],
+   [
+    2.571,
+    21
+   ],
+   [
+    2.619,
+    2
+   ],
+   [
+    2.728,
+    2
+   ],
+   [
+    2.799,
+    0
+   ]
+  ],
+  "words": [
+   [
+    0.048,
+    0.445,
+    "哎哟"
+   ],
+   [
+    0.617,
+    0.144,
+    "这"
+   ],
+   [
+    0.761,
+    0.529,
+    "眼睛"
+   ],
+   [
+    1.686,
+    0.06,
+    "被"
+   ],
+   [
+    1.746,
+    0.361,
+    "老婆"
+   ],
+   [
+    2.107,
+    0.228,
+    "打"
+   ],
+   [
+    2.335,
+    0.084,
+    "的"
+   ],
+   [
+    2.419,
+    0.228,
+    "吧"
+   ]
+  ]
+ },
+ "11a": {
+  "file": "11a.mp3",
+  "speaker": "安守仁",
+  "voice": "en-US-BrianMultilingualNeural",
+  "text": "对！胸毛！我有很大的胸毛！",
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"en-US\"><voice name=\"en-US-BrianMultilingualNeural\"><lang xml:lang=\"zh-CN\"><prosody rate=\"-7%\">对！</prosody></lang><break time=\"200ms\"/><lang xml:lang=\"zh-CN\"><prosody rate=\"-7%\"><phoneme alphabet=\"sapi\" ph=\"xiong 1\">胸</phoneme><phoneme alphabet=\"sapi\" ph=\"mao 2\">毛</phoneme>！</prosody></lang><break time=\"300ms\"/><lang xml:lang=\"zh-CN\"><prosody rate=\"-7%\">我有很大的<phoneme alphabet=\"sapi\" ph=\"xiong 1\">胸</phoneme><phoneme alphabet=\"sapi\" ph=\"mao 2\">毛</phoneme>！</prosody></lang></voice></speak>",
+  "dur": 4.371,
+  "visemes": [
+   [
+    0,
+    0
+   ],
+   [
+    0.054,
+    19
+   ],
+   [
+    0.094,
+    7
+   ],
+   [
+    0.134,
+    4
+   ],
+   [
+    0.269,
+    6
+   ],
+   [
+    0.456,
+    0
+   ],
+   [
+    0.993,
+    0
+   ],
+   [
+    0.993,
+    0
+   ],
+   [
+    1.047,
+    16
+   ],
+   [
+    1.148,
+    7
+   ],
+   [
+    1.248,
+    7
+   ],
+   [
+    1.329,
+    20
+   ],
+   [
+    1.41,
+    21
+   ],
+   [
+    1.45,
+    2
+   ],
+   [
+    1.584,
+    8
+   ],
+   [
+    1.786,
+    0
+   ],
+   [
+    2.422,
+    0
+   ],
+   [
+    2.422,
+    0
+   ],
+   [
+    2.526,
+    7
+   ],
+   [
+    2.593,
+    8
+   ],
+   [
+    2.633,
+    8
+   ],
+   [
+    2.687,
+    6
+   ],
+   [
+    2.741,
+    8
+   ],
+   [
+    2.795,
+    7
+   ],
+   [
+    2.848,
+    12
+   ],
+   [
+    2.942,
+    1
+   ],
+   [
+    2.996,
+    19
+   ],
+   [
+    3.117,
+    19
+   ],
+   [
+    3.171,
+    2
+   ],
+   [
+    3.238,
+    2
+   ],
+   [
+    3.292,
+    19
+   ],
+   [
+    3.332,
+    1
+   ],
+   [
+    3.359,
+    1
+   ],
+   [
+    3.399,
+    16
+   ],
+   [
+    3.46,
+    7
+   ],
+   [
+    3.52,
+    7
+   ],
+   [
+    3.588,
+    20
+   ],
+   [
+    3.655,
+    21
+   ],
+   [
+    3.695,
+    2
+   ],
+   [
+    3.816,
+    8
+   ],
+   [
+    4.031,
+    0
+   ]
+  ],
+  "words": [
+   [
+    0.094,
+    0.363,
+    "对"
+   ],
+   [
+    1.087,
+    0.323,
+    "胸"
+   ],
+   [
+    1.41,
+    0.376,
+    "毛"
+   ],
+   [
+    2.472,
+    0.215,
+    "我"
+   ],
+   [
+    2.687,
+    0.148,
+    "有"
+   ],
+   [
+    2.848,
+    0.269,
+    "很"
+   ],
+   [
+    3.117,
+    0.175,
+    "大"
+   ],
+   [
+    3.292,
+    0.094,
+    "的"
+   ],
+   [
+    3.399,
+    0.255,
+    "胸"
+   ],
+   [
+    3.655,
+    0.376,
+    "毛"
+   ]
+  ]
+ },
+ "16a": {
+  "file": "16a.mp3",
+  "speaker": "丝雨",
+  "voice": "zh-CN-XiaochenNeural",
+  "text": "“他妈的”，三个字，你错了两个声调。",
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"zh-CN\"><voice name=\"zh-CN-XiaochenNeural\"><mstts:silence type=\"Sentenceboundary-exact\" value=\"0ms\"/><mstts:silence type=\"Tailing-exact\" value=\"80ms\"/><prosody rate=\"-4%\">“他妈的”，<break time=\"250ms\"/>三个字，<break time=\"200ms\"/>你错了两个声调。</prosody></voice></speak>",
+  "dur": 3.438,
+  "visemes": [
+   [
+    0.05,
+    0
+   ],
+   [
+    0.102,
+    19
+   ],
+   [
+    0.245,
+    2
+   ],
+   [
+    0.284,
+    2
+   ],
+   [
+    0.336,
+    21
+   ],
+   [
+    0.415,
+    2
+   ],
+   [
+    0.571,
+    2
+   ],
+   [
+    0.662,
+    19
+   ],
+   [
+    0.74,
+    1
+   ],
+   [
+    0.857,
+    1
+   ],
+   [
+    0.896,
+    0
+   ],
+   [
+    1.096,
+    0
+   ],
+   [
+    1.096,
+    15
+   ],
+   [
+    1.279,
+    2
+   ],
+   [
+    1.357,
+    19
+   ],
+   [
+    1.474,
+    20
+   ],
+   [
+    1.513,
+    1
+   ],
+   [
+    1.552,
+    1
+   ],
+   [
+    1.617,
+    15
+   ],
+   [
+    1.721,
+    6
+   ],
+   [
+    1.76,
+    6
+   ],
+   [
+    1.89,
+    0
+   ],
+   [
+    2.091,
+    0
+   ],
+   [
+    2.091,
+    19
+   ],
+   [
+    2.123,
+    6
+   ],
+   [
+    2.156,
+    6
+   ],
+   [
+    2.182,
+    6
+   ],
+   [
+    2.234,
+    15
+   ],
+   [
+    2.292,
+    7
+   ],
+   [
+    2.351,
+    8
+   ],
+   [
+    2.403,
+    8
+   ],
+   [
+    2.455,
+    14
+   ],
+   [
+    2.494,
+    1
+   ],
+   [
+    2.52,
+    1
+   ],
+   [
+    2.546,
+    0
+   ],
+   [
+    2.572,
+    14
+   ],
+   [
+    2.592,
+    6
+   ],
+   [
+    2.611,
+    2
+   ],
+   [
+    2.677,
+    20
+   ],
+   [
+    2.742,
+    20
+   ],
+   [
+    2.768,
+    1
+   ],
+   [
+    2.794,
+    1
+   ],
+   [
+    2.833,
+    15
+   ],
+   [
+    2.924,
+    1
+   ],
+   [
+    2.976,
+    20
+   ],
+   [
+    3.067,
+    19
+   ],
+   [
+    3.1,
+    6
+   ],
+   [
+    3.132,
+    2
+   ],
+   [
+    3.236,
+    8
+   ],
+   [
+    3.34,
+    0
+   ]
+  ],
+  "words": [
+   [
+    0.052,
+    0.234,
+    "“他"
+   ],
+   [
+    0.286,
+    0.326,
+    "妈"
+   ],
+   [
+    0.612,
+    0.234,
+    "的"
+   ],
+   [
+    1.109,
+    0.508,
+    "三个"
+   ],
+   [
+    1.617,
+    0.273,
+    "字"
+   ],
+   [
+    2.104,
+    0.13,
+    "你"
+   ],
+   [
+    2.234,
+    0.221,
+    "错"
+   ],
+   [
+    2.455,
+    0.091,
+    "了"
+   ],
+   [
+    2.572,
+    0.247,
+    "两个"
+   ],
+   [
+    2.833,
+    0.508,
+    "声调"
    ]
   ]
  }

@@ -15,6 +15,7 @@ CROPS = {   # ep02 scene 1: (src, (x0, y0, crop size), (cx, cy, rx, ry, angle de
     'dead2_open': ('siyu_dead', (673, 234, 220), (783, 344, 29, 14, -10)),
     'lphone_open': ('logan_phone', (630, 160, 230), (745, 276, 36, 18, -9)),
     'lok_open': ('logan_ok', (610, 249, 300), (760, 399, 54, 24, -7)),   # line 18 (confident key)
+    'lift_open': ('logan_lift', (516, 358, 300), (666, 508, 50, 23, -22)),   # v3 line 2a: closed line measured (635,517)-(694,493) at 10x (qc/v3_mz_lift2.jpg)
 }
 def make(k):
     src, (x0, y0, s), ell = CROPS[k][:3]

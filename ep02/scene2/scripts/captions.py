@@ -4,8 +4,8 @@ import sys, os, json, subprocess
 from PIL import Image, ImageDraw, ImageFont
 subs_p, clean, wav, out = sys.argv[1:5]
 W, H = 1920, 1080
-TMP = '/private/tmp/claude-501/s/204119412458/scratchpad/e2s2/caps/'
-os.makedirs(TMP, exist_ok=True)
+import tempfile
+TMP = tempfile.mkdtemp(prefix='e2s2_caps_') + '/'      # v3: a fresh temp folder per run (the old one pointed into another session's scratch space)
 HEI = '/System/Library/Fonts/STHeiti Medium.ttc'
 SONG = '/System/Library/Fonts/Supplemental/Songti.ttc'
 fz = ImageFont.truetype(HEI, 58); fp = ImageFont.truetype(SONG, 30, index=1); fe = ImageFont.truetype(SONG, 32, index=1); fs = ImageFont.truetype(HEI, 26)

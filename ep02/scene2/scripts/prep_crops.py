@@ -20,6 +20,7 @@ CROPS = {   # ep02 scene 2: (src, (x0, y0, crop size), (cx, cy, rx, ry, angle de
     'nod_open': ('l_nod', (535, 278, 306), (688, 431, 51, 22, 20)),
     'film_open': ('s_film', (700, 288, 220), (810, 398, 34, 17, -11.5)),
     'yell_open': ('s_yell', (849, 138, 220), (959, 248, 22, 11, 3)),
+    'xia_open': ('l_xia', (579, 159, 360), (759, 339, 60, 24, 16)),     # v3 pass: line 5a.  closed line measured (720,325)-(797,347)
     'rect_open': ('l_rect', (605, 183, 282), (746, 324, 47, 21, 17)),
 }
 def make(k):

@@ -1,4 +1,4 @@
-# Ep02 scene 1 renderer v2 (The morning run: script lines 1-20).  Same pipeline as ep01/scene6/scripts/render.py:
+# Ep02 scene 1 renderer (The morning run: script lines 1-20; v3 pass Dec 27 adds lines 2a, 5a, 11a, 16a and three cards).  Same pipeline as ep01/scene6/scripts/render.py:
 # held key drawings + camera moves, mouth flaps on twos from aligned masked-edit patches, code-drawn FX / cards / HUD / screen text.
 # Rules from ep01/qc-lessons.md: no warps of drawings, gestures are separate keys joined by hard cuts, overlays are opaque, small punctuation
 # drawn as shapes, on-screen text drawn in code.   usage: render.py OUT_clean.mp4 [--preview t1,t2,...]
@@ -25,7 +25,7 @@ KEYS = ['wide_sleep', 'logan_lift', 'env_cu', 'logan_cap', 'cap_on', 'street_wid
 IM = {k: rd(G + k + '.png') for k in KEYS}
 IM['phone_hand'] = np.ascontiguousarray(IM['phone_hand'][:, ::-1])     # mirrored: the drawing came out as a left hand; the phone stays in his RIGHT hand
 OPEN = {'logan_cap': 'cap_open', 'kid_point': 'kidp_open', 'kid_sparkle': 'kids_open', 'logan_grin': 'grin_open', 'logan_touch': 'ltouch_open',
-        'siyu_desk': 'desk_open', 'siyu_dead': 'dead2_open', 'logan_phone': 'lphone_open', 'logan_ok': 'lok_open'}
+        'siyu_desk': 'desk_open', 'siyu_dead': 'dead2_open', 'logan_phone': 'lphone_open', 'logan_ok': 'lok_open', 'logan_lift': 'lift_open'}
 def talk(key, lid, t):
     return IM[key + '_o'] if flap(lid, t) else IM[key]
 def U(name, t): return ease_io((t - shot_start(name)) / max(0.05, shot_end(name) - shot_start(name)))
@@ -169,6 +169,23 @@ def word_card(x, y, w, han, py, en, hsz=112, h=190):
 CARD_PANDA = word_card(1150, 446, 700, '熊猫眼', 'xióngmāo yǎn', '"panda eye": a black eye', hsz=84, h=170)
 CARD_ZHUANG = word_card(715, 36, 490, '装', 'zhuāng', 'to install', hsz=104, h=170)
 CARD_YUE = word_card(1010, 70, 850, '越快越好', 'yuè kuài yuè hǎo', 'the sooner the better', hsz=92)
+# v3 cards
+CARD_XM = pair_card(1150, 80, 700, '熊猫', 'xióngmāo', 'panda', '胸毛', 'xiōngmáo', 'chest hair')
+CARD_BT = word_card(1300, 80, 550, '变态', 'biàntài', 'pervert', hsz=104, h=180)
+def note_card(x, y, w, han, py, en, note, hsz=100, h=262):
+    """word card with a usage warning under a rule (red dot drawn as a shape)."""
+    def dr(im, d):
+        d.rounded_rectangle([x + 6, y + 8, x + w + 6, y + h + 8], 24, fill=(10, 5, 5, 110))
+        d.rounded_rectangle([x, y, x + w, y + h], 24, fill=(255, 250, 242, 244), outline=(230, 180, 70, 255), width=5)
+        d.text((x + 34, y + 92), han, font=font('heavy', hsz), fill=(220, 160, 30, 255), anchor='lm')
+        tx = x + 34 + d.textlength(han, font=font('heavy', hsz)) + 28
+        d.text((tx, y + 60), py, font=font('song', 50), fill=DARK, anchor='lm')
+        d.text((tx, y + 126), en, font=font('song', 36), fill=MID, anchor='lm')
+        d.line([(x + 30, y + 180), (x + w - 30, y + 180)], fill=(225, 215, 200, 255), width=3)
+        dot(d, x + 48, y + 220, 9, (215, 60, 50, 255))
+        d.text((x + 72, y + 219), note, font=font('song', 32), fill=(170, 60, 50, 255), anchor='lm')
+    return rgba_layer(dr)
+CARD_TMD = note_card(1090, 50, 780, '他妈的', 'tā mā de', '"damn it"', "rude: know it, don't say it to your boss")
 def mk_place():
     def dr(im, d):
         d.rounded_rectangle([80, 60, 560, 210], 22, fill=(30, 22, 14, 170))
@@ -232,7 +249,7 @@ def S_wide(t, t0):
 def S_lift(t, t0):
     tt = t - t0; u = U('lift', t)
     k = ease_out(tt / 0.3)
-    img, M = view(IM['logan_lift'], 720, lerp(470, 430, k) - 10 * u, lerp(1.14, 1.2, u))
+    img, M = view(talk('logan_lift', '02a', t), 720, lerp(470, 430, k) - 10 * u, lerp(1.14, 1.2, u))   # v3: line 2a muttered on this drawing
     if tt < 0.45: img = emph_marks(img, *pt(M, 470, 180), 80, t, 1 - tt / 0.45, col=(1, 1, 1))
     return img
 def S_env(t, t0):
@@ -281,10 +298,20 @@ def trail_lines(t, M, edge, n=26, alpha=0.45, seed=5):
         cv2.fillConvexPoly(m, np.array([[x1, y1 - th], [x1, y1 + th], [x1 - ln, y1]], np.int32), 1.0, cv2.LINE_AA)
     return cv2.GaussianBlur(m, (0, 0), 0.8) * alpha, np.array((1, 1, 1), np.float32)
 def S_side(t, t0):
-    tt = t - t0; u = (t - t0) / (KID0 - t0)
-    img, M = view(IM['run_side'], lerp(700, 860, u), 395, 1.12, sh=(0, math.sin(twos(t) * 16) * 7))       # camera runs alongside (pan + step bob)
+    # camera runs alongside (pan + step bob).  v3: the shot is used twice (before and during line 5a); the second continues the first pan.
+    a, b = (700, 772) if t < AUNT2_0 else (772, 860)
+    u = (t - t0) / (shot_end('side' if t < AUNT2_0 else 'side2') - t0)
+    img, M = view(IM['run_side'], lerp(a, b, u), 395, 1.12, sh=(0, math.sin(twos(t) * 16) * 7))
     m_, c_ = trail_lines(t, M, EDGE_SIDE, n=26, alpha=0.45, seed=5)
-    return over(img, c_, m_)
+    img = over(img, c_, m_)
+    if t >= SIDE2_0: img = sweat_drop(img, *pt(M, 1085, 95), 44, 1.0)                                      # "wife hit you, huh?"
+    return img
+def S_auntie2(t, t0):
+    u = U('auntie2', t)
+    img, M = view(IM['auntie'], lerp(770, 762, u), lerp(335, 328, u), lerp(1.42, 1.5, u), sh=shake(t, L['05a'], 8, 0.3, 5))
+    img = steam(img, t, *pt(M, 1200, 560), 110, 300, 0.3, 4)
+    if 0 <= t - L['05a'] < 0.6: img = emph_marks(img, *pt(M, 905, 150), 80, t, 1.0, col=(1, 1, 1))
+    return img
 def S_kid(t, t0):
     tt = t - t0; u = U('kid', t)
     img, M = view(talk('kid_point', '06', t), lerp(720, 735, u), lerp(545, 540, u), lerp(1.22, 1.3, u), sh=shake(t, L['06'], 8, 0.25, 6))
@@ -318,15 +345,25 @@ def S_spark2(t, t0):
     img = card_in(img, CARD_QING, t, CARDQ, (1500, 250))
     img = card_in(img, CARD_PANDA, t, CARDP, (1500, 530))
     return img
-def S_react(t, t0):
-    u = U('react', t)
-    img, M = view(IM['logan_touch'], lerp(940, 950, u), lerp(400, 410, u), lerp(1.26, 1.22, u))
-    img = gloom_lines(img, t, t0, a=0.35, avoid=(430, 1130))
-    return comp(comp(img, CARD_QING, 1.0), CARD_PANDA, 1.0)
+def S_grin2(t, t0):
+    # v3 line 11a on the grin drawing from line 7.  The 青 card gives way to 熊猫 / 胸毛 when he says it; 熊猫眼 stays underneath.
+    u = U('grin2', t)
+    bob = math.sin(twos(t) * 13) * 6
+    w2 = L['11a'] + wt('11a', '胸', 1)
+    img, M = view(talk('logan_grin', '11a', t), lerp(762, 757, u), lerp(372, 365, u), lerp(1.17, 1.22, u), sh=(0, bob))
+    if 0 <= t - w2 < 0.5: m_, c_ = focus_lines(t, alpha=0.45 * (1 - (t - w2) / 0.5), seed=9, inner=(0.82, 0.72)); img = over(img, c_, m_)
+    img = comp(img, CARD_PANDA, 1.0)
+    if t < CARDX: return comp(img, CARD_QING, 1.0)
+    return card_in(img, CARD_XM, t, CARDX, (1500, 250))
 def S_mum(t, t0):
     u = U('mum', t)
     img, M = view(IM['mum_drag'], lerp(700, 640, u), lerp(520, 500, u), lerp(1.12, 1.2, u))
-    return img
+    if 0 <= t - KIDBYE0 < 0.6: img = emph_marks(img, *pt(M, 905, 395), 70, t, 1.0, col=(1, 1, 1))        # the kid calls his goodbye (caption only)
+    return card_in(img, CARD_BT, t, CARDB, (1575, 170))
+def S_react(t, t0):
+    u = U('react', t)
+    img, M = view(IM['logan_touch'], lerp(940, 950, u), lerp(400, 410, u), lerp(1.26, 1.22, u))
+    return gloom_lines(img, t, t0, a=0.35, avoid=(430, 1130))
 def S_ring(t, t0):
     tt = t - t0
     buzz = (math.sin(twos(t) * 60) * 5, 0) if (tt % 1.0) < 0.55 else (0, 0)
@@ -350,7 +387,7 @@ def S_call(t, t0):
     if s < 0.999:
         out, M = sd_cam(t, (xd + W) / 2, zs, lid)
     if s > 0.001:
-        lg, M2 = lp_cam(t, xd / 2 if s <= 0.5 else lerp(W / 4, W / 2 - 60, smooth((s - 0.5) * 2)), zl, '16', dy=shake(t, L['16'], 10, 0.3, 3)[1])
+        lg, M2 = lp_cam(t, xd / 2 if s <= 0.5 else lerp(W / 4, W / 2 - 60, smooth((s - 0.5) * 2)), zl, '16', dy=shake(t, L['16'], 10, 0.3, 3)[1] + shake(t, TMD16, 12, 0.35, 7)[1])
         if out is None: out = lg
         else:
             yy, xx = np.mgrid[0:H, 0:W].astype(np.float32)
@@ -360,7 +397,17 @@ def S_call(t, t0):
             bar = np.clip(1 - np.abs(xx - edge) / 6, 0, 1)[..., None]
             out = out * (1 - bar) + bar
     if t >= LP0 + 0.1 and 0 <= t - L['16'] < 0.45: m_, c_ = focus_lines(t, alpha=0.5 * (1 - (t - L['16']) / 0.45), seed=12, inner=(0.8, 0.7)); out = over(out, c_, m_)
-    return card_in(comp(out, np.zeros((H, W, 4), np.float32), 0), CARD_ZHUANG if s <= 0.5 else np.roll(CARD_ZHUANG, int(600 * smooth((s - 0.5) * 2)), 1), t, CARDZ, (960, 130))
+    if 0 <= t - TMD16 < 0.5: out = emph_marks(out, 1330, 210, 80, t, 1.0, col=(1, 1, 1))
+    za = 1 - smooth((t - (CARDZ + 3.3)) / 0.2)                                         # v3: the shot runs longer now; 装 leaves before the swear
+    return card_in(comp(out, np.zeros((H, W, 4), np.float32), 0), CARD_ZHUANG if s <= 0.5 else np.roll(CARD_ZHUANG, int(600 * smooth((s - 0.5) * 2)), 1), t, CARDZ, (960, 130), a=za)
+def S_siyu16a(t, t0):
+    u = U('siyu16a', t)
+    img, M = view(talk('siyu_desk', '16a', t), lerp(910, 906, u), lerp(388, 385, u), lerp(1.27, 1.34, u))
+    return card_in(img, CARD_TMD, t, CARDT, (1480, 181))
+def S_lpr(t, t0):
+    u = U('lpr', t)
+    img, M = lp_cam(t, W / 2 - 60, lerp(1.3, 1.34, u))
+    return sweat_drop(img, *pt(M, 905, 150), 40, 1.0)
 def S_siyu17(t, t0):
     u = U('siyu17', t)
     img, M = view(talk('siyu_desk', '17', t), lerp(905, 895, u), lerp(385, 380, u), lerp(1.34, 1.42, u))
@@ -391,6 +438,7 @@ def S_bao(t, t0):
     return img
 
 FN = {'wide': S_wide, 'lift': S_lift, 'env': S_env, 'caps': S_caps, 'cover': S_cover, 'street': S_street, 'auntie': S_auntie, 'side': S_side,
+      'auntie2': S_auntie2, 'side2': S_side, 'grin2': S_grin2, 'siyu16a': S_siyu16a, 'lpr': S_lpr,
       'kid': S_kid, 'grin': S_grin, 'spark': S_spark, 'kid9': S_kid9, 'touch': S_touch, 'spark2': S_spark2, 'react': S_react, 'mum': S_mum, 'ring': S_ring,
       'siyu': S_call, 'split': S_call, 'lp': S_call, 'siyu17': S_siyu17, 'lp18': S_lp18, 'siyu19': S_siyu19, 'pay': S_pay, 'bao': S_bao}
 

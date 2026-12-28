@@ -2,11 +2,13 @@
  "id": "ep02-scene1",
  "kind": "theater-video",
  "title": "玉米地来的老外 · 第2集 · 第一场 (scene 1)",
- "duration": 67.76,
+ "duration": 81.83,
  "targets": [
+  "变态",
   "外国人",
   "支付",
   "熊猫",
+  "胸毛",
   "装",
   "越快越好",
   "青",
@@ -15,6 +17,26 @@
  "cues": [
   {
    "i": 0,
+   "s": "安守仁",
+   "zh": "他妈的。",
+   "py": "Tā mā de.",
+   "en": "Son of a bitch.",
+   "tokens": [
+    {
+     "t": "他妈的",
+     "p": "tā mā de",
+     "e": "damn it (rude)"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 4.65,
+   "end": 6.192,
+   "en_audio": true
+  },
+  {
+   "i": 1,
    "s": "安守仁",
    "zh": "不。先跑步。",
    "py": "Bù. Xiān pǎobù.",
@@ -42,12 +64,12 @@
      "t": "。"
     }
    ],
-   "start": 9.25,
-   "end": 11.192,
+   "start": 10.15,
+   "end": 12.092,
    "en_audio": true
   },
   {
-   "i": 1,
+   "i": 2,
    "s": "包子阿姨",
    "zh": "帅哥！包子！刚出锅的包子！",
    "py": "Shuàigē! Bāozi! Gāng chū guō de bāozi!",
@@ -93,12 +115,73 @@
      "t": "！"
     }
    ],
-   "start": 15.38,
-   "end": 18.228,
+   "start": 16.28,
+   "end": 19.128,
    "en_audio": false
   },
   {
-   "i": 2,
+   "i": 3,
+   "s": "包子阿姨",
+   "zh": "哎哟，这眼睛！被老婆打的吧？",
+   "py": "Āiyō, zhè yǎnjing! Bèi lǎopo dǎ de ba?",
+   "en": "Ooh, that eye! Wife hit you, huh?",
+   "tokens": [
+    {
+     "t": "哎哟",
+     "p": "āiyō",
+     "e": "ooh, oh my"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "这",
+     "p": "zhè",
+     "e": "this"
+    },
+    {
+     "t": "眼睛",
+     "p": "yǎnjing",
+     "e": "eye"
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "被",
+     "p": "bèi",
+     "e": "by (passive)"
+    },
+    {
+     "t": "老婆",
+     "p": "lǎopo",
+     "e": "wife"
+    },
+    {
+     "t": "打",
+     "p": "dǎ",
+     "e": "hit"
+    },
+    {
+     "t": "的",
+     "p": "de",
+     "e": "(it was)"
+    },
+    {
+     "t": "吧",
+     "p": "ba",
+     "e": "(I bet)"
+    },
+    {
+     "t": "？"
+    }
+   ],
+   "start": 20.553,
+   "end": 23.288,
+   "en_audio": false
+  },
+  {
+   "i": 4,
    "s": "小孩",
    "zh": "妈妈，快看！外国人！",
    "py": "Māma, kuài kàn! Wàiguó rén!",
@@ -135,12 +218,12 @@
      "t": "！"
     }
    ],
-   "start": 20.003,
-   "end": 22.427,
+   "start": 23.686,
+   "end": 26.11,
    "en_audio": false
   },
   {
-   "i": 3,
+   "i": 5,
    "s": "安守仁",
    "zh": "你好！对，我是外国人！",
    "py": "Nǐ hǎo! Duì, wǒ shì wàiguó rén!",
@@ -182,12 +265,12 @@
      "t": "！"
     }
    ],
-   "start": 22.783,
-   "end": 25.446,
+   "start": 26.466,
+   "end": 29.129,
    "en_audio": false
   },
   {
-   "i": 4,
+   "i": 6,
    "s": "小孩",
    "zh": "哇！他会说中文！",
    "py": "Wā! Tā huì shuō Zhōngwén!",
@@ -225,12 +308,12 @@
      "t": "！"
     }
    ],
-   "start": 25.833,
-   "end": 27.746,
+   "start": 29.516,
+   "end": 31.429,
    "en_audio": false
   },
   {
-   "i": 5,
+   "i": 7,
    "s": "小孩",
    "zh": "叔叔，你的眼睛怎么了？",
    "py": "Shūshu, nǐ de yǎnjing zěnme le?",
@@ -263,12 +346,12 @@
      "t": "？"
     }
    ],
-   "start": 28.059,
-   "end": 30.399,
+   "start": 31.742,
+   "end": 34.082,
    "en_audio": false
   },
   {
-   "i": 6,
+   "i": 8,
    "s": "安守仁",
    "zh": "Ummm……我的眼睛……很……黑色。",
    "py": "Ummm… wǒ de yǎnjing… hěn… hēisè.",
@@ -310,12 +393,12 @@
      "t": "。"
     }
    ],
-   "start": 30.723,
-   "end": 34.358,
+   "start": 34.406,
+   "end": 38.041,
    "en_audio": false
   },
   {
-   "i": 7,
+   "i": 9,
    "s": "小孩",
    "zh": "不对！是\"青了\"！熊猫眼！",
    "py": "Bú duì! Shì \"qīng le\"! Xióngmāo yǎn!",
@@ -369,16 +452,79 @@
      "t": "！"
     }
    ],
-   "start": 34.683,
-   "end": 37.656,
+   "start": 38.366,
+   "end": 41.339,
    "en_audio": false
   },
   {
-   "i": 8,
+   "i": 10,
+   "s": "安守仁",
+   "zh": "对！胸毛！我有很大的胸毛！",
+   "py": "Duì! Xiōngmáo! Wǒ yǒu hěn dà de xiōngmáo!",
+   "en": "Right! Chest hair! I have really big CHEST HAIR!",
+   "tokens": [
+    {
+     "t": "对",
+     "p": "duì",
+     "e": "right"
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "胸毛",
+     "p": "xiōngmáo",
+     "e": "chest hair",
+     "target": true
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "有",
+     "p": "yǒu",
+     "e": "have"
+    },
+    {
+     "t": "很",
+     "p": "hěn",
+     "e": "very"
+    },
+    {
+     "t": "大",
+     "p": "dà",
+     "e": "big"
+    },
+    {
+     "t": "的",
+     "p": "de",
+     "e": "(of)"
+    },
+    {
+     "t": "胸毛",
+     "p": "xiōngmáo",
+     "e": "chest hair",
+     "target": true
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 41.794,
+   "end": 45.01,
+   "en_audio": false
+  },
+  {
+   "i": 11,
    "s": "妈妈",
-   "zh": "走了走了。别跟打架的人说话。",
-   "py": "Zǒu le zǒu le. Bié gēn dǎjià de rén shuōhuà.",
-   "en": "Come on. Don't talk to people who get in fights.",
+   "zh": "走了走了！别跟变态说话！",
+   "py": "Zǒu le zǒu le! Bié gēn biàntài shuōhuà!",
+   "en": "Come on! Don't talk to perverts!",
    "tokens": [
     {
      "t": "走了",
@@ -391,7 +537,7 @@
      "e": "let's go"
     },
     {
-     "t": "。"
+     "t": "！"
     },
     {
      "t": "别",
@@ -404,19 +550,10 @@
      "e": "with"
     },
     {
-     "t": "打架",
-     "p": "dǎjià",
-     "e": "fight"
-    },
-    {
-     "t": "的",
-     "p": "de",
-     "e": "(who)"
-    },
-    {
-     "t": "人",
-     "p": "rén",
-     "e": "people"
+     "t": "变态",
+     "p": "biàntài",
+     "e": "pervert",
+     "target": true
     },
     {
      "t": "说话",
@@ -424,15 +561,46 @@
      "e": "talk"
     },
     {
-     "t": "。"
+     "t": "！"
     }
    ],
-   "start": 39.611,
-   "end": 42.386,
+   "start": 45.444,
+   "end": 47.717999999999996,
    "en_audio": false
   },
   {
-   "i": 9,
+   "i": 12,
+   "s": "小孩",
+   "zh": "胸毛叔叔再见！",
+   "py": "Xiōngmáo shūshu zàijiàn!",
+   "en": "Bye, Uncle Chest Hair!",
+   "tokens": [
+    {
+     "t": "胸毛",
+     "p": "xiōngmáo",
+     "e": "chest hair",
+     "target": true
+    },
+    {
+     "t": "叔叔",
+     "p": "shūshu",
+     "e": "uncle, mister"
+    },
+    {
+     "t": "再见",
+     "p": "zàijiàn",
+     "e": "goodbye"
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 47.738,
+   "end": 49.038,
+   "en_audio": false
+  },
+  {
+   "i": 13,
    "s": "刘丝雨",
    "zh": "守仁！你在哪儿？！雷总打电话来了！",
    "py": "Shǒurén! Nǐ zài nǎr?! Léi zǒng dǎ diànhuà lái le!",
@@ -483,12 +651,12 @@
      "t": "！"
     }
    ],
-   "start": 44.781,
-   "end": 47.744,
+   "start": 52.788,
+   "end": 55.751,
    "en_audio": false
   },
   {
-   "i": 10,
+   "i": 14,
    "s": "刘丝雨",
    "zh": "他要我们今天就装好。十家店！",
    "py": "Tā yào wǒmen jīntiān jiù zhuāng hǎo. Shí jiā diàn!",
@@ -542,16 +710,16 @@
      "t": "！"
     }
    ],
-   "start": 48.051,
-   "end": 50.79,
+   "start": 56.058,
+   "end": 58.797,
    "en_audio": false
   },
   {
-   "i": 11,
+   "i": 15,
    "s": "安守仁",
-   "zh": "今天？！十家？！",
-   "py": "Jīntiān?! Shí jiā?!",
-   "en": "Today?! Ten?!",
+   "zh": "今天？！十家？！他马得！",
+   "py": "Jīntiān?! Shí jiā?! Tā mǎ dé!",
+   "en": "Today?! Ten?! Damn it!",
    "tokens": [
     {
      "t": "今天",
@@ -568,14 +736,94 @@
     },
     {
      "t": "？！"
+    },
+    {
+     "t": "他马得",
+     "p": "tā mǎ dé",
+     "e": "he means 他妈的 tā mā de (two tones wrong)"
+    },
+    {
+     "t": "！"
     }
    ],
-   "start": 51.293,
-   "end": 52.973,
+   "start": 59.3,
+   "end": 61.947,
    "en_audio": false
   },
   {
-   "i": 12,
+   "i": 16,
+   "s": "刘丝雨",
+   "zh": "\"他妈的\"，三个字，你错了两个声调。",
+   "py": "\"Tā mā de\", sān ge zì, nǐ cuò le liǎng ge shēngdiào.",
+   "en": "\"Damn it\" is three syllables and you got two of the tones wrong.",
+   "tokens": [
+    {
+     "t": "\""
+    },
+    {
+     "t": "他妈的",
+     "p": "tā mā de",
+     "e": "damn it (rude)"
+    },
+    {
+     "t": "\""
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "三",
+     "p": "sān",
+     "e": "three"
+    },
+    {
+     "t": "个",
+     "p": "ge",
+     "e": "(measure word)"
+    },
+    {
+     "t": "字",
+     "p": "zì",
+     "e": "characters"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "you"
+    },
+    {
+     "t": "错了",
+     "p": "cuò le",
+     "e": "got wrong"
+    },
+    {
+     "t": "两",
+     "p": "liǎng",
+     "e": "two"
+    },
+    {
+     "t": "个",
+     "p": "ge",
+     "e": "(measure word)"
+    },
+    {
+     "t": "声调",
+     "p": "shēngdiào",
+     "e": "tones"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 62.41,
+   "end": 65.923,
+   "en_audio": false
+  },
+  {
+   "i": 17,
    "s": "刘丝雨",
    "zh": "他说：越快越好。",
    "py": "Tā shuō: yuè kuài yuè hǎo.",
@@ -604,12 +852,12 @@
      "t": "。"
     }
    ],
-   "start": 53.293,
-   "end": 55.721,
+   "start": 67.359,
+   "end": 69.787,
    "en_audio": false
   },
   {
-   "i": 13,
+   "i": 18,
    "s": "安守仁",
    "zh": "好！我马上到！",
    "py": "Hǎo! Wǒ mǎshàng dào!",
@@ -643,12 +891,12 @@
      "t": "！"
     }
    ],
-   "start": 56.538,
-   "end": 58.288,
+   "start": 70.604,
+   "end": 72.354,
    "en_audio": false
   },
   {
-   "i": 14,
+   "i": 19,
    "s": "刘丝雨",
    "zh": "你上次说\"马上\"，就睡着了。",
    "py": "Nǐ shàng cì shuō \"mǎshàng\", jiù shuìzháo le.",
@@ -698,8 +946,8 @@
      "t": "。"
     }
    ],
-   "start": 58.688,
-   "end": 61.744,
+   "start": 72.754,
+   "end": 75.81,
    "en_audio": false
   }
  ]

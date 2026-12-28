@@ -2,9 +2,10 @@
  "id": "ep02-scene2",
  "kind": "theater-video",
  "title": "玉米地来的老外 · 第2集 · 第二场 (scene 2)",
- "duration": 87.98,
+ "duration": 101.4,
  "targets": [
   "一样",
+  "下面",
   "信封",
   "又",
   "够",
@@ -76,6 +77,130 @@
   },
   {
    "i": 2,
+   "s": "安守仁",
+   "zh": "老板！你下面真好吃！",
+   "py": "Lǎobǎn! Nǐ xiàmiàn zhēn hǎochī!",
+   "en": "Boss! Your noodles are delicious!",
+   "tokens": [
+    {
+     "t": "老板",
+     "p": "lǎobǎn",
+     "e": "boss"
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "you(r)"
+    },
+    {
+     "t": "下面",
+     "p": "xiàmiàn",
+     "e": "\"down there\" (he means 你下的面, the noodles you cooked)",
+     "target": true
+    },
+    {
+     "t": "真",
+     "p": "zhēn",
+     "e": "really"
+    },
+    {
+     "t": "好吃",
+     "p": "hǎochī",
+     "e": "delicious"
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 23.73,
+   "end": 26.654,
+   "en_audio": false
+  },
+  {
+   "i": 3,
+   "s": "刘丝雨",
+   "zh": "……是“你下的面”。差一个字，差很多。",
+   "py": "…Shì “nǐ xià de miàn”. Chà yí ge zì, chà hěn duō.",
+   "en": "…It's “the noodles you cooked”. One word off. A long way off.",
+   "tokens": [
+    {
+     "t": "……"
+    },
+    {
+     "t": "是",
+     "p": "shì",
+     "e": "it is"
+    },
+    {
+     "t": "“"
+    },
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "you"
+    },
+    {
+     "t": "下",
+     "p": "xià",
+     "e": "to cook (noodles)"
+    },
+    {
+     "t": "的",
+     "p": "de",
+     "e": "(that)"
+    },
+    {
+     "t": "面",
+     "p": "miàn",
+     "e": "noodles"
+    },
+    {
+     "t": "”"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "差",
+     "p": "chà",
+     "e": "off by"
+    },
+    {
+     "t": "一个",
+     "p": "yí ge",
+     "e": "one"
+    },
+    {
+     "t": "字",
+     "p": "zì",
+     "e": "character"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "差",
+     "p": "chà",
+     "e": "differ"
+    },
+    {
+     "t": "很多",
+     "p": "hěn duō",
+     "e": "a lot"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 28.56,
+   "end": 32.571,
+   "en_audio": false
+  },
+  {
+   "i": 4,
    "s": "刘丝雨",
    "zh": "十家店，一天。我们做到了。",
    "py": "Shí jiā diàn, yì tiān. Wǒmen zuò dào le.",
@@ -116,12 +241,12 @@
      "t": "。"
     }
    ],
-   "start": 23.63,
-   "end": 26.557,
+   "start": 33.188,
+   "end": 36.115,
    "en_audio": false
   },
   {
-   "i": 3,
+   "i": 5,
    "s": "安守仁",
    "zh": "我的腿……我的眼睛……我的全部……都疼。",
    "py": "Wǒ de tuǐ… wǒ de yǎnjing… wǒ de quánbù… dōu téng.",
@@ -180,12 +305,12 @@
      "t": "。"
     }
    ],
-   "start": 27.143,
-   "end": 31.535,
+   "start": 36.701,
+   "end": 41.093,
    "en_audio": false
   },
   {
-   "i": 4,
+   "i": 6,
    "s": "刘丝雨",
    "zh": "雷总很满意。现在我们的钱够两个月了。",
    "py": "Léi zǒng hěn mǎnyì. Xiànzài wǒmen de qián gòu liǎng ge yuè le.",
@@ -244,12 +369,12 @@
      "t": "。"
     }
    ],
-   "start": 31.973,
-   "end": 35.854,
+   "start": 41.531,
+   "end": 45.412,
    "en_audio": false
   },
   {
-   "i": 5,
+   "i": 7,
    "s": "安守仁",
    "zh": "六十天。我们发财了。",
    "py": "Liùshí tiān. Wǒmen fācái le.",
@@ -282,12 +407,12 @@
      "t": "。"
     }
    ],
-   "start": 37.099,
-   "end": 39.513,
+   "start": 46.657,
+   "end": 49.071,
    "en_audio": true
   },
   {
-   "i": 6,
+   "i": 8,
    "s": "安守仁",
    "zh": "丝雨……昨天晚上，有人在我门口……",
    "py": "Sīyǔ… zuótiān wǎnshang, yǒu rén zài wǒ ménkǒu…",
@@ -338,12 +463,12 @@
      "t": "……"
     }
    ],
-   "start": 39.859,
-   "end": 43.382999999999996,
+   "start": 49.417,
+   "end": 52.940999999999995,
    "en_audio": false
   },
   {
-   "i": 7,
+   "i": 9,
    "s": "安守仁",
    "zh": "……放了一个……Ummm……信……袋子？",
    "py": "…fàng le yí ge… Ummm… xìn… dàizi?",
@@ -388,12 +513,12 @@
      "t": "？"
     }
    ],
-   "start": 43.403,
-   "end": 46.783,
+   "start": 52.961,
+   "end": 56.341,
    "en_audio": false
   },
   {
-   "i": 8,
+   "i": 10,
    "s": "刘丝雨",
    "zh": "信封。",
    "py": "Xìnfēng.",
@@ -409,12 +534,12 @@
      "t": "。"
     }
    ],
-   "start": 47.369,
-   "end": 48.322,
+   "start": 56.927,
+   "end": 57.88,
    "en_audio": false
   },
   {
-   "i": 9,
+   "i": 11,
    "s": "安守仁",
    "zh": "对！信封。金色的。上面写着 GFC。",
    "py": "Duì! Xìnfēng. Jīnsè de. Shàngmiàn xiězhe GFC.",
@@ -462,17 +587,25 @@
      "t": "。"
     }
    ],
-   "start": 48.779,
-   "end": 53.191,
+   "start": 58.337,
+   "end": 62.749,
    "en_audio": false
   },
   {
-   "i": 10,
+   "i": 12,
    "s": "刘丝雨",
-   "zh": "GFC？！全球格斗冠军赛？！你打开了吗？！",
-   "py": "GFC?! Quánqiú Gédòu Guànjūnsài?! Nǐ dǎkāi le ma?!",
-   "en": "GFC?! The Global Fighting Championship?! Did you OPEN it?!",
+   "zh": "卧槽！GFC？！全球格斗冠军赛？！你打开了吗？！",
+   "py": "Wòcào! GFC?! Quánqiú Gédòu Guànjūnsài?! Nǐ dǎkāi le ma?!",
+   "en": "Holy sh—! GFC?! The Global Fighting Championship?! Did you OPEN it?!",
    "tokens": [
+    {
+     "t": "卧槽",
+     "p": "wòcào",
+     "e": "holy sh— (rude)"
+    },
+    {
+     "t": "！"
+    },
     {
      "t": "GFC"
     },
@@ -522,12 +655,12 @@
      "t": "？！"
     }
    ],
-   "start": 54.129,
-   "end": 58.003,
+   "start": 63.687,
+   "end": 68.306,
    "en_audio": false
   },
   {
-   "i": 11,
+   "i": 13,
    "s": "安守仁",
    "zh": "没有。我……害怕。",
    "py": "Méiyǒu. Wǒ… hàipà.",
@@ -559,12 +692,12 @@
      "t": "。"
     }
    ],
-   "start": 58.615,
-   "end": 61.83,
+   "start": 68.905,
+   "end": 72.12,
    "en_audio": false
   },
   {
-   "i": 12,
+   "i": 14,
    "s": "刘丝雨",
    "zh": "你飞身三角都不怕，怕一个信封？！",
    "py": "Nǐ fēishēn sānjiǎo dōu bú pà, pà yí ge xìnfēng?!",
@@ -613,12 +746,12 @@
      "t": "？！"
     }
    ],
-   "start": 62.315,
-   "end": 65.013,
+   "start": 72.605,
+   "end": 75.302,
    "en_audio": false
   },
   {
-   "i": 13,
+   "i": 15,
    "s": "安守仁",
    "zh": "……对。",
    "py": "…Duì.",
@@ -636,12 +769,12 @@
      "t": "。"
     }
    ],
-   "start": 65.528,
-   "end": 66.661,
+   "start": 75.818,
+   "end": 76.951,
    "en_audio": false
   },
   {
-   "i": 14,
+   "i": 16,
    "s": "刘丝雨",
    "zh": "回家马上打开！然后给我打电话！听懂了吗？",
    "py": "Huí jiā mǎshàng dǎkāi! Ránhòu gěi wǒ dǎ diànhuà! Tīng dǒng le ma?",
@@ -703,12 +836,12 @@
      "t": "？"
     }
    ],
-   "start": 67.038,
-   "end": 70.712,
+   "start": 77.328,
+   "end": 81.002,
    "en_audio": false
   },
   {
-   "i": 15,
+   "i": 17,
    "s": "安守仁",
    "zh": "听……懂……",
    "py": "Tīng… dǒng…",
@@ -731,12 +864,12 @@
      "t": "……"
     }
    ],
-   "start": 71.356,
-   "end": 73.316,
+   "start": 81.646,
+   "end": 83.606,
    "en_audio": false
   },
   {
-   "i": 16,
+   "i": 18,
    "s": "刘丝雨",
    "zh": "你又在面里睡觉了！",
    "py": "Nǐ yòu zài miàn lǐ shuìjiào le!",
@@ -782,12 +915,12 @@
      "t": "！"
     }
    ],
-   "start": 77.136,
-   "end": 79.446,
+   "start": 87.426,
+   "end": 89.736,
    "en_audio": false
   },
   {
-   "i": 17,
+   "i": 19,
    "s": "面馆老板",
    "zh": "要不要叫救护车？",
    "py": "Yào bu yào jiào jiùhùchē?",
@@ -812,12 +945,12 @@
      "t": "？"
     }
    ],
-   "start": 80.386,
-   "end": 81.964,
+   "start": 90.676,
+   "end": 92.254,
    "en_audio": false
   },
   {
-   "i": 18,
+   "i": 20,
    "s": "刘丝雨",
    "zh": "不用。跟上次一样。",
    "py": "Búyòng. Gēn shàng cì yíyàng.",
@@ -851,8 +984,64 @@
      "t": "。"
     }
    ],
-   "start": 82.446,
-   "end": 84.487,
+   "start": 92.736,
+   "end": 94.777,
+   "en_audio": false
+  },
+  {
+   "i": 21,
+   "s": "刘丝雨",
+   "zh": "家人们，他没死。点个赞。",
+   "py": "Jiārenmen, tā méi sǐ. Diǎn ge zàn.",
+   "en": "Fam, he's not dead. Smash that like.",
+   "tokens": [
+    {
+     "t": "家人们",
+     "p": "jiārenmen",
+     "e": "fam (how streamers address viewers)"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "他",
+     "p": "tā",
+     "e": "he"
+    },
+    {
+     "t": "没",
+     "p": "méi",
+     "e": "not"
+    },
+    {
+     "t": "死",
+     "p": "sǐ",
+     "e": "dead"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "点",
+     "p": "diǎn",
+     "e": "tap"
+    },
+    {
+     "t": "个",
+     "p": "ge",
+     "e": "a"
+    },
+    {
+     "t": "赞",
+     "p": "zàn",
+     "e": "like"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 98.02,
+   "end": 101.137,
    "en_audio": false
   }
  ]

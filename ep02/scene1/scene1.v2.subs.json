@@ -1,0 +1,706 @@
+{
+ "id": "ep02-scene1",
+ "kind": "theater-video",
+ "title": "玉米地来的老外 · 第2集 · 第一场 (scene 1)",
+ "duration": 67.76,
+ "targets": [
+  "外国人",
+  "支付",
+  "熊猫",
+  "装",
+  "越快越好",
+  "青",
+  "马上"
+ ],
+ "cues": [
+  {
+   "i": 0,
+   "s": "安守仁",
+   "zh": "不。先跑步。",
+   "py": "Bù. Xiān pǎobù.",
+   "en": "Nope. Run first.",
+   "tokens": [
+    {
+     "t": "不",
+     "p": "bù",
+     "e": "no"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "先",
+     "p": "xiān",
+     "e": "first"
+    },
+    {
+     "t": "跑步",
+     "p": "pǎobù",
+     "e": "go for a run"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 9.25,
+   "end": 11.192,
+   "en_audio": true
+  },
+  {
+   "i": 1,
+   "s": "包子阿姨",
+   "zh": "帅哥！包子！刚出锅的包子！",
+   "py": "Shuàigē! Bāozi! Gāng chū guō de bāozi!",
+   "en": "Handsome! Buns! Fresh out of the steamer!",
+   "tokens": [
+    {
+     "t": "帅哥",
+     "p": "shuàigē",
+     "e": "handsome"
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "包子",
+     "p": "bāozi",
+     "e": "steamed buns"
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "刚",
+     "p": "gāng",
+     "e": "just"
+    },
+    {
+     "t": "出锅",
+     "p": "chū guō",
+     "e": "out of the pot"
+    },
+    {
+     "t": "的",
+     "p": "de",
+     "e": "(that)"
+    },
+    {
+     "t": "包子",
+     "p": "bāozi",
+     "e": "buns"
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 15.38,
+   "end": 18.228,
+   "en_audio": false
+  },
+  {
+   "i": 2,
+   "s": "小孩",
+   "zh": "妈妈，快看！外国人！",
+   "py": "Māma, kuài kàn! Wàiguó rén!",
+   "en": "Mum, look! A foreigner!",
+   "tokens": [
+    {
+     "t": "妈妈",
+     "p": "māma",
+     "e": "mum"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "快",
+     "p": "kuài",
+     "e": "quick"
+    },
+    {
+     "t": "看",
+     "p": "kàn",
+     "e": "look"
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "外国人",
+     "p": "wàiguó rén",
+     "e": "foreigner",
+     "target": true
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 20.003,
+   "end": 22.427,
+   "en_audio": false
+  },
+  {
+   "i": 3,
+   "s": "安守仁",
+   "zh": "你好！对，我是外国人！",
+   "py": "Nǐ hǎo! Duì, wǒ shì wàiguó rén!",
+   "en": "Hi! Yep, I'm a foreigner!",
+   "tokens": [
+    {
+     "t": "你好",
+     "p": "nǐ hǎo",
+     "e": "hello"
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "对",
+     "p": "duì",
+     "e": "right"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "是",
+     "p": "shì",
+     "e": "am"
+    },
+    {
+     "t": "外国人",
+     "p": "wàiguó rén",
+     "e": "foreigner",
+     "target": true
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 22.783,
+   "end": 25.446,
+   "en_audio": false
+  },
+  {
+   "i": 4,
+   "s": "小孩",
+   "zh": "哇！他会说中文！",
+   "py": "Wā! Tā huì shuō Zhōngwén!",
+   "en": "Whoa! He speaks Chinese!",
+   "tokens": [
+    {
+     "t": "哇",
+     "p": "wā",
+     "e": "whoa"
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "他",
+     "p": "tā",
+     "e": "he"
+    },
+    {
+     "t": "会",
+     "p": "huì",
+     "e": "can"
+    },
+    {
+     "t": "说",
+     "p": "shuō",
+     "e": "speak"
+    },
+    {
+     "t": "中文",
+     "p": "Zhōngwén",
+     "e": "Chinese"
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 25.833,
+   "end": 27.746,
+   "en_audio": false
+  },
+  {
+   "i": 5,
+   "s": "小孩",
+   "zh": "叔叔，你的眼睛怎么了？",
+   "py": "Shūshu, nǐ de yǎnjing zěnme le?",
+   "en": "Mister, what happened to your eye?",
+   "tokens": [
+    {
+     "t": "叔叔",
+     "p": "shūshu",
+     "e": "uncle, mister"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "你的",
+     "p": "nǐ de",
+     "e": "your"
+    },
+    {
+     "t": "眼睛",
+     "p": "yǎnjing",
+     "e": "eye"
+    },
+    {
+     "t": "怎么了",
+     "p": "zěnme le",
+     "e": "what happened"
+    },
+    {
+     "t": "？"
+    }
+   ],
+   "start": 28.059,
+   "end": 30.399,
+   "en_audio": false
+  },
+  {
+   "i": 6,
+   "s": "安守仁",
+   "zh": "Ummm……我的眼睛……很……黑色。",
+   "py": "Ummm… wǒ de yǎnjing… hěn… hēisè.",
+   "en": "Ummm… my eye is… very… the colour black.",
+   "tokens": [
+    {
+     "t": "Ummm"
+    },
+    {
+     "t": "……"
+    },
+    {
+     "t": "我的",
+     "p": "wǒ de",
+     "e": "my"
+    },
+    {
+     "t": "眼睛",
+     "p": "yǎnjing",
+     "e": "eye"
+    },
+    {
+     "t": "……"
+    },
+    {
+     "t": "很",
+     "p": "hěn",
+     "e": "very"
+    },
+    {
+     "t": "……"
+    },
+    {
+     "t": "黑色",
+     "p": "hēisè",
+     "e": "the colour black"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 30.723,
+   "end": 34.358,
+   "en_audio": false
+  },
+  {
+   "i": 7,
+   "s": "小孩",
+   "zh": "不对！是\"青了\"！熊猫眼！",
+   "py": "Bú duì! Shì \"qīng le\"! Xióngmāo yǎn!",
+   "en": "Wrong! It's \"qīng le\"! Panda eye!",
+   "tokens": [
+    {
+     "t": "不对",
+     "p": "bú duì",
+     "e": "wrong"
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "是",
+     "p": "shì",
+     "e": "it is"
+    },
+    {
+     "t": "\""
+    },
+    {
+     "t": "青",
+     "p": "qīng",
+     "e": "bruised (black and blue)",
+     "target": true
+    },
+    {
+     "t": "了",
+     "p": "le",
+     "e": "(has become)"
+    },
+    {
+     "t": "\""
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "熊猫",
+     "p": "xióngmāo",
+     "e": "panda",
+     "target": true
+    },
+    {
+     "t": "眼",
+     "p": "yǎn",
+     "e": "eye"
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 34.683,
+   "end": 37.656,
+   "en_audio": false
+  },
+  {
+   "i": 8,
+   "s": "妈妈",
+   "zh": "走了走了。别跟打架的人说话。",
+   "py": "Zǒu le zǒu le. Bié gēn dǎjià de rén shuōhuà.",
+   "en": "Come on. Don't talk to people who get in fights.",
+   "tokens": [
+    {
+     "t": "走了",
+     "p": "zǒu le",
+     "e": "let's go"
+    },
+    {
+     "t": "走了",
+     "p": "zǒu le",
+     "e": "let's go"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "别",
+     "p": "bié",
+     "e": "don't"
+    },
+    {
+     "t": "跟",
+     "p": "gēn",
+     "e": "with"
+    },
+    {
+     "t": "打架",
+     "p": "dǎjià",
+     "e": "fight"
+    },
+    {
+     "t": "的",
+     "p": "de",
+     "e": "(who)"
+    },
+    {
+     "t": "人",
+     "p": "rén",
+     "e": "people"
+    },
+    {
+     "t": "说话",
+     "p": "shuōhuà",
+     "e": "talk"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 39.611,
+   "end": 42.386,
+   "en_audio": false
+  },
+  {
+   "i": 9,
+   "s": "刘丝雨",
+   "zh": "守仁！你在哪儿？！雷总打电话来了！",
+   "py": "Shǒurén! Nǐ zài nǎr?! Léi zǒng dǎ diànhuà lái le!",
+   "en": "Shouren! Where are you?! Boss Lei just called!",
+   "tokens": [
+    {
+     "t": "守仁",
+     "p": "Shǒurén",
+     "e": "Shouren"
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "you"
+    },
+    {
+     "t": "在",
+     "p": "zài",
+     "e": "at"
+    },
+    {
+     "t": "哪儿",
+     "p": "nǎr",
+     "e": "where"
+    },
+    {
+     "t": "？！"
+    },
+    {
+     "t": "雷总",
+     "p": "Léi zǒng",
+     "e": "Boss Lei"
+    },
+    {
+     "t": "打电话",
+     "p": "dǎ diànhuà",
+     "e": "phoned"
+    },
+    {
+     "t": "来了",
+     "p": "lái le",
+     "e": "(came in)"
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 44.781,
+   "end": 47.744,
+   "en_audio": false
+  },
+  {
+   "i": 10,
+   "s": "刘丝雨",
+   "zh": "他要我们今天就装好。十家店！",
+   "py": "Tā yào wǒmen jīntiān jiù zhuāng hǎo. Shí jiā diàn!",
+   "en": "He wants it installed today. All ten gyms!",
+   "tokens": [
+    {
+     "t": "他",
+     "p": "tā",
+     "e": "he"
+    },
+    {
+     "t": "要",
+     "p": "yào",
+     "e": "wants"
+    },
+    {
+     "t": "我们",
+     "p": "wǒmen",
+     "e": "us"
+    },
+    {
+     "t": "今天",
+     "p": "jīntiān",
+     "e": "today"
+    },
+    {
+     "t": "就",
+     "p": "jiù",
+     "e": "already"
+    },
+    {
+     "t": "装",
+     "p": "zhuāng",
+     "e": "install",
+     "target": true
+    },
+    {
+     "t": "好",
+     "p": "hǎo",
+     "e": "(finished)"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "十家店",
+     "p": "shí jiā diàn",
+     "e": "ten gyms"
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 48.051,
+   "end": 50.79,
+   "en_audio": false
+  },
+  {
+   "i": 11,
+   "s": "安守仁",
+   "zh": "今天？！十家？！",
+   "py": "Jīntiān?! Shí jiā?!",
+   "en": "Today?! Ten?!",
+   "tokens": [
+    {
+     "t": "今天",
+     "p": "jīntiān",
+     "e": "today"
+    },
+    {
+     "t": "？！"
+    },
+    {
+     "t": "十家",
+     "p": "shí jiā",
+     "e": "ten (gyms)"
+    },
+    {
+     "t": "？！"
+    }
+   ],
+   "start": 51.293,
+   "end": 52.973,
+   "en_audio": false
+  },
+  {
+   "i": 12,
+   "s": "刘丝雨",
+   "zh": "他说：越快越好。",
+   "py": "Tā shuō: yuè kuài yuè hǎo.",
+   "en": "He said: the sooner the better.",
+   "tokens": [
+    {
+     "t": "他",
+     "p": "tā",
+     "e": "he"
+    },
+    {
+     "t": "说",
+     "p": "shuō",
+     "e": "said"
+    },
+    {
+     "t": "："
+    },
+    {
+     "t": "越快越好",
+     "p": "yuè kuài yuè hǎo",
+     "e": "the sooner the better",
+     "target": true
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 53.293,
+   "end": 55.721,
+   "en_audio": false
+  },
+  {
+   "i": 13,
+   "s": "安守仁",
+   "zh": "好！我马上到！",
+   "py": "Hǎo! Wǒ mǎshàng dào!",
+   "en": "Okay! I'll be right there!",
+   "tokens": [
+    {
+     "t": "好",
+     "p": "hǎo",
+     "e": "okay"
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "马上",
+     "p": "mǎshàng",
+     "e": "right away",
+     "target": true
+    },
+    {
+     "t": "到",
+     "p": "dào",
+     "e": "arrive"
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 56.538,
+   "end": 58.288,
+   "en_audio": false
+  },
+  {
+   "i": 14,
+   "s": "刘丝雨",
+   "zh": "你上次说\"马上\"，就睡着了。",
+   "py": "Nǐ shàng cì shuō \"mǎshàng\", jiù shuìzháo le.",
+   "en": "Last time you said \"right away\", you fell asleep.",
+   "tokens": [
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "you"
+    },
+    {
+     "t": "上次",
+     "p": "shàng cì",
+     "e": "last time"
+    },
+    {
+     "t": "说",
+     "p": "shuō",
+     "e": "said"
+    },
+    {
+     "t": "\""
+    },
+    {
+     "t": "马上",
+     "p": "mǎshàng",
+     "e": "right away",
+     "target": true
+    },
+    {
+     "t": "\""
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "就",
+     "p": "jiù",
+     "e": "then"
+    },
+    {
+     "t": "睡着了",
+     "p": "shuìzháo le",
+     "e": "fell asleep"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 58.688,
+   "end": 61.744,
+   "en_audio": false
+  }
+ ]
+}

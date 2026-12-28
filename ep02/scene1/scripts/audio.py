@@ -223,8 +223,8 @@ for lid in L: vadd(load(AU + lid + '.wav'), L[lid], 1.0)
 
 # ---------------------------------------------------------------- ambience (hard-cut with the picture)
 def win(a, b, f=0.03): return ramp_(a - f, a + f, tt) * (1 - ramp_(b - f, b + f, tt))
-STREET_W = win(STREET0, SIYU0) + win(LP0 + 0.1, SIYU17_0) + win(LP18_0, SIYU19_0) + win(PAY0, T_END + 1) + 0.4 * win(SPLIT0, LP0 + 0.1)
-OFFICE_W = win(SIYU0, SPLIT0) + win(SIYU17_0, LP18_0) + win(SIYU19_0, PAY0) + 0.5 * win(SPLIT0, LP0 + 0.1)
+STREET_W = win(STREET0, SIYU0) + win(LP0 + 0.1, SIYU16A_0) + win(LPR0, SIYU17_0) + win(LP18_0, SIYU19_0) + win(PAY0, T_END + 1) + 0.4 * win(SPLIT0, LP0 + 0.1)
+OFFICE_W = win(SIYU0, SPLIT0) + win(SIYU16A_0, LPR0) + win(SIYU17_0, LP18_0) + win(SIYU19_0, PAY0) + 0.5 * win(SPLIT0, LP0 + 0.1)
 HOME_W = win(-1, STREET0)
 room = onepole(noise(N), 110) * 0.012 + bp(noise(N), 300, 1500) * 0.0016 + np.sin(2 * np.pi * 50 * tt) * 0.001
 add((room * HOME_W).astype(np.float32), 0, 1, 0)
@@ -264,8 +264,11 @@ whoosh(STREET0 - 0.06, 0.3, 0.07, 300, 4000, 0.0)
 scooter(STREET0 + 0.6, 2.4, 0.012, 0.6, -0.4)
 for i in range(7): step(STREET0 + 0.25 + i * 0.36, 0.022 + 0.004 * i, 0.0)                       # his footfalls coming closer
 whoosh(AUNTIE0 - 0.04, 0.2, 0.05, 500, 4000, -0.3); puff(AUNTIE0 + 0.15, 0.06, 0.3)
-for i in range(5): step(SIDE0 + 0.05 + i * 0.3, 0.05, 0.1)
+for i in range(4): step(SIDE0 + 0.05 + i * 0.3, 0.05, 0.1)
 whoosh(SIDE0, 0.5, 0.05, 300, 3000, 0.0)
+whoosh(AUNT2_0 - 0.04, 0.2, 0.05, 500, 4000, -0.3); puff(AUNT2_0 + 0.12, 0.05, 0.3)                    # v3 5a: back on the auntie
+for i in range(5): step(SIDE2_0 + 0.05 + i * 0.3, 0.05, 0.1)
+whoosh(SIDE2_0, 0.4, 0.045, 300, 3000, 0.0); plip(SIDE2_0 + 0.12, 1700, 0.05, 0.3)                       # he runs on; sweat drop
 blip(L['06'] + wt('06', '外国人') - 0.05, 800, 1500, 0.1, 0.04, -0.2)
 for i in range(8): step(GRIN0 + 0.1 + i * 0.31, 0.03, 0.0)                                       # jogging on the spot
 twinkle(SPARK0 + 0.1, 0.02, 9); chime(SPARK0 + 0.2, 0.025, notes=(1568.0, 2093.0, 2637.0), pan=-0.2)
@@ -274,6 +277,10 @@ buzz(L['10'] + speech_end('10') + 0.08, 0.035, 0.22)                            
 hit(L['11'] - 0.02, 0.1, 150)
 pop(CARDQ, 0.08, 0.4); chime(CARDQ + 0.05, 0.025, notes=(1568.0, 2093.0), pan=0.4)
 pop(CARDP, 0.08, 0.4); boing(CARDP + 0.02, 0.04, 0.3, 520)
+for i in range(10): step(GRIN2_0 + 0.1 + i * 0.31, 0.025, 0.0)                                   # v3 11a: still jogging on the spot
+pop(CARDX, 0.08, 0.4); boing(CARDX + 0.02, 0.04, 0.3, 480)                                      # card 熊猫 / 胸毛
+buzz(L['11a'] + speech_end('11a') + 0.08, 0.035, 0.22)                                          # wrong word
+pop(CARDB, 0.08, 0.4); boing(CARDB + 0.02, 0.035, 0.3, 300)                                     # card 变态
 gloom(REACT0 + 0.05, 0.1)
 for i in range(8): step(MUM0 + 0.15 + i * 0.36, 0.035 - 0.003 * i, -0.3); step(MUM0 + 0.3 + i * 0.36, 0.02, -0.2)
 rustle(MUM0 + 0.1, 0.4, 0.03, -0.4)
@@ -283,6 +290,10 @@ for c in np.arange(SIYU0 + 0.1, SPLIT0, 0.11): keytick(c + rng.uniform(-0.02, 0.
 whoosh(SPLIT0 - 0.02, 0.28, 0.06, 500, 5000, -0.4)
 pop(CARDZ, 0.08, 0.0); chime(CARDZ + 0.05, 0.022, notes=(1568.0, 2093.0), pan=0.0)
 whoosh(LP0 - 0.02, 0.24, 0.06, 500, 5000, 0.4); hit(L['16'] - 0.02, 0.12, 120)
+hit(TMD16 - 0.02, 0.08, 100); buzz(L['16'] + speech_end('16') + 0.08, 0.035, 0.22)              # v3: the swear, two tones wrong
+for c in np.arange(SIYU16A_0 + 0.05, L['16a'] - 0.05, 0.11): keytick(c, 0.012, -0.3)                 # she stops typing to correct him
+pop(CARDT, 0.08, 0.4); chime(CARDT + 0.05, 0.022, notes=(1568.0, 2093.0), pan=0.4)               # card 他妈的
+plip(LPR0 + 0.12, 1700, 0.05, 0.2)                                                              # his sweat drop
 for c in np.arange(SIYU17_0 + 0.05, L['17'], 0.11): keytick(c, 0.012, -0.3)
 pop(CARDY, 0.08, 0.4); chime(CARDY + 0.05, 0.022, notes=(1568.0, 2093.0), pan=0.4)
 whoosh(LP18_0 - 0.03, 0.2, 0.06, 600, 6000, 0.0); hit(L['18'] - 0.02, 0.12, 130)

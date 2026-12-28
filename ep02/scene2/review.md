@@ -144,3 +144,87 @@ Unused: $0.36 (l_rect v1, o_towel v1, two rich_open tries). No key needed high q
 - One full render at a time. The first full render was reviewed frame by frame and replaced by a second: counter 3 held 0.25 s longer, line 10's caption split, line 21's caption stopped before the towel shot.
 - Existing drawings copied in, not regenerated: `gen/e1_napkin.png`, `gen/e1_panic2.png` + `gen/layers/panic2_open.*`, `gen/e1_fly_freeze.png` (Episode 1), `gen/env_flash_src.png` (ep02 scene 1).
 - QC sheets: `qc/fin_*.jpg` (frames from the final captioned file: in, middle and out of every shot, two mouth-open frames per line, every stamp and card), `qc/ps_*.jpg`, `qc/psb_0.jpg`, `qc/psc_0.jpg`, `qc/psd_0.jpg` (mouth patches at 2-5x), `qc/k_*.jpg` (keys), `qc/mz*.jpg` (mouth measurements), `qc/resid.jpg` (motion residuals).
+
+---
+
+# v3 pass (Dec 27)
+
+Script revision applied from `ep02-script.md` draft v3 (the scene was built from what is now `ep02-script.v2-backup.md`). Rows changed: 5a, 5b, 5c new; 13 changed; 21a new; gold words gained 下面. Every other line, drawing, voice and the order of beats is as built; all later shots are the same code and drawings, shifted in time.
+
+- `scene2.mp4`: 101.4 s (was 87.98 s), 1920x1080, 24 fps, H.264 + AAC, captions burned in. `scene2.clean.mp4`: same without captions. `scene2.subs.json`: 22 cues, gold words 记得, 忘不了, 下面, 够, 信封, 害怕, 打开, 又, 一样.
+- Audio: -16.1 LUFS integrated, peak -2.9 dBFS, loudness range 9.9 LU. Music at least 20.5 dB under dialogue + SFX in every spoken line (new lines: 5a 22.0, 5c 23.9, 13 25.2, 21a 26.2).
+- Previous version kept as `scene2.v2.mp4`, `scene2.v2.clean.mp4`, `scene2.v2.subs.json`. Replaced audio (old line 13, old `lines.json` / `lines2.json`, old mix and stems) is in `audio/v2_replaced/`. Edited scripts have a `.bak_v2` copy beside them. Old QC sheets are in `qc/v2/`.
+
+## New and changed shots
+
+| Time (s) | Row | Drawing | What happens |
+|---|---|---|---|
+| 23.33-26.21 | 5a | `l_xia` (new) + `xia_open` mouth patch (new) | Logan, fork with a twirl of noodles raised in his RIGHT hand, calls after the owner. Line 23.73-25.95: 老板！你下面真好吃！ |
+| 26.21-28.31 | 5b | `o_fork` (row 3 drawing, reused) | Owner's face only, slow push-in, three drawn dots. Ambience, effect tails and music are cut to digital silence for the 2.1 s; the only sound is a faint pair of dropped chopsticks at 27.36. |
+| 28.31-30.17 | 5c | `s_eat` + existing `eat_open` patch | 丝雨 without looking up: ……是"你下的面"。 Line 28.86-32.27. Card 你下的面 ✓ / 你下面 ✗ appears at 28.99. Ambience comes back over 0.7 s, music over 1.6 s. |
+| 30.17-32.89 | 5c | `l_xia` held, mouth shut | 差一个字，差很多 plays over Logan still frozen mid-cheer, sweat drop. The card stays up (3.9 s in all). |
+| 62.94-65.39 | 13 | `s_choke` (as before) | 卧槽！GFC？！ Line 63.69-68.06. Card 卧槽 wòcào "holy sh—" + a red "rude" tag from 63.64. |
+| 65.39-68.45 | 13 | `s_grab` (as before) | Rest of the line. The 卧槽 card carries over until 66.64 (3.0 s in all). |
+| 94.97-97.57 | 21 | `o_towel` (as before) | Shortened from 3.3 s to 2.6 s, since it is no longer the closing hold. |
+| 97.57-101.40 | 21a | `p_live` (new) + code | Her phone against the vinegar bottle, screen toward us; Logan asleep on the towel behind it. Line 98.02-100.54: 家人们，他没死。点个赞。 Hearts trickle up from the like button, then flood from 100.0. Hard cut at 101.4. |
+
+All shots between 32.89 and 94.97 other than row 13 are the first build's shots, 9.56 s later up to row 13 and 10.29 s later after it.
+
+Cards on screen: 你下的面 3.9 s, 卧槽 3.0 s. Longest new hold 3.83 s (the phone insert). The phone screen is drawn entirely in code and mapped into the screen's four measured corners (`LIVE_Q` in `render.py`): the feed is a crop of the same drawing, plus a 直播中 badge, two viewer comments (他还活着吗？ / 面都凉了！), a like button and opaque hearts.
+
+## Checked on the frames (v3)
+
+Sheets looked at: `qc/fin_3.jpg`, `fin_4.jpg`, `fin_5.jpg` (rows 5a-5c), `fin_11.jpg`, `fin_12.jpg` (row 13), `fin_19.jpg`, `fin_20.jpg` (towel + phone insert), `qc/v3_overview.jpg` (36 frames across the whole file, for the untouched shots), and the new drawings at full size with zoomed hands, mouth and phone screen.
+
+- `l_xia`: two arms; fork in his RIGHT hand (viewer's left) as in every other fork drawing; left hand flat on the table, five fingers; grey cap, glasses, black eye on his LEFT eye (viewer's right), bandage on the left cheek; black hoodie. No chopsticks.
+- `xia_open` patch at 3x against the base: one mouth, both corners on the closed line, nose and bandage unchanged, lower lip complete.
+- `p_live`: Logan face-down on the folded towel with the bowl beside his head, matching the towel shot just before it; grey cap with a noodle on it; fork by his right hand; one hand visible with five fingers, the other arm behind the bowl. Blank screen in the drawing, no text from the image model.
+- Card and screen text match the script: 你下的面 / nǐ xià de miàn / the noodles you cooked ✓; 你下面 / nǐ xiàmiàn / your "down there" ✗; 卧槽 / wòcào / "holy sh—" / rude. Ticks, crosses, dots and the cut-off dash are drawn shapes.
+- Row 5b reuses the row 3 drawing framed above the table, so that drawing's fork and bowls are out of frame (the fork is in Logan's hand by now).
+- No residual-motion run this pass: the new shots contain only camera moves, one mouth patch and code effects (no warps, no cutouts).
+
+## Audio checks (v3)
+
+Nobody has listened to it. Speech-to-text only: Azure STT on the raw and tightened files and on slices of the final mix, whisper large-v3-turbo on the tightened files and on the mix.
+
+- 5a: 老板，你下面真好吃 (both, isolated and in the mix).
+- 5c: 是你下的面差一个字差很多 (both).
+- 13: whisper 卧槽GFC全球格斗冠军赛你打开了吗; Azure masks the first word as ** and returns the rest correctly.
+- 21a: Azure 家人们，他没死点个赞 (isolated and in the mix); whisper heard 怕没死 on the isolated file and 他没死 in the mix. An alternative read without the break after 家人们 is in `audio/alt_unused/21a_alt_no_break.mp3` (not used).
+- Silence in row 5b measured on the mix: -180 dB RMS outside the chopstick sound (-43 dB RMS).
+- No sound words in the voice text. Same cast entries as before: 安守仁 BrianMultilingual, 丝雨 Xiaochen.
+
+## Departures from the v3 script, and why
+
+1. 21a: Logan is asleep on the towel beside the bowl, not face-down in the bowl. The towel shot comes immediately before it and ends with his head on the towel; head position has to carry across the cut.
+2. 21a: a new drawing was made (`p_live`). No existing drawing shows the phone's screen side with Logan behind it. Everything on the screen and the hearts are code.
+3. 21a: two short viewer comments on the phone screen (他还活着吗？ / 面都凉了！) and a 直播中 badge are not in the script. No numbers are shown.
+4. 5b: a faint dropped-chopsticks sound sits in the middle of the silence, and three drawn dots appear by the owner's head. Neither is in the script; without something in it, 2 s of digital silence can read as a broken file.
+5. 5c: the second half of her line (差一个字，差很多) plays over Logan frozen with his fork up, to avoid a 4.6 s hold on one drawing.
+6. 5a caption English is "Boss! Your noodles are delicious!" (the script's first reading); the literal meaning arrives with her card.
+7. 13: 卧槽！GFC？！ still has no mouth movement (noodle in her mouth, as in the first build). The card says "rude" in a red tag instead of "(rude)" in brackets.
+8. Row 21's towel shot is 0.7 s shorter than before.
+9. Length is 101.4 s (script says about 95).
+
+## Weak spots (v3)
+
+- 30.2-32.9 then 33.0: Logan's fork has noodles on it in the new drawing and is clean in the next (existing) clink drawing. A slurp at 32.4 covers it by sound only.
+- 97.6: the owner is in the towel shot and gone in the phone insert one cut later. Footsteps from 96.7 cover it by sound only. The napkin holder and chili jar of the towel drawing are not visible in the insert.
+- 98.0-101.1: the caption's right end crosses the bottom-left corner of the phone (bezel and the bottom of the feed). The badge, comments, like button and hearts are clear of it.
+- 21 then 21a: she is holding the phone and filming in row 21; in 21a it is back against the bottle. This is the script's order.
+- 26.2-28.3: the silence is digital zero apart from the chopsticks.
+- 5b reuses a drawing in which the owner leans on the table; in row 5 he had turned to walk away. The tight framing hides most of the posture.
+- The comments on the phone screen are about 24 px tall and readable only on a large screen.
+- 丝雨's voice (Xiaochen) reads 卧槽 with whatever emphasis it chose; no pitch or style control was added.
+
+## Image spend (v3)
+
+$0.28 for 3 calls of the $1.50 allowed for this pass (medium quality, logged in `gen/spend.log`): `p_live` 0.091, `l_xia` 0.106, `xia_open` patch 0.082. No retries, nothing unused. Scene total is now $3.84.
+
+## How the v3 pass was built
+
+- `scripts/lines.src.json` (05a, 05c, 21a added; 13 changed) then `tts.mjs` (only the four new or changed lines were synthesised), `prep_audio.py`, `mkjobs.py l_xia,p_live medium v3keys` + `img.py scripts/jobs_v3keys.json`, `prep_crops.py xia_open` + `mkjobs.py xia_open medium v3patch` + `img.py` + `prep_patches.py xia_open`, `times.py`, `audio.py`, `subs.py`, `render.py`, mux, `captions.py`, `qc_frames.py`.
+- `mkjobs.py` takes an optional third argument naming the job file, so older job files are not overwritten. `img.py`'s cap is now the first build's spend plus $1.50. `captions.py` writes its cue images to a fresh temp folder.
+- One full picture render, under the shared `ep02/.render.lock`; a second pass re-mixed the sound (two bridging cues) and re-burned the captions on the same picture.
+- `audio_el.py` and `ep02/el_test/` were not used or touched.
+- Lesson for the project file (not written there, since this pass may only write in this folder): when a row is inserted before an existing drawing, check the prop state of the drawing that now follows it (here the fork with noodles, then a clean fork) before drawing the new key.

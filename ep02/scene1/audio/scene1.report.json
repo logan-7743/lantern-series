@@ -1,67 +1,83 @@
 {
  "lufs_target": -16,
- "gain_db": 6.86,
+ "gain_db": 6.64,
  "margin_db_per_line": [
   [
+   "02a",
+   22.7
+  ],
+  [
    "03",
-   30.3
+   23.3
   ],
   [
    "05",
-   22.2
+   21.9
+  ],
+  [
+   "05a",
+   21.2
   ],
   [
    "06",
-   23.7
+   26.1
   ],
   [
    "07",
-   25.1
+   23.3
   ],
   [
    "08",
-   25.6
+   22.5
   ],
   [
    "09",
-   23.6
+   25.8
   ],
   [
    "10",
-   23.0
+   22.1
   ],
   [
    "11",
-   26.6
+   23.4
+  ],
+  [
+   "11a",
+   24.3
   ],
   [
    "12",
-   23.9
+   22.5
   ],
   [
    "14",
-   27.6
+   27.3
   ],
   [
    "15",
-   29.2
-  ],
-  [
-   "16",
-   25.9
-  ],
-  [
-   "17",
    28.9
   ],
   [
-   "18",
+   "16",
+   26.5
+  ],
+  [
+   "16a",
+   27.7
+  ],
+  [
+   "17",
    26.8
   ],
   [
+   "18",
+   25.6
+  ],
+  [
    "19",
-   27.3
+   26.6
   ]
  ],
- "summary": "Summary:\n\n  Integrated loudness:\n    I:         -15.9 LUFS\n    Threshold: -27.2 LUFS\n\n  Loudness range:\n    LRA:        11.5 LU\n    Threshold: -37.1 LUFS\n    LRA low:   -25.5 LUFS\n    LRA high:  -14.0 LUFS\n\n  True peak:\n    Peak:       -3.5 dBFS\n[out#0/null @ 0x89ec40180] video:0KiB audio:12705KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown\nsize=N/A time=00:01:07.76 bitrate=N/A speed= 307x elapsed=0:00:00.22    \n"
+ "summary": "Summary:\n\n  Integrated loudness:\n    I:         -15.9 LUFS\n    Threshold: -27.2 LUFS\n\n  Loudness range:\n    LRA:        11.6 LU\n    Threshold: -37.1 LUFS\n    LRA low:   -25.8 LUFS\n    LRA high:  -14.1 LUFS\n\n  True peak:\n    Peak:       -3.4 dBFS\n[out#0/null @ 0x98b048180] video:0KiB audio:15343KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown\nsize=N/A time=00:01:21.82 bitrate=N/A speed=42.1x elapsed=0:00:01.94    \n"
 }

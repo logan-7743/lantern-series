@@ -1,4 +1,5 @@
-# Ep02 scene 1 v2 (The morning run: script lines 1-20) shared timeline.  seconds.
+# Ep02 scene 1 (The morning run: script lines 1-20) shared timeline.  seconds.
+# v3 pass (Dec 27): + lines 2a, 5a, 11a, 16a; lines 12 and 16 re-voiced; 'react' moved after Mum; new shots auntie2, side2, grin2, siyu16a, lpr.
 import json
 E = '/Users/loganbishop/Documents/Personal/lantern-series/ep02/'
 E1 = '/Users/loganbishop/Documents/Personal/lantern-series/ep01/'
@@ -19,7 +20,8 @@ L = {}
 WIDE0 = 0.0                                   # 1: morning, asleep on the keyboard, alarm.  CARD 第二天早上
 ALARM = 0.5
 LIFT0 = 3.4                                   # 2: he lifts his head: black eye, key marks (alarm slapped off)
-ENV0 = LIFT0 + 2.0                            # the sealed gold envelope.  HUD 未读：1
+L['02a'] = LIFT0 + 1.25                       # 2a (EN): Son of a bitch.  (same drawing, after he slaps the alarm off)
+ENV0 = end('02a') + 0.45                      # the sealed gold envelope.  HUD 未读：1
 HUD0 = ENV0 + 0.45
 CAPS0 = ENV0 + 3.1                            # 3 (EN): Nope.  (cap held over it)
 L['03'] = CAPS0 + 0.75
@@ -28,7 +30,10 @@ STREET0 = end('03') + 1.0                     # 4: old street, wide.  CARD 新�
 AUNTIE0 = STREET0 + 3.4                       # 5: bun auntie waves a steamer lid
 L['05'] = AUNTIE0 + 0.25
 SIDE0 = end('05') + 0.1                       # he looks, tempted, keeps running
-KID0 = SIDE0 + 1.6                            # 6: Mum, look! A foreigner!
+AUNT2_0 = SIDE0 + 1.3                         # 5a: Ooh, that eye!  (back on the auntie, closer)
+L['05a'] = AUNT2_0 + 0.2
+SIDE2_0 = L['05a'] + wt('05a', '被') - 0.15    # ...Wife hit you, huh?  (over Logan looking back as he runs)
+KID0 = end('05a') + 0.35                      # 6: Mum, look! A foreigner!
 L['06'] = KID0 + 0.25
 GRIN0 = end('06') + 0.25                      # 7: Hi! Yep, I'm a foreigner
 L['07'] = GRIN0 + 0.3
@@ -42,18 +47,29 @@ SPARK2_0 = end('10') + 0.35                   # 11: Wrong! It's 青了! Panda ey
 L['11'] = SPARK2_0 + 0.2
 CARDQ = L['11'] + wt('11', '青') - 0.1
 CARDP = L['11'] + wt('11', '熊猫') - 0.05
-REACT0 = end('11') + 0.35                     # Logan takes the correction (cards stay up)
-MUM0 = REACT0 + 1.5                           # 12: Mum drags him off
+GRIN2_0 = end('11') + 0.35                    # 11a: Right! Chest hair! I have really big chest hair!  (the grin drawing from line 7)
+L['11a'] = GRIN2_0 + 0.3
+CARDX = L['11a'] + wt('11a', '胸') - 0.08      # CARD 熊猫 / 胸毛 replaces the two cards from line 11
+MUM0 = end('11a') + 0.3                       # 12: Mum drags him off.  CARD 变态
 L['12'] = MUM0 + 0.3
-RING0 = end('12') + 0.6                       # 13: phone rings: 丝雨
+CARDB = L['12'] + wt('12', '变态') - 0.08
+KIDBYE0 = L['12'] + speech_end('12') + 0.25   # the kid's goodbye (caption only): 胸毛叔叔再见！
+KIDBYE1 = KIDBYE0 + 1.3
+REACT0 = max(KIDBYE1 + 0.05, CARDB + 2.5)     # Logan, flat
+RING0 = REACT0 + 1.5                          # 13: phone rings: 丝雨
 SIYU0 = RING0 + 2.0                           # 14: Shouren! Where are you?! Boss Lei called!
 L['14'] = SIYU0 + 0.2
 SPLIT0 = end('14') + 0.2                      # 15: he wants it installed today. Ten gyms!  (split screen)  CARD 装
 L['15'] = SPLIT0 + 0.15
 CARDZ = L['15'] + wt('15', '装') - 0.1
-LP0 = end('15') + 0.5                         # 16: Today?! Ten?!
+LP0 = end('15') + 0.5                         # 16: Today?! Ten?! (and a swear with two wrong tones)
 L['16'] = LP0 + 0.2
-SIYU17_0 = end('16') + 0.3                    # 17: He said: the sooner the better.  CARD 越快越好
+TMD16 = L['16'] + wt('16', '他马得')
+SIYU16A_0 = end('16') + 0.35                  # 16a: "他妈的", three syllables, two wrong tones.  CARD 他妈的
+L['16a'] = SIYU16A_0 + 0.3
+CARDT = L['16a'] + 0.1
+LPR0 = end('16a') + 0.3                       # Logan takes it (silent reaction, breaks up two Siyu lines on one drawing)
+SIYU17_0 = LPR0 + 1.2                         # 17: He said: the sooner the better.  CARD 越快越好
 L['17'] = SIYU17_0 + 0.2
 CARDY = L['17'] + 0.35                       # (a beat before she says it, so the card gets its 2.5 s)
 LP18_0 = end('17') + 1.25                      # 18: OK! I'll be right there!
@@ -66,8 +82,8 @@ BAO0 = DING + 2.5                             # bun in his mouth, proud, sprints
 T_END = BAO0 + 2.3                            # hard cut
 
 SHOTS = [('wide', WIDE0), ('lift', LIFT0), ('env', ENV0), ('caps', CAPS0), ('cover', COVER0), ('street', STREET0), ('auntie', AUNTIE0),
-         ('side', SIDE0), ('kid', KID0), ('grin', GRIN0), ('spark', SPARK0), ('kid9', KID9_0), ('touch', TOUCH0), ('spark2', SPARK2_0),
-         ('react', REACT0), ('mum', MUM0), ('ring', RING0), ('siyu', SIYU0), ('split', SPLIT0), ('lp', LP0), ('siyu17', SIYU17_0), ('lp18', LP18_0),
+         ('side', SIDE0), ('auntie2', AUNT2_0), ('side2', SIDE2_0), ('kid', KID0), ('grin', GRIN0), ('spark', SPARK0), ('kid9', KID9_0), ('touch', TOUCH0), ('spark2', SPARK2_0),
+         ('grin2', GRIN2_0), ('mum', MUM0), ('react', REACT0), ('ring', RING0), ('siyu', SIYU0), ('split', SPLIT0), ('lp', LP0), ('siyu16a', SIYU16A_0), ('lpr', LPR0), ('siyu17', SIYU17_0), ('lp18', LP18_0),
          ('siyu19', SIYU19_0), ('pay', PAY0), ('bao', BAO0)]
 def shot_at(t):
     cur = SHOTS[0]
@@ -84,3 +100,4 @@ if __name__ == '__main__':
     for k in L: print(k, round(L[k], 2), round(end(k), 2))
     for n, t in SHOTS: print(f'{n:8s} {t:6.2f} {shot_end(n) - t:5.2f}')
     print('T_END', round(T_END, 2), 'shots', len(SHOTS))
+    print('cards: Q', round(CARDX - CARDQ, 2), 'P', round(CARDX - CARDP, 2), 'X', round(MUM0 - CARDX, 2), 'B', round(REACT0 - CARDB, 2), 'T', round(LPR0 - CARDT, 2), 'Y', round(LP18_0 - CARDY, 2), 'Z', round(LP0 - CARDZ, 2))

@@ -260,7 +260,7 @@ def win(a, b, f=0.03): return ramp_(a - f, a + f, tt) * (1 - ramp_(b - f, b + f,
 HALL_W = win(-1, IN0) + win(SPY0, PH24_0)
 APT_W = win(IN0, SPY0) + win(PH24_0, T_END + 1)
 # the corridor's dying fluorescent tube: mains buzz (100 Hz + harmonics) that sputters with the picture's flicker
-FLICK = [0.55, 0.62, 1.7, 2.45, 2.52, 3.3, 4.6, 5.9, 6.0, 6.9, 8.6, 10.2, 12.1, 12.2, 14.9, 16.6, 18.1, 19.9, 20.0, 21.4]
+FLICK = [0.55, 0.62, 1.7, 2.45, 2.52, 3.3, 4.6, 5.9, 6.0, 6.9, 8.6, 10.2, 12.1, 12.2, 14.9, 16.6, 18.1, 19.9, 20.0, 21.4, 22.9, 24.2, 24.3, 25.6]
 buzzz = sum(np.sin(2 * np.pi * 100 * k * tt + k) / k for k in (1, 2, 3, 5, 7)).astype(np.float32)
 bz_env = np.ones(N, np.float32)
 for f in FLICK: bz_env *= (1 - 0.8 * np.exp(-((tt - f) / 0.035) ** 2)).astype(np.float32)
@@ -269,7 +269,7 @@ add((hall * HALL_W).astype(np.float32), 0, 1, 0)
 for f in FLICK: tube_tink(f, 0.02 + 0.01 * rng.uniform(), 0.15)
 room = onepole(noise(N), 110) * 0.012 + bp(noise(N), 300, 1500) * 0.0014 + np.sin(2 * np.pi * 50 * tt) * 0.0012 + onepole(noise(N), 60) * 0.02   # room + far city
 add((room * APT_W).astype(np.float32), 0, 1, 0)
-spk = bp(noise(N), 500, 3000) * 0.0012 * (win(ANS0 + 0.75, COLD0 + 6) + win(PH24_0, T_END + 1))        # open speakerphone line hiss
+spk = bp(noise(N), 500, 3000) * 0.0012 * (win(ANS0 + 0.75, SPY0) + win(PH24_0, T_END + 1))        # open speakerphone line hiss
 add(spk.astype(np.float32), 0, 1, 0.1)
 # ---------------------------------------------------------------- cue sheet
 for i in range(6): step(HALL0 + 0.3 + i * 0.56, 0.035 + 0.004 * i, -0.2, 150); rustle(HALL0 + 0.45 + i * 0.56, 0.15, 0.012, -0.2)   # trudging up
@@ -285,7 +285,7 @@ rustle(CAPT0 + 0.25, 0.4, 0.03, -0.2)
 latch(IN0 + 0.05, 0.09, 0.5)
 for i, (dt, g_) in enumerate(((0.45, 0.09), (0.95, 0.1), (1.45, 0.11), (1.95, 0.1))): step(IN0 + dt, g_, 0.3 - 0.2 * i, 110)     # Rex walks in first (heavy)
 rustle(IN0 + 2.25, 0.3, 0.04, -0.3)                                                             # the envelope comes off the desk
-paper_rip(RIP, 0.45, 0.32); rustle(RIP + 0.6, 0.5, 0.03, 0.2)
+paper_rip(RIP, 0.45, 0.2); rustle(RIP + 0.6, 0.5, 0.03, 0.2)
 squeak(SIT0 + 0.15, 0.05, -0.3, True); tok(SIT0 + 0.2, 0.1, 150, -0.3)
 whoosh(PSET0 - 0.03, 0.2, 0.04, 400, 4000, 0.2); tok(PSET0 + 0.5, 0.1, 380, 0.1); chime(PSET0 + 0.55, 0.018, notes=(1568.0, 2093.0), pan=0.1)
 for w_ in ('model', 'weights', 'lamp'): glass_tap(L['10'] + wt('10', w_) + 0.05, 0.07, -0.1)
@@ -307,6 +307,9 @@ pop(CARDM, 0.08, 0.3); chime(CARDM + 0.05, 0.022, notes=(1568.0, 2093.0), pan=0.
 whoosh(PT21_0 - 0.03, 0.2, 0.06, 600, 6000, 0.2); hit(L['21'] - 0.02, 0.2, 110); ding(L['21'] + dur('21') + 0.05, 0.05)     # right this time
 squeak(COLD0 + 0.1, 0.05, -0.3, False); step(COLD0 + 0.42, 0.1, -0.2, 110); gloom(COLD0 + 0.15, 0.2)
 boom(COLD2_0, 0.1, 48)
+boom(FING0 + 0.05, 0.05, 44)                                                                     # v3: the fingers insert
+gloom(HURT0 + 0.15, 0.1)                                                                         # v3 15a: the insult lands on Logan
+if GESTURE: whoosh(SLAP - 0.12, 0.14, 0.06, 600, 6000, -0.2); slap(SLAP, 0.16); boing(SLAP + 0.08, 0.025, -0.2, 220)   # v3: thin bro slaps the hand down
 click(HUD2, 0.14, 0.4); blip(HUD2 + 0.03, 1700, 1700, 0.07, 0.05, 0.4)                           # tick
 for i in range(4): step(DOOR0 + 0.1 + i * 0.5, 0.1 - 0.012 * i, 0.3 + 0.1 * i, 110)
 for i in range(5): step(SPY0 + 0.15 + i * 0.5, 0.06 - 0.008 * i, 0.4, 110)                        # Rex walking off down the hall
@@ -314,7 +317,8 @@ for i in range(6): plip(SPY0 + 0.9 + i * 0.22, 1100 + 80 * (i % 2), 0.025, -0.4)
 rustle(OFF0 + 0.1, 0.35, 0.035, 0.0)
 pop(HUD3, 0.08, -0.3); blip(HUD3 + 0.06, 700, 420, 0.2, 0.05, -0.3)
 pop(CARDT, 0.08, 0.3)
-heartbeat(T_END - 2.0, 2, 0.1)
+pop(CARDW, 0.08, 0.3); buzz(CARDW + 0.08, 0.025, 0.2)                                           # v3 25a: CARD 完蛋
+heartbeat(PH25A_0 - 1.9, 2, 0.1); heartbeat(T_END - 1.3, 1, 0.1)
 
 # ---------------------------------------------------------------- premix: limit FX vs speech
 def rms_win(x, w=0.4):

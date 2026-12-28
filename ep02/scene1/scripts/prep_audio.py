@@ -5,8 +5,8 @@ import numpy as np
 E = '/Users/loganbishop/Documents/Personal/lantern-series/ep02/'
 AU = E + 'scene1/audio/'; OUT = E + 'scene1/audio/'
 SR = 48000
-IDS = ['03', '05', '06', '07', '08', '09', '10', '11', '12', '12b', '14', '15', '16', '17', '18', '19']
-MAXGAP = {'10': 0.42, '03': 0.4, '16': 0.3, '19': 0.34, '11': 0.28}   # comic beats keep a longer pause
+IDS = ['02a', '03', '05', '05a', '06', '07', '08', '09', '10', '11', '11a', '12', '12b', '14', '15', '16', '16a', '17', '18', '19']   # v3: + 02a 05a 11a 16a; 12, 16 re-voiced
+MAXGAP = {'10': 0.42, '03': 0.4, '16': 0.3, '19': 0.34, '11': 0.28, '11a': 0.3, '05a': 0.3, '16a': 0.3}   # comic beats keep a longer pause
 DEF_GAP = 0.24; TEMPO = 1.04; LEAD = 0.04; TAIL = 0.12
 J = json.load(open(AU + 'lines.json'))
 LEAD_CUT = {}   # 18 now starts at 我们的钱 ("我算过了" moved to the end of 17d2)

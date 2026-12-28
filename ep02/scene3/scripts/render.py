@@ -22,7 +22,7 @@ def patch_on(img, k, d=None):
 
 KEYS = ['hall_walk', 'hall_stop', 'rex_sil', 'rex_arms', 'rex_keys', 'rex_point', 'cap_touch', 'apt_in', 'rex_tear', 'rex_sit', 'puck_set', 'puck_tap',
         'cheque_slide', 'rex_thumb', 'logan_flat', 'logan_correct', 'rex_blank', 'logan_cheque', 'rex_and', 'rex_scan', 'phone_desk', 'logan_point',
-        'rex_cold', 'rex_door', 'spies', 'logan_capoff', 'cap_pov']
+        'rex_cold', 'rex_door', 'spies', 'logan_capoff', 'cap_pov'] + (['spies_gesture'] if GESTURE else [])
 IM = {k: rd(G + k + '.png') for k in KEYS}
 OPEN = {'hall_stop': 'hstop_open', 'rex_arms': 'arms_open', 'rex_keys': 'keys_open', 'rex_point': 'rpoint_open', 'cap_touch': 'capt_open',
         'rex_sit': 'sit_open', 'rex_thumb': 'thumb_open', 'logan_correct': 'corr_open', 'logan_cheque': 'chk_open', 'logan_flat': 'flat_open',
@@ -248,19 +248,21 @@ def hud_box(x, y, w, h, rows, en=None, col=(255, 205, 90)):
         if en: d.text((x + 40, y + h - 40), en, font=font('song', 34), fill=(215, 200, 170, 255), anchor='lm')
     return rgba_layer(dr)
 HUD_PRED = hud_box(40, 560, 700, 270, [['预测', ('colon',)], ['先笑', ('dot',), '然后威胁', ('dot',), ('pct', '97%')]], 'prediction: smile first, then threaten')
-HUD_TICK = hud_box(1280, 70, 570, 190, [['威胁', ('check',)]], 'threat: confirmed')
+HUD_TICK = hud_box(70, 70, 570, 190, [['威胁', ('check',)]], 'threat: confirmed')     # v3: top LEFT (Logan's face is top right in the fingers insert)
+HUD2_XY = (355, 165)
 HUD_TROUBLE = hud_box(70, 70, 760, 200, [['预测', ('colon',), '麻烦', ('dot',), ('pct', '100%', 1)]], 'prediction: trouble')
 CARD_8 = word_card(40, 300, 600, '八千八', 'bā qiān bā', '8,800 (for ¥8,888)', hsz=84, h=160)
 CARD_JILI = word_card(40, 480, 600, '吉利', 'jílì', 'lucky, auspicious', hsz=84, h=150)
 CARD_MAI = pair_card(1120, 28, 740, '卖', 'mài  (4th tone)', 'to sell', '买', 'mǎi  (3rd tone)', 'to buy', gsz=120, bsz=96)
 CARD_MAFAN = word_card(1090, 70, 760, '麻烦', 'máfan', 'trouble', hsz=108, h=180)
+CARD_WANDAN = word_card(1040, 60, 820, '完蛋', 'wándàn', 'done for, screwed', hsz=108, h=180)
 def fx_text(img, s, x, y, sz, a=1.0, col=(255, 255, 255, 255), edge=(40, 25, 20, 255), rot=0.0, fk='heavy'):
     def dr(im, d): d.text((x, y), s, font=font(fk, sz), fill=col, anchor='mm', stroke_width=max(4, sz // 14), stroke_fill=edge)
     lay = rgba_layer(dr)
     if rot:
         M = cv2.getRotationMatrix2D((x, y), rot, 1.0); lay = cv2.warpAffine(lay, M, (W, H), flags=cv2.INTER_LINEAR)
     return comp(img, lay, a)
-FLICK = [0.55, 0.62, 1.7, 2.45, 2.52, 3.3, 4.6, 5.9, 6.0, 6.9, 8.6, 10.2, 12.1, 12.2, 14.9, 16.6, 18.1, 19.9, 20.0, 21.4]
+FLICK = [0.55, 0.62, 1.7, 2.45, 2.52, 3.3, 4.6, 5.9, 6.0, 6.9, 8.6, 10.2, 12.1, 12.2, 14.9, 16.6, 18.1, 19.9, 20.0, 21.4, 22.9, 24.2, 24.3, 25.6]
 def flick(img, t):
     """the dying fluorescent tube: brief brightness dips of the whole frame (2 frames each, never a strobe run)."""
     g = 1.0
@@ -338,9 +340,18 @@ def S_lq(t, t0):
     img = sweat_drop(img, *pt(M, 1010, 150), 34 * M[0, 0] / 1.45, 1.0)
     return flick(img, t)
 def S_keys(t, t0):
-    jg = math.sin(twos(t) * 40) * 3 if (t - t0 < 0.5 or t > L['05'] + speech_end('05')) else 0
+    jg = math.sin(twos(t) * 40) * 3 if (t - t0 < 0.5) else 0
     img, M = cam('keys', t, 'rex_keys', (720, 430, 1.06), (700, 420, 1.14), lid='05')
     if jg: img = emph_marks(img, *pt(M, 660, 380), 60, t, 0.9, col=(1, 1, 0.8))
+    return flick(img, t)
+def S_kreact(t, t0):
+    # v3: "Your landlord cried."  Logan, same drawing and framing as his question two shots earlier, the push-in carried on
+    img, M = cam('kreact', t, 'hall_stop', (815, 320, 1.4), (812, 314, 1.46))
+    return flick(img, t)
+def S_keys2(t, t0):
+    # v3: "I liked that."  closer on the grin, the key ring still in frame; the keys jingle once he has said it
+    img, M = cam('keys2', t, 'rex_keys', (880, 300, 1.4), (890, 290, 1.47), lid='05')
+    if t > L['05'] + speech_end('05'): img = emph_marks(img, *pt(M, 660, 380), 60, t, 0.9, col=(1, 1, 0.8))
     return flick(img, t)
 def S_point(t, t0):
     img, M = cam('point', t, 'rex_point', PT_A, PT_B, lid='06', sh=shake(t, t0, 8, 0.25, 3))
@@ -418,6 +429,18 @@ def S_chk(t, t0):
     img, M = cam('chk', t, 'logan_cheque', (590, 500, 1.1), (600, 470, 1.2), lid='14')
     if t < CARD8_END: img = comp(comp(img, CARD_8, 1.0), CARD_JILI, 1.0)
     return img
+def S_lap(t, t0):
+    # v3: "My laptop cost more than that."  he looks up from the cheque at Rex (separate drawing, hard cut)
+    img, M = cam('lap', t, 'logan_flat', (610, 390, 1.3), (604, 380, 1.37), lid='14')
+    return img
+def S_sit2(t, t0):
+    # v3 15a: "...you beat a guy named A-Biao in a gym that smells like feet."  Rex in the chair, one slow push-in
+    img, M = cam('sit2', t, 'rex_sit', (800, 360, 1.2), (795, 335, 1.3), lid='15a')
+    return img
+def S_hurt(t, t0):
+    # v3 15a: "Twelve hundred bucks is more than your ass is worth."  over Logan's face (the cheque still in his hands)
+    img, M = cam('hurt', t, 'logan_cheque', (590, 330, 1.46), (590, 320, 1.56))
+    return gloom_lines(img, t, t0, a=0.25, avoid=(300, 1250))
 def S_and(t, t0):
     tt = t - t0
     img, M = view(IM['rex_and'], 740, 440, lerp(1.22, 1.1, ease_out(tt / 0.25)), sh=shake(t, L['15'], 12, 0.3, 6))
@@ -447,8 +470,10 @@ def S_ph(name, lid):
     def f(t, t0):
         u = U(name, t)
         img, M = view(phone_src(ui_speaker(t, _lvl(lid, t), ANS0 + 0.75)), PH_C[0] + (30 if name == 'ph24' else 0) + 10 * u, PH_C[1], PH_C[2] + 0.03 * u,
-                      sh=shake(t, L[lid], 6, 0.25, 3))
+                      sh=shake(t, L[lid], 6, 0.25, 3)) if name != 'ph25a' else view(
+            phone_src(ui_speaker(t, _lvl(lid, t), ANS0 + 0.75)), PH_C[0] + 45 - 10 * u, PH_C[1], PH_C[2] + 0.05 + 0.03 * u, sh=shake(t, L[lid], 6, 0.25, 3))
         if name == 'ph20': img = card_in(img, CARD_MAI, t, CARDM, (1490, 198))
+        if name == 'ph25a': img = card_in(img, CARD_WANDAN, t, CARDW, (1450, 150))
         return img
     return f
 def S_l19(t, t0):
@@ -465,9 +490,20 @@ def S_pt21(t, t0):
     return img
 def _cold(t):
     # ONE continuous slow push-in on the same drawing for the whole threat (never a cut between two zooms of one drawing)
-    u = smooth(clamp01((t - COLD0) / (DOOR0 - COLD0)))
-    img, M = view(talk('rex_cold', '22', t), lerp(CO_A[0], CO2_B[0], u), lerp(CO_A[1], CO2_B[1], u), lerp(CO_A[2], CO2_B[2], u), sh=shake(t, COLD0 + 0.1, 8, 0.3, 4))
-    return card_in(vig(img, 0.35 + 0.15 * u), HUD_TICK, t, HUD2, (1565, 165))
+    # v3: the line is three shots now: Rex (slow push-in), Logan's pointing hand on "all ten fingers", Rex closer and off-centre for "till Friday"
+    if t < FING0:
+        u = smooth(clamp01((t - COLD0) / (FING0 - COLD0)))
+        img, M = view(talk('rex_cold', '22', t), lerp(CO_A[0], CO_B[0], u), lerp(CO_A[1], CO_B[1], u), lerp(CO_A[2], CO_B[2], u), sh=shake(t, COLD0 + 0.1, 8, 0.3, 4))
+        return vig(img, 0.35 + 0.08 * u)
+    u = smooth(clamp01((t - COLD2_0) / (DOOR0 - COLD2_0)))
+    img, M = view(talk('rex_cold', '22', t), lerp(CO2_A[0], CO2_B[0], u), lerp(CO2_A[1], CO2_B[1], u), lerp(CO2_A[2], CO2_B[2], u))
+    img = vig(img, 0.45 + 0.05 * u)
+    return comp(img, HUD_TICK, 1.0) if HUD2 <= t < HUD2_END else img
+def S_fing(t, t0):
+    # the pointing hand (and the face behind it) while Rex, off-screen, counts fingers; the HUD tick lands on "fingers"
+    img, M = cam('fing', t, 'logan_point', FI_A, FI_B)
+    img = vig(img, 0.4)
+    return card_in(img, HUD_TICK, t, HUD2, HUD2_XY) if t < HUD2_END else img
 def S_cold(t, t0):
     tt = t - t0
     return _cold(t)
@@ -475,13 +511,17 @@ def S_cold2(t, t0):
     return _cold(t)
 def S_door(t, t0):
     img, M = cam('door', t, 'rex_door', (700, 470, 1.0), (720, 450, 1.1))
-    if HUD2 <= t < HUD2_END: img = comp(img, HUD_TICK, 1.0)
     return img
 def S_spy(t, t0):
     tt = t - t0
     img, M = cam('spy', t, 'spies', (800, 500, 1.02), (640, 480, 1.3))
     if 0.5 < tt < 1.3: img = sweat_drop(img, *pt(M, 560, 250), 30 * M[0, 0] / 1.3, 1.0)
     return flick(img, t - SPY0 + 0.3)
+def S_spy2(t, t0):
+    # v3 (optional): a separate complete drawing: the thumb across the throat, slapped down.  One held drawing + a jolt and impact marks on the slap.
+    img, M = cam('spy2', t, 'spies_gesture', SP2_A, SP2_B, sh=shake(t, SLAP, 12, 0.3, 6))
+    if 0 <= t - SLAP < 0.35: img = emph_marks(img, *pt(M, *SP2_PT), 70, t, 1 - (t - SLAP) / 0.35, col=(1, 1, 1))
+    return flick(img, t - SPY2_0 + 0.8)
 def S_off(t, t0):
     img, M = cam('off', t, 'logan_capoff', (760, 480, 1.06), (770, 440, 1.14), lid='25')
     return img
@@ -496,7 +536,9 @@ PT_A, PT_B = (800, 420, 1.08), (800, 410, 1.14)
 IN_A, IN_B = (768, 512, 1.0), (740, 500, 1.08)
 TAP_A, TAP_B = (800, 700, 1.08), (800, 700, 1.16); TAP_PT = (1075, 398)
 BL_A, BL_B = (700, 440, 1.04), (700, 430, 1.1)
-CO_A, CO_B = (800, 480, 1.0), (800, 440, 1.08); CO2_A, CO2_B = (800, 330, 1.4), (800, 320, 1.48)
+CO_A, CO_B = (800, 432, 1.0), (800, 390, 1.12); CO2_A, CO2_B = (590, 300, 1.4), (590, 290, 1.47)   # v3: his whole head stays in frame
+FI_A, FI_B = (480, 340, 1.55), (470, 335, 1.62)
+SP2_A, SP2_B = (768, 512, 1.0), (640, 440, 1.16); SP2_PT = (610, 440)
 POV_A, POV_B = (768, 540, 1.0), (768, 560, 1.1)
 PH_C = (700, 640, 1.0)     # cy is clamped by view(): the desk shots sit at the bottom of the drawing so the phone clears the caption band
 CARD8_XY, CARDJ_XY, HUD1_XY = (340, 380), (340, 555), (390, 695)
@@ -506,7 +548,8 @@ if os.path.exists(_cp): exec(open(_cp).read())
 FN = {'hall': S_hall, 'stop': S_stop, 'sil': S_sil, 'arms': S_arms, 'lq': S_lq, 'keys': S_keys, 'point': S_point, 'capt': S_capt, 'in': S_in, 'tear': S_tear,
       'sit': S_sit, 'pset': S_pset, 'buy': S_buy, 'tap': S_tap, 'slide': S_slide, 'chq': S_chq, 'thumb': S_thumb, 'react': S_react, 'corr': S_corr,
       'blank': S_blank, 'chk': S_chk, 'and': S_and, 'scan': S_scan, 'ring': S_ring, 'ans': S_ans, 'ph18': S_ph('ph18', '18'), 'l19': S_l19, 'pt': S_pt,
-      'ph20': S_ph('ph20', '20'), 'pt21': S_pt21, 'cold': S_cold, 'cold2': S_cold2, 'door': S_door, 'spy': S_spy, 'ph24': S_ph('ph24', '24'), 'off': S_off, 'pov': S_pov}
+      'ph20': S_ph('ph20', '20'), 'pt21': S_pt21, 'cold': S_cold, 'cold2': S_cold2, 'door': S_door, 'spy': S_spy, 'spy2': S_spy2, 'kreact': S_kreact, 'keys2': S_keys2, 'lap': S_lap,
+      'sit2': S_sit2, 'hurt': S_hurt, 'fing': S_fing, 'ph25a': S_ph('ph25a', '25a'), 'ph24': S_ph('ph24', '24'), 'off': S_off, 'pov': S_pov}
 
 def frame(t):
     name, t0 = shot_at(t)

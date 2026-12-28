@@ -264,6 +264,10 @@ voice = voice + onepole(rv, 3000)
 def win(a, b, f=0.03): return ramp_(a - f, a + f, tt) * (1 - ramp_(b - f, b + f, tt))
 GYM_W = win(-1, ARR0) - win(ENVF0, CHOKE0) * 0
 NIGHT_W = win(ARR0, T_END + 1) * (1 - 0.75 * win(ENVF0, CHOKE0)) * (1 - 0.8 * win(FLY0, GRAB2_0))
+# v3 pass, row 5b: the whole stall goes silent.  Ambience, effect tails and music are cut dead at HUSH0 (10 ms) and come back when she speaks.
+HUSH_AMB = ramp_(HUSH0 - 0.012, HUSH0, tt) * (1 - ramp_(HUSH1, HUSH1 + 0.7, tt))
+HUSH_FX = ramp_(HUSH0 - 0.012, HUSH0, tt) * (1 - ramp_(HUSH1, HUSH1 + 0.06, tt))
+NIGHT_W = NIGHT_W * (1 - HUSH_AMB)
 gym = onepole(noise(N), 140) * 0.012 + bp(noise(N), 300, 1800) * 0.003
 add((gym * GYM_W).astype(np.float32), 0, 1, 0)
 mur = np.zeros(N, np.float32)
@@ -274,7 +278,7 @@ night = mur + onepole(noise(N), 80) * 0.02 + hp(noise(N), 4500) * 0.0016 * (0.6 
 FL += (night * NIGHT_W).astype(np.float32); FR += (np.roll(night, 4801) * NIGHT_W).astype(np.float32)
 t_ = ARR0 + 0.8
 while t_ < T_END - 0.4:                        # shop spot sounds (bowls and chopsticks at other tables, steam)
-    if not (ENVF0 <= t_ < CHOKE0 or FLY0 <= t_ < GRAB2_0):
+    if not (ENVF0 <= t_ < CHOKE0 or FLY0 <= t_ < GRAB2_0 or HUSH0 - 2.2 <= t_ < HUSH1 + 0.3):
         k = int(rng.integers(0, 3))
         if k == 0: clink(t_, 0.008, rng.uniform(-0.9, -0.3))
         elif k == 1: puff(t_, 0.02, rng.uniform(-0.9, -0.3))
@@ -300,6 +304,12 @@ chime(TROPHY0 + 0.05, 0.03, notes=(1568.0, 1975.5, 2349.3, 3136.0), pan=-0.1); t
 whoosh(OFLAT0 - 0.04, 0.2, 0.04, 400, 3000, -0.3)
 pop(CARDW, 0.08, 0.4); chime(CARDW + 0.05, 0.022, notes=(1568.0, 2093.0), pan=0.4)
 for i in range(5): step(end('05') + 0.35 + i * 0.42, 0.05 - 0.007 * i, -0.3 - 0.1 * i)                             # he walks off
+# v3 rows 5a / 5c
+whoosh(XIA0 - 0.04, 0.16, 0.05, 500, 5000, -0.2); slurp(XIA0 + 0.02, 0.04, -0.2); twinkle(XIA0 + 0.12, 0.012, 4)
+slurp(FIX0 + 0.06, 0.035, 0.3)
+pop(CARDF, 0.08, 0.4); chime(CARDF + 0.05, 0.022, notes=(1568.0, 2093.0), pan=0.4)
+droop(FROZE0 + 0.08, 0.03, -0.2, 620, 300, 0.6); plip(FROZE0 + 0.3, 1700, 0.03, -0.3)
+slurp(CLINK0 - 0.5, 0.04, -0.2)                                  # he eats the forkful he was holding up (the fork is clean in the clink drawing)
 clink(CLINK, 0.07, -0.2); bell(CLINK, 3520.0, 0.022, -0.2, 8.0)
 gloom(SLUMP0 + 0.05, 0.09); droop(SLUMP0 + 0.1, 0.02, -0.2, 380, 260, 0.6)
 hit(SLUMPB0, 0.1, 100)
@@ -319,6 +329,7 @@ pop(CARDX, 0.08, 0.4); chime(CARDX + 0.05, 0.022, notes=(1568.0, 2093.0), pan=0.
 hit(L['12'] - 0.02, 0.09, 150); chime(L['12'] + 0.02, 0.02, notes=(1568.0, 2093.0, 2637.0), pan=-0.2)
 whoosh(ENVF0 - 0.06, 0.22, 0.08, 400, 6000, 0.0); chime(ENVF0 + 0.1, 0.035); twinkle(ENVF0 + 0.3, 0.014, 6); gloom(ENVF0 + 0.05, 0.12)
 whoosh(CHOKE0 - 0.03, 0.12, 0.06, 600, 6000, 0.3); cough(CHOKE0 + 0.08, 0.13, 0.25); boing(CHOKE0 + 0.05, 0.04, 0.3, 420)
+pop(CARDWC, 0.08, -0.4); chime(CARDWC + 0.05, 0.022, notes=(1568.0, 2093.0), pan=-0.4)                              # v3: 卧槽 card
 whoosh(GRAB0 - 0.04, 0.18, 0.08, 500, 6000, 0.3); tok(GRAB0 + 0.1, 0.12, 260, -0.2); hit(GRAB0 + 0.02, 0.1, 130)
 droop(SMALL0 + 0.05, 0.03, -0.2, 700, 300, 0.45); gloom(SMALL0 + 0.1, 0.08)
 pop(CARDH, 0.08, 0.4); chime(CARDH + 0.05, 0.022, notes=(1568.0, 2093.0), pan=0.4)
@@ -340,7 +351,17 @@ for i in range(3): blip(PANIC0 + 0.05 + i * 0.09, 1400 + 200 * i, 1400 + 200 * i
 rec_beep(FILM0 + 0.05, 0.02)
 slurp(L['21'] + speech_end('21') + 0.12, 0.035, 0.3)
 rustle(TOWEL0 + 0.35, 0.5, 0.03, -0.1); droop(TOWEL0 + 0.2, 0.015, 0.0, 440, 392, 0.5)
-for i in range(4): plip(TOWEL0 + 1.4 + i * 0.5, 1300, 0.012, -0.2)
+for i in range(2): plip(TOWEL0 + 1.4 + i * 0.5, 1300, 0.012, -0.2)
+# v3 row 21a: the livestream insert.  A record beep, then one soft pop per heart (they flood after "点个赞")
+for i in range(4): step(TOWEL0 + 1.75 + i * 0.4, 0.05 - 0.008 * i, -0.3 - 0.12 * i)      # the owner walks off before the phone insert (he is not in it)
+whoosh(LIVE0 - 0.04, 0.14, 0.04, 500, 5000, 0.2); rec_beep(LIVE0 + 0.06, 0.025)
+for i, h_ in enumerate(HEART_T):
+    fl = h_ >= HEARTS
+    plip(h_, (1500 + 60 * (i % 9)) if not fl else min(1500 + 45 * (i - 4), 3200), 0.022 if not fl else 0.016, 0.3)
+chime(HEARTS + 0.02, 0.022, notes=(1568.0, 2093.0, 2637.0), pan=0.3)
+# v3 row 5b: everything before this point is gated to silence for the beat; one pair of dropped chopsticks somewhere behind is the only sound in it
+FL *= (1 - HUSH_FX).astype(np.float32); FR *= (1 - HUSH_FX).astype(np.float32)
+tok(HUSH0 + 1.15, 0.05, 1500, 0.6); tok(HUSH0 + 1.24, 0.03, 1900, 0.65); tok(HUSH0 + 1.37, 0.018, 1700, 0.7)
 
 # ---------------------------------------------------------------- premix: limit FX vs speech
 def rms_win(x, w=0.4):
@@ -385,6 +406,7 @@ place(nm, N0, N1 - N0, D_LVL - 12.0, fade_in=1.5, end='tape')
 tN_ = np.arange(NT) / SR
 for a_, b_ in ((ENVF0, CHOKE0), (FLY0, GRAB2_0)):
     music *= (1 - 0.7 * (np.clip((tN_ - a_) / 0.03, 0, 1) * np.clip((b_ - tN_) / 0.03, 0, 1)))[:, None].astype(np.float32)
+music *= (1 - np.clip((tN_ - HUSH0 + 0.012) / 0.012, 0, 1) * np.clip(1 - (tN_ - HUSH1) / 1.6, 0, 1))[:, None].astype(np.float32)   # v3 row 5b: music cut dead, back over 1.6 s
 # 3) the face-plant sting: low timpani + three falling marimba notes ("wah, wah, waah")
 B = SY.Buf(3.0, 1.5)
 B.add(SY.timp(SY.hz('C2'), 1.4), 0.0, 0.7)

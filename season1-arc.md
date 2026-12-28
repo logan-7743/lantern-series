@@ -60,3 +60,16 @@ To get there, he and 丝雨 work their way up a ladder of grungy local gyms. Eve
 - **Side-track episodes**, anime filler style: 丝雨 takes Logan exploring China, with pandas, monkeys stealing his phone, mountains and food. One of these is where he meets 白师父 (the stand-in for an 80s kung-fu film star).
 - **Pacing:** win business first; the Rex conflict escalates slowly.
 - **Open question:** the Ep 1 cliffhanger currently leaves Rex's gold GFC envelope (the offer) at Logan's door, with Ep 2 as 《八千八》. That moves the ¥8,888 offer from Ep 5 to Ep 2. The alternative: the envelope is an invite to the yacht party, the offer happens in Ep 5, and Ep 2 stays 《我请客》.
+
+## Tone and rating (Logan, Dec 27)
+
+Top of TV-14, "borderline Boondocks". Episodes 1 and 2 as first written played too PG.
+
+- **Dirty mistakes are the main engine.** A wrong tone or missing word should land somewhere rude (胸毛 for 熊猫, 你下面 for 你下的面), with a ✓ / ✗ card.
+- **Swearing is in.** English: damn, hell, ass, bitch, son of a bitch, and a bleeped stronger word as a gag. Chinese: 靠, 我去, 他妈的, 卧槽, 完蛋, each with a "rude" card the first time.
+- **Villains are real scumbags.** Rex threatens bodies and livelihoods, and means it.
+- **Fights hurt.** Blood, broken noses, chokes to unconsciousness; injuries carry into the next episode.
+- **Adult life.** 白酒 dinners, hangovers, KTV, being broke, bad dates, 丝雨's cynicism about her followers.
+- **Satire targets:** founders, investors, influencers, fight promoters, the clueless foreigner, American and Chinese stereotypes played both ways.
+- **Still off limits:** nudity, slurs, real people or brands, the government or politics as a target, and making the fighters the butt of the joke.
+- **Platforms:** the full cut goes on the site and YouTube. Bilibili and Xiaohongshu may need a softer cut (caption and a few line swaps) to get through review.

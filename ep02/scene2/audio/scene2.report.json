@@ -1,79 +1,91 @@
 {
  "lufs_target": -16,
- "gain_db": 5.67,
+ "gain_db": 5.36,
  "margin_db_per_line": [
   [
    "04",
-   23.3
-  ],
-  [
-   "05",
-   26.0
-  ],
-  [
-   "06",
-   24.5
-  ],
-  [
-   "07",
    23.2
   ],
   [
-   "08",
-   27.5
+   "05",
+   25.9
   ],
   [
-   "09",
-   21.8
+   "05a",
+   22.0
   ],
   [
-   "10",
-   22.9
-  ],
-  [
-   "11",
-   30.0
-  ],
-  [
-   "12",
-   27.5
-  ],
-  [
-   "13",
-   24.2
-  ],
-  [
-   "14",
-   25.5
-  ],
-  [
-   "15",
-   30.2
-  ],
-  [
-   "16",
-   28.7
-  ],
-  [
-   "17",
+   "05c",
    23.9
   ],
   [
+   "06",
+   25.0
+  ],
+  [
+   "07",
+   23.8
+  ],
+  [
+   "08",
+   25.0
+  ],
+  [
+   "09",
+   22.9
+  ],
+  [
+   "10",
+   22.6
+  ],
+  [
+   "11",
+   24.7
+  ],
+  [
+   "12",
+   28.2
+  ],
+  [
+   "13",
+   25.2
+  ],
+  [
+   "14",
+   24.0
+  ],
+  [
+   "15",
+   29.2
+  ],
+  [
+   "16",
+   34.3
+  ],
+  [
+   "17",
+   24.6
+  ],
+  [
    "18",
-   22.5
+   21.1
   ],
   [
    "19",
-   29.0
+   28.9
   ],
   [
    "20",
-   20.6
+   20.5
   ],
   [
    "21",
-   29.0
+   28.8
+  ],
+  [
+   "21a",
+   26.2
   ]
  ],
- "summary": "Summary:\n\n  Integrated loudness:\n    I:         -16.0 LUFS\n    Threshold: -27.4 LUFS\n\n  Loudness range:\n    LRA:        11.1 LU\n    Threshold: -37.3 LUFS\n    LRA low:   -25.5 LUFS\n    LRA high:  -14.4 LUFS\n\n  True peak:\n    Peak:       -3.2 dBFS\n[out#0/null @ 0x75d048180] video:0KiB audio:16496KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown\nsize=N/A time=00:01:27.97 bitrate=N/A speed= 309x elapsed=0:00:00.28    \n"
+ "summary": "Summary:\n\n  Integrated loudness:\n    I:         -16.1 LUFS\n    Threshold: -27.6 LUFS\n\n  Loudness range:\n    LRA:         9.9 LU\n    Threshold: -37.6 LUFS\n    LRA low:   -24.5 LUFS\n    LRA high:  -14.7 LUFS\n\n  True peak:\n    Peak:       -2.9 dBFS\n[out#0/null @ 0x9cd438180] video:0KiB audio:19012KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown\nsize=N/A time=00:01:41.39 bitrate=N/A speed=75.8x elapsed=0:00:01.33    \n"
 }

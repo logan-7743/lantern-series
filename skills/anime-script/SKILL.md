@@ -17,6 +17,17 @@ Read what already exists, because continuity mistakes are the most common thing 
 
 Collect the facts that carry across scenes: injuries and which side of the body they are on, outfits, props someone is holding or left behind, numbers that have been said aloud (money, days, weights, scores), running counters, and who has met whom.
 
+## Write to the rating
+
+Ask what rating the owner wants and write to the top of it. The default drift of a language-teaching series is toward a children's show: friendly strangers, harmless mistakes, a villain who only sets a deadline. If the owner wants an adult-animation edge, it has to be put in on purpose:
+
+- let the language mistakes land somewhere rude, since the embarrassment is what makes the correction stick;
+- give the villain threats aimed at bodies and livelihoods;
+- let people swear, with a card marking a word as rude the first time it appears;
+- let fights leave marks that carry into the next episode.
+
+Write down what stays off limits as well (for example slurs, nudity, real people, politics), and keep that list in the season plan. If some platforms need a softer cut, note which lines would be swapped; keep one script.
+
 ## Take the owner's ideas literally, then add
 
 The owner usually gives a beat list in loose language ("then he goes for a run, a kid points at him, then she calls stressed about the client"). Keep every beat they named and keep their order. Your additions go in between: a correction joke, a callback, a small win for the character. Afterwards, list the additions separately so they can cut them without re-reading the whole script.

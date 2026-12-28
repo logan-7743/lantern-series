@@ -11,7 +11,7 @@
  [
   "04",
   "an",
-  "How did you get in my building?",
+  "How the hell did you get in my building?",
   {
    "en": true
   }
@@ -19,7 +19,7 @@
  [
   "05",
   "rex",
-  "I own the building.|350|Bought it this morning.",
+  "I own the building.|350|Bought it this morning.|500|Your landlord cried.|450|I liked that.",
   {
    "en": true,
    "rate": "-10%"
@@ -85,7 +85,7 @@
  [
   "14",
   "an",
-  "Eight thousand eight?|450|That's like twelve hundred dollars.",
+  "Eight thousand eight?|450|That's twelve hundred bucks.|350|My laptop cost more than that.",
   {
    "en": true
   }
@@ -94,6 +94,15 @@
   "15",
   "rex",
   "AND a hat.",
+  {
+   "en": true,
+   "rate": "-10%"
+  }
+ ],
+ [
+  "15a",
+  "rex",
+  "Kid,|200|you beat a guy named Ah-Biao in a gym that smells like feet.|450|Twelve hundred bucks is more than your ass is worth.",
   {
    "en": true,
    "rate": "-10%"
@@ -139,7 +148,7 @@
  [
   "22",
   "rex",
-  "Everybody sells, kid.|500|You've got till Friday.",
+  "Everybody sells, kid.|500|The smart ones do it while they've still got all ten fingers.|550|You've got till Friday.",
   {
    "en": true,
    "rate": "-14%"
@@ -166,5 +175,13 @@
   "25",
   "an",
   "丝雨|400|我觉得|450|我们有麻烦了。"
+ ],
+ [
+  "25a",
+  "si",
+  "那不叫麻烦。|350|那叫完蛋了。",
+  {
+   "rate": "+2%"
+  }
  ]
 ]

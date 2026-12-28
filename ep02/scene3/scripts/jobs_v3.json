@@ -1,0 +1,13 @@
+[
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep02/scene3/gen/spies_gesture_try1.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep02/scene3/prompts/spies_gesture.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene3/gen/v_int.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep02/scene3/gen/spies.png"
+  ],
+  "fidelity": "high"
+ }
+]

@@ -191,6 +191,31 @@ K['o_towel'] = j('o_towel.png', STYLE + "\n" + OWNER + "\n" + L2 + "\n" + NIGHT.
    "and hood, both arms limp on the table, " + FORK + " lying flat on the table by his right hand. One of the owner's hands holds the towel's edge, the "
    "other gently lifts Logan's head by the cap. The owner looks down at him with a flat, matter-of-fact face and a small nod, mouth closed. The bowl "
    "sits flat on the table beside Logan's head. Each person has exactly two arms. " + GROUND + " " + NOTEXT, [OW, G + 'l_plant.png', LSHEET])
+# ------------------------------------------------------------------ v3 pass (Dec 27): script rows 5a and 21a
+LJ('l_xia', "Image: a medium close-up (chest up) of Logan at the folding table, facing the camera, DELIGHTED after his first mouthful of noodles (he has "
+   "already swallowed it: his cheeks are NOT bulging and there is NO noodle on his lips): he leans forward a little over the bowl, chin lifted, eyebrows "
+   "up, eyes bright and happy, glancing off toward the upper LEFT of the frame as if calling out to someone who is walking away, with a big warm CLOSED-mouth "
+   "smile. IMPORTANT, which hand: the fork is in his RIGHT hand, the hand on the VIEWER'S LEFT side of the frame (the same hand that holds the fork in the "
+   "third attached image). That hand holds " + FORK + " raised at shoulder height on the LEFT side of the frame, tines up, with a thick twirl of noodles "
+   "wound round the tines. His other hand, his LEFT hand on the VIEWER'S RIGHT side of the frame, is EMPTY and rests flat on the table beside the bowl. "
+   "There is exactly ONE fork in the image and no chopsticks. In front of him sits " + BOWL + ", steaming. The fork and the noodles do not cover his face; "
+   "his mouth is fully visible, with clear skin around it.")
+K['p_live'] = j('p_live.png', STYLE + "\n" + L2 + "\n" + NIGHT.replace('the attached shop reference image', 'the first attached image') + "\n"
+   "The FIRST attached image shows this exact table, the set, the lighting and Logan asleep on it a moment ago: copy the set, the table, the bowl, the "
+   "towel and Logan from it. The SECOND attached image shows the smartphone and the small dark glass vinegar bottle that stand on this table: copy those "
+   "two props.\n"
+   "Image: a low INSERT close-up at table-top height, seen from the same side of the table as the camera in the first attached image. FOREGROUND, sharp, "
+   "right of centre: a modern smartphone in a plain dark case standing upright in PORTRAIT orientation on the dark-wood table top, leaning back slightly "
+   "against a small dark glass VINEGAR BOTTLE that stands directly behind it; the bottle's shoulders, neck and cap rise above the top edge of the phone. "
+   "We see the FRONT of the phone: its SCREEN faces the camera and is a completely BLANK, flat, plain BLACK glass rectangle with thin even bezels: no "
+   "icons, no picture, no text, no reflection, no glare, no notch (the screen content is added later). The whole phone with all four corners of its "
+   "screen is inside the frame and nothing covers it; the phone is large, about half of the frame height, and almost upright (only a slight lean). "
+   "BACKGROUND, on the LEFT half of the frame behind the phone, in slightly soft focus: Logan fast asleep at the far side of the same table, exactly as "
+   "in the first attached image: FACE-DOWN with his cheek on a small folded white towel on the table, so we see the top and back of his plain mid-GREY "
+   "baseball cap (still on, crooked, one noodle stuck on it), his short dark-BLOND hair below the cap, his black hoodie shoulders and hood, and both "
+   "arms limp on the table; the big white noodle bowl stands on the table beside his head and " + FORK + " lies flat on the table near his right hand. "
+   "His face is hidden. There are NO other people at the table: the owner has walked away, and nobody's hands are in the frame. Logan has exactly two "
+   "arms. " + GROUND + " " + NOTEXT, [G + 'o_towel.png', G + 's_eat.png'])
 for k in K: K[k].pop('prompt_note', None)
 BATCH = {'a': ['m_first', 'm_fifth', 'm_tenth', 'arrive', 'o_fork', 'o_flat', 'l_trophy', 's_clink', 's_talk', 's_eat', 's_choke', 's_grab', 's_point', 's_film'],
          'b': ['l_slump', 'l_rich', 'l_rect', 'l_yes', 'l_small', 'l_nod', 'l_plant'],
@@ -216,5 +241,6 @@ if __name__ == '__main__':
         jobs = [dict(K[k], quality=q) for k in b.split(',')]; name = 'redo'
     else:
         exec(open(S + 'scripts/mouths.py').read()); jobs = patch_jobs(b.split(','), q); name = 'patches'
+    if len(sys.argv) > 3: name = sys.argv[3]        # v3: explicit job-file name, so older job files are not overwritten
     json.dump(jobs, open(S + f'scripts/jobs_{name}.json', 'w'), indent=1, ensure_ascii=False)
     print(name, len(jobs))
