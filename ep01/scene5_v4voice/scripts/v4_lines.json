@@ -1,0 +1,211 @@
+{
+ "063": {
+  "text": "[wincing, muttering] Calf kicks. [bitter] Goddamn calf kicks. [fed up] I hate the modern game.",
+  "tokens": [
+   [
+    "Calf",
+    "Calf"
+   ],
+   [
+    "kicks",
+    "kicks"
+   ],
+   [
+    "Goddamn",
+    "Goddamn"
+   ],
+   [
+    "calf",
+    "calf"
+   ],
+   [
+    "kicks",
+    "kicks"
+   ],
+   [
+    "I",
+    "I"
+   ],
+   [
+    "hate",
+    "hate"
+   ],
+   [
+    "the",
+    "the"
+   ],
+   [
+    "modern",
+    "modern"
+   ],
+   [
+    "game",
+    "game"
+   ]
+  ],
+  "maxgap": 0.35,
+  "lang": "en-US"
+ },
+ "065": {
+  "text": "[sharp, focused] 好！",
+  "tokens": [
+   [
+    "好",
+    "好"
+   ]
+  ]
+ },
+ "071": {
+  "text": "[cocky, breezy] 不重要——",
+  "tokens": [
+   [
+    "不",
+    "不"
+   ],
+   [
+    "重要",
+    "重要"
+   ]
+  ]
+ },
+ "073": {
+  "text": "[confused] 抱……退。",
+  "tokens": [
+   [
+    "抱",
+    "抱"
+   ],
+   [
+    "退",
+    "退"
+   ]
+  ],
+  "maxgap": 0.6,
+  "take": "073_c",
+  "at": {
+   "0": [
+    0.11,
+    0.6
+   ]
+  }
+ },
+ "076": {
+  "text": "[shocked, indignant] You speak ENGLISH?!",
+  "tokens": [
+   [
+    "You",
+    "You"
+   ],
+   [
+    "speak",
+    "speak"
+   ],
+   [
+    "ENGLISH",
+    "ENGLISH"
+   ]
+  ],
+  "lang": "en-US"
+ },
+ "079": {
+  "text": "[triumphant, shouting] This one's called… the IOWA HARVEST!",
+  "tokens": [
+   [
+    "This",
+    "This"
+   ],
+   [
+    "one's",
+    "one's"
+   ],
+   [
+    "called",
+    "called"
+   ],
+   [
+    "the",
+    "the"
+   ],
+   [
+    "IOWA",
+    "IOWA"
+   ],
+   [
+    "HARVEST",
+    "HARVEST"
+   ]
+  ],
+  "lang": "en-US"
+ },
+ "085": {
+  "text": "[puzzled] 认识？你认识我？[delighted, friendly] 你好，我叫安守仁！",
+  "tokens": [
+   [
+    "认识",
+    "认识"
+   ],
+   [
+    "你",
+    "你"
+   ],
+   [
+    "认识",
+    "认识"
+   ],
+   [
+    "我",
+    "我"
+   ],
+   [
+    "你好",
+    "你好"
+   ],
+   [
+    "我",
+    "我"
+   ],
+   [
+    "叫",
+    "叫"
+   ],
+   [
+    "安守仁",
+    "安守仁"
+   ]
+  ]
+ },
+ "089": {
+  "text": "[startled] Oh! Sorry! [sheepish, out of breath] Back home we just TAP!",
+  "tokens": [
+   [
+    "Oh",
+    "Oh"
+   ],
+   [
+    "Sorry",
+    "Sorry"
+   ],
+   [
+    "Back",
+    "Back"
+   ],
+   [
+    "home",
+    "home"
+   ],
+   [
+    "we",
+    "we"
+   ],
+   [
+    "just",
+    "just"
+   ],
+   [
+    "TAP",
+    "TAP"
+   ]
+  ],
+  "lang": "en-US"
+ }
+}

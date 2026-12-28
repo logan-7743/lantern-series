@@ -1,0 +1,1136 @@
+{
+ "id": "ep01-scene3",
+ "kind": "theater-video",
+ "title": "玉米地来的老外 · 第1集 · 第三场 (scene 3, v4)",
+ "duration": 101.17,
+ "targets": [
+  "投资"
+ ],
+ "cues": [
+  {
+   "i": 0,
+   "s": "瘦哥",
+   "zh": "目标说：\"它能看见未来。\"",
+   "py": "Mùbiāo shuō: \"tā néng kànjiàn wèilái.\"",
+   "en": "Target says: \"It can see the future.\"",
+   "tokens": [
+    {
+     "t": "目标",
+     "p": "mùbiāo",
+     "e": "target"
+    },
+    {
+     "t": "说",
+     "p": "shuō",
+     "e": "says"
+    },
+    {
+     "t": "：\""
+    },
+    {
+     "t": "它",
+     "p": "tā",
+     "e": "it"
+    },
+    {
+     "t": "能",
+     "p": "néng",
+     "e": "can"
+    },
+    {
+     "t": "看见",
+     "p": "kànjiàn",
+     "e": "see"
+    },
+    {
+     "t": "未来",
+     "p": "wèilái",
+     "e": "the future"
+    },
+    {
+     "t": "。\""
+    }
+   ],
+   "start": 3.6,
+   "end": 5.627,
+   "en_audio": false
+  },
+  {
+   "i": 1,
+   "s": "胖哥",
+   "zh": "记下来：美国人能看见未来。很危险。",
+   "py": "Jì xiàlái: Měiguó rén néng kànjiàn wèilái. Hěn wēixiǎn.",
+   "en": "Write it down: the American can see the future. Very dangerous.",
+   "tokens": [
+    {
+     "t": "记下来",
+     "p": "jì xiàlái",
+     "e": "write it down"
+    },
+    {
+     "t": "："
+    },
+    {
+     "t": "美国人",
+     "p": "Měiguó rén",
+     "e": "American"
+    },
+    {
+     "t": "能",
+     "p": "néng",
+     "e": "can"
+    },
+    {
+     "t": "看见",
+     "p": "kànjiàn",
+     "e": "see"
+    },
+    {
+     "t": "未来",
+     "p": "wèilái",
+     "e": "the future"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "很",
+     "p": "hěn",
+     "e": "very"
+    },
+    {
+     "t": "危险",
+     "p": "wēixiǎn",
+     "e": "dangerous"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 5.69,
+   "end": 9.301,
+   "en_audio": false
+  },
+  {
+   "i": 2,
+   "s": "神秘老板",
+   "zh": "我才不管那个美国人。我要那个模型。把它的weights给我弄来。",
+   "py": "Wǒ cái bù guǎn nàge Měiguó rén. Wǒ yào nàge móxíng. Bǎ tā de weights gěi wǒ nòng lái.",
+   "en": "\"I don't give a damn about the American. I want the MODEL. Get me its weights.\"",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "才不管",
+     "p": "cái bù guǎn",
+     "e": "don't give a damn about"
+    },
+    {
+     "t": "那个",
+     "p": "nàge",
+     "e": "that"
+    },
+    {
+     "t": "美国人",
+     "p": "Měiguó rén",
+     "e": "American"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "要",
+     "p": "yào",
+     "e": "want"
+    },
+    {
+     "t": "那个",
+     "p": "nàge",
+     "e": "that"
+    },
+    {
+     "t": "模型",
+     "p": "móxíng",
+     "e": "model"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "把",
+     "p": "bǎ",
+     "e": "(take)"
+    },
+    {
+     "t": "它的",
+     "p": "tā de",
+     "e": "its"
+    },
+    {
+     "t": "weights",
+     "p": "权重",
+     "e": "model weights"
+    },
+    {
+     "t": "给我",
+     "p": "gěi wǒ",
+     "e": "for me"
+    },
+    {
+     "t": "弄来",
+     "p": "nòng lái",
+     "e": "get"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 9.77,
+   "end": 14.886,
+   "en_audio": true
+  },
+  {
+   "i": 3,
+   "s": "胖哥",
+   "zh": "……weights？权重？还是……体重？",
+   "py": "…Weights? Quánzhòng? Háishi… tǐzhòng?",
+   "en": "…Weights? Model weights? Or… body weight?",
+   "tokens": [
+    {
+     "t": "……"
+    },
+    {
+     "t": "weights"
+    },
+    {
+     "t": "？"
+    },
+    {
+     "t": "权重",
+     "p": "quánzhòng",
+     "e": "model weights"
+    },
+    {
+     "t": "？"
+    },
+    {
+     "t": "还是",
+     "p": "háishi",
+     "e": "or"
+    },
+    {
+     "t": "……"
+    },
+    {
+     "t": "体重",
+     "p": "tǐzhòng",
+     "e": "body weight"
+    },
+    {
+     "t": "？"
+    }
+   ],
+   "start": 15.2,
+   "end": 19.195,
+   "en_audio": false
+  },
+  {
+   "i": 4,
+   "s": "瘦哥",
+   "zh": "体重吧。我看……八十公斤左右。",
+   "py": "Tǐzhòng ba. Wǒ kàn… bāshí gōngjīn zuǒyòu.",
+   "en": "Body weight, probably. I'd say… about eighty kilos.",
+   "tokens": [
+    {
+     "t": "体重",
+     "p": "tǐzhòng",
+     "e": "body weight"
+    },
+    {
+     "t": "吧",
+     "p": "ba",
+     "e": "probably"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "我看",
+     "p": "wǒ kàn",
+     "e": "I'd say"
+    },
+    {
+     "t": "……"
+    },
+    {
+     "t": "八十",
+     "p": "bāshí",
+     "e": "eighty"
+    },
+    {
+     "t": "公斤",
+     "p": "gōngjīn",
+     "e": "kilograms"
+    },
+    {
+     "t": "左右",
+     "p": "zuǒyòu",
+     "e": "about"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 19.215,
+   "end": 22.573,
+   "en_audio": false
+  },
+  {
+   "i": 5,
+   "s": "神秘老板",
+   "zh": "我身边全是他妈的白痴。",
+   "py": "Wǒ shēnbiān quán shì tā mā de báichī.",
+   "en": "\"I am surrounded by goddamn idiots.\"",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "身边",
+     "p": "shēnbiān",
+     "e": "around me"
+    },
+    {
+     "t": "全是",
+     "p": "quán shì",
+     "e": "are all"
+    },
+    {
+     "t": "他妈的",
+     "p": "tā mā de",
+     "e": "goddamn (rude)"
+    },
+    {
+     "t": "白痴",
+     "p": "báichī",
+     "e": "idiots"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 25.285,
+   "end": 27.767,
+   "en_audio": true
+  },
+  {
+   "i": 6,
+   "s": "刘丝雨",
+   "zh": "雷总很难约。我找了他三个月，今天只有五分钟。",
+   "py": "Léi zǒng hěn nán yuē. Wǒ zhǎo le tā sān ge yuè, jīntiān zhǐ yǒu wǔ fēnzhōng.",
+   "en": "Boss Lei is impossible to book. I chased him for three months, and we get five minutes.",
+   "tokens": [
+    {
+     "t": "雷总",
+     "p": "Léi zǒng",
+     "e": "Boss Lei"
+    },
+    {
+     "t": "很",
+     "p": "hěn",
+     "e": "very"
+    },
+    {
+     "t": "难",
+     "p": "nán",
+     "e": "hard"
+    },
+    {
+     "t": "约",
+     "p": "yuē",
+     "e": "to book"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "找了",
+     "p": "zhǎo le",
+     "e": "chased"
+    },
+    {
+     "t": "他",
+     "p": "tā",
+     "e": "him"
+    },
+    {
+     "t": "三个月",
+     "p": "sān ge yuè",
+     "e": "three months"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "今天",
+     "p": "jīntiān",
+     "e": "today"
+    },
+    {
+     "t": "只有",
+     "p": "zhǐ yǒu",
+     "e": "only have"
+    },
+    {
+     "t": "五分钟",
+     "p": "wǔ fēnzhōng",
+     "e": "five minutes"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 30.965,
+   "end": 35.016,
+   "en_audio": false
+  },
+  {
+   "i": 7,
+   "s": "刘丝雨",
+   "zh": "慢慢说。别说错话。",
+   "py": "Mànmàn shuō. Bié shuō cuò huà.",
+   "en": "Speak slowly. Don't say the wrong thing.",
+   "tokens": [
+    {
+     "t": "慢慢",
+     "p": "mànmàn",
+     "e": "slowly"
+    },
+    {
+     "t": "说",
+     "p": "shuō",
+     "e": "speak"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "别",
+     "p": "bié",
+     "e": "don't"
+    },
+    {
+     "t": "说错话",
+     "p": "shuō cuò huà",
+     "e": "say the wrong thing"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 35.175,
+   "end": 37.346,
+   "en_audio": false
+  },
+  {
+   "i": 8,
+   "s": "安守仁",
+   "zh": "听懂了！",
+   "py": "Tīng dǒng le!",
+   "en": "Totally got it!",
+   "tokens": [
+    {
+     "t": "听懂了",
+     "p": "tīng dǒng le",
+     "e": "got it (understood)"
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 37.395,
+   "end": 38.595,
+   "en_audio": false
+  },
+  {
+   "i": 9,
+   "s": "雷总",
+   "zh": "坐。你们有五分钟。",
+   "py": "Zuò. Nǐmen yǒu wǔ fēnzhōng.",
+   "en": "Sit. You've got five minutes.",
+   "tokens": [
+    {
+     "t": "坐",
+     "p": "zuò",
+     "e": "sit"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "你们",
+     "p": "nǐmen",
+     "e": "you (all)"
+    },
+    {
+     "t": "有",
+     "p": "yǒu",
+     "e": "have"
+    },
+    {
+     "t": "五分钟",
+     "p": "wǔ fēnzhōng",
+     "e": "five minutes"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 40.885,
+   "end": 42.67,
+   "en_audio": false
+  },
+  {
+   "i": 10,
+   "s": "安守仁",
+   "zh": "好，我们开始吧。",
+   "py": "Hǎo, wǒmen kāishǐ ba.",
+   "en": "Okay, let's begin.",
+   "tokens": [
+    {
+     "t": "好",
+     "p": "hǎo",
+     "e": "okay"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "我们",
+     "p": "wǒmen",
+     "e": "we"
+    },
+    {
+     "t": "开始",
+     "p": "kāishǐ",
+     "e": "begin"
+    },
+    {
+     "t": "吧",
+     "p": "ba",
+     "e": "let's"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 43.005,
+   "end": 44.415,
+   "en_audio": false
+  },
+  {
+   "i": 11,
+   "s": "安守仁",
+   "zh": "Ummm……雷总您好，我们是灯笼AI。",
+   "py": "Ummm… Léi zǒng nín hǎo, wǒmen shì Dēnglong AI.",
+   "en": "Ummm… Hello Boss Lei, we're Lantern AI.",
+   "tokens": [
+    {
+     "t": "Ummm……"
+    },
+    {
+     "t": "雷总",
+     "p": "Léi zǒng",
+     "e": "Boss Lei"
+    },
+    {
+     "t": "您好",
+     "p": "nín hǎo",
+     "e": "hello (polite)"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "我们",
+     "p": "wǒmen",
+     "e": "we"
+    },
+    {
+     "t": "是",
+     "p": "shì",
+     "e": "are"
+    },
+    {
+     "t": "灯笼",
+     "p": "Dēnglong",
+     "e": "Lantern"
+    },
+    {
+     "t": "AI"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 45.465,
+   "end": 49.525,
+   "en_audio": false
+  },
+  {
+   "i": 12,
+   "s": "安守仁",
+   "zh": "我们……需要头子！",
+   "py": "Wǒmen… xūyào tóuzi!",
+   "en": "We… need a gang boss!",
+   "tokens": [
+    {
+     "t": "我们",
+     "p": "wǒmen",
+     "e": "we"
+    },
+    {
+     "t": "……"
+    },
+    {
+     "t": "需要",
+     "p": "xūyào",
+     "e": "need"
+    },
+    {
+     "t": "头子",
+     "p": "tóuzi",
+     "e": "gang boss ✗"
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 49.575,
+   "end": 51.455,
+   "en_audio": false
+  },
+  {
+   "i": 13,
+   "s": "雷总",
+   "zh": "……你需要什么？",
+   "py": "…Nǐ xūyào shénme?",
+   "en": "…You need a WHAT?",
+   "tokens": [
+    {
+     "t": "……"
+    },
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "you"
+    },
+    {
+     "t": "需要",
+     "p": "xūyào",
+     "e": "need"
+    },
+    {
+     "t": "什么",
+     "p": "shénme",
+     "e": "what"
+    },
+    {
+     "t": "？"
+    }
+   ],
+   "start": 52.295,
+   "end": 53.474999999999994,
+   "en_audio": false
+  },
+  {
+   "i": 14,
+   "s": "安守仁",
+   "zh": "头子！很多很多头子！您可以当我们的头子吗？",
+   "py": "Tóuzi! Hěn duō hěn duō tóuzi! Nín kěyǐ dāng wǒmen de tóuzi ma?",
+   "en": "Gang bosses! Lots and lots of gang bosses! Will you be our gang boss?",
+   "tokens": [
+    {
+     "t": "头子",
+     "p": "tóuzi",
+     "e": "gang boss"
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "很多很多",
+     "p": "hěn duō hěn duō",
+     "e": "lots and lots"
+    },
+    {
+     "t": "头子",
+     "p": "tóuzi",
+     "e": "gang bosses"
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "您",
+     "p": "nín",
+     "e": "you"
+    },
+    {
+     "t": "可以",
+     "p": "kěyǐ",
+     "e": "can"
+    },
+    {
+     "t": "当",
+     "p": "dāng",
+     "e": "be"
+    },
+    {
+     "t": "我们的",
+     "p": "wǒmen de",
+     "e": "our"
+    },
+    {
+     "t": "头子",
+     "p": "tóuzi",
+     "e": "gang boss"
+    },
+    {
+     "t": "吗",
+     "p": "ma",
+     "e": "?"
+    },
+    {
+     "t": "？"
+    }
+   ],
+   "start": 53.495,
+   "end": 57.775,
+   "en_audio": false
+  },
+  {
+   "i": 15,
+   "s": "刘丝雨",
+   "zh": "他想说\"投资\"，tóuzī。不是\"头子\"。",
+   "py": "Tā xiǎng shuō \"tóuzī\", tóuzī. Bú shì \"tóuzi\".",
+   "en": "He means \"investment\", tóuzī. Not \"tóuzi\", gang boss.",
+   "tokens": [
+    {
+     "t": "他",
+     "p": "tā",
+     "e": "he"
+    },
+    {
+     "t": "想",
+     "p": "xiǎng",
+     "e": "wants"
+    },
+    {
+     "t": "说",
+     "p": "shuō",
+     "e": "to say"
+    },
+    {
+     "t": "\""
+    },
+    {
+     "t": "投资",
+     "p": "tóuzī",
+     "e": "investment",
+     "target": true
+    },
+    {
+     "t": "\"，"
+    },
+    {
+     "t": "投资",
+     "p": "tóuzī",
+     "e": "investment",
+     "target": true
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "不是",
+     "p": "bú shì",
+     "e": "not"
+    },
+    {
+     "t": "\""
+    },
+    {
+     "t": "头子",
+     "p": "tóuzi",
+     "e": "gang boss"
+    },
+    {
+     "t": "\"。"
+    }
+   ],
+   "start": 57.815,
+   "end": 61.107,
+   "en_audio": false
+  },
+  {
+   "i": 16,
+   "s": "安守仁",
+   "zh": "对对对！投资！我们的技术……是一块蛋糕！",
+   "py": "Duì duì duì! Tóuzī! Wǒmen de jìshù… shì yí kuài dàngāo!",
+   "en": "Right right right! Investment! Our technology… is a piece of cake!",
+   "tokens": [
+    {
+     "t": "对对对",
+     "p": "duì duì duì",
+     "e": "right right right"
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "投资",
+     "p": "tóuzī",
+     "e": "investment",
+     "target": true
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "我们的",
+     "p": "wǒmen de",
+     "e": "our"
+    },
+    {
+     "t": "技术",
+     "p": "jìshù",
+     "e": "technology"
+    },
+    {
+     "t": "……"
+    },
+    {
+     "t": "是",
+     "p": "shì",
+     "e": "is"
+    },
+    {
+     "t": "一块",
+     "p": "yí kuài",
+     "e": "a piece of"
+    },
+    {
+     "t": "蛋糕",
+     "p": "dàngāo",
+     "e": "cake ✗"
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 61.175,
+   "end": 65.415,
+   "en_audio": false
+  },
+  {
+   "i": 17,
+   "s": "雷总",
+   "zh": "……蛋糕？",
+   "py": "…Dàngāo?",
+   "en": "…Cake?",
+   "tokens": [
+    {
+     "t": "……"
+    },
+    {
+     "t": "蛋糕",
+     "p": "dàngāo",
+     "e": "cake"
+    },
+    {
+     "t": "？"
+    }
+   ],
+   "start": 65.815,
+   "end": 66.932,
+   "en_audio": false
+  },
+  {
+   "i": 18,
+   "s": "刘丝雨",
+   "zh": "他的意思是，这个技术对我们来说，小菜一碟。",
+   "py": "Tā de yìsi shì, zhège jìshù duì wǒmen lái shuō, xiǎocài yì dié.",
+   "en": "What he means is, for us this technology is a small side dish. (Easy.)",
+   "tokens": [
+    {
+     "t": "他的",
+     "p": "tā de",
+     "e": "his"
+    },
+    {
+     "t": "意思",
+     "p": "yìsi",
+     "e": "meaning"
+    },
+    {
+     "t": "是",
+     "p": "shì",
+     "e": "is"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "这个",
+     "p": "zhège",
+     "e": "this"
+    },
+    {
+     "t": "技术",
+     "p": "jìshù",
+     "e": "technology"
+    },
+    {
+     "t": "对我们来说",
+     "p": "duì wǒmen lái shuō",
+     "e": "for us"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "小菜一碟",
+     "p": "xiǎocài yì dié",
+     "e": "a small side dish = easy ✓"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 67.365,
+   "end": 71.267,
+   "en_audio": false
+  },
+  {
+   "i": 19,
+   "s": "雷总",
+   "zh": "我没时间听蛋糕。给我看。",
+   "py": "Wǒ méi shíjiān tīng dàngāo. Gěi wǒ kàn.",
+   "en": "I don't have time for cake. Show me.",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "没时间",
+     "p": "méi shíjiān",
+     "e": "have no time"
+    },
+    {
+     "t": "听",
+     "p": "tīng",
+     "e": "to listen to"
+    },
+    {
+     "t": "蛋糕",
+     "p": "dàngāo",
+     "e": "cake"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "给我看",
+     "p": "gěi wǒ kàn",
+     "e": "show me"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 71.355,
+   "end": 73.517,
+   "en_audio": false
+  },
+  {
+   "i": 20,
+   "s": "安守仁",
+   "zh": "好！灯，看看您的助理。",
+   "py": "Hǎo! Dēng, kànkan nín de zhùlǐ.",
+   "en": "Okay! Lantern, look at your assistant.",
+   "tokens": [
+    {
+     "t": "好",
+     "p": "hǎo",
+     "e": "okay"
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "灯",
+     "p": "Dēng",
+     "e": "Lantern"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "看看",
+     "p": "kànkan",
+     "e": "take a look at"
+    },
+    {
+     "t": "您的",
+     "p": "nín de",
+     "e": "your (polite)"
+    },
+    {
+     "t": "助理",
+     "p": "zhùlǐ",
+     "e": "assistant"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 73.545,
+   "end": 76.155,
+   "en_audio": false
+  },
+  {
+   "i": 21,
+   "s": "雷总",
+   "zh": "……这是什么意思？",
+   "py": "…Zhè shì shénme yìsi?",
+   "en": "…What does that mean?",
+   "tokens": [
+    {
+     "t": "……"
+    },
+    {
+     "t": "这",
+     "p": "zhè",
+     "e": "this"
+    },
+    {
+     "t": "是",
+     "p": "shì",
+     "e": "is"
+    },
+    {
+     "t": "什么",
+     "p": "shénme",
+     "e": "what"
+    },
+    {
+     "t": "意思",
+     "p": "yìsi",
+     "e": "meaning"
+    },
+    {
+     "t": "？"
+    }
+   ],
+   "start": 82.652,
+   "end": 83.992,
+   "en_audio": false
+  },
+  {
+   "i": 22,
+   "s": "安守仁",
+   "zh": "等一下……",
+   "py": "Děng yíxià…",
+   "en": "Wait for it…",
+   "tokens": [
+    {
+     "t": "等一下",
+     "p": "děng yíxià",
+     "e": "wait a moment"
+    },
+    {
+     "t": "……"
+    }
+   ],
+   "start": 84.012,
+   "end": 85.452,
+   "en_audio": false
+  },
+  {
+   "i": 23,
+   "s": "雷总",
+   "zh": "卧槽。",
+   "py": "Wòcào.",
+   "en": "Holy sh—.",
+   "tokens": [
+    {
+     "t": "卧槽",
+     "p": "wòcào",
+     "e": "holy sh— (rude)"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 93.365,
+   "end": 94.965,
+   "en_audio": false
+  },
+  {
+   "i": 24,
+   "s": "刘丝雨",
+   "zh": "家人们……他好像有兴趣了。",
+   "py": "Jiārénmen… tā hǎoxiàng yǒu xìngqù le.",
+   "en": "(whispering) Fam… I think he's interested.",
+   "tokens": [
+    {
+     "t": "家人们",
+     "p": "jiārénmen",
+     "e": "fam (hi everyone)"
+    },
+    {
+     "t": "……"
+    },
+    {
+     "t": "他",
+     "p": "tā",
+     "e": "he"
+    },
+    {
+     "t": "好像",
+     "p": "hǎoxiàng",
+     "e": "seems"
+    },
+    {
+     "t": "有兴趣了",
+     "p": "yǒu xìngqù le",
+     "e": "interested now"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 96.135,
+   "end": 98.641,
+   "en_audio": false
+  }
+ ]
+}

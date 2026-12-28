@@ -1,0 +1,106 @@
+{
+ "032c": {
+  "endpoint": "POST https://api.elevenlabs.io/v1/text-to-speech/TX3LPaxmHKxFdv7VOQHJ/with-timestamps?output_format=mp3_44100_128",
+  "voice": "Liam",
+  "request": {
+   "text": "[cheerful, cocky] 听懂了！",
+   "model_id": "eleven_v4",
+   "voice_settings": {
+    "stability": 0.5
+   }
+  },
+  "credits": "22",
+  "request_id": "NXo9EN9lSFXSzmkwItBT"
+ },
+ "033a": {
+  "endpoint": "POST https://api.elevenlabs.io/v1/text-to-speech/TX3LPaxmHKxFdv7VOQHJ/with-timestamps?output_format=mp3_44100_128",
+  "voice": "Liam",
+  "request": {
+   "text": "[upbeat] 好，我们开始吧。",
+   "model_id": "eleven_v4",
+   "voice_settings": {
+    "stability": 0.5
+   }
+  },
+  "credits": "17",
+  "request_id": "WEbC2aYtxYjETOJgwrZ8"
+ },
+ "037": {
+  "endpoint": "POST https://api.elevenlabs.io/v1/text-to-speech/TX3LPaxmHKxFdv7VOQHJ/with-timestamps?output_format=mp3_44100_128",
+  "voice": "Liam",
+  "request": {
+   "text": "[nervous] Ummm……雷总您好，我们是灯笼AI。[proud] 我们……需要头子！",
+   "model_id": "eleven_v4",
+   "voice_settings": {
+    "stability": 0.5
+   }
+  },
+  "credits": "46",
+  "request_id": "07ownWknlKRQW3eiUd4A"
+ },
+ "040": {
+  "endpoint": "POST https://api.elevenlabs.io/v1/text-to-speech/TX3LPaxmHKxFdv7VOQHJ/with-timestamps?output_format=mp3_44100_128",
+  "voice": "Liam",
+  "request": {
+   "text": "[eager] 头子！很多很多头子！[hopeful] 您可以当我们的头子吗？",
+   "model_id": "eleven_v4",
+   "voice_settings": {
+    "stability": 0.5
+   }
+  },
+  "credits": "39",
+  "request_id": "BYaLiFxjscANBwCvju29"
+ },
+ "041a": {
+  "endpoint": "POST https://api.elevenlabs.io/v1/text-to-speech/TX3LPaxmHKxFdv7VOQHJ/with-timestamps?output_format=mp3_44100_128",
+  "voice": "Liam",
+  "request": {
+   "text": "[relieved] 对对对！投资！[proud] 我们的技术……是一块蛋糕！",
+   "model_id": "eleven_v4",
+   "voice_settings": {
+    "stability": 0.5
+   }
+  },
+  "credits": "39",
+  "request_id": "SEecNpHAgKqxlEUVvqhb"
+ },
+ "043": {
+  "endpoint": "POST https://api.elevenlabs.io/v1/text-to-speech/TX3LPaxmHKxFdv7VOQHJ/with-timestamps?output_format=mp3_44100_128",
+  "voice": "Liam",
+  "request": {
+   "text": "[confident] 好！灯，看看您的助理。",
+   "model_id": "eleven_v4",
+   "voice_settings": {
+    "stability": 0.5
+   }
+  },
+  "credits": "23",
+  "request_id": "pjBQycT3bdANnH4WuerZ"
+ },
+ "044b": {
+  "endpoint": "POST https://api.elevenlabs.io/v1/text-to-speech/TX3LPaxmHKxFdv7VOQHJ/with-timestamps?output_format=mp3_44100_128",
+  "voice": "Liam",
+  "request": {
+   "text": "[calm, knowing] 等一下……",
+   "model_id": "eleven_v4",
+   "voice_settings": {
+    "stability": 0.5
+   }
+  },
+  "credits": "21",
+  "request_id": "BIb7dNMMTaVBHhbaWtqr"
+ },
+ "043_b": {
+  "endpoint": "POST https://api.elevenlabs.io/v1/text-to-speech/TX3LPaxmHKxFdv7VOQHJ/with-timestamps?output_format=mp3_44100_128",
+  "voice": "Liam",
+  "request": {
+   "text": "[confident] 好！灯——看看您的助理。",
+   "model_id": "eleven_v4",
+   "voice_settings": {
+    "stability": 0.5
+   }
+  },
+  "credits": "24",
+  "request_id": "ipB98fM4oxkGTCg3KZjQ"
+ }
+}

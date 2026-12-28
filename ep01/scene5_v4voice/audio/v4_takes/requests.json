@@ -1,0 +1,132 @@
+{
+ "063": {
+  "endpoint": "POST https://api.elevenlabs.io/v1/text-to-speech/TX3LPaxmHKxFdv7VOQHJ/with-timestamps?output_format=mp3_44100_128",
+  "voice": "Liam",
+  "request": {
+   "text": "[wincing, muttering] Calf kicks. [bitter] Goddamn calf kicks. [fed up] I hate the modern game.",
+   "model_id": "eleven_v4",
+   "voice_settings": {
+    "stability": 0.5
+   }
+  },
+  "credits": "94",
+  "request_id": "wTFr4SPhYD3opyUFwOZ9"
+ },
+ "065": {
+  "endpoint": "POST https://api.elevenlabs.io/v1/text-to-speech/TX3LPaxmHKxFdv7VOQHJ/with-timestamps?output_format=mp3_44100_128",
+  "voice": "Liam",
+  "request": {
+   "text": "[sharp, focused] 好！",
+   "model_id": "eleven_v4",
+   "voice_settings": {
+    "stability": 0.5
+   }
+  },
+  "credits": "19",
+  "request_id": "MI8ONfyC6m5Q5sg1FA26"
+ },
+ "071": {
+  "endpoint": "POST https://api.elevenlabs.io/v1/text-to-speech/TX3LPaxmHKxFdv7VOQHJ/with-timestamps?output_format=mp3_44100_128",
+  "voice": "Liam",
+  "request": {
+   "text": "[cocky, breezy] 不重要——",
+   "model_id": "eleven_v4",
+   "voice_settings": {
+    "stability": 0.5
+   }
+  },
+  "credits": "21",
+  "request_id": "EV2pWe2UL51QWHGIh2GF"
+ },
+ "073": {
+  "endpoint": "POST https://api.elevenlabs.io/v1/text-to-speech/TX3LPaxmHKxFdv7VOQHJ/with-timestamps?output_format=mp3_44100_128",
+  "voice": "Liam",
+  "request": {
+   "text": "[confused, hesitant] 抱……退？",
+   "model_id": "eleven_v4",
+   "voice_settings": {
+    "stability": 0.5
+   }
+  },
+  "credits": "26",
+  "request_id": "v3BnFsbJmy2tOIcGA9Ty"
+ },
+ "076": {
+  "endpoint": "POST https://api.elevenlabs.io/v1/text-to-speech/TX3LPaxmHKxFdv7VOQHJ/with-timestamps?output_format=mp3_44100_128",
+  "voice": "Liam",
+  "request": {
+   "text": "[shocked, indignant] You speak ENGLISH?!",
+   "model_id": "eleven_v4",
+   "voice_settings": {
+    "stability": 0.5
+   }
+  },
+  "credits": "40",
+  "request_id": "nMisfJ0bxvBOvMlHbQ2k"
+ },
+ "079": {
+  "endpoint": "POST https://api.elevenlabs.io/v1/text-to-speech/TX3LPaxmHKxFdv7VOQHJ/with-timestamps?output_format=mp3_44100_128",
+  "voice": "Liam",
+  "request": {
+   "text": "[triumphant, shouting] This one's called… the IOWA HARVEST!",
+   "model_id": "eleven_v4",
+   "voice_settings": {
+    "stability": 0.5
+   }
+  },
+  "credits": "59",
+  "request_id": "V5icD9RLA3Y1JSH9iTuj"
+ },
+ "085": {
+  "endpoint": "POST https://api.elevenlabs.io/v1/text-to-speech/TX3LPaxmHKxFdv7VOQHJ/with-timestamps?output_format=mp3_44100_128",
+  "voice": "Liam",
+  "request": {
+   "text": "[puzzled] 认识？你认识我？[delighted, friendly] 你好，我叫安守仁！",
+   "model_id": "eleven_v4",
+   "voice_settings": {
+    "stability": 0.5
+   }
+  },
+  "credits": "49",
+  "request_id": "g3JUXYAbSitTp1RAvewK"
+ },
+ "089": {
+  "endpoint": "POST https://api.elevenlabs.io/v1/text-to-speech/TX3LPaxmHKxFdv7VOQHJ/with-timestamps?output_format=mp3_44100_128",
+  "voice": "Liam",
+  "request": {
+   "text": "[startled] Oh! Sorry! [sheepish, out of breath] Back home we just TAP!",
+   "model_id": "eleven_v4",
+   "voice_settings": {
+    "stability": 0.5
+   }
+  },
+  "credits": "70",
+  "request_id": "fnUmbrQ3YOZXqdWNz93F"
+ },
+ "073_b": {
+  "endpoint": "POST https://api.elevenlabs.io/v1/text-to-speech/TX3LPaxmHKxFdv7VOQHJ/with-timestamps?output_format=mp3_44100_128",
+  "voice": "Liam",
+  "request": {
+   "text": "[confused] 抱……退？",
+   "model_id": "eleven_v4",
+   "voice_settings": {
+    "stability": 0.5
+   }
+  },
+  "credits": "16",
+  "request_id": "kdsKsFRaB6Q8niIFn67k"
+ },
+ "073_c": {
+  "endpoint": "POST https://api.elevenlabs.io/v1/text-to-speech/TX3LPaxmHKxFdv7VOQHJ/with-timestamps?output_format=mp3_44100_128",
+  "voice": "Liam",
+  "request": {
+   "text": "[confused] 抱……退。",
+   "model_id": "eleven_v4",
+   "voice_settings": {
+    "stability": 0.5
+   }
+  },
+  "credits": "16",
+  "request_id": "99uIwGkhkOxW9GlXQYh8"
+ }
+}
