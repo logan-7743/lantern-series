@@ -1,0 +1,639 @@
+{
+ "id": "ep03-scene3-bili",
+ "kind": "theater-video",
+ "title": "玉米地来的老外 · 第3集 · 第三场 (scene 3)",
+ "duration": 70.24,
+ "targets": [
+  "右",
+  "右边",
+  "坏了",
+  "左",
+  "流血",
+  "耳光",
+  "要害"
+ ],
+ "cues": [
+  {
+   "i": 0,
+   "s": "刘丝雨",
+   "zh": "守仁！！起来！你流血了！",
+   "py": "Shǒurén!! Qǐlái! Nǐ liúxuè le!",
+   "en": "Shouren!! Get up! You're bleeding!",
+   "tokens": [
+    {
+     "t": "守仁",
+     "p": "Shǒurén",
+     "e": "Shouren"
+    },
+    {
+     "t": "！！"
+    },
+    {
+     "t": "起来",
+     "p": "qǐlái",
+     "e": "get up"
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "you"
+    },
+    {
+     "t": "流血",
+     "p": "liúxuè",
+     "e": "bleed",
+     "target": true
+    },
+    {
+     "t": "了",
+     "p": "le",
+     "e": "(now)"
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 4.78,
+   "end": 7.609,
+   "en_audio": false
+  },
+  {
+   "i": 1,
+   "s": "安守仁",
+   "zh": "他扇我耳光。谁打架扇耳光？",
+   "py": "Tā shān wǒ ěrguāng. Shéi dǎjià shān ěrguāng?",
+   "en": "\"He SLAPPED me. Who SLAPS?\"",
+   "tokens": [
+    {
+     "t": "他",
+     "p": "tā",
+     "e": "he"
+    },
+    {
+     "t": "扇",
+     "p": "shān",
+     "e": "slap"
+    },
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "me"
+    },
+    {
+     "t": "耳光",
+     "p": "ěrguāng",
+     "e": "a slap in the face",
+     "target": true
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "谁",
+     "p": "shéi",
+     "e": "who"
+    },
+    {
+     "t": "打架",
+     "p": "dǎjià",
+     "e": "in a fight"
+    },
+    {
+     "t": "扇",
+     "p": "shān",
+     "e": "slap"
+    },
+    {
+     "t": "耳光",
+     "p": "ěrguāng",
+     "e": "a slap in the face",
+     "target": true
+    },
+    {
+     "t": "？"
+    }
+   ],
+   "start": 9.395,
+   "end": 11.673,
+   "en_audio": true
+  },
+  {
+   "i": 2,
+   "s": "胖哥",
+   "zh": "他是冠军。扇耳光的冠军。",
+   "py": "Tā shì guànjūn. Shān ěrguāng de guànjūn.",
+   "en": "He's a champion. Of slapping.",
+   "tokens": [
+    {
+     "t": "他",
+     "p": "tā",
+     "e": "he"
+    },
+    {
+     "t": "是",
+     "p": "shì",
+     "e": "is"
+    },
+    {
+     "t": "冠军",
+     "p": "guànjūn",
+     "e": "champion"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "扇",
+     "p": "shān",
+     "e": "slap"
+    },
+    {
+     "t": "耳光",
+     "p": "ěrguāng",
+     "e": "a slap in the face",
+     "target": true
+    },
+    {
+     "t": "的",
+     "p": "de",
+     "e": "(of)"
+    },
+    {
+     "t": "冠军",
+     "p": "guànjūn",
+     "e": "champion"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 12.355,
+   "end": 15.872,
+   "en_audio": false
+  },
+  {
+   "i": 3,
+   "s": "刘丝雨",
+   "zh": "右边！右边！",
+   "py": "Yòubian! Yòubian!",
+   "en": "Right side! RIGHT!",
+   "tokens": [
+    {
+     "t": "右边",
+     "p": "yòubian",
+     "e": "right side",
+     "target": true
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "右边",
+     "p": "yòubian",
+     "e": "right side",
+     "target": true
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 20.18,
+   "end": 21.78,
+   "en_audio": false
+  },
+  {
+   "i": 4,
+   "s": "安守仁",
+   "zh": "右……右是哪边？！",
+   "py": "Yòu… yòu shì nǎ biān?!",
+   "en": "Right… which one is right?!",
+   "tokens": [
+    {
+     "t": "右",
+     "p": "yòu",
+     "e": "right",
+     "target": true
+    },
+    {
+     "t": "……"
+    },
+    {
+     "t": "右",
+     "p": "yòu",
+     "e": "right",
+     "target": true
+    },
+    {
+     "t": "是",
+     "p": "shì",
+     "e": "is"
+    },
+    {
+     "t": "哪",
+     "p": "nǎ",
+     "e": "which"
+    },
+    {
+     "t": "边",
+     "p": "biān",
+     "e": "side"
+    },
+    {
+     "t": "？！"
+    }
+   ],
+   "start": 22.37,
+   "end": 25.023,
+   "en_audio": false
+  },
+  {
+   "i": 5,
+   "s": "刘丝雨",
+   "zh": "右边！是你另一边的右边！",
+   "py": "Yòubian! Shì nǐ lìng yì biān de yòubian!",
+   "en": "\"RIGHT! Your OTHER right!\"",
+   "tokens": [
+    {
+     "t": "右边",
+     "p": "yòubian",
+     "e": "right side",
+     "target": true
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "是",
+     "p": "shì",
+     "e": "it is"
+    },
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "your"
+    },
+    {
+     "t": "另",
+     "p": "lìng",
+     "e": "other"
+    },
+    {
+     "t": "一边",
+     "p": "yì biān",
+     "e": "side"
+    },
+    {
+     "t": "的",
+     "p": "de",
+     "e": "(of)"
+    },
+    {
+     "t": "右边",
+     "p": "yòubian",
+     "e": "right side",
+     "target": true
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 29.801,
+   "end": 31.452,
+   "en_audio": true
+  },
+  {
+   "i": 6,
+   "s": "刘丝雨",
+   "zh": "踢他下面！",
+   "py": "Tī tā xiàmiàn!",
+   "en": "Kick him down there!",
+   "tokens": [
+    {
+     "t": "踢",
+     "p": "tī",
+     "e": "kick"
+    },
+    {
+     "t": "他",
+     "p": "tā",
+     "e": "him"
+    },
+    {
+     "t": "下面",
+     "p": "xiàmiàn",
+     "e": "down below"
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 31.931,
+   "end": 33.009,
+   "en_audio": false
+  },
+  {
+   "i": 7,
+   "s": "安守仁",
+   "zh": "下面？现在不是吃面的时候！",
+   "py": "Xiàmiàn? Xiànzài bú shì chī miàn de shíhou!",
+   "en": "Noodles? This is NOT the time for noodles!",
+   "tokens": [
+    {
+     "t": "下面",
+     "p": "xiàmiàn",
+     "e": "(he hears: cook noodles)"
+    },
+    {
+     "t": "？"
+    },
+    {
+     "t": "现在",
+     "p": "xiànzài",
+     "e": "now"
+    },
+    {
+     "t": "不是",
+     "p": "bú shì",
+     "e": "is not"
+    },
+    {
+     "t": "吃",
+     "p": "chī",
+     "e": "eat"
+    },
+    {
+     "t": "面",
+     "p": "miàn",
+     "e": "noodles"
+    },
+    {
+     "t": "的",
+     "p": "de",
+     "e": "(for)"
+    },
+    {
+     "t": "时候",
+     "p": "shíhou",
+     "e": "time"
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 33.611,
+   "end": 36.559,
+   "en_audio": false
+  },
+  {
+   "i": 8,
+   "s": "刘丝雨",
+   "zh": "不是面！是要害！踢他的要害！",
+   "py": "Bú shì miàn! Shì yàohài! Tī tā de yàohài!",
+   "en": "Not noodles! His weak spot! Kick his weak spot!",
+   "tokens": [
+    {
+     "t": "不是",
+     "p": "bú shì",
+     "e": "not"
+    },
+    {
+     "t": "面",
+     "p": "miàn",
+     "e": "noodles"
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "是",
+     "p": "shì",
+     "e": "it is"
+    },
+    {
+     "t": "要害",
+     "p": "yàohài",
+     "e": "weak spot, vital point",
+     "target": true
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "踢",
+     "p": "tī",
+     "e": "kick"
+    },
+    {
+     "t": "他的",
+     "p": "tā de",
+     "e": "his"
+    },
+    {
+     "t": "要害",
+     "p": "yàohài",
+     "e": "weak spot, vital point",
+     "target": true
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 36.961,
+   "end": 40.284,
+   "en_audio": false
+  },
+  {
+   "i": 9,
+   "s": "大山",
+   "zh": "铁裆功。练了十年。",
+   "py": "Tiědānggōng. Liàn le shí nián.",
+   "en": "Iron Body kung fu, the below-the-belt kind. Ten years of training.",
+   "tokens": [
+    {
+     "t": "铁裆功",
+     "p": "tiědānggōng",
+     "e": "\"iron body\" kung fu, below the belt"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "练",
+     "p": "liàn",
+     "e": "train"
+    },
+    {
+     "t": "了",
+     "p": "le",
+     "e": "(for)"
+    },
+    {
+     "t": "十",
+     "p": "shí",
+     "e": "ten"
+    },
+    {
+     "t": "年",
+     "p": "nián",
+     "e": "years"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 46.565,
+   "end": 49.534,
+   "en_audio": false
+  },
+  {
+   "i": 10,
+   "s": "安守仁",
+   "zh": "……当然了。",
+   "py": "…Dāngrán le.",
+   "en": "\"…Of course you did.\"",
+   "tokens": [
+    {
+     "t": "……"
+    },
+    {
+     "t": "当然",
+     "p": "dāngrán",
+     "e": "of course"
+    },
+    {
+     "t": "了",
+     "p": "le",
+     "e": "(so it is)"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 50.515,
+   "end": 52.313,
+   "en_audio": true
+  },
+  {
+   "i": 11,
+   "s": "大山",
+   "zh": "老板要这个灯。",
+   "py": "Lǎobǎn yào zhège dēng.",
+   "en": "The boss wants this lamp.",
+   "tokens": [
+    {
+     "t": "老板",
+     "p": "lǎobǎn",
+     "e": "boss"
+    },
+    {
+     "t": "要",
+     "p": "yào",
+     "e": "wants"
+    },
+    {
+     "t": "这个",
+     "p": "zhège",
+     "e": "this"
+    },
+    {
+     "t": "灯",
+     "p": "dēng",
+     "e": "lamp"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 53.535,
+   "end": 55.49,
+   "en_audio": false
+  },
+  {
+   "i": 12,
+   "s": "大山",
+   "zh": "……坏了。",
+   "py": "…Huài le.",
+   "en": "…It broke.",
+   "tokens": [
+    {
+     "t": "……"
+    },
+    {
+     "t": "坏了",
+     "p": "huài le",
+     "e": "broken",
+     "target": true
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 61.728,
+   "end": 63.755,
+   "en_audio": false
+  },
+  {
+   "i": 13,
+   "s": "胖哥",
+   "zh": "老板不会放过我们的。",
+   "py": "Lǎobǎn bú huì fàngguò wǒmen de.",
+   "en": "The boss won't let us off for this.",
+   "tokens": [
+    {
+     "t": "老板",
+     "p": "lǎobǎn",
+     "e": "boss"
+    },
+    {
+     "t": "不会",
+     "p": "bú huì",
+     "e": "will not"
+    },
+    {
+     "t": "放过",
+     "p": "fàngguò",
+     "e": "let off, spare"
+    },
+    {
+     "t": "我们",
+     "p": "wǒmen",
+     "e": "us"
+    },
+    {
+     "t": "的",
+     "p": "de",
+     "e": "(for sure)"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 64.878,
+   "end": 66.731,
+   "en_audio": false
+  },
+  {
+   "i": 14,
+   "s": "刘丝雨",
+   "zh": "守——",
+   "py": "Shǒu—",
+   "en": "Shou—",
+   "tokens": [
+    {
+     "t": "守",
+     "p": "Shǒu",
+     "e": "Shou(ren)"
+    },
+    {
+     "t": "——"
+    }
+   ],
+   "start": 67.298,
+   "end": 67.638,
+   "en_audio": false
+  }
+ ]
+}
