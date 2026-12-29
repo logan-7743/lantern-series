@@ -1,0 +1,286 @@
+{
+ "english": {
+  "063": {
+   "file": "063.wav",
+   "dur": 5.41,
+   "level": -21.6,
+   "voiced": 283,
+   "f0": 114,
+   "lo": 86,
+   "hi": 136,
+   "range_st": 7.8,
+   "speech_s": 4.19,
+   "rate": 2.86,
+   "centroid": 543,
+   "tilt": -13.5
+  },
+  "076": {
+   "file": "076.wav",
+   "dur": 1.82,
+   "level": -18.6,
+   "voiced": 73,
+   "f0": 200,
+   "lo": 144,
+   "hi": 305,
+   "range_st": 13.0,
+   "speech_s": 1.21,
+   "rate": 3.31,
+   "centroid": 444,
+   "tilt": -12.9
+  },
+  "079": {
+   "file": "079.wav",
+   "dur": 3.18,
+   "level": -20.5,
+   "voiced": 186,
+   "f0": 198,
+   "lo": 145,
+   "hi": 222,
+   "range_st": 7.4,
+   "speech_s": 2.47,
+   "rate": 3.64,
+   "centroid": 780,
+   "tilt": -15.1
+  },
+  "089": {
+   "file": "089.wav",
+   "dur": 3.65,
+   "level": -20.3,
+   "voiced": 179,
+   "f0": 144,
+   "lo": 112,
+   "hi": 186,
+   "range_st": 8.8,
+   "speech_s": 2.47,
+   "rate": 3.24,
+   "centroid": 538,
+   "tilt": -18.2
+  }
+ },
+ "english_pitch_hz": 160,
+ "english_rate": 3.26,
+ "lines": {
+  "065 v1": {
+   "dur": 0.46,
+   "f0": 104,
+   "st_from_english": -7.4,
+   "range_st": 9.5,
+   "rate": 3.03,
+   "tilt": -23.5,
+   "centroid": 670,
+   "timbre_to_english": 10.21
+  },
+  "065 B": {
+   "dur": 0.47,
+   "f0": 118,
+   "st_from_english": -5.2,
+   "range_st": 4.5,
+   "rate": 3.12,
+   "tilt": -24.7,
+   "centroid": 646,
+   "timbre_to_english": 10.3
+  },
+  "065 C": {
+   "dur": 0.59,
+   "f0": 144,
+   "st_from_english": -1.8,
+   "range_st": 13.6,
+   "rate": 2.33,
+   "tilt": -21.4,
+   "centroid": 538,
+   "timbre_to_english": 9.49
+  },
+  "065 A": {
+   "dur": 0.48,
+   "f0": 105,
+   "st_from_english": -7.3,
+   "range_st": 9.5,
+   "rate": 2.94,
+   "tilt": -23.8,
+   "centroid": 658,
+   "timbre_to_english": 10.31
+  },
+  "071 v1": {
+   "dur": 0.6,
+   "f0": 126,
+   "st_from_english": -4.1,
+   "range_st": 12.1,
+   "rate": 6.98,
+   "tilt": -25.7,
+   "centroid": 253,
+   "timbre_to_english": 4.79
+  },
+  "071 B": {
+   "dur": 0.73,
+   "f0": 134,
+   "st_from_english": -3.0,
+   "range_st": 12.5,
+   "rate": 5.36,
+   "tilt": -24.5,
+   "centroid": 298,
+   "timbre_to_english": 6.36
+  },
+  "071 C": {
+   "dur": 0.72,
+   "f0": 121,
+   "st_from_english": -4.8,
+   "range_st": 14.7,
+   "rate": 5.45,
+   "tilt": -25.4,
+   "centroid": 302,
+   "timbre_to_english": 4.41
+  },
+  "071 A": {
+   "dur": 0.63,
+   "f0": 126,
+   "st_from_english": -4.1,
+   "range_st": 12.1,
+   "rate": 6.67,
+   "tilt": -26.5,
+   "centroid": 249,
+   "timbre_to_english": 4.71
+  },
+  "073 v1": {
+   "dur": 1.59,
+   "f0": 110,
+   "st_from_english": -6.5,
+   "range_st": 15.9,
+   "rate": 3.7,
+   "tilt": -19.8,
+   "centroid": 450,
+   "timbre_to_english": 4.65
+  },
+  "073 B": {
+   "dur": 1.35,
+   "f0": 119,
+   "st_from_english": -5.1,
+   "range_st": 11.4,
+   "rate": 2.94,
+   "tilt": -17.0,
+   "centroid": 562,
+   "timbre_to_english": 5.27
+  },
+  "073 C": {
+   "dur": 1.16,
+   "f0": 151,
+   "st_from_english": -1.0,
+   "range_st": 10.9,
+   "rate": 5.0,
+   "tilt": -19.5,
+   "centroid": 649,
+   "timbre_to_english": 5.21
+  },
+  "073 A": {
+   "dur": 1.71,
+   "f0": 109,
+   "st_from_english": -6.6,
+   "range_st": 16.9,
+   "rate": 3.57,
+   "tilt": -20.1,
+   "centroid": 450,
+   "timbre_to_english": 4.64
+  },
+  "085 v1": {
+   "dur": 3.94,
+   "f0": 119,
+   "st_from_english": -5.1,
+   "range_st": 12.7,
+   "rate": 4.89,
+   "tilt": -17.2,
+   "centroid": 390,
+   "timbre_to_english": 4.46
+  },
+  "085 B": {
+   "dur": 4.14,
+   "f0": 125,
+   "st_from_english": -4.2,
+   "range_st": 11.2,
+   "rate": 4.39,
+   "tilt": -18.0,
+   "centroid": 334,
+   "timbre_to_english": 4.78
+  },
+  "085 C": {
+   "dur": 4.42,
+   "f0": 128,
+   "st_from_english": -3.8,
+   "range_st": 12.7,
+   "rate": 3.94,
+   "tilt": -18.8,
+   "centroid": 356,
+   "timbre_to_english": 4.39
+  },
+  "085 A": {
+   "dur": 4.27,
+   "f0": 122,
+   "st_from_english": -4.7,
+   "range_st": 12.8,
+   "rate": 4.56,
+   "tilt": -17.0,
+   "centroid": 393,
+   "timbre_to_english": 4.47
+  },
+  "085 C2": {
+   "dur": 4.26,
+   "f0": 127,
+   "st_from_english": -4.0,
+   "range_st": 16.4,
+   "rate": 5.42,
+   "tilt": -17.1,
+   "centroid": 387,
+   "timbre_to_english": 4.04
+  },
+  "085 D": {
+   "dur": 3.15,
+   "f0": 198,
+   "st_from_english": 3.7,
+   "range_st": 15.9,
+   "rate": 6.67,
+   "tilt": -12.7,
+   "centroid": 716,
+   "timbre_to_english": 7.06
+  }
+ },
+ "sets": {
+  "v1": {
+   "en_within": 6.12,
+   "zh_within": 5.8,
+   "en_x_zh": 6.03,
+   "group_means": 4.15,
+   "zh_pitch_hz": 114,
+   "pitch_gap_st": -5.8,
+   "rate_085": 4.89,
+   "tilt_gap_db": -6.6
+  },
+  "A": {
+   "en_within": 6.12,
+   "zh_within": 5.61,
+   "en_x_zh": 6.03,
+   "group_means": 4.3,
+   "zh_pitch_hz": 115,
+   "pitch_gap_st": -5.7,
+   "rate_085": 4.56,
+   "tilt_gap_db": -6.9
+  },
+  "B": {
+   "en_within": 6.12,
+   "zh_within": 5.07,
+   "en_x_zh": 6.68,
+   "group_means": 5.27,
+   "zh_pitch_hz": 124,
+   "pitch_gap_st": -4.4,
+   "rate_085": 4.39,
+   "tilt_gap_db": -6.1
+  },
+  "C": {
+   "en_within": 6.12,
+   "zh_within": 5.9,
+   "en_x_zh": 5.87,
+   "group_means": 3.56,
+   "zh_pitch_hz": 135,
+   "pitch_gap_st": -2.8,
+   "rate_085": 3.94,
+   "tilt_gap_db": -6.3
+  }
+ }
+}

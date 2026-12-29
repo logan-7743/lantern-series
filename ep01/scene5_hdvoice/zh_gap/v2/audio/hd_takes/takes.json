@@ -1,0 +1,350 @@
+{
+ "063_f": {
+  "voice": "en-US-Brian:DragonHDLatestNeural",
+  "params": null,
+  "segs": [
+   {
+    "text": "[defeated] Calf kicks. [annoyed] Goddamn calf kicks. [defeated] I hate the modern game.",
+    "lang": "en-US"
+   }
+  ],
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"en-US\"><voice name=\"en-US-Brian:DragonHDLatestNeural\"><lang xml:lang=\"en-US\">[defeated] Calf kicks. [annoyed] Goddamn calf kicks. [defeated] I hate the modern game.</lang></voice></speak>",
+  "dur": 5.45,
+  "words": [
+   [
+    0.032,
+    0.45,
+    "[defeated] Calf"
+   ],
+   [
+    0.572,
+    0.52,
+    "kicks"
+   ],
+   [
+    1.199,
+    0.66,
+    "[annoyed] Goddamn"
+   ],
+   [
+    1.859,
+    0.53,
+    "calf"
+   ],
+   [
+    2.389,
+    0.54,
+    "kicks"
+   ],
+   [
+    3.151,
+    0.16,
+    "[defeated] I"
+   ],
+   [
+    3.311,
+    0.56,
+    "hate"
+   ],
+   [
+    3.871,
+    0.37,
+    "the"
+   ],
+   [
+    4.241,
+    0.52,
+    "modern"
+   ],
+   [
+    4.761,
+    0.47,
+    "game"
+   ]
+  ],
+  "chars": 87,
+  "at": "2026-12-28T22:22:12.499Z"
+ },
+ "076_b": {
+  "voice": "en-US-Brian:DragonHDLatestNeural",
+  "params": null,
+  "segs": [
+   {
+    "text": "[surprised] You speak ENGLISH?!",
+    "lang": "en-US"
+   }
+  ],
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"en-US\"><voice name=\"en-US-Brian:DragonHDLatestNeural\"><lang xml:lang=\"en-US\">[surprised] You speak ENGLISH?!</lang></voice></speak>",
+  "dur": 1.85,
+  "words": [
+   [
+    0.022,
+    0.19,
+    "[surprised] You"
+   ],
+   [
+    0.212,
+    0.51,
+    "speak"
+   ],
+   [
+    1.072,
+    0.62,
+    "ENGLISH"
+   ]
+  ],
+  "chars": 31,
+  "at": "2026-12-28T22:18:02.130Z"
+ },
+ "079_e": {
+  "voice": "en-US-Brian:DragonHDLatestNeural",
+  "params": "temperature=0.5",
+  "segs": [
+   {
+    "text": "[shouting] This one's called… the IOWA HARVEST!",
+    "lang": "en-US"
+   }
+  ],
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"en-US\"><voice name=\"en-US-Brian:DragonHDLatestNeural\" parameters=\"temperature=0.5\"><lang xml:lang=\"en-US\">[shouting] This one's called… the IOWA HARVEST!</lang></voice></speak>",
+  "dur": 3.7,
+  "words": [
+   [
+    0.022,
+    0.17,
+    "[shouting] This"
+   ],
+   [
+    0.192,
+    0.23,
+    "one's"
+   ],
+   [
+    0.422,
+    0.49,
+    "called"
+   ],
+   [
+    1.892,
+    0.14,
+    "the"
+   ],
+   [
+    2.112,
+    0.64,
+    "IOWA"
+   ],
+   [
+    2.752,
+    0.9,
+    "HARVEST"
+   ]
+  ],
+  "chars": 47,
+  "at": "2026-12-28T22:22:52.560Z"
+ },
+ "089_b": {
+  "voice": "en-US-Brian:DragonHDLatestNeural",
+  "params": null,
+  "segs": [
+   {
+    "text": "[shocked] Oh! Sorry! [remorseful] Back home we just TAP!",
+    "lang": "en-US"
+   }
+  ],
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"en-US\"><voice name=\"en-US-Brian:DragonHDLatestNeural\"><lang xml:lang=\"en-US\">[shocked] Oh! Sorry! [remorseful] Back home we just TAP!</lang></voice></speak>",
+  "dur": 3.7,
+  "words": [
+   [
+    0.032,
+    0.34,
+    "[shocked] Oh"
+   ],
+   [
+    0.742,
+    0.59,
+    "Sorry"
+   ],
+   [
+    1.455,
+    0.21,
+    "[remorseful] Back"
+   ],
+   [
+    1.665,
+    0.43,
+    "home"
+   ],
+   [
+    2.375,
+    0.16,
+    "we"
+   ],
+   [
+    2.535,
+    0.38,
+    "just"
+   ],
+   [
+    2.915,
+    0.55,
+    "TAP"
+   ]
+  ],
+  "chars": 56,
+  "at": "2026-12-28T22:18:37.638Z"
+ },
+ "c65_excited": {
+  "voice": "en-US-Brian:DragonHDLatestNeural",
+  "params": null,
+  "segs": [
+   {
+    "text": "[excited] 好！",
+    "lang": "zh-CN"
+   }
+  ],
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"en-US\"><voice name=\"en-US-Brian:DragonHDLatestNeural\"><lang xml:lang=\"zh-CN\">[excited] 好！</lang></voice></speak>",
+  "dur": 0.65,
+  "words": [
+   [
+    0.032,
+    0.45,
+    "[excited] 好"
+   ]
+  ],
+  "chars": 12,
+  "at": "2026-12-28T23:59:51.368Z"
+ },
+ "c71_nolang": {
+  "voice": "en-US-Brian:DragonHDLatestNeural",
+  "params": null,
+  "segs": [
+   {
+    "text": "[confident] 不重要——"
+   }
+  ],
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"en-US\"><voice name=\"en-US-Brian:DragonHDLatestNeural\">[confident] 不重要——</voice></speak>",
+  "dur": 0.75,
+  "words": [
+   [
+    0.022,
+    0.11,
+    "[confident] 不"
+   ],
+   [
+    0.132,
+    0.45,
+    "重要"
+   ]
+  ],
+  "chars": 17,
+  "at": "2026-12-29T00:00:12.825Z"
+ },
+ "c73_doubt": {
+  "voice": "en-US-Brian:DragonHDLatestNeural",
+  "params": "temperature=1.0",
+  "segs": [
+   {
+    "text": "[doubtful] 抱|450|退。",
+    "lang": "zh-CN"
+   }
+  ],
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"en-US\"><voice name=\"en-US-Brian:DragonHDLatestNeural\" parameters=\"temperature=1.0\"><lang xml:lang=\"zh-CN\">[doubtful] 抱<break time=\"450ms\"/>退。</lang></voice></speak>",
+  "dur": 2.25,
+  "words": [
+   [
+    0.032,
+    0.25,
+    "[doubtful] 抱"
+   ],
+   [
+    1.796,
+    0.26,
+    "退"
+   ]
+  ],
+  "chars": 19,
+  "at": "2026-12-29T00:00:26.543Z"
+ },
+ "c85_nolang": {
+  "voice": "en-US-Brian:DragonHDLatestNeural",
+  "params": null,
+  "segs": [
+   {
+    "text": "[confused] 认识？你认识我？ [excited] 你好，我叫安守仁！"
+   }
+  ],
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"en-US\"><voice name=\"en-US-Brian:DragonHDLatestNeural\">[confused] 认识？你认识我？ [excited] 你好，我叫安守仁！</voice></speak>",
+  "dur": 4.85,
+  "words": [
+   [
+    0.062,
+    0.6,
+    "[confused] 认识"
+   ],
+   [
+    1.512,
+    0.18,
+    "你"
+   ],
+   [
+    1.692,
+    0.31,
+    "认识"
+   ],
+   [
+    2.002,
+    0.42,
+    "我"
+   ],
+   [
+    2.459,
+    0.6,
+    "[excited] 你好"
+   ],
+   [
+    3.269,
+    0.12,
+    "我"
+   ],
+   [
+    3.389,
+    0.36,
+    "叫"
+   ],
+   [
+    3.789,
+    0.81,
+    "安守仁"
+   ]
+  ],
+  "chars": 39,
+  "at": "2026-12-29T00:00:48.010Z"
+ },
+ "c73_doubt_t": {
+  "voice": "en-US-Brian:DragonHDLatestNeural",
+  "params": "temperature=1.0",
+  "segs": [
+   {
+    "text": "[doubtful] 抱|450|退。",
+    "lang": "zh-CN"
+   }
+  ],
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"en-US\"><voice name=\"en-US-Brian:DragonHDLatestNeural\" parameters=\"temperature=1.0\"><lang xml:lang=\"zh-CN\">[doubtful] 抱<break time=\"450ms\"/>退。</lang></voice></speak>",
+  "dur": 1.5,
+  "words": [
+   [
+    0.032,
+    0.25,
+    "[doubtful] 抱"
+   ],
+   [
+    1.0459999999999998,
+    0.26,
+    "退"
+   ]
+  ],
+  "chars": 19,
+  "at": "2026-12-29T00:00:26.543Z",
+  "edit": "c73_doubt with 0.60-1.35 s of the pause removed (silence and one faint mouth noise at 0.9-1.05 s, -44 dBFS); no speech touched"
+ }
+}

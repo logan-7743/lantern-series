@@ -1,0 +1,580 @@
+{
+ "c65_shout": {
+  "voice": "en-US-Brian:DragonHDLatestNeural",
+  "params": null,
+  "segs": [
+   {
+    "text": "[shouting] 好！",
+    "lang": "zh-CN"
+   }
+  ],
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"en-US\"><voice name=\"en-US-Brian:DragonHDLatestNeural\"><lang xml:lang=\"zh-CN\">[shouting] 好！</lang></voice></speak>",
+  "dur": 0.85,
+  "words": [
+   [
+    0.042,
+    0.27,
+    "[shouting] 好"
+   ]
+  ],
+  "chars": 13,
+  "at": "2026-12-28T23:59:47.042Z"
+ },
+ "c65_excited": {
+  "voice": "en-US-Brian:DragonHDLatestNeural",
+  "params": null,
+  "segs": [
+   {
+    "text": "[excited] 好！",
+    "lang": "zh-CN"
+   }
+  ],
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"en-US\"><voice name=\"en-US-Brian:DragonHDLatestNeural\"><lang xml:lang=\"zh-CN\">[excited] 好！</lang></voice></speak>",
+  "dur": 0.65,
+  "words": [
+   [
+    0.032,
+    0.45,
+    "[excited] 好"
+   ]
+  ],
+  "chars": 12,
+  "at": "2026-12-28T23:59:51.368Z"
+ },
+ "c65_excited_hot": {
+  "voice": "en-US-Brian:DragonHDLatestNeural",
+  "params": "temperature=1.0",
+  "segs": [
+   {
+    "text": "[excited] 好！",
+    "lang": "zh-CN"
+   }
+  ],
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"en-US\"><voice name=\"en-US-Brian:DragonHDLatestNeural\" parameters=\"temperature=1.0\"><lang xml:lang=\"zh-CN\">[excited] 好！</lang></voice></speak>",
+  "dur": 1.15,
+  "words": [
+   [
+    0.032,
+    0.37,
+    "[excited] 好"
+   ]
+  ],
+  "chars": 12,
+  "at": "2026-12-28T23:59:55.705Z"
+ },
+ "c65_nolang": {
+  "voice": "en-US-Brian:DragonHDLatestNeural",
+  "params": null,
+  "segs": [
+   {
+    "text": "[determined] 好！"
+   }
+  ],
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"en-US\"><voice name=\"en-US-Brian:DragonHDLatestNeural\">[determined] 好！</voice></speak>",
+  "dur": 0.65,
+  "words": [
+   [
+    0.042,
+    0.52,
+    "[determined] 好"
+   ]
+  ],
+  "chars": 15,
+  "at": "2026-12-28T23:59:59.922Z"
+ },
+ "c71_excited": {
+  "voice": "en-US-Brian:DragonHDLatestNeural",
+  "params": null,
+  "segs": [
+   {
+    "text": "[excited] 不重要——",
+    "lang": "zh-CN"
+   }
+  ],
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"en-US\"><voice name=\"en-US-Brian:DragonHDLatestNeural\"><lang xml:lang=\"zh-CN\">[excited] 不重要——</lang></voice></speak>",
+  "dur": 0.65,
+  "words": [
+   [
+    0.032,
+    0.08,
+    "[excited] 不"
+   ],
+   [
+    0.112,
+    0.38,
+    "重要"
+   ]
+  ],
+  "chars": 15,
+  "at": "2026-12-29T00:00:04.354Z"
+ },
+ "c71_conf_hot": {
+  "voice": "en-US-Brian:DragonHDLatestNeural",
+  "params": "temperature=1.0",
+  "segs": [
+   {
+    "text": "[confident] 不重要——",
+    "lang": "zh-CN"
+   }
+  ],
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"en-US\"><voice name=\"en-US-Brian:DragonHDLatestNeural\" parameters=\"temperature=1.0\"><lang xml:lang=\"zh-CN\">[confident] 不重要——</lang></voice></speak>",
+  "dur": 0.65,
+  "words": [
+   [
+    0.032,
+    0.07,
+    "[confident] 不"
+   ],
+   [
+    0.102,
+    0.38,
+    "重要"
+   ]
+  ],
+  "chars": 17,
+  "at": "2026-12-29T00:00:08.575Z"
+ },
+ "c71_nolang": {
+  "voice": "en-US-Brian:DragonHDLatestNeural",
+  "params": null,
+  "segs": [
+   {
+    "text": "[confident] 不重要——"
+   }
+  ],
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"en-US\"><voice name=\"en-US-Brian:DragonHDLatestNeural\">[confident] 不重要——</voice></speak>",
+  "dur": 0.75,
+  "words": [
+   [
+    0.022,
+    0.11,
+    "[confident] 不"
+   ],
+   [
+    0.132,
+    0.45,
+    "重要"
+   ]
+  ],
+  "chars": 17,
+  "at": "2026-12-29T00:00:12.825Z"
+ },
+ "c73_conf_hot": {
+  "voice": "en-US-Brian:DragonHDLatestNeural",
+  "params": "temperature=1.0",
+  "segs": [
+   {
+    "text": "[confused] 抱|450|退。",
+    "lang": "zh-CN"
+   }
+  ],
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"en-US\"><voice name=\"en-US-Brian:DragonHDLatestNeural\" parameters=\"temperature=1.0\"><lang xml:lang=\"zh-CN\">[confused] 抱<break time=\"450ms\"/>退。</lang></voice></speak>",
+  "dur": 2.25,
+  "words": [
+   [
+    0.022,
+    0.27,
+    "[confused] 抱"
+   ],
+   [
+    1.686,
+    0.32,
+    "退"
+   ]
+  ],
+  "chars": 19,
+  "at": "2026-12-29T00:00:17.375Z"
+ },
+ "c73_nolang": {
+  "voice": "en-US-Brian:DragonHDLatestNeural",
+  "params": null,
+  "segs": [
+   {
+    "text": "[confused] 抱|450|退。"
+   }
+  ],
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"en-US\"><voice name=\"en-US-Brian:DragonHDLatestNeural\">[confused] 抱<break time=\"450ms\"/>退。</voice></speak>",
+  "dur": 2.15,
+  "words": [
+   [
+    0.032,
+    0.43,
+    "[confused] 抱"
+   ],
+   [
+    1.606,
+    0.36,
+    "退"
+   ]
+  ],
+  "chars": 19,
+  "at": "2026-12-29T00:00:22.032Z"
+ },
+ "c73_doubt": {
+  "voice": "en-US-Brian:DragonHDLatestNeural",
+  "params": "temperature=1.0",
+  "segs": [
+   {
+    "text": "[doubtful] 抱|450|退。",
+    "lang": "zh-CN"
+   }
+  ],
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"en-US\"><voice name=\"en-US-Brian:DragonHDLatestNeural\" parameters=\"temperature=1.0\"><lang xml:lang=\"zh-CN\">[doubtful] 抱<break time=\"450ms\"/>退。</lang></voice></speak>",
+  "dur": 2.25,
+  "words": [
+   [
+    0.032,
+    0.25,
+    "[doubtful] 抱"
+   ],
+   [
+    1.796,
+    0.26,
+    "退"
+   ]
+  ],
+  "chars": 19,
+  "at": "2026-12-29T00:00:26.543Z"
+ },
+ "c85_split": {
+  "voice": "en-US-Brian:DragonHDLatestNeural",
+  "params": null,
+  "segs": [
+   {
+    "text": "[confused] 认识？ [confused] 你认识我？ [excited] 你好！ [excited] 我叫安守仁！",
+    "lang": "zh-CN"
+   }
+  ],
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"en-US\"><voice name=\"en-US-Brian:DragonHDLatestNeural\"><lang xml:lang=\"zh-CN\">[confused] 认识？ [confused] 你认识我？ [excited] 你好！ [excited] 我叫安守仁！</lang></voice></speak>",
+  "dur": 4.4,
+  "words": [
+   [
+    0.042,
+    0.54,
+    "[confused] 认识"
+   ],
+   [
+    1.222,
+    0.16,
+    "[confused] 你"
+   ],
+   [
+    1.382,
+    0.28,
+    "认识"
+   ],
+   [
+    1.662,
+    0.48,
+    "我"
+   ],
+   [
+    2.203,
+    0.43,
+    "[excited] 你好"
+   ],
+   [
+    3.073,
+    0.13,
+    "[excited] 我"
+   ],
+   [
+    3.203,
+    0.28,
+    "叫"
+   ],
+   [
+    3.483,
+    0.68,
+    "安守仁"
+   ]
+  ],
+  "chars": 62,
+  "at": "2026-12-29T00:00:31.681Z"
+ },
+ "c85_split_hot": {
+  "voice": "en-US-Brian:DragonHDLatestNeural",
+  "params": "temperature=1.0",
+  "segs": [
+   {
+    "text": "[confused] 认识？ [confused] 你认识我？ [excited] 你好！ [excited] 我叫安守仁！",
+    "lang": "zh-CN"
+   }
+  ],
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"en-US\"><voice name=\"en-US-Brian:DragonHDLatestNeural\" parameters=\"temperature=1.0\"><lang xml:lang=\"zh-CN\">[confused] 认识？ [confused] 你认识我？ [excited] 你好！ [excited] 我叫安守仁！</lang></voice></speak>",
+  "dur": 4.05,
+  "words": [
+   [
+    0.052,
+    0.47,
+    "[confused] 认识"
+   ],
+   [
+    1.232,
+    0.1,
+    "[confused] 你"
+   ],
+   [
+    1.392,
+    0.3,
+    "认识"
+   ],
+   [
+    1.692,
+    0.4,
+    "我"
+   ],
+   [
+    2.118,
+    0.41,
+    "[excited] 你好"
+   ],
+   [
+    2.868,
+    0.11,
+    "[excited] 我"
+   ],
+   [
+    2.978,
+    0.24,
+    "叫"
+   ],
+   [
+    3.218,
+    0.63,
+    "安守仁"
+   ]
+  ],
+  "chars": 62,
+  "at": "2026-12-29T00:00:36.966Z"
+ },
+ "c85_split_happy": {
+  "voice": "en-US-Brian:DragonHDLatestNeural",
+  "params": "temperature=1.0",
+  "segs": [
+   {
+    "text": "[surprised] 认识？ [surprised] 你认识我？|300| [happy] 你好，我叫安守仁！",
+    "lang": "zh-CN"
+   }
+  ],
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"en-US\"><voice name=\"en-US-Brian:DragonHDLatestNeural\" parameters=\"temperature=1.0\"><lang xml:lang=\"zh-CN\">[surprised] 认识？ [surprised] 你认识我？<break time=\"300ms\"/> [happy] 你好，我叫安守仁！</lang></voice></speak>",
+  "dur": 4.35,
+  "words": [
+   [
+    0.022,
+    0.46,
+    "[surprised] 认识"
+   ],
+   [
+    1.032,
+    0.18,
+    "[surprised] 你"
+   ],
+   [
+    1.212,
+    0.26,
+    "认识"
+   ],
+   [
+    1.472,
+    0.33,
+    "我"
+   ],
+   [
+    2.475,
+    0.46,
+    "[happy] 你好"
+   ],
+   [
+    3.285,
+    0.08,
+    "我"
+   ],
+   [
+    3.365,
+    0.2,
+    "叫"
+   ],
+   [
+    3.565,
+    0.58,
+    "安守仁"
+   ]
+  ],
+  "chars": 56,
+  "at": "2026-12-29T00:00:42.581Z"
+ },
+ "c85_nolang": {
+  "voice": "en-US-Brian:DragonHDLatestNeural",
+  "params": null,
+  "segs": [
+   {
+    "text": "[confused] 认识？你认识我？ [excited] 你好，我叫安守仁！"
+   }
+  ],
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"en-US\"><voice name=\"en-US-Brian:DragonHDLatestNeural\">[confused] 认识？你认识我？ [excited] 你好，我叫安守仁！</voice></speak>",
+  "dur": 4.85,
+  "words": [
+   [
+    0.062,
+    0.6,
+    "[confused] 认识"
+   ],
+   [
+    1.512,
+    0.18,
+    "你"
+   ],
+   [
+    1.692,
+    0.31,
+    "认识"
+   ],
+   [
+    2.002,
+    0.42,
+    "我"
+   ],
+   [
+    2.459,
+    0.6,
+    "[excited] 你好"
+   ],
+   [
+    3.269,
+    0.12,
+    "我"
+   ],
+   [
+    3.389,
+    0.36,
+    "叫"
+   ],
+   [
+    3.789,
+    0.81,
+    "安守仁"
+   ]
+  ],
+  "chars": 39,
+  "at": "2026-12-29T00:00:48.010Z"
+ },
+ "c85_hot": {
+  "voice": "en-US-Brian:DragonHDLatestNeural",
+  "params": "temperature=1.0",
+  "segs": [
+   {
+    "text": "[confused] 认识？你认识我？ [excited] 你好，我叫安守仁！",
+    "lang": "zh-CN"
+   }
+  ],
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"en-US\"><voice name=\"en-US-Brian:DragonHDLatestNeural\" parameters=\"temperature=1.0\"><lang xml:lang=\"zh-CN\">[confused] 认识？你认识我？ [excited] 你好，我叫安守仁！</lang></voice></speak>",
+  "dur": 4.25,
+  "words": [
+   [
+    0.062,
+    0.66,
+    "[confused] 认识"
+   ],
+   [
+    1.232,
+    0.15,
+    "你"
+   ],
+   [
+    1.382,
+    0.38,
+    "认识"
+   ],
+   [
+    1.762,
+    0.45,
+    "我"
+   ],
+   [
+    2.288,
+    0.39,
+    "[excited] 你好"
+   ],
+   [
+    3.108,
+    0.11,
+    "我"
+   ],
+   [
+    3.218,
+    0.28,
+    "叫"
+   ],
+   [
+    3.498,
+    0.56,
+    "安守仁"
+   ]
+  ],
+  "chars": 39,
+  "at": "2026-12-29T00:00:52.983Z"
+ },
+ "d85_yunxi_flash": {
+  "voice": "zh-CN-Yunxi:DragonHDFlashLatestNeural",
+  "params": null,
+  "segs": [
+   {
+    "text": "认识？你认识我？",
+    "lang": "zh-CN",
+    "style": "chat"
+   },
+   {
+    "text": "你好，我叫安守仁！",
+    "lang": "zh-CN",
+    "style": "cheerful"
+   }
+  ],
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"en-US\"><voice name=\"zh-CN-Yunxi:DragonHDFlashLatestNeural\"><mstts:express-as style=\"chat\"><lang xml:lang=\"zh-CN\">认识？你认识我？</lang></mstts:express-as> <mstts:express-as style=\"cheerful\"><lang xml:lang=\"zh-CN\">你好，我叫安守仁！</lang></mstts:express-as></voice></speak>",
+  "dur": 3.25,
+  "words": [
+   [
+    0.132,
+    0.42,
+    "认识"
+   ],
+   [
+    1.022,
+    0.08,
+    "你"
+   ],
+   [
+    1.102,
+    0.19,
+    "认识"
+   ],
+   [
+    1.292,
+    0.28,
+    "我"
+   ],
+   [
+    1.686,
+    0.32,
+    "你好"
+   ],
+   [
+    2.006,
+    0.41,
+    "我"
+   ],
+   [
+    2.416,
+    0.18,
+    "叫"
+   ],
+   [
+    2.596,
+    0.44,
+    "安守仁"
+   ]
+  ],
+  "chars": 17,
+  "at": "2026-12-29T00:00:58.148Z"
+ }
+}

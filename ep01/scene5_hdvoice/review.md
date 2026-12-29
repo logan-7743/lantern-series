@@ -163,3 +163,7 @@ In `ab_logan_lines.mp3` the three versions of each line run in the order current
 ## How to rebuild
 
 `scripts/hd_lines.json` holds the text sent and which take is used. `scripts/hdvoice.py . gen` requests any take that does not exist yet (through `hd_tts.mjs`), `prep` builds `audio/<id>.wav` and `lines2.json`, `stt` transcribes (run `prep` again after it), `ab <tmp dir>` makes the A/B file. `scripts/build_hdvoice.sh` mixes, renders (it takes the shared render lock) and burns captions. `scripts/measure_hd.py` makes the measurement tables. Drawings are read from `../scene5/gen/`.
+
+## Follow-up: the English / Chinese gap (v2)
+
+After the owner's note that English and Chinese sound different, `zh_gap/README.md` measures the gap and compares four fixes. `scene5_hdvoice_v2.mp4` uses new HD takes of the four Chinese lines; this file describes v1, which is unchanged.

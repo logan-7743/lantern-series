@@ -1,0 +1,919 @@
+{
+ "id": "ep01-scene5",
+ "kind": "theater-video",
+ "title": "玉米地来的老外 · 第1集 · 第五场 (scene 5)",
+ "duration": 75.08,
+ "targets": [
+  "冰",
+  "合伙人",
+  "客户",
+  "打败",
+  "投资",
+  "抱腿",
+  "认输",
+  "说人话"
+ ],
+ "cues": [
+  {
+   "i": 0,
+   "s": "雷总",
+   "zh": "开始！",
+   "py": "Kāishǐ!",
+   "en": "Begin!",
+   "tokens": [
+    {
+     "t": "开始",
+     "p": "kāishǐ",
+     "e": "begin"
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 1.62,
+   "end": 2.524,
+   "en_audio": false
+  },
+  {
+   "i": 1,
+   "s": "安守仁",
+   "zh": "踢小腿。现代打法。我讨厌现代打法。",
+   "py": "Tī xiǎotuǐ. Xiàndài dǎfǎ. Wǒ tǎoyàn xiàndài dǎfǎ.",
+   "en": "(thinking) \"Calf kicks. Goddamn calf kicks. I hate the modern game.\"",
+   "tokens": [
+    {
+     "t": "踢",
+     "p": "tī",
+     "e": "kick"
+    },
+    {
+     "t": "小腿",
+     "p": "xiǎotuǐ",
+     "e": "calf"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "现代",
+     "p": "xiàndài",
+     "e": "modern"
+    },
+    {
+     "t": "打法",
+     "p": "dǎfǎ",
+     "e": "way of fighting"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "讨厌",
+     "p": "tǎoyàn",
+     "e": "hate"
+    },
+    {
+     "t": "现代",
+     "p": "xiàndài",
+     "e": "modern"
+    },
+    {
+     "t": "打法",
+     "p": "dǎfǎ",
+     "e": "game"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 6.325,
+   "end": 11.915,
+   "en_audio": true
+  },
+  {
+   "i": 2,
+   "s": "刘丝雨",
+   "zh": "灯，看阿彪！安守仁！他要出右拳！",
+   "py": "Dēng, kàn Ā Biāo! Ān Shǒurén! Tā yào chū yòuquán!",
+   "en": "Lantern, watch Biao! Logan! He's throwing the right!",
+   "tokens": [
+    {
+     "t": "灯",
+     "p": "dēng",
+     "e": "Lantern (lamp)"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "看",
+     "p": "kàn",
+     "e": "watch"
+    },
+    {
+     "t": "阿彪",
+     "p": "Ā Biāo",
+     "e": "Biao"
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "安守仁",
+     "p": "Ān Shǒurén",
+     "e": "Logan"
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "他",
+     "p": "tā",
+     "e": "he"
+    },
+    {
+     "t": "要",
+     "p": "yào",
+     "e": "is about to"
+    },
+    {
+     "t": "出",
+     "p": "chū",
+     "e": "throw"
+    },
+    {
+     "t": "右拳",
+     "p": "yòuquán",
+     "e": "right punch"
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 12.067,
+   "end": 15.557,
+   "en_audio": false
+  },
+  {
+   "i": 3,
+   "s": "安守仁",
+   "zh": "好！",
+   "py": "Hǎo!",
+   "en": "Got it!",
+   "tokens": [
+    {
+     "t": "好",
+     "p": "hǎo",
+     "e": "OK"
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 15.608,
+   "end": 16.358,
+   "en_audio": false
+  },
+  {
+   "i": 4,
+   "s": "雷总",
+   "zh": "好！肩滚！这个老外懂行！",
+   "py": "Hǎo! Jiān gǔn! Zhège lǎowài dǒngháng!",
+   "en": "YES! Shoulder roll! This foreigner knows his stuff!",
+   "tokens": [
+    {
+     "t": "好",
+     "p": "hǎo",
+     "e": "good"
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "肩滚",
+     "p": "jiān gǔn",
+     "e": "shoulder roll"
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "这个",
+     "p": "zhège",
+     "e": "this"
+    },
+    {
+     "t": "老外",
+     "p": "lǎowài",
+     "e": "foreigner"
+    },
+    {
+     "t": "懂行",
+     "p": "dǒngháng",
+     "e": "knows the trade"
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 18.808,
+   "end": 21.305,
+   "en_audio": false
+  },
+  {
+   "i": 5,
+   "s": "刘丝雨",
+   "zh": "费城在哪儿？",
+   "py": "Fèichéng zài nǎr?",
+   "en": "Where's Philadelphia?",
+   "tokens": [
+    {
+     "t": "费城",
+     "p": "Fèichéng",
+     "e": "Philadelphia"
+    },
+    {
+     "t": "在",
+     "p": "zài",
+     "e": "is at"
+    },
+    {
+     "t": "哪儿",
+     "p": "nǎr",
+     "e": "where"
+    },
+    {
+     "t": "？"
+    }
+   ],
+   "start": 21.37,
+   "end": 22.392,
+   "en_audio": false
+  },
+  {
+   "i": 6,
+   "s": "安守仁",
+   "zh": "不重要——",
+   "py": "Bú zhòngyào——",
+   "en": "Doesn't mat—",
+   "tokens": [
+    {
+     "t": "不",
+     "p": "bú",
+     "e": "not"
+    },
+    {
+     "t": "重要",
+     "p": "zhòngyào",
+     "e": "important"
+    },
+    {
+     "t": "——"
+    }
+   ],
+   "start": 22.517,
+   "end": 23.5,
+   "en_audio": false
+  },
+  {
+   "i": 7,
+   "s": "刘丝雨",
+   "zh": "灯说：抱腿！抱腿！",
+   "py": "Dēng shuō: bào tuǐ! Bào tuǐ!",
+   "en": "Lantern says: grab the legs! Double leg!",
+   "tokens": [
+    {
+     "t": "灯",
+     "p": "dēng",
+     "e": "Lantern"
+    },
+    {
+     "t": "说",
+     "p": "shuō",
+     "e": "says"
+    },
+    {
+     "t": "："
+    },
+    {
+     "t": "抱腿",
+     "p": "bào tuǐ",
+     "e": "grab the legs (double leg)",
+     "target": true
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "抱腿",
+     "p": "bào tuǐ",
+     "e": "double leg",
+     "target": true
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 23.85,
+   "end": 26.331,
+   "en_audio": false
+  },
+  {
+   "i": 8,
+   "s": "安守仁",
+   "zh": "抱……退？",
+   "py": "Bào… tuì?",
+   "en": "Hug… and back up?",
+   "tokens": [
+    {
+     "t": "抱",
+     "p": "bào",
+     "e": "hug"
+    },
+    {
+     "t": "……"
+    },
+    {
+     "t": "退",
+     "p": "tuì",
+     "e": "retreat ✗"
+    },
+    {
+     "t": "？"
+    }
+   ],
+   "start": 26.358,
+   "end": 27.688,
+   "en_audio": false
+  },
+  {
+   "i": 9,
+   "s": "雷总",
+   "zh": "……他们在跳舞吗？",
+   "py": "…Tāmen zài tiàowǔ ma?",
+   "en": "…Are they DANCING?",
+   "tokens": [
+    {
+     "t": "……"
+    },
+    {
+     "t": "他们",
+     "p": "tāmen",
+     "e": "they"
+    },
+    {
+     "t": "在",
+     "p": "zài",
+     "e": "(are -ing)"
+    },
+    {
+     "t": "跳舞",
+     "p": "tiàowǔ",
+     "e": "dance"
+    },
+    {
+     "t": "吗",
+     "p": "ma",
+     "e": "?"
+    },
+    {
+     "t": "？"
+    }
+   ],
+   "start": 30.167,
+   "end": 31.464,
+   "en_audio": false
+  },
+  {
+   "i": 10,
+   "s": "刘丝雨",
+   "zh": "双腿抱摔！你这个蠢货！",
+   "py": "Shuāngtuǐ bàoshuāi! Nǐ zhège chǔnhuò!",
+   "en": "DOUBLE LEG, YOU DUMBASS!",
+   "tokens": [
+    {
+     "t": "双腿",
+     "p": "shuāngtuǐ",
+     "e": "both legs"
+    },
+    {
+     "t": "抱摔",
+     "p": "bàoshuāi",
+     "e": "takedown"
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "you"
+    },
+    {
+     "t": "这个",
+     "p": "zhège",
+     "e": "this"
+    },
+    {
+     "t": "蠢货",
+     "p": "chǔnhuò",
+     "e": "dumbass"
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 32.205,
+   "end": 33.913,
+   "en_audio": true
+  },
+  {
+   "i": 11,
+   "s": "安守仁",
+   "zh": "你会说英语？！",
+   "py": "Nǐ huì shuō Yīngyǔ?!",
+   "en": "\"You speak ENGLISH?!\"",
+   "tokens": [
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "you"
+    },
+    {
+     "t": "会",
+     "p": "huì",
+     "e": "can"
+    },
+    {
+     "t": "说",
+     "p": "shuō",
+     "e": "speak"
+    },
+    {
+     "t": "英语",
+     "p": "Yīngyǔ",
+     "e": "English"
+    },
+    {
+     "t": "？！"
+    }
+   ],
+   "start": 33.933,
+   "end": 35.923,
+   "en_audio": true
+  },
+  {
+   "i": 12,
+   "s": "刘丝雨",
+   "zh": "我是做营销的。",
+   "py": "Wǒ shì zuò yíngxiāo de.",
+   "en": "I'm in marketing.",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "是",
+     "p": "shì",
+     "e": "am"
+    },
+    {
+     "t": "做营销的",
+     "p": "zuò yíngxiāo de",
+     "e": "in marketing"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 35.983,
+   "end": 37.258,
+   "en_audio": false
+  },
+  {
+   "i": 13,
+   "s": "刘丝雨",
+   "zh": "我什么都会一点。",
+   "py": "Wǒ shénme dōu huì yìdiǎn.",
+   "en": "I know a little of everything.",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "什么都",
+     "p": "shénme dōu",
+     "e": "everything"
+    },
+    {
+     "t": "会",
+     "p": "huì",
+     "e": "can"
+    },
+    {
+     "t": "一点",
+     "p": "yìdiǎn",
+     "e": "a little"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 37.308,
+   "end": 38.748,
+   "en_audio": false
+  },
+  {
+   "i": 14,
+   "s": "安守仁",
+   "zh": "这招叫\"爱荷华大丰收\"！",
+   "py": "Zhè zhāo jiào \"Àihéhuá dà fēngshōu\"!",
+   "en": "\"This one's called the IOWA HARVEST!\"",
+   "tokens": [
+    {
+     "t": "这招",
+     "p": "zhè zhāo",
+     "e": "this move"
+    },
+    {
+     "t": "叫",
+     "p": "jiào",
+     "e": "is called"
+    },
+    {
+     "t": "\""
+    },
+    {
+     "t": "爱荷华",
+     "p": "Àihéhuá",
+     "e": "Iowa"
+    },
+    {
+     "t": "大丰收",
+     "p": "dà fēngshōu",
+     "e": "big harvest"
+    },
+    {
+     "t": "\"！"
+    }
+   ],
+   "start": 40.533,
+   "end": 43.943,
+   "en_audio": true
+  },
+  {
+   "i": 15,
+   "s": "雷总",
+   "zh": "阿彪！他妈的起来！膝盖！",
+   "py": "Ā Biāo! Tā mā de qǐlái! Xīgài!",
+   "en": "Biao! Get the hell UP! KNEE!",
+   "tokens": [
+    {
+     "t": "阿彪",
+     "p": "Ā Biāo",
+     "e": "Biao"
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "他妈的",
+     "p": "tā mā de",
+     "e": "damn it (rude)"
+    },
+    {
+     "t": "起来",
+     "p": "qǐlái",
+     "e": "get up"
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "膝盖",
+     "p": "xīgài",
+     "e": "knee"
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 43.975,
+   "end": 46.205,
+   "en_audio": false
+  },
+  {
+   "i": 16,
+   "s": "雷总",
+   "zh": "飞身三角！连AI都猜不到他！",
+   "py": "Fēishēn sānjiǎo! Lián AI dōu cāi bú dào tā!",
+   "en": "Flying triangle! Even the AI can't read him!",
+   "tokens": [
+    {
+     "t": "飞身",
+     "p": "fēishēn",
+     "e": "flying"
+    },
+    {
+     "t": "三角",
+     "p": "sānjiǎo",
+     "e": "triangle"
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "连",
+     "p": "lián",
+     "e": "even"
+    },
+    {
+     "t": "AI"
+    },
+    {
+     "t": "都",
+     "p": "dōu",
+     "e": "(even)"
+    },
+    {
+     "t": "猜不到",
+     "p": "cāi bú dào",
+     "e": "can't guess"
+    },
+    {
+     "t": "他",
+     "p": "tā",
+     "e": "him"
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 51.267,
+   "end": 53.583,
+   "en_audio": false
+  },
+  {
+   "i": 17,
+   "s": "阿彪",
+   "zh": "我认输！我认输！",
+   "py": "Wǒ rènshū! Wǒ rènshū!",
+   "en": "I give up! I GIVE UP!",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "认输",
+     "p": "rènshū",
+     "e": "give up (tap)",
+     "target": true
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "认输",
+     "p": "rènshū",
+     "e": "give up",
+     "target": true
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 56.467,
+   "end": 58.308,
+   "en_audio": false
+  },
+  {
+   "i": 18,
+   "s": "安守仁",
+   "zh": "认识？你认识我？你好，我叫安守仁！",
+   "py": "Rènshi? Nǐ rènshi wǒ? Nǐ hǎo, wǒ jiào Ān Shǒurén!",
+   "en": "Know me? You KNOW me? Hi, I'm Logan!",
+   "tokens": [
+    {
+     "t": "认识",
+     "p": "rènshi",
+     "e": "know (someone) ✗"
+    },
+    {
+     "t": "？"
+    },
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "you"
+    },
+    {
+     "t": "认识",
+     "p": "rènshi",
+     "e": "know"
+    },
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "me"
+    },
+    {
+     "t": "？"
+    },
+    {
+     "t": "你好",
+     "p": "nǐ hǎo",
+     "e": "hello"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "叫",
+     "p": "jiào",
+     "e": "am called"
+    },
+    {
+     "t": "安守仁",
+     "p": "Ān Shǒurén",
+     "e": "Logan"
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 58.328,
+   "end": 62.852,
+   "en_audio": false
+  },
+  {
+   "i": 19,
+   "s": "阿彪",
+   "zh": "不是认识！是认输！认——输——！",
+   "py": "Bú shì rènshi! Shì rènshū! Rèn—— shū——!",
+   "en": "Not KNOW! GIVE UP! GIVE—— UP——!",
+   "tokens": [
+    {
+     "t": "不是",
+     "p": "bú shì",
+     "e": "not"
+    },
+    {
+     "t": "认识",
+     "p": "rènshi",
+     "e": "know"
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "是",
+     "p": "shì",
+     "e": "it's"
+    },
+    {
+     "t": "认输",
+     "p": "rènshū",
+     "e": "give up ✓",
+     "target": true
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "认——",
+     "p": "rèn",
+     "e": "give—"
+    },
+    {
+     "t": "输——",
+     "p": "shū",
+     "e": "—up"
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 62.872,
+   "end": 65.977,
+   "en_audio": false
+  },
+  {
+   "i": 20,
+   "s": "刘丝雨",
+   "zh": "放开他！他认输了！",
+   "py": "Fàngkāi tā! Tā rènshū le!",
+   "en": "Let him go! He TAPPED!",
+   "tokens": [
+    {
+     "t": "放开",
+     "p": "fàngkāi",
+     "e": "let go"
+    },
+    {
+     "t": "他",
+     "p": "tā",
+     "e": "him"
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "他",
+     "p": "tā",
+     "e": "he"
+    },
+    {
+     "t": "认输了",
+     "p": "rènshū le",
+     "e": "gave up"
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 65.997,
+   "end": 67.936,
+   "en_audio": false
+  },
+  {
+   "i": 21,
+   "s": "安守仁",
+   "zh": "哦！抱歉！在我们老家，拍一拍就行了！",
+   "py": "Ò! Bàoqiàn! Zài wǒmen lǎojiā, pāi yì pāi jiù xíng le!",
+   "en": "\"Oh! Sorry! Back home we just TAP!\"",
+   "tokens": [
+    {
+     "t": "哦",
+     "p": "ò",
+     "e": "oh"
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "抱歉",
+     "p": "bàoqiàn",
+     "e": "sorry"
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "在",
+     "p": "zài",
+     "e": "in"
+    },
+    {
+     "t": "我们",
+     "p": "wǒmen",
+     "e": "our"
+    },
+    {
+     "t": "老家",
+     "p": "lǎojiā",
+     "e": "hometown"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "拍一拍",
+     "p": "pāi yì pāi",
+     "e": "tap"
+    },
+    {
+     "t": "就行了",
+     "p": "jiù xíng le",
+     "e": "is enough"
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 70.417,
+   "end": 74.527,
+   "en_audio": true
+  }
+ ]
+}

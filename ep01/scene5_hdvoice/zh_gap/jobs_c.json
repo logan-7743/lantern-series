@@ -1,0 +1,171 @@
+[
+ {
+  "name": "c65_shout",
+  "voice": "en-US-Brian:DragonHDLatestNeural",
+  "segs": [
+   {
+    "text": "[shouting] 好！",
+    "lang": "zh-CN"
+   }
+  ]
+ },
+ {
+  "name": "c65_excited",
+  "voice": "en-US-Brian:DragonHDLatestNeural",
+  "segs": [
+   {
+    "text": "[excited] 好！",
+    "lang": "zh-CN"
+   }
+  ]
+ },
+ {
+  "name": "c65_excited_hot",
+  "voice": "en-US-Brian:DragonHDLatestNeural",
+  "params": "temperature=1.0",
+  "segs": [
+   {
+    "text": "[excited] 好！",
+    "lang": "zh-CN"
+   }
+  ]
+ },
+ {
+  "name": "c65_nolang",
+  "voice": "en-US-Brian:DragonHDLatestNeural",
+  "segs": [
+   {
+    "text": "[determined] 好！"
+   }
+  ]
+ },
+ {
+  "name": "c71_excited",
+  "voice": "en-US-Brian:DragonHDLatestNeural",
+  "segs": [
+   {
+    "text": "[excited] 不重要——",
+    "lang": "zh-CN"
+   }
+  ]
+ },
+ {
+  "name": "c71_conf_hot",
+  "voice": "en-US-Brian:DragonHDLatestNeural",
+  "params": "temperature=1.0",
+  "segs": [
+   {
+    "text": "[confident] 不重要——",
+    "lang": "zh-CN"
+   }
+  ]
+ },
+ {
+  "name": "c71_nolang",
+  "voice": "en-US-Brian:DragonHDLatestNeural",
+  "segs": [
+   {
+    "text": "[confident] 不重要——"
+   }
+  ]
+ },
+ {
+  "name": "c73_conf_hot",
+  "voice": "en-US-Brian:DragonHDLatestNeural",
+  "params": "temperature=1.0",
+  "segs": [
+   {
+    "text": "[confused] 抱|450|退。",
+    "lang": "zh-CN"
+   }
+  ]
+ },
+ {
+  "name": "c73_nolang",
+  "voice": "en-US-Brian:DragonHDLatestNeural",
+  "segs": [
+   {
+    "text": "[confused] 抱|450|退。"
+   }
+  ]
+ },
+ {
+  "name": "c73_doubt",
+  "voice": "en-US-Brian:DragonHDLatestNeural",
+  "params": "temperature=1.0",
+  "segs": [
+   {
+    "text": "[doubtful] 抱|450|退。",
+    "lang": "zh-CN"
+   }
+  ]
+ },
+ {
+  "name": "c85_split",
+  "voice": "en-US-Brian:DragonHDLatestNeural",
+  "segs": [
+   {
+    "text": "[confused] 认识？ [confused] 你认识我？ [excited] 你好！ [excited] 我叫安守仁！",
+    "lang": "zh-CN"
+   }
+  ]
+ },
+ {
+  "name": "c85_split_hot",
+  "voice": "en-US-Brian:DragonHDLatestNeural",
+  "params": "temperature=1.0",
+  "segs": [
+   {
+    "text": "[confused] 认识？ [confused] 你认识我？ [excited] 你好！ [excited] 我叫安守仁！",
+    "lang": "zh-CN"
+   }
+  ]
+ },
+ {
+  "name": "c85_split_happy",
+  "voice": "en-US-Brian:DragonHDLatestNeural",
+  "params": "temperature=1.0",
+  "segs": [
+   {
+    "text": "[surprised] 认识？ [surprised] 你认识我？|300| [happy] 你好，我叫安守仁！",
+    "lang": "zh-CN"
+   }
+  ]
+ },
+ {
+  "name": "c85_nolang",
+  "voice": "en-US-Brian:DragonHDLatestNeural",
+  "segs": [
+   {
+    "text": "[confused] 认识？你认识我？ [excited] 你好，我叫安守仁！"
+   }
+  ]
+ },
+ {
+  "name": "c85_hot",
+  "voice": "en-US-Brian:DragonHDLatestNeural",
+  "params": "temperature=1.0",
+  "segs": [
+   {
+    "text": "[confused] 认识？你认识我？ [excited] 你好，我叫安守仁！",
+    "lang": "zh-CN"
+   }
+  ]
+ },
+ {
+  "name": "d85_yunxi_flash",
+  "voice": "zh-CN-Yunxi:DragonHDFlashLatestNeural",
+  "segs": [
+   {
+    "text": "认识？你认识我？",
+    "lang": "zh-CN",
+    "style": "chat"
+   },
+   {
+    "text": "你好，我叫安守仁！",
+    "lang": "zh-CN",
+    "style": "cheerful"
+   }
+  ]
+ }
+]

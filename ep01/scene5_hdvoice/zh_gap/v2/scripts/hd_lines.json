@@ -1,0 +1,220 @@
+{
+ "063": {
+  "text": "[defeated] Calf kicks. [annoyed] Goddamn calf kicks. [defeated] I hate the modern game.",
+  "take": "063_f",
+  "lang": "en-US",
+  "tokens": [
+   [
+    "Calf",
+    "Calf"
+   ],
+   [
+    "kicks",
+    "kicks"
+   ],
+   [
+    "Goddamn",
+    "Goddamn"
+   ],
+   [
+    "calf",
+    "calf"
+   ],
+   [
+    "kicks",
+    "kicks"
+   ],
+   [
+    "I",
+    "I"
+   ],
+   [
+    "hate",
+    "hate"
+   ],
+   [
+    "the",
+    "the"
+   ],
+   [
+    "modern",
+    "modern"
+   ],
+   [
+    "game",
+    "game"
+   ]
+  ],
+  "maxgap": 0.35
+ },
+ "065": {
+  "text": "[excited] 好！",
+  "take": "c65_excited",
+  "lang": "zh-CN",
+  "tokens": [
+   [
+    "好",
+    "好"
+   ]
+  ]
+ },
+ "071": {
+  "text": "[confident] 不重要——",
+  "take": "c71_nolang",
+  "lang": "zh-CN",
+  "tokens": [
+   [
+    "不",
+    "不"
+   ],
+   [
+    "重要",
+    "重要"
+   ]
+  ],
+  "nolang": true
+ },
+ "073": {
+  "text": "[doubtful] 抱|450|退。",
+  "take": "c73_doubt_t",
+  "lang": "zh-CN",
+  "tokens": [
+   [
+    "抱",
+    "抱"
+   ],
+   [
+    "退",
+    "退"
+   ]
+  ],
+  "maxgap": 0.6,
+  "params": "temperature=1.0"
+ },
+ "076": {
+  "text": "[surprised] You speak ENGLISH?!",
+  "take": "076_b",
+  "lang": "en-US",
+  "tokens": [
+   [
+    "You",
+    "You"
+   ],
+   [
+    "speak",
+    "speak"
+   ],
+   [
+    "ENGLISH",
+    "ENGLISH"
+   ]
+  ]
+ },
+ "079": {
+  "text": "[shouting] This one's called… the IOWA HARVEST!",
+  "take": "079_e",
+  "lang": "en-US",
+  "tokens": [
+   [
+    "This",
+    "This"
+   ],
+   [
+    "one's",
+    "one's"
+   ],
+   [
+    "called",
+    "called"
+   ],
+   [
+    "the",
+    "the"
+   ],
+   [
+    "IOWA",
+    "IOWA"
+   ],
+   [
+    "HARVEST",
+    "HARVEST"
+   ]
+  ],
+  "params": "temperature=0.5"
+ },
+ "085": {
+  "text": "[confused] 认识？你认识我？ [excited] 你好，我叫安守仁！",
+  "take": "c85_nolang",
+  "lang": "zh-CN",
+  "tokens": [
+   [
+    "认识",
+    "认识"
+   ],
+   [
+    "你",
+    "你"
+   ],
+   [
+    "认识",
+    "认识"
+   ],
+   [
+    "我",
+    "我"
+   ],
+   [
+    "你好",
+    "你好"
+   ],
+   [
+    "我",
+    "我"
+   ],
+   [
+    "叫",
+    "叫"
+   ],
+   [
+    "安守仁",
+    "安守仁"
+   ]
+  ],
+  "nolang": true
+ },
+ "089": {
+  "text": "[shocked] Oh! Sorry! [remorseful] Back home we just TAP!",
+  "take": "089_b",
+  "lang": "en-US",
+  "tokens": [
+   [
+    "Oh",
+    "Oh"
+   ],
+   [
+    "Sorry",
+    "Sorry"
+   ],
+   [
+    "Back",
+    "Back"
+   ],
+   [
+    "home",
+    "home"
+   ],
+   [
+    "we",
+    "we"
+   ],
+   [
+    "just",
+    "just"
+   ],
+   [
+    "TAP",
+    "TAP"
+   ]
+  ]
+ }
+}
