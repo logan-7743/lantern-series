@@ -1,0 +1,574 @@
+{
+ "id": "ep05-scene4",
+ "kind": "theater-video",
+ "title": "玉米地来的老外 · 第5集 · 第四场 (scene 4)",
+ "duration": 70.54,
+ "targets": [
+  "不敢",
+  "借过",
+  "厕所",
+  "快",
+  "拉肚子",
+  "跑",
+  "躲",
+  "辣"
+ ],
+ "cues": [
+  {
+   "i": 0,
+   "s": "安守仁",
+   "zh": "丝雨……我要拉。",
+   "py": "Sīyǔ… wǒ yào lā.",
+   "en": "Siyu… I need to go.",
+   "tokens": [
+    {
+     "t": "丝雨",
+     "p": "Sīyǔ",
+     "e": "Siyu"
+    },
+    {
+     "t": "……"
+    },
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "要",
+     "p": "yào",
+     "e": "need to"
+    },
+    {
+     "t": "拉",
+     "p": "lā",
+     "e": "go (number two): 1st tone"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 2.242,
+   "end": 4.441,
+   "en_audio": false
+  },
+  {
+   "i": 1,
+   "s": "刘丝雨",
+   "zh": "还要辣？你疯了吗？",
+   "py": "Hái yào là? Nǐ fēng le ma?",
+   "en": "You want MORE spicy? Are you insane?",
+   "tokens": [
+    {
+     "t": "还",
+     "p": "hái",
+     "e": "still, more"
+    },
+    {
+     "t": "要",
+     "p": "yào",
+     "e": "want"
+    },
+    {
+     "t": "辣",
+     "p": "là",
+     "e": "spicy (4th tone)",
+     "target": true
+    },
+    {
+     "t": "？"
+    },
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "you"
+    },
+    {
+     "t": "疯",
+     "p": "fēng",
+     "e": "crazy"
+    },
+    {
+     "t": "了",
+     "p": "le",
+     "e": "(gone)"
+    },
+    {
+     "t": "吗",
+     "p": "ma",
+     "e": "(question)"
+    },
+    {
+     "t": "？"
+    }
+   ],
+   "start": 4.662,
+   "end": 6.811,
+   "en_audio": false
+  },
+  {
+   "i": 2,
+   "s": "安守仁",
+   "zh": "不是“辣”！是“拉”！一声！",
+   "py": "Bú shì \"là\"! Shì \"lā\"! Yī shēng!",
+   "en": "Not \"là\"! \"Lā\"! First tone!",
+   "tokens": [
+    {
+     "t": "不是",
+     "p": "bú shì",
+     "e": "not"
+    },
+    {
+     "t": "“"
+    },
+    {
+     "t": "辣",
+     "p": "là",
+     "e": "spicy (4th tone)",
+     "target": true
+    },
+    {
+     "t": "”"
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "是",
+     "p": "shì",
+     "e": "it is"
+    },
+    {
+     "t": "“"
+    },
+    {
+     "t": "拉",
+     "p": "lā",
+     "e": "lā (1st tone)"
+    },
+    {
+     "t": "”"
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "一声",
+     "p": "yī shēng",
+     "e": "first tone"
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 7.178,
+   "end": 9.768,
+   "en_audio": false
+  },
+  {
+   "i": 3,
+   "s": "安守仁",
+   "zh": "拉肚子的拉！",
+   "py": "Lā dùzi de lā!",
+   "en": "\"Lā\" as in the runs!",
+   "tokens": [
+    {
+     "t": "拉肚子",
+     "p": "lā dùzi",
+     "e": "to have diarrhoea",
+     "target": true
+    },
+    {
+     "t": "的",
+     "p": "de",
+     "e": "(as in)"
+    },
+    {
+     "t": "拉",
+     "p": "lā",
+     "e": "lā"
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 9.808,
+   "end": 11.468,
+   "en_audio": false
+  },
+  {
+   "i": 4,
+   "s": "刘丝雨",
+   "zh": "……这次你说对了。",
+   "py": "…Zhè cì nǐ shuō duì le.",
+   "en": "…You got it right this time.",
+   "tokens": [
+    {
+     "t": "……"
+    },
+    {
+     "t": "这次",
+     "p": "zhè cì",
+     "e": "this time"
+    },
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "you"
+    },
+    {
+     "t": "说",
+     "p": "shuō",
+     "e": "said"
+    },
+    {
+     "t": "对",
+     "p": "duì",
+     "e": "right"
+    },
+    {
+     "t": "了",
+     "p": "le",
+     "e": "(done)"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 11.848,
+   "end": 13.42,
+   "en_audio": false
+  },
+  {
+   "i": 5,
+   "s": "安守仁",
+   "zh": "借过！借过！对不起！",
+   "py": "Jièguò! Jièguò! Duìbuqǐ!",
+   "en": "Coming through! Coming through! Sorry!",
+   "tokens": [
+    {
+     "t": "借过",
+     "p": "jièguò",
+     "e": "excuse me, coming through",
+     "target": true
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "借过",
+     "p": "jièguò",
+     "e": "coming through",
+     "target": true
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "对不起",
+     "p": "duìbuqǐ",
+     "e": "sorry"
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 22.013,
+   "end": 24.391,
+   "en_audio": false
+  },
+  {
+   "i": 6,
+   "s": "饲养员",
+   "zh": "基地里不准跑！",
+   "py": "Jīdì li bù zhǔn pǎo!",
+   "en": "No running in the base!",
+   "tokens": [
+    {
+     "t": "基地",
+     "p": "jīdì",
+     "e": "the base"
+    },
+    {
+     "t": "里",
+     "p": "li",
+     "e": "inside"
+    },
+    {
+     "t": "不准",
+     "p": "bù zhǔn",
+     "e": "not allowed"
+    },
+    {
+     "t": "跑",
+     "p": "pǎo",
+     "e": "to run",
+     "target": true
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 28.553,
+   "end": 29.757,
+   "en_audio": false
+  },
+  {
+   "i": 7,
+   "s": "安守仁",
+   "zh": "啥子？！",
+   "py": "Sházi?!",
+   "en": "WHAT?!",
+   "tokens": [
+    {
+     "t": "啥子",
+     "p": "sházi",
+     "e": "what (Sichuan dialect)"
+    },
+    {
+     "t": "？！"
+    }
+   ],
+   "start": 30.137,
+   "end": 31.358,
+   "en_audio": false
+  },
+  {
+   "i": 8,
+   "s": "陆野",
+   "zh": "家人们！今天，我跟熊猫比速度——",
+   "py": "Jiārenmen! Jīntiān, wǒ gēn xióngmāo bǐ sùdù——",
+   "en": "Fam! Today I race a panda for speed—",
+   "tokens": [
+    {
+     "t": "家人们",
+     "p": "jiārenmen",
+     "e": "fam (streamer greeting)"
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "今天",
+     "p": "jīntiān",
+     "e": "today"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "跟",
+     "p": "gēn",
+     "e": "with"
+    },
+    {
+     "t": "熊猫",
+     "p": "xióngmāo",
+     "e": "panda"
+    },
+    {
+     "t": "比",
+     "p": "bǐ",
+     "e": "compete at"
+    },
+    {
+     "t": "速度",
+     "p": "sùdù",
+     "e": "speed"
+    },
+    {
+     "t": "——"
+    }
+   ],
+   "start": 34.642,
+   "end": 37.557,
+   "en_audio": false
+  },
+  {
+   "i": 9,
+   "s": "陆野",
+   "zh": "……你没躲。",
+   "py": "…Nǐ méi duǒ.",
+   "en": "…You didn't flinch.",
+   "tokens": [
+    {
+     "t": "……"
+    },
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "you"
+    },
+    {
+     "t": "没",
+     "p": "méi",
+     "e": "did not"
+    },
+    {
+     "t": "躲",
+     "p": "duǒ",
+     "e": "dodge",
+     "target": true
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 48.117,
+   "end": 49.79,
+   "en_audio": false
+  },
+  {
+   "i": 10,
+   "s": "安守仁",
+   "zh": "我不敢动。",
+   "py": "Wǒ bù gǎn dòng.",
+   "en": "I don't dare move.",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "不敢",
+     "p": "bù gǎn",
+     "e": "do not dare",
+     "target": true
+    },
+    {
+     "t": "动",
+     "p": "dòng",
+     "e": "move"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 51.367,
+   "end": 52.615,
+   "en_audio": false
+  },
+  {
+   "i": 11,
+   "s": "安守仁",
+   "zh": "一动……就出来了。",
+   "py": "Yí dòng… jiù chūlái le.",
+   "en": "If I move… it comes out.",
+   "tokens": [
+    {
+     "t": "一",
+     "p": "yí",
+     "e": "as soon as"
+    },
+    {
+     "t": "动",
+     "p": "dòng",
+     "e": "move"
+    },
+    {
+     "t": "……"
+    },
+    {
+     "t": "就",
+     "p": "jiù",
+     "e": "then"
+    },
+    {
+     "t": "出来",
+     "p": "chūlái",
+     "e": "come out"
+    },
+    {
+     "t": "了",
+     "p": "le",
+     "e": "(done)"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 52.715,
+   "end": 55.491,
+   "en_audio": false
+  },
+  {
+   "i": 12,
+   "s": "陆野",
+   "zh": "……厕所在那边。快滚。",
+   "py": "…Cèsuǒ zài nàbiān. Kuài gǔn.",
+   "en": "…Toilets are that way. Get lost. Fast.",
+   "tokens": [
+    {
+     "t": "……"
+    },
+    {
+     "t": "厕所",
+     "p": "cèsuǒ",
+     "e": "toilet",
+     "target": true
+    },
+    {
+     "t": "在",
+     "p": "zài",
+     "e": "is at"
+    },
+    {
+     "t": "那边",
+     "p": "nàbiān",
+     "e": "over there"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "快",
+     "p": "kuài",
+     "e": "quick",
+     "target": true
+    },
+    {
+     "t": "滚",
+     "p": "gǔn",
+     "e": "get lost"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 56.275,
+   "end": 58.363,
+   "en_audio": false
+  },
+  {
+   "i": 13,
+   "s": "安守仁",
+   "zh": "听懂了！",
+   "py": "Tīng dǒng le!",
+   "en": "Totally got it!",
+   "tokens": [
+    {
+     "t": "听懂",
+     "p": "tīng dǒng",
+     "e": "understood (by ear)"
+    },
+    {
+     "t": "了",
+     "p": "le",
+     "e": "(done)"
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 58.842,
+   "end": 60.207,
+   "en_audio": false
+  }
+ ]
+}

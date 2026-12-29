@@ -1,0 +1,24 @@
+[
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep05/scene4/gen/crops/sqz_closed.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep05/scene4/prompts/sqz_closed.txt",
+  "size": "1024x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep05/scene4/gen/crops/sqz_closed_base.png"
+  ],
+  "mask": "/Users/loganbishop/Documents/Personal/lantern-series/ep05/scene4/gen/crops/sqz_closed_mask.png",
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep05/scene4/gen/crops/point_closed.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep05/scene4/prompts/point_closed.txt",
+  "size": "1024x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep05/scene4/gen/crops/point_closed_base.png"
+  ],
+  "mask": "/Users/loganbishop/Documents/Personal/lantern-series/ep05/scene4/gen/crops/point_closed_mask.png",
+  "fidelity": "high"
+ }
+]

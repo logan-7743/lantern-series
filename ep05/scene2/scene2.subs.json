@@ -1,0 +1,859 @@
+{
+ "id": "ep05-scene2",
+ "kind": "theater-video",
+ "title": "玉米地来的老外 · 第5集 · 第二场 (scene 2)",
+ "duration": 81.18,
+ "targets": [
+  "不准",
+  "傻子",
+  "哭",
+  "啥子",
+  "巴适",
+  "微辣",
+  "正好",
+  "特辣"
+ ],
+ "cues": [
+  {
+   "i": 0,
+   "s": "蒋老板",
+   "zh": "耳光哥！来了！吃啥子？",
+   "py": "Ěrguāng gē! Lái le! Chī sházi?",
+   "en": "Slap Bro! You made it! What'll you eat?",
+   "tokens": [
+    {
+     "t": "耳光",
+     "p": "ěrguāng",
+     "e": "a slap"
+    },
+    {
+     "t": "哥",
+     "p": "gē",
+     "e": "bro"
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "来了",
+     "p": "lái le",
+     "e": "you came"
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "吃",
+     "p": "chī",
+     "e": "eat"
+    },
+    {
+     "t": "啥子",
+     "p": "sházi",
+     "e": "what (Sichuan) = 什么",
+     "target": true
+    },
+    {
+     "t": "？"
+    }
+   ],
+   "start": 3.6,
+   "end": 6.351,
+   "en_audio": false
+  },
+  {
+   "i": 1,
+   "s": "安守仁",
+   "zh": "傻子？他叫我傻子？",
+   "py": "Shǎzi? Tā jiào wǒ shǎzi?",
+   "en": "Idiot? Did he just call me an idiot?",
+   "tokens": [
+    {
+     "t": "傻子",
+     "p": "shǎzi",
+     "e": "idiot",
+     "target": true
+    },
+    {
+     "t": "？"
+    },
+    {
+     "t": "他",
+     "p": "tā",
+     "e": "he"
+    },
+    {
+     "t": "叫",
+     "p": "jiào",
+     "e": "called"
+    },
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "me"
+    },
+    {
+     "t": "傻子",
+     "p": "shǎzi",
+     "e": "idiot",
+     "target": true
+    },
+    {
+     "t": "？"
+    }
+   ],
+   "start": 6.813,
+   "end": 9.318,
+   "en_audio": false
+  },
+  {
+   "i": 2,
+   "s": "刘丝雨",
+   "zh": "是“啥子”。四川话的“什么”。",
+   "py": "Shì \"sházi\". Sìchuān huà de \"shénme\".",
+   "en": "It's \"sházi\". Sichuanese for \"what\".",
+   "tokens": [
+    {
+     "t": "是",
+     "p": "shì",
+     "e": "it is"
+    },
+    {
+     "t": "“"
+    },
+    {
+     "t": "啥子",
+     "p": "sházi",
+     "e": "what (Sichuan) = 什么",
+     "target": true
+    },
+    {
+     "t": "”"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "四川话",
+     "p": "Sìchuān huà",
+     "e": "Sichuan dialect"
+    },
+    {
+     "t": "的",
+     "p": "de",
+     "e": "'s"
+    },
+    {
+     "t": "“"
+    },
+    {
+     "t": "什么",
+     "p": "shénme",
+     "e": "what"
+    },
+    {
+     "t": "”"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 9.713,
+   "end": 12.87,
+   "en_audio": false
+  },
+  {
+   "i": 3,
+   "s": "刘丝雨",
+   "zh": "不过他也没说错。",
+   "py": "Búguò tā yě méi shuō cuò.",
+   "en": "He's not wrong, though.",
+   "tokens": [
+    {
+     "t": "不过",
+     "p": "búguò",
+     "e": "but, though"
+    },
+    {
+     "t": "他",
+     "p": "tā",
+     "e": "he"
+    },
+    {
+     "t": "也",
+     "p": "yě",
+     "e": "also"
+    },
+    {
+     "t": "没",
+     "p": "méi",
+     "e": "did not"
+    },
+    {
+     "t": "说错",
+     "p": "shuō cuò",
+     "e": "say it wrong"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 12.93,
+   "end": 14.87,
+   "en_audio": false
+  },
+  {
+   "i": 4,
+   "s": "安守仁",
+   "zh": "我要不辣的。",
+   "py": "Wǒ yào bú là de.",
+   "en": "I want the not-spicy one.",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "要",
+     "p": "yào",
+     "e": "want"
+    },
+    {
+     "t": "不",
+     "p": "bú",
+     "e": "not"
+    },
+    {
+     "t": "辣",
+     "p": "là",
+     "e": "spicy"
+    },
+    {
+     "t": "的",
+     "p": "de",
+     "e": "(one)"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 15.462,
+   "end": 16.788,
+   "en_audio": false
+  },
+  {
+   "i": 5,
+   "s": "蒋老板",
+   "zh": "没得不辣。最少，微辣。",
+   "py": "Méi dé bú là. Zuìshǎo, wēi là.",
+   "en": "No such thing as not spicy. The least is \"mild\".",
+   "tokens": [
+    {
+     "t": "没得",
+     "p": "méi dé",
+     "e": "there is no (Sichuan) = 没有"
+    },
+    {
+     "t": "不",
+     "p": "bú",
+     "e": "not"
+    },
+    {
+     "t": "辣",
+     "p": "là",
+     "e": "spicy"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "最少",
+     "p": "zuìshǎo",
+     "e": "at the least"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "微辣",
+     "p": "wēi là",
+     "e": "\"mild\"",
+     "target": true
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 17.242,
+   "end": 19.92,
+   "en_audio": false
+  },
+  {
+   "i": 6,
+   "s": "安守仁",
+   "zh": "“微”是“一点点”。好！微辣！",
+   "py": "\"Wēi\" shì \"yìdiǎndiǎn\". Hǎo! Wēi là!",
+   "en": "\"Wēi\" means \"a tiny bit\". Okay! Mild!",
+   "tokens": [
+    {
+     "t": "“"
+    },
+    {
+     "t": "微",
+     "p": "wēi",
+     "e": "tiny, micro"
+    },
+    {
+     "t": "”"
+    },
+    {
+     "t": "是",
+     "p": "shì",
+     "e": "is"
+    },
+    {
+     "t": "“"
+    },
+    {
+     "t": "一点点",
+     "p": "yìdiǎndiǎn",
+     "e": "a tiny bit"
+    },
+    {
+     "t": "”"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "好",
+     "p": "hǎo",
+     "e": "okay"
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "微辣",
+     "p": "wēi là",
+     "e": "\"mild\"",
+     "target": true
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 20.583,
+   "end": 24.093,
+   "en_audio": false
+  },
+  {
+   "i": 7,
+   "s": "刘丝雨",
+   "zh": "合同上写的是特辣。",
+   "py": "Hétong shang xiě de shì tè là.",
+   "en": "The contract says extra hot.",
+   "tokens": [
+    {
+     "t": "合同",
+     "p": "hétong",
+     "e": "contract"
+    },
+    {
+     "t": "上",
+     "p": "shang",
+     "e": "on"
+    },
+    {
+     "t": "写的",
+     "p": "xiě de",
+     "e": "what is written"
+    },
+    {
+     "t": "是",
+     "p": "shì",
+     "e": "is"
+    },
+    {
+     "t": "特辣",
+     "p": "tè là",
+     "e": "extra hot",
+     "target": true
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 30.413,
+   "end": 32.446,
+   "en_audio": false
+  },
+  {
+   "i": 8,
+   "s": "安守仁",
+   "zh": "医生说……不能吃辣！",
+   "py": "Yīshēng shuō… bù néng chī là!",
+   "en": "The doctor said… no spicy food!",
+   "tokens": [
+    {
+     "t": "医生",
+     "p": "yīshēng",
+     "e": "doctor"
+    },
+    {
+     "t": "说",
+     "p": "shuō",
+     "e": "said"
+    },
+    {
+     "t": "……"
+    },
+    {
+     "t": "不能",
+     "p": "bù néng",
+     "e": "cannot"
+    },
+    {
+     "t": "吃",
+     "p": "chī",
+     "e": "eat"
+    },
+    {
+     "t": "辣",
+     "p": "là",
+     "e": "spicy"
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 33.463,
+   "end": 35.893,
+   "en_audio": false
+  },
+  {
+   "i": 9,
+   "s": "刘丝雨",
+   "zh": "她说一个星期。今天正好一个星期。",
+   "py": "Tā shuō yí ge xīngqī. Jīntiān zhènghǎo yí ge xīngqī.",
+   "en": "She said one week. Today is exactly one week.",
+   "tokens": [
+    {
+     "t": "她",
+     "p": "tā",
+     "e": "she"
+    },
+    {
+     "t": "说",
+     "p": "shuō",
+     "e": "said"
+    },
+    {
+     "t": "一个",
+     "p": "yí ge",
+     "e": "one"
+    },
+    {
+     "t": "星期",
+     "p": "xīngqī",
+     "e": "week"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "今天",
+     "p": "jīntiān",
+     "e": "today"
+    },
+    {
+     "t": "正好",
+     "p": "zhènghǎo",
+     "e": "exactly, just right",
+     "target": true
+    },
+    {
+     "t": "一个",
+     "p": "yí ge",
+     "e": "one"
+    },
+    {
+     "t": "星期",
+     "p": "xīngqī",
+     "e": "week"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 36.413,
+   "end": 39.523,
+   "en_audio": false
+  },
+  {
+   "i": 10,
+   "s": "蒋老板",
+   "zh": "汤要喝完，不准喝水，不准哭。",
+   "py": "Tāng yào hē wán, bù zhǔn hē shuǐ, bù zhǔn kū.",
+   "en": "Finish the soup, no water, no crying.",
+   "tokens": [
+    {
+     "t": "汤",
+     "p": "tāng",
+     "e": "soup"
+    },
+    {
+     "t": "要",
+     "p": "yào",
+     "e": "must"
+    },
+    {
+     "t": "喝完",
+     "p": "hē wán",
+     "e": "drink up"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "不准",
+     "p": "bù zhǔn",
+     "e": "not allowed",
+     "target": true
+    },
+    {
+     "t": "喝水",
+     "p": "hē shuǐ",
+     "e": "drink water"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "不准",
+     "p": "bù zhǔn",
+     "e": "not allowed",
+     "target": true
+    },
+    {
+     "t": "哭",
+     "p": "kū",
+     "e": "cry",
+     "target": true
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 39.934,
+   "end": 42.607,
+   "en_audio": false
+  },
+  {
+   "i": 11,
+   "s": "蒋老板",
+   "zh": "听懂没得？",
+   "py": "Tīng dǒng méi dé?",
+   "en": "Got it?",
+   "tokens": [
+    {
+     "t": "听懂",
+     "p": "tīng dǒng",
+     "e": "understand (by ear)"
+    },
+    {
+     "t": "没得",
+     "p": "méi dé",
+     "e": "or not (Sichuan) = 没有"
+    },
+    {
+     "t": "？"
+    }
+   ],
+   "start": 42.667,
+   "end": 43.65,
+   "en_audio": false
+  },
+  {
+   "i": 12,
+   "s": "安守仁",
+   "zh": "听懂了！",
+   "py": "Tīng dǒng le!",
+   "en": "Totally got it!",
+   "tokens": [
+    {
+     "t": "听懂",
+     "p": "tīng dǒng",
+     "e": "understand (by ear)"
+    },
+    {
+     "t": "了",
+     "p": "le",
+     "e": "(done)"
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 44.142,
+   "end": 45.535,
+   "en_audio": false
+  },
+  {
+   "i": 13,
+   "s": "安守仁",
+   "zh": "灯，这个我真的不想知道。",
+   "py": "Dēng, zhège wǒ zhēn de bù xiǎng zhīdào.",
+   "en": "\"Lantern. I did NOT need to know that.\"",
+   "tokens": [
+    {
+     "t": "灯",
+     "p": "Dēng",
+     "e": "Lantern (the lamp)"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "这个",
+     "p": "zhège",
+     "e": "this"
+    },
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "真的",
+     "p": "zhēn de",
+     "e": "really"
+    },
+    {
+     "t": "不想",
+     "p": "bù xiǎng",
+     "e": "do not want to"
+    },
+    {
+     "t": "知道",
+     "p": "zhīdào",
+     "e": "know"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 52.422,
+   "end": 55.298,
+   "en_audio": true
+  },
+  {
+   "i": 14,
+   "s": "安守仁",
+   "zh": "水！水！",
+   "py": "Shuǐ! Shuǐ!",
+   "en": "Water! WATER!",
+   "tokens": [
+    {
+     "t": "水",
+     "p": "shuǐ",
+     "e": "water"
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "水",
+     "p": "shuǐ",
+     "e": "water"
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 59.542,
+   "end": 61.246,
+   "en_audio": false
+  },
+  {
+   "i": 15,
+   "s": "蒋老板",
+   "zh": "那是油碟！蘸的，不是喝的！",
+   "py": "Nà shì yóudié! Zhàn de, bú shì hē de!",
+   "en": "That's the dipping oil! You dip in it, you don't DRINK it!",
+   "tokens": [
+    {
+     "t": "那",
+     "p": "nà",
+     "e": "that"
+    },
+    {
+     "t": "是",
+     "p": "shì",
+     "e": "is"
+    },
+    {
+     "t": "油碟",
+     "p": "yóudié",
+     "e": "dipping oil (bowl)"
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "蘸",
+     "p": "zhàn",
+     "e": "to dip"
+    },
+    {
+     "t": "的",
+     "p": "de",
+     "e": "(for)"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "不是",
+     "p": "bú shì",
+     "e": "not"
+    },
+    {
+     "t": "喝",
+     "p": "hē",
+     "e": "to drink"
+    },
+    {
+     "t": "的",
+     "p": "de",
+     "e": "(for)"
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 63.192,
+   "end": 65.893,
+   "en_audio": false
+  },
+  {
+   "i": 16,
+   "s": "蒋老板",
+   "zh": "你哭了。两千块没得了。",
+   "py": "Nǐ kū le. Liǎng qiān kuài méi dé le.",
+   "en": "You cried. There goes your two thousand.",
+   "tokens": [
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "you"
+    },
+    {
+     "t": "哭",
+     "p": "kū",
+     "e": "cry",
+     "target": true
+    },
+    {
+     "t": "了",
+     "p": "le",
+     "e": "(did)"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "两千",
+     "p": "liǎng qiān",
+     "e": "2,000"
+    },
+    {
+     "t": "块",
+     "p": "kuài",
+     "e": "yuan"
+    },
+    {
+     "t": "没得",
+     "p": "méi dé",
+     "e": "gone (Sichuan) = 没有"
+    },
+    {
+     "t": "了",
+     "p": "le",
+     "e": "(now)"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 67.448,
+   "end": 69.883,
+   "en_audio": false
+  },
+  {
+   "i": 17,
+   "s": "蒋老板",
+   "zh": "巴适！",
+   "py": "Bāshì!",
+   "en": "Lovely!",
+   "tokens": [
+    {
+     "t": "巴适",
+     "p": "bāshì",
+     "e": "lovely, just right (Sichuan)",
+     "target": true
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 69.943,
+   "end": 71.193,
+   "en_audio": false
+  },
+  {
+   "i": 18,
+   "s": "刘丝雨",
+   "zh": "别擦。眼泪就是播放量。",
+   "py": "Bié cā. Yǎnlèi jiù shì bōfàngliàng.",
+   "en": "Don't wipe them. Tears are views.",
+   "tokens": [
+    {
+     "t": "别",
+     "p": "bié",
+     "e": "do not"
+    },
+    {
+     "t": "擦",
+     "p": "cā",
+     "e": "wipe"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "眼泪",
+     "p": "yǎnlèi",
+     "e": "tears"
+    },
+    {
+     "t": "就是",
+     "p": "jiù shì",
+     "e": "simply are"
+    },
+    {
+     "t": "播放量",
+     "p": "bōfàngliàng",
+     "e": "view count"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 73.173,
+   "end": 76.054,
+   "en_audio": false
+  }
+ ]
+}
