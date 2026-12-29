@@ -1,0 +1,60 @@
+[
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep05/scene1/gen/logan_ticket.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep05/scene1/prompts/logan_ticket.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep05/ref/logan_ep04.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep05/ref/lantern_glasses.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep05/scene1/gen/siyu_seat.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep05/scene1/prompts/siyu_seat.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep05/ref/siyu_phone.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep05/scene1/gen/wide.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep05/scene1/gen/seat5.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep05/scene1/prompts/seat5.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep05/ref/logan_ep04.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep05/ref/lantern_glasses.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep05/scene1/gen/wide.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep05/scene1/gen/flat.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep05/scene1/prompts/flat.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep05/ref/logan_ep04.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep05/ref/lantern_glasses.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep05/ref/attendant.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep05/scene1/gen/wide_end.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep05/scene1/prompts/wide_end.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep05/scene1/gen/wide.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep05/ref/logan_ep04.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep05/ref/lantern_glasses.png"
+  ],
+  "fidelity": "high"
+ }
+]
