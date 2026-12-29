@@ -1,0 +1,88 @@
+[
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep05/scene3/gen/est.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep05/scene3/prompts/est.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep05/ref/set_panda.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep05/ref/panda.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep05/scene3/gen/two.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep05/scene3/prompts/two.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep05/ref/logan_ep05.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep05/ref/lantern_glasses.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep05/ref/siyu_cage.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep05/scene3/gen/logan_cond.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep05/scene3/prompts/logan_cond.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep05/ref/logan_ep05.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep05/ref/lantern_glasses.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep05/scene3/gen/keeper_mega.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep05/scene3/prompts/keeper_mega.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep05/ref/keeper.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep05/scene3/gen/keeper_pov.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep05/scene3/prompts/keeper_pov.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep05/ref/keeper.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep05/scene3/gen/logan_wave.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep05/scene3/prompts/logan_wave.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep05/ref/logan_ep05.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep05/ref/lantern_glasses.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep05/scene3/gen/panda_sit.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep05/scene3/prompts/panda_sit.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep05/ref/panda.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep05/scene3/gen/kid_mum.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep05/scene3/prompts/kid_mum.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep05/ref/kid_ep02_point.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep05/ref/kidmum_ep02_drag.png"
+  ],
+  "fidelity": "high"
+ }
+]

@@ -1,0 +1,973 @@
+{
+ "id": "ep05-scene3",
+ "kind": "theater-video",
+ "title": "玉米地来的老外 · 第5集 · 第三场 (scene 3)",
+ "duration": 87.21,
+ "targets": [
+  "一只",
+  "一头",
+  "摸",
+  "有用",
+  "没意思",
+  "滚滚",
+  "熊猫",
+  "胸毛"
+ ],
+ "cues": [
+  {
+   "i": 0,
+   "s": "刘丝雨",
+   "zh": "来，跟熊猫打个招呼。",
+   "py": "Lái, gēn xióngmāo dǎ ge zhāohu.",
+   "en": "Go on. Say hello to the panda.",
+   "tokens": [
+    {
+     "t": "来",
+     "p": "lái",
+     "e": "come on"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "跟",
+     "p": "gēn",
+     "e": "with, to"
+    },
+    {
+     "t": "熊猫",
+     "p": "xióngmāo",
+     "e": "panda",
+     "target": true
+    },
+    {
+     "t": "打个招呼",
+     "p": "dǎ ge zhāohu",
+     "e": "say hello"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 7.8,
+   "end": 9.928,
+   "en_audio": false
+  },
+  {
+   "i": 1,
+   "s": "安守仁",
+   "zh": "我练了一个星期。熊猫。熊，猫！",
+   "py": "Wǒ liàn le yí ge xīngqī. Xióngmāo. Xióng, māo!",
+   "en": "I practised for a week. Panda. PAN, DA!",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "练了",
+     "p": "liàn le",
+     "e": "practised"
+    },
+    {
+     "t": "一个星期",
+     "p": "yí ge xīngqī",
+     "e": "one week"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "熊猫",
+     "p": "xióngmāo",
+     "e": "panda",
+     "target": true
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "熊",
+     "p": "xióng",
+     "e": "bear (2nd tone)"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "猫",
+     "p": "māo",
+     "e": "cat (1st tone)"
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 10.494,
+   "end": 15.09,
+   "en_audio": false
+  },
+  {
+   "i": 2,
+   "s": "刘丝雨",
+   "zh": "……说对了。没意思。",
+   "py": "…Shuō duì le. Méi yìsi.",
+   "en": "…Correct. How boring.",
+   "tokens": [
+    {
+     "t": "……"
+    },
+    {
+     "t": "说",
+     "p": "shuō",
+     "e": "said"
+    },
+    {
+     "t": "对了",
+     "p": "duì le",
+     "e": "correctly"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "没意思",
+     "p": "méi yìsi",
+     "e": "boring, no fun",
+     "target": true
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 15.824,
+   "end": 18.086000000000002,
+   "en_audio": false
+  },
+  {
+   "i": 3,
+   "s": "饲养员",
+   "zh": "往后退！不准喂！不准叫它“宝宝”！",
+   "py": "Wǎng hòu tuì! Bù zhǔn wèi! Bù zhǔn jiào tā \"bǎobao\"!",
+   "en": "Get back! No feeding! And nobody calls it \"baby\"!",
+   "tokens": [
+    {
+     "t": "往后",
+     "p": "wǎng hòu",
+     "e": "backwards"
+    },
+    {
+     "t": "退",
+     "p": "tuì",
+     "e": "step back"
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "不准",
+     "p": "bù zhǔn",
+     "e": "not allowed"
+    },
+    {
+     "t": "喂",
+     "p": "wèi",
+     "e": "to feed"
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "不准",
+     "p": "bù zhǔn",
+     "e": "not allowed"
+    },
+    {
+     "t": "叫",
+     "p": "jiào",
+     "e": "to call"
+    },
+    {
+     "t": "它",
+     "p": "tā",
+     "e": "it"
+    },
+    {
+     "t": "“"
+    },
+    {
+     "t": "宝宝",
+     "p": "bǎobao",
+     "e": "baby"
+    },
+    {
+     "t": "”"
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 18.106,
+   "end": 21.15,
+   "en_audio": false
+  },
+  {
+   "i": 4,
+   "s": "安守仁",
+   "zh": "你好！我想摸你的胸毛！",
+   "py": "Nǐ hǎo! Wǒ xiǎng mō nǐ de xiōngmáo!",
+   "en": "Hi! I'd like to stroke your CHEST HAIR!",
+   "tokens": [
+    {
+     "t": "你好",
+     "p": "nǐ hǎo",
+     "e": "hello"
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "想",
+     "p": "xiǎng",
+     "e": "would like to"
+    },
+    {
+     "t": "摸",
+     "p": "mō",
+     "e": "to stroke, touch",
+     "target": true
+    },
+    {
+     "t": "你的",
+     "p": "nǐ de",
+     "e": "your"
+    },
+    {
+     "t": "胸毛",
+     "p": "xiōngmáo",
+     "e": "chest hair (he means 熊猫 xióngmāo)",
+     "target": true
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 22.106,
+   "end": 24.874,
+   "en_audio": false
+  },
+  {
+   "i": 5,
+   "s": "饲养员",
+   "zh": "那个要摸胸毛的老外，退后三米！",
+   "py": "Nàge yào mō xiōngmáo de lǎowài, tuì hòu sān mǐ!",
+   "en": "The foreigner who wants to stroke chest hair: three metres back!",
+   "tokens": [
+    {
+     "t": "那个",
+     "p": "nàge",
+     "e": "that"
+    },
+    {
+     "t": "要",
+     "p": "yào",
+     "e": "wants to"
+    },
+    {
+     "t": "摸",
+     "p": "mō",
+     "e": "stroke",
+     "target": true
+    },
+    {
+     "t": "胸毛",
+     "p": "xiōngmáo",
+     "e": "chest hair",
+     "target": true
+    },
+    {
+     "t": "的",
+     "p": "de",
+     "e": "(who)"
+    },
+    {
+     "t": "老外",
+     "p": "lǎowài",
+     "e": "foreigner"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "退后",
+     "p": "tuì hòu",
+     "e": "step back"
+    },
+    {
+     "t": "三米",
+     "p": "sān mǐ",
+     "e": "three metres"
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 31.786,
+   "end": 35.165,
+   "en_audio": false
+  },
+  {
+   "i": 6,
+   "s": "小孩",
+   "zh": "妈妈！是胸毛叔叔！",
+   "py": "Māma! Shì xiōngmáo shūshu!",
+   "en": "Mummy! It's Uncle Chest Hair!",
+   "tokens": [
+    {
+     "t": "妈妈",
+     "p": "māma",
+     "e": "mummy"
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "是",
+     "p": "shì",
+     "e": "it is"
+    },
+    {
+     "t": "胸毛",
+     "p": "xiōngmáo",
+     "e": "chest hair",
+     "target": true
+    },
+    {
+     "t": "叔叔",
+     "p": "shūshu",
+     "e": "uncle (any grown man)"
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 36.233,
+   "end": 38.964,
+   "en_audio": false
+  },
+  {
+   "i": 7,
+   "s": "妈妈",
+   "zh": "怎么又是这个变态！我们都到四川了！",
+   "py": "Zěnme yòu shì zhège biàntài! Wǒmen dōu dào Sìchuān le!",
+   "en": "THIS pervert again?! We came all the way to Sichuan!",
+   "tokens": [
+    {
+     "t": "怎么",
+     "p": "zěnme",
+     "e": "how come"
+    },
+    {
+     "t": "又是",
+     "p": "yòu shì",
+     "e": "it is again"
+    },
+    {
+     "t": "这个",
+     "p": "zhège",
+     "e": "this"
+    },
+    {
+     "t": "变态",
+     "p": "biàntài",
+     "e": "pervert"
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "我们",
+     "p": "wǒmen",
+     "e": "we"
+    },
+    {
+     "t": "都",
+     "p": "dōu",
+     "e": "even, already"
+    },
+    {
+     "t": "到",
+     "p": "dào",
+     "e": "got to"
+    },
+    {
+     "t": "四川",
+     "p": "Sìchuān",
+     "e": "Sichuan"
+    },
+    {
+     "t": "了",
+     "p": "le",
+     "e": "(done)"
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 39.078,
+   "end": 42.096,
+   "en_audio": false
+  },
+  {
+   "i": 8,
+   "s": "安守仁",
+   "zh": "不是！我说的是它！",
+   "py": "Bú shì! Wǒ shuō de shì tā!",
+   "en": "No! I meant THAT!",
+   "tokens": [
+    {
+     "t": "不是",
+     "p": "bú shì",
+     "e": "no, it is not"
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "说的",
+     "p": "shuō de",
+     "e": "what (I) said"
+    },
+    {
+     "t": "是",
+     "p": "shì",
+     "e": "was"
+    },
+    {
+     "t": "它",
+     "p": "tā",
+     "e": "it"
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 42.548,
+   "end": 44.609,
+   "en_audio": false
+  },
+  {
+   "i": 9,
+   "s": "安守仁",
+   "zh": "那……Ummm……头熊猫！",
+   "py": "Nà… Ummm… tóu xióngmāo!",
+   "en": "That… ummm… head of panda!",
+   "tokens": [
+    {
+     "t": "那",
+     "p": "nà",
+     "e": "that"
+    },
+    {
+     "t": "……"
+    },
+    {
+     "t": "Ummm"
+    },
+    {
+     "t": "……"
+    },
+    {
+     "t": "头",
+     "p": "tóu",
+     "e": "\"head of\": the measure word for cattle"
+    },
+    {
+     "t": "熊猫",
+     "p": "xióngmāo",
+     "e": "panda",
+     "target": true
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 44.669,
+   "end": 47.214,
+   "en_audio": false
+  },
+  {
+   "i": 10,
+   "s": "小孩",
+   "zh": "是“一只”熊猫！“一头”是牛！",
+   "py": "Shì \"yì zhī\" xióngmāo! \"Yì tóu\" shì niú!",
+   "en": "It's \"yì zhī\" panda! \"Yì tóu\" is for COWS!",
+   "tokens": [
+    {
+     "t": "是",
+     "p": "shì",
+     "e": "it is"
+    },
+    {
+     "t": "“"
+    },
+    {
+     "t": "一只",
+     "p": "yì zhī",
+     "e": "one (most animals)",
+     "target": true
+    },
+    {
+     "t": "”"
+    },
+    {
+     "t": "熊猫",
+     "p": "xióngmāo",
+     "e": "panda",
+     "target": true
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "“"
+    },
+    {
+     "t": "一头",
+     "p": "yì tóu",
+     "e": "one head of (cattle, pigs)",
+     "target": true
+    },
+    {
+     "t": "”"
+    },
+    {
+     "t": "是",
+     "p": "shì",
+     "e": "is"
+    },
+    {
+     "t": "牛",
+     "p": "niú",
+     "e": "cow"
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 47.688,
+   "end": 50.778,
+   "en_audio": false
+  },
+  {
+   "i": 11,
+   "s": "安守仁",
+   "zh": "我叔叔有农场。牛，我会说。",
+   "py": "Wǒ shūshu yǒu nóngchǎng. Niú, wǒ huì shuō.",
+   "en": "My uncle has a farm. Cows, I can do.",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "my"
+    },
+    {
+     "t": "叔叔",
+     "p": "shūshu",
+     "e": "uncle"
+    },
+    {
+     "t": "有",
+     "p": "yǒu",
+     "e": "has"
+    },
+    {
+     "t": "农场",
+     "p": "nóngchǎng",
+     "e": "farm"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "牛",
+     "p": "niú",
+     "e": "cow"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "会",
+     "p": "huì",
+     "e": "know how to"
+    },
+    {
+     "t": "说",
+     "p": "shuō",
+     "e": "say"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 51.238,
+   "end": 55.08,
+   "en_audio": false
+  },
+  {
+   "i": 12,
+   "s": "饲养员",
+   "zh": "它叫滚滚。别吵，它在上班。",
+   "py": "Tā jiào Gǔngun. Bié chǎo, tā zài shàngbān.",
+   "en": "Its name is Gungun. Keep it down, it's at work.",
+   "tokens": [
+    {
+     "t": "它",
+     "p": "tā",
+     "e": "it"
+    },
+    {
+     "t": "叫",
+     "p": "jiào",
+     "e": "is called"
+    },
+    {
+     "t": "滚滚",
+     "p": "Gǔngun",
+     "e": "Gungun, \"Rolly\"",
+     "target": true
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "别",
+     "p": "bié",
+     "e": "do not"
+    },
+    {
+     "t": "吵",
+     "p": "chǎo",
+     "e": "make noise"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "它",
+     "p": "tā",
+     "e": "it"
+    },
+    {
+     "t": "在",
+     "p": "zài",
+     "e": "(is in the middle of)"
+    },
+    {
+     "t": "上班",
+     "p": "shàngbān",
+     "e": "working, at work"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 55.638,
+   "end": 58.578,
+   "en_audio": false
+  },
+  {
+   "i": 13,
+   "s": "安守仁",
+   "zh": "滚？她又叫我滚？",
+   "py": "Gǔn? Tā yòu jiào wǒ gǔn?",
+   "en": "Gǔn? She's telling me to get lost, too?",
+   "tokens": [
+    {
+     "t": "滚",
+     "p": "gǔn",
+     "e": "get lost"
+    },
+    {
+     "t": "？"
+    },
+    {
+     "t": "她",
+     "p": "tā",
+     "e": "she"
+    },
+    {
+     "t": "又",
+     "p": "yòu",
+     "e": "again"
+    },
+    {
+     "t": "叫",
+     "p": "jiào",
+     "e": "tells"
+    },
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "me"
+    },
+    {
+     "t": "滚",
+     "p": "gǔn",
+     "e": "to get lost"
+    },
+    {
+     "t": "？"
+    }
+   ],
+   "start": 59.405,
+   "end": 61.569,
+   "en_audio": false
+  },
+  {
+   "i": 14,
+   "s": "刘丝雨",
+   "zh": "那是它的名字。滚滚。",
+   "py": "Nà shì tā de míngzi. Gǔngun.",
+   "en": "That's its NAME. Gungun.",
+   "tokens": [
+    {
+     "t": "那",
+     "p": "nà",
+     "e": "that"
+    },
+    {
+     "t": "是",
+     "p": "shì",
+     "e": "is"
+    },
+    {
+     "t": "它的",
+     "p": "tā de",
+     "e": "its"
+    },
+    {
+     "t": "名字",
+     "p": "míngzi",
+     "e": "name"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "滚滚",
+     "p": "Gǔngun",
+     "e": "Gungun, \"Rolly\"",
+     "target": true
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 62.195,
+   "end": 64.861,
+   "en_audio": false
+  },
+  {
+   "i": 15,
+   "s": "饲养员",
+   "zh": "它一天吃十四个小时，拉四十次。",
+   "py": "Tā yì tiān chī shísì ge xiǎoshí, lā sìshí cì.",
+   "en": "It eats fourteen hours a day and craps forty times.",
+   "tokens": [
+    {
+     "t": "它",
+     "p": "tā",
+     "e": "it"
+    },
+    {
+     "t": "一天",
+     "p": "yì tiān",
+     "e": "in one day"
+    },
+    {
+     "t": "吃",
+     "p": "chī",
+     "e": "eats"
+    },
+    {
+     "t": "十四",
+     "p": "shísì",
+     "e": "14"
+    },
+    {
+     "t": "个"
+    },
+    {
+     "t": "小时",
+     "p": "xiǎoshí",
+     "e": "hours"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "拉",
+     "p": "lā",
+     "e": "to poop (first tone)"
+    },
+    {
+     "t": "四十",
+     "p": "sìshí",
+     "e": "40"
+    },
+    {
+     "t": "次",
+     "p": "cì",
+     "e": "times"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 71.888,
+   "end": 74.733,
+   "en_audio": false
+  },
+  {
+   "i": 16,
+   "s": "饲养员",
+   "zh": "比你有用。",
+   "py": "Bǐ nǐ yǒuyòng.",
+   "en": "It's more use than you are.",
+   "tokens": [
+    {
+     "t": "比",
+     "p": "bǐ",
+     "e": "compared with"
+    },
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "you"
+    },
+    {
+     "t": "有用",
+     "p": "yǒuyòng",
+     "e": "useful",
+     "target": true
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 74.793,
+   "end": 75.929,
+   "en_audio": false
+  },
+  {
+   "i": 17,
+   "s": "刘丝雨",
+   "zh": "吃了睡，睡了拉，两千万粉丝。",
+   "py": "Chī le shuì, shuì le lā, liǎng qiān wàn fěnsī.",
+   "en": "Eat, sleep, crap. Twenty million followers.",
+   "tokens": [
+    {
+     "t": "吃了",
+     "p": "chī le",
+     "e": "having eaten"
+    },
+    {
+     "t": "睡",
+     "p": "shuì",
+     "e": "sleep"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "睡了",
+     "p": "shuì le",
+     "e": "having slept"
+    },
+    {
+     "t": "拉",
+     "p": "lā",
+     "e": "poop"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "两千万",
+     "p": "liǎng qiān wàn",
+     "e": "20 million"
+    },
+    {
+     "t": "粉丝",
+     "p": "fěnsī",
+     "e": "followers"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 76.423,
+   "end": 79.833,
+   "en_audio": false
+  },
+  {
+   "i": 18,
+   "s": "刘丝雨",
+   "zh": "我也想当熊猫。",
+   "py": "Wǒ yě xiǎng dāng xióngmāo.",
+   "en": "I want to be a panda.",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "也",
+     "p": "yě",
+     "e": "too"
+    },
+    {
+     "t": "想",
+     "p": "xiǎng",
+     "e": "want to"
+    },
+    {
+     "t": "当",
+     "p": "dāng",
+     "e": "be, work as"
+    },
+    {
+     "t": "熊猫",
+     "p": "xióngmāo",
+     "e": "panda",
+     "target": true
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 79.903,
+   "end": 81.596,
+   "en_audio": false
+  }
+ ]
+}
