@@ -1,0 +1,59 @@
+[
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep05/scene5/gen/luye_phone.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep05/scene5/prompts/luye_phone.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep05/ref/luye.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep05/scene5/gen/logan_close.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep05/scene5/prompts/logan_close.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep05/ref/logan_ep05.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep05/ref/lantern_glasses.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep05/scene5/gen/siyu_pov.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep05/scene5/prompts/siyu_pov.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep05/ref/siyu_phone.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep05/scene5/gen/board.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep05/scene5/prompts/board.txt",
+  "size": "1536x1024",
+  "quality": "medium"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep05/scene5/gen/spies.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep05/scene5/prompts/spies.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep05/ref/spies_ep05.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep05/scene5/gen/flag.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep05/scene5/prompts/flag.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep05/ref/props.png"
+  ],
+  "fidelity": "high"
+ }
+]
