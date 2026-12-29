@@ -1,0 +1,26 @@
+[
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep06/cand/sweep_C.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep06/cand/prompts/sweep_C.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep06/ref/baishifu.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep06/ref/spies_ep05.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep06/ref/set_summit.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep06/cand/sweep_D.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep06/cand/prompts/sweep_D.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep06/ref/baishifu.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep06/ref/spies_ep05.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep06/ref/set_summit.png"
+  ],
+  "fidelity": "high"
+ }
+]
