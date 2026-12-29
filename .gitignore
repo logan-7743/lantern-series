@@ -3,6 +3,7 @@
 *
 !*/
 !.gitignore
+!LICENSE
 !*.md
 !*.py
 !*.mjs
@@ -20,3 +21,7 @@ blend/
 v1_unused/
 old_*/
 .env*
+*-backup.*
+*.bak
+*_old.*
+* copy.*

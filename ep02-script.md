@@ -1,6 +1,6 @@
 # 《玉米地来的老外》 第2集：《八千八》 ("8,888")
 
-**DRAFT v3 (Dec 27: same beats, pushed to the top of TV-14 on Logan's note that v2 played too PG; v2 is in `ep02-script.v2-backup.md`).** Rows marked **[voice]** reuse an existing drawing and only need new audio; **[new]** needs a new drawing or code insert. The day after the fight. Logan leaves the gold GFC envelope unopened all day; business comes first. Rex shows up in person that night.
+**DRAFT v3 (Dec 27: same beats, pushed to the top of TV-14 on Logan's note that v2 played too PG; v2 is in the git history).** Rows marked **[voice]** reuse an existing drawing and only need new audio; **[new]** needs a new drawing or code insert. The day after the fight. Logan leaves the gold GFC envelope unopened all day; business comes first. Rex shows up in person that night.
 
 ## Episode shape
 1. **Morning run (scene 1, written below):** wakes up, ignores the envelope, runs through a street of small shops, a kid points at the 外国人, 丝雨 calls: 雷总 wants the AI installed today.

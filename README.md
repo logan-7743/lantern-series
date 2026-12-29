@@ -35,3 +35,7 @@ Still keyframes plus code: limited animation in Python (NumPy and OpenCV) with h
 The scripts were written for one machine and contain absolute paths; they read API keys from an env file that is not in this repo. Treat them as a record of the method, not a turnkey build.
 
 All characters and organizations are fictional.
+
+## License
+
+Code and text: MIT, see [LICENSE](LICENSE).
