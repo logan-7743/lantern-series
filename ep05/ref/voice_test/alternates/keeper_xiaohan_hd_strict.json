@@ -1,0 +1,49 @@
+{
+ "voice": "zh-CN-Xiaohan:DragonHDFlashLatestNeural",
+ "text": "那个要摸胸毛的老外，退后三米！",
+ "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"zh-CN\"><voice name=\"zh-CN-Xiaohan:DragonHDFlashLatestNeural\"><mstts:silence type=\"Sentenceboundary-exact\" value=\"0ms\"/><mstts:silence type=\"Tailing-exact\" value=\"80ms\"/><mstts:express-as style=\"strict\" styledegree=\"1.2\"><prosody rate=\"+0%\" pitch=\"-8%\">那个要摸胸毛的老外，退后三米！</prosody></mstts:express-as></voice></speak>",
+ "dur": 2.95,
+ "words": [
+  [
+   0.092,
+   0.27,
+   "那个"
+  ],
+  [
+   0.362,
+   0.12,
+   "要"
+  ],
+  [
+   0.482,
+   0.18,
+   "摸"
+  ],
+  [
+   0.662,
+   0.34,
+   "胸毛"
+  ],
+  [
+   1.002,
+   0.12,
+   "的"
+  ],
+  [
+   1.122,
+   0.38,
+   "老外"
+  ],
+  [
+   1.952,
+   0.36,
+   "退后"
+  ],
+  [
+   2.312,
+   0.51,
+   "三米"
+  ]
+ ],
+ "visemes": []
+}

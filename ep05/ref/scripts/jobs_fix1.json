@@ -1,0 +1,18 @@
+[
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep05/ref/panda.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep05/ref/prompts/panda.prompt.txt",
+  "size": "1536x1024",
+  "quality": "medium"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep05/ref/keeper.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep05/ref/prompts/keeper_fix.prompt.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep05/ref/rejected/keeper_try1_two_megaphones.png"
+  ],
+  "fidelity": "high"
+ }
+]
