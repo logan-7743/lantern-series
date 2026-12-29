@@ -1,0 +1,35 @@
+[
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep04/scene3/gen/crops/lpuz_open.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep04/scene3/prompts/lpuz_open.txt",
+  "size": "1024x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep04/scene3/gen/crops/lpuz_open_base.png"
+  ],
+  "mask": "/Users/loganbishop/Documents/Personal/lantern-series/ep04/scene3/gen/crops/lpuz_open_mask.png",
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep04/scene3/gen/crops/stalk_open.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep04/scene3/prompts/stalk_open.txt",
+  "size": "1024x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep04/scene3/gen/crops/stalk_open_base.png"
+  ],
+  "mask": "/Users/loganbishop/Documents/Personal/lantern-series/ep04/scene3/gen/crops/stalk_open_mask.png",
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep04/scene3/gen/crops/lcup_open.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep04/scene3/prompts/lcup_open.txt",
+  "size": "1024x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep04/scene3/gen/crops/lcup_open_base.png"
+  ],
+  "mask": "/Users/loganbishop/Documents/Personal/lantern-series/ep04/scene3/gen/crops/lcup_open_mask.png",
+  "fidelity": "high"
+ }
+]

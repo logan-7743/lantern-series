@@ -1,0 +1,84 @@
+# Ep04 scene 3 renderer ("九 / 酒", the noodle shop at night: script rows 1-21).  Copied from ep03/scene5/scripts/render.py, same pipeline:
+# held key drawings + camera moves, mouth flaps on twos from aligned masked-edit patches, code-drawn FX / cards / HUD / cheque / phone screen.
+# Rules from ep01/qc-lessons.md: no warps of drawings, gestures are separate keys joined by hard cuts, overlays are opaque, small punctuation
+# drawn as shapes, on-screen text drawn in code.   usage: render.py OUT_clean.mp4 [--preview t1,t2,...]
+import sys, os, math, subprocess
+import numpy as np, cv2
+from PIL import Image, ImageDraw
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from times import *  # noqa
+from fx import *     # noqa
+from lib3 import *   # noqa
+from lib3 import _bin_alpha
+
+def rd(p): return np.array(Image.open(p).convert('RGB')).astype(np.float32) / 255
+def patch_on(img, k, d=None):
+    d = d or G
+    p = np.array(Image.open(d + f'layers/{k}.png')).astype(np.float32) / 255
+    x, y = map(int, open(d + f'layers/{k}.txt').read().split())
+    out = img.copy(); reg = out[y:y + p.shape[0], x:x + p.shape[1]]; a = p[..., 3:4]
+    out[y:y + p.shape[0], x:x + p.shape[1]] = reg * (1 - a) + p[..., :3] * a
+    return out
+
+#KEYTABLE#
+def talk(key, lid, t):
+    return IM[key + '_o'] if flap(lid, t) else IM[key]
+def U(name, t): return ease_io((t - shot_start(name)) / max(0.05, shot_end(name) - shot_start(name)))
+def card_in(img, card, t, t0, xy, a=1.0):
+    if t < t0: return img
+    k = back_out(clamp01((t - t0) / 0.22))
+    return comp(img, card, min(1, k * 1.5) * a, scale=0.9 + 0.1 * k, cx=xy[0], cy=xy[1])
+def dot(d, x, y, r, col): d.ellipse([x - r, y - r, x + r, y + r], fill=col)
+def _check(d, x, y, s, col=(60, 170, 90, 255), w=10):
+    d.line([(x, y + s * 0.5), (x + s * 0.38, y + s * 0.88), (x + s, y)], fill=col, width=w, joint='curve')
+def _cross(d, x, y, s, col=(215, 60, 50, 255), w=10):
+    d.line([(x, y), (x + s, y + s)], fill=col, width=w); d.line([(x + s, y), (x, y + s)], fill=col, width=w)
+
+def pair_card(x, y, w, good, good_py, good_en, bad, bad_py, bad_en, gsz=120, bsz=84):
+    h = 340
+    def dr(im, d):
+        d.rounded_rectangle([x + 6, y + 8, x + w + 6, y + h + 8], 24, fill=(10, 5, 5, 110))
+        d.rounded_rectangle([x, y, x + w, y + h], 24, fill=(255, 250, 242, 244), outline=(230, 180, 70, 255), width=5)
+        d.text((x + 36, y + 22), good, font=font('heavy', gsz), fill=(220, 160, 30, 255))
+        tx = x + 36 + d.textlength(good, font=font('heavy', gsz)) + 26
+        d.text((tx, y + 36), good_py, font=font('song', 50), fill=DARK)
+        d.text((tx, y + 100), good_en, font=font('song', 34), fill=MID)
+        _check(d, x + w - 92, y + 38, 58)
+        d.line([(x + 30, y + 186), (x + w - 30, y + 186)], fill=(225, 215, 200, 255), width=3)
+        grey = (150, 140, 135, 255)
+        d.text((x + 36, y + 206), bad, font=font('heavy', bsz), fill=grey)
+        bw = d.textlength(bad, font=font('heavy', bsz)); tx = x + 36 + bw + 26
+        d.line([(x + 30, y + 206 + bsz * 0.62), (x + 42 + bw, y + 206 + bsz * 0.62)], fill=(215, 60, 50, 255), width=7)
+        d.text((tx, y + 212), bad_py, font=font('song', 42), fill=grey)
+        d.text((tx, y + 266), bad_en, font=font('song', 32), fill=grey)
+        _cross(d, x + w - 86, y + 226, 48)
+    return rgba_layer(dr)
+def word_card(x, y, w, han, py, en, hsz=112, h=190):
+    def dr(im, d):
+        d.rounded_rectangle([x + 6, y + 8, x + w + 6, y + h + 8], 24, fill=(10, 5, 5, 110))
+        d.rounded_rectangle([x, y, x + w, y + h], 24, fill=(255, 250, 242, 244), outline=(230, 180, 70, 255), width=5)
+        d.text((x + 34, y + h / 2 - 4), han, font=font('heavy', hsz), fill=(220, 160, 30, 255), anchor='lm')
+        tx = x + 34 + d.textlength(han, font=font('heavy', hsz)) + 28
+        d.text((tx, y + h / 2 - 34), py, font=font('song', 50), fill=DARK, anchor='lm')
+        d.text((tx, y + h / 2 + 34), en, font=font('song', 34), fill=MID, anchor='lm')
+    return rgba_layer(dr)
+def fx_text(img, s, x, y, sz, a=1.0, col=(255, 255, 255, 255), edge=(40, 25, 20, 255), rot=0.0, fk='heavy'):
+    def dr(im, d): d.text((x, y), s, font=font(fk, sz), fill=col, anchor='mm', stroke_width=max(4, sz // 14), stroke_fill=edge)
+    lay = rgba_layer(dr)
+    if rot:
+        M = cv2.getRotationMatrix2D((x, y), rot, 1.0); lay = cv2.warpAffine(lay, M, (W, H), flags=cv2.INTER_LINEAR)
+    return comp(img, lay, a)
+
+def two_card(x, y, w, a, a_py, a_en, b, b_py, b_en, sz=88):
+    """two words that sound almost alike, side by side in meaning (no tick / cross: both are correct words)."""
+    h = 330
+    def dr(im, d):
+        d.rounded_rectangle([x + 6, y + 8, x + w + 6, y + h + 8], 24, fill=(10, 5, 5, 110))
+        d.rounded_rectangle([x, y, x + w, y + h], 24, fill=(255, 250, 242, 244), outline=(230, 180, 70, 255), width=5)
+        for i, (han, py, en) in enumerate(((a, a_py, a_en), (b, b_py, b_en))):
+            yy = y + 30 + i * 156
+            d.text((x + 36, yy), han, font=font('heavy', sz), fill=(220, 160, 30, 255))
+            tx = x + 36 + d.textlength(han, font=font('heavy', sz)) + 28
+            d.text((tx, yy + 2), py, font=font('song', 42), fill=DARK); d.text((tx, yy + 58), en, font=font('song', 34), fill=MID)
+        d.line([(x + 30, y + 166), (x + w - 30, y + 166)], fill=(225, 215, 200, 255), width=3)
+    return rgba_layer(dr)
