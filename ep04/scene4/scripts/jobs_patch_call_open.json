@@ -1,0 +1,46 @@
+[
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep04/scene4/gen/crops/call_open.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep04/scene4/prompts/call_open.txt",
+  "size": "1024x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep04/scene4/gen/crops/call_open_base.png"
+  ],
+  "mask": "/Users/loganbishop/Documents/Personal/lantern-series/ep04/scene4/gen/crops/call_open_mask.png",
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep04/scene4/gen/crops/front_open.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep04/scene4/prompts/front_open.txt",
+  "size": "1024x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep04/scene4/gen/crops/front_open_base.png"
+  ],
+  "mask": "/Users/loganbishop/Documents/Personal/lantern-series/ep04/scene4/gen/crops/front_open_mask.png",
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep04/scene4/gen/crops/mum_open.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep04/scene4/prompts/mum_open.txt",
+  "size": "1024x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep04/scene4/gen/crops/mum_open_base.png"
+  ],
+  "mask": "/Users/loganbishop/Documents/Personal/lantern-series/ep04/scene4/gen/crops/mum_open_mask.png",
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep04/scene4/gen/crops/alive_open.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep04/scene4/prompts/alive_open.txt",
+  "size": "1024x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep04/scene4/gen/crops/alive_open_base.png"
+  ],
+  "mask": "/Users/loganbishop/Documents/Personal/lantern-series/ep04/scene4/gen/crops/alive_open_mask.png",
+  "fidelity": "high"
+ }
+]

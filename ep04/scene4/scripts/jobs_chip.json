@@ -1,0 +1,79 @@
+[
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep04/scene4/gen/chip.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep04/scene4/prompts/chip.txt",
+  "size": "1536x1024",
+  "quality": "medium"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep04/scene4/gen/lens.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep04/scene4/prompts/lens.txt",
+  "size": "1536x1024",
+  "quality": "medium"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep04/scene4/gen/clamp.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep04/scene4/prompts/clamp.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep04/ref/lantern_glasses.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep04/scene4/gen/palm.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep04/scene4/prompts/palm.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep04/ref/lantern_glasses.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep04/ref/logan_ep04.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep04/scene4/gen/wear.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep04/scene4/prompts/wear.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep04/ref/logan_ep04.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep04/ref/lantern_glasses.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep04/scene4/gen/alive.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep04/scene4/prompts/alive.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep04/ref/logan_ep04.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep04/ref/lantern_glasses.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep04/scene4/gen/wry.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep04/scene4/prompts/wry.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep04/ref/logan_ep04.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep04/ref/lantern_glasses.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep04/scene4/gen/pov_room.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep04/scene4/prompts/pov_room.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep04/ref/set_apartment_night.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep04/ref/set_apartment_morning.png"
+  ],
+  "fidelity": "high"
+ }
+]

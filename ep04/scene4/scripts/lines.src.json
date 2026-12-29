@@ -1,0 +1,126 @@
+[
+ [
+  "03",
+  "mum",
+  "Logan? |250| Honey, all I can see is your forehead.",
+  {}
+ ],
+ [
+  "04",
+  "an",
+  "It's a |350| respect thing. |250| Over here.",
+  {
+   "en": true
+  }
+ ],
+ [
+  "05",
+  "mum",
+  "Your uncle says hi. |300| So does the cow.",
+  {}
+ ],
+ [
+  "06",
+  "an",
+  "Mom. |250| I did NOT grow up on that farm.",
+  {
+   "en": true
+  }
+ ],
+ [
+  "07",
+  "mum",
+  "Nobody said you did, sweetie. |350| How's the company? |300| How's that girl... |350| See-you?",
+  {}
+ ],
+ [
+  "08",
+  "an",
+  "是丝雨。|350|一声，|200|三声。",
+  {
+   "rate": "-10%"
+  }
+ ],
+ [
+  "09",
+  "an",
+  "Company's great. |300| We're... |400| between clients.",
+  {
+   "en": true
+  }
+ ],
+ [
+  "10",
+  "mum",
+  "Your dad found a flight. |350| One way. |300| Nine hundred dollars. |400| We'd pay, honey. |250| Just say the word.",
+  {}
+ ],
+ [
+  "11",
+  "an",
+  "I'm good, Mom. |350| I gotta go. |250| Love you.",
+  {
+   "en": true,
+   "rate": "-4%"
+  }
+ ],
+ [
+  "12",
+  "mum",
+  "Love you. |300| Say hi to See-you. |350| And wear your glasses, you squint.",
+  {}
+ ],
+ [
+  "14a",
+  "an",
+  "Lantern's dead.",
+  {
+   "en": true,
+   "rate": "-6%"
+  }
+ ],
+ [
+  "14b",
+  "an",
+  "No. |300| Things don't die.",
+  {
+   "en": true,
+   "rate": "-4%"
+  }
+ ],
+ [
+  "14c",
+  "an",
+  "Lantern's broken. |350| And broken, |150| I can fix.",
+  {
+   "en": true,
+   "rate": "-4%"
+  }
+ ],
+ [
+  "18",
+  "an",
+  "灯，|150|你活了！",
+  {
+   "rate": "-4%"
+  }
+ ],
+ [
+  "20",
+  "an",
+  "She's been training you.",
+  {
+   "en": true,
+   "rate": "-4%"
+  }
+ ],
+ [
+  "21",
+  "an",
+  "Thanks for the reminder.",
+  {
+   "en": true,
+   "rate": "-6%"
+  }
+ ]
+]

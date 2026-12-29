@@ -1,0 +1,97 @@
+[
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep04/scene4/gen/desk_wide.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep04/scene4/prompts/desk_wide.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep04/ref/set_apartment_night.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep04/ref/logan_ep04.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep04/scene4/gen/logan_call.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep04/scene4/prompts/logan_call.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep04/ref/logan_ep04.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep04/ref/set_apartment_night.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep04/scene4/gen/logan_front.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep04/scene4/prompts/logan_front.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep04/ref/logan_ep04.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep04/ref/set_apartment_night.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep04/scene4/gen/mum_porch.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep04/scene4/prompts/mum_porch.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep04/ref/mum.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene1/gen/farm.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep04/scene4/gen/mum_phone.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep04/scene4/prompts/mum_phone.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep04/ref/mum.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep01/scene1/gen/farm.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep04/scene4/gen/desk_plate.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep04/scene4/prompts/desk_plate.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep04/ref/set_apartment_night.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep04/scene4/gen/glasses_hand.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep04/scene4/prompts/glasses_hand.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep04/ref/logan_ep04.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep04/scene4/gen/logan_nog.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep04/scene4/prompts/logan_nog.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep04/ref/logan_ep04.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep04/scene4/gen/puck_open.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep04/scene4/prompts/puck_open.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep04/ref/crushed_puck.png"
+  ],
+  "fidelity": "high"
+ }
+]
