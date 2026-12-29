@@ -1,0 +1,24 @@
+[
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep05/scene3/gen/back2.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep05/scene3/prompts/back2.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep05/scene3/gen/sleep2.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep05/ref/panda.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep05/scene3/gen/est.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep05/scene3/prompts/est.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep05/scene3/gen/v1_replaced/est.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep05/scene3/gen/sleep2.png"
+  ],
+  "fidelity": "high"
+ }
+]

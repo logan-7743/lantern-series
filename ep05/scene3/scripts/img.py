@@ -17,7 +17,7 @@ def cost(u):
     d = u.get('input_tokens_details', {})
     return d.get('text_tokens', 0) * 5e-6 + d.get('image_tokens', 0) * 10e-6 + u.get('output_tokens', 0) * 40e-6
 
-CAP = 2.70   # ep05 scene 3 image budget (USD)
+CAP = 3.30   # ep05 scene 3 image budget (USD): 2.70 for the build + 1.20 for the v2 panda redraw (2.10 was spent before v2)
 EST = {'low': 0.03, 'medium': 0.10, 'high': 0.25}
 def spent():
     p = CT + 'gen/spend.log'

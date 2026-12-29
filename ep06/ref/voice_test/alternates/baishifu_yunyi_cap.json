@@ -1,0 +1,54 @@
+{
+ "voice": "zh-CN-Yunyi:DragonHDFlashLatestNeural",
+ "text": "低头！……眼镜替你听。你自己，不听。",
+ "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"zh-CN\"><voice name=\"zh-CN-Yunyi:DragonHDFlashLatestNeural\"><mstts:silence type=\"Sentenceboundary-exact\" value=\"0ms\"/><mstts:silence type=\"Tailing-exact\" value=\"80ms\"/><mstts:express-as style=\"captain\" styledegree=\"1.2\"><prosody rate=\"-6%\" pitch=\"+0%\">低头！……眼镜替你听。你自己，不听。</prosody></mstts:express-as></voice></speak>",
+ "dur": 4.625,
+ "words": [
+  [
+   0.108,
+   0.51,
+   "低头"
+  ],
+  [
+   1.236,
+   0.51,
+   "眼镜"
+  ],
+  [
+   1.746,
+   0.17,
+   "替"
+  ],
+  [
+   1.917,
+   0.127,
+   "你"
+  ],
+  [
+   2.044,
+   0.265,
+   "听"
+  ],
+  [
+   2.789,
+   0.17,
+   "你"
+  ],
+  [
+   2.959,
+   0.468,
+   "自己"
+  ],
+  [
+   3.927,
+   0.18,
+   "不"
+  ],
+  [
+   4.108,
+   0.382,
+   "听"
+  ]
+ ],
+ "visemes": []
+}

@@ -1,0 +1,322 @@
+{
+ "_about": "Episode 6 voice cast. Extends ep05/ref/cast.json: every existing character entry below is copied unchanged, so notes inside those entries about 'ep05_lines' describe Episode 5. Azure Speech (keys in lantern-hsk/.env.local, read by tts.mjs, never printed). Copy the tts.mjs / stt.mjs pair from the ep05 scene you copy the pipeline from and add the NEW entries to its V table. Free tier: 20 requests a minute shared by every agent; keep the 3.5 s sleep between calls, back off on 429, and never run two tts scripts at once in one scene. If the coordinator has moved any existing character to another voice, the coordinator's table wins for that character.",
+ "_ssml": {
+  "silence_prefix_for_zh_voices": "<mstts:silence type=\"Sentenceboundary-exact\" value=\"0ms\"/><mstts:silence type=\"Tailing-exact\" value=\"80ms\"/>",
+  "markup": "|300| = break 300 ms; [en]...[/en] = English span; {汉字:pin1 yin1} = forced sapi pinyin"
+ },
+ "_ep06_who_speaks": {
+  "scene1": [
+   "丝雨",
+   "安守仁 (Chinese, one English line)",
+   "婆婆 (new)",
+   "陆野 (one English word: Eyes!)",
+   "瘦哥",
+   "胖哥"
+  ],
+  "scene2": [
+   "周师傅 (new)",
+   "丝雨",
+   "安守仁 (Chinese, one English line, one English Ummm)"
+  ],
+  "scene3": [
+   "瘦哥",
+   "安守仁 (Chinese, one English line)",
+   "白师父 (new, off-screen, rows 8 and 17)",
+   "铁兰 (new, row 11)",
+   "胖哥",
+   "陆野"
+  ],
+  "scene4": [
+   "安守仁 (Chinese, one English line)",
+   "瘦哥",
+   "缆车师傅 (new, ceiling speaker)",
+   "胖哥"
+  ],
+  "scene5": [
+   "铁兰",
+   "安守仁 (one English Ummm)",
+   "丝雨",
+   "白师父 (row 23)"
+  ],
+  "scene6": [
+   "白师父",
+   "安守仁 (Chinese, one English line)",
+   "瘦哥",
+   "胖哥",
+   "铁兰",
+   "丝雨"
+  ],
+  "scene7": [
+   "丝雨",
+   "安守仁 (Chinese, one English line)",
+   "铁兰",
+   "白师父",
+   "陆野"
+  ],
+  "scene8": [
+   "丝雨",
+   "瘦哥",
+   "Rex (English, out of a phone)",
+   "安守仁 (one English line)"
+  ],
+  "silent": "乘务员, 陆野's assistant, Logan's mother (text only), Lantern (text only). The monkeys are sound effects, never TTS."
+ },
+ "安守仁": {
+  "key": "an",
+  "voice": "en-US-BrianMultilingualNeural",
+  "source": "ep02/scene3/scripts/tts.mjs (same since ep01)",
+  "zh": {
+   "wrap": "<lang xml:lang=\"zh-CN\"><prosody rate=\"-7%\">…</prosody></lang>",
+   "rate_default": "-7%",
+   "rate_range_used": "-4% to -30% (slower when unsure)",
+   "pitch": "none",
+   "note": "breaks sit between the lang spans; fillers are English [en]Ummm[/en] at native speed"
+  },
+  "en": {
+   "wrap": "<lang xml:lang=\"en-US\"><prosody rate=\"+0%\">…</prosody></lang>",
+   "rate_default": "+0%",
+   "rate_range_used": "+0% to -6%",
+   "pitch": "none"
+  },
+  "style": "none",
+  "post": "none (dry)"
+ },
+ "丝雨": {
+  "key": "si",
+  "voice": "zh-CN-XiaochenNeural",
+  "source": "ep02/scene3/scripts/tts.mjs and ep02/scene3/audio/lines.json (lines 24, 25a)",
+  "zh": {
+   "wrap": "SIL prefix + <prosody rate=\"+0%\">…</prosody>",
+   "rate_default": "+0%",
+   "rate_range_used": "-8% to +4%",
+   "pitch": "none",
+   "style": "none"
+  },
+  "en": {
+   "key": "siEN",
+   "voice": "zh-CN-XiaoyuMultilingualNeural",
+   "wrap": "<lang xml:lang=\"en-US\"><prosody rate=\"+10%\" pitch=\"+6%\" volume=\"+30%\">…</prosody></lang>",
+   "source": "ep01/scene5/scripts/tts5.mjs line 'Double leg! You dumbass!', her only English shout so far",
+   "note": "The ep02 tts.mjs tables list zh-CN-XiaochenMultilingualNeural for siEN but no ep02 line used it. Use the ep01 scene 5 voice and settings for scene 3 row 10 so her English shout matches the one already aired."
+  },
+  "phone_speaker_filter": {
+   "use_when": "she is heard through Logan's phone (scenes 1 to 3, whenever the picture is in the garage). At her own desk (picture on her) the voice is dry.",
+   "source": "ep02/scene3/scripts/audio.py speaker_eq(), gain 1.15 on the voice stem",
+   "code": "def speaker_eq(x):\n    y = bp(bp(x, 350, 3300), 300, 3600)\n    y = y + 0.35 * bp(y, 1500, 2300)\n    y = np.tanh(y * 2.4) / 2.4\n    return (y / max(1e-6, np.abs(y).max()) * np.abs(x).max() * 0.92).astype(np.float32)",
+   "helpers": "onepole(x, fc): a = exp(-2*pi*fc/SR); lfilter([1-a],[1,-a],x).  hp(x, fc) = x - onepole(x, fc).  bp(x, lo, hi) = hp(onepole(x, hi), lo)",
+   "line_hiss": "bp(noise(N), 500, 3000) * 0.0012 while the speakerphone line is open"
+  }
+ },
+ "Rex": {
+  "key": "rex",
+  "voice": "en-US-Davis:DragonHDLatestNeural",
+  "source": "ep02/scene3/scripts/tts.mjs and ep02/scene3/audio/lines.json",
+  "en": {
+   "wrap": "<lang xml:lang=\"en-US\"><prosody rate=\"-10%\">…</prosody></lang>",
+   "rate_default": "-10%",
+   "rate_range_used": "-8% to -14%",
+   "pitch": "none in SSML",
+   "style": "none"
+  },
+  "post": {
+   "what": "pitched down 6% with tempo kept, gain 1.1",
+   "source": "ep02/scene3/scripts/audio.py load_deep(p, k=0.94)",
+   "ffmpeg_af": "asetrate=int(SR*0.94),aresample=SR,atempo=1/0.94"
+  },
+  "ep05_line": "scene 5 row 17 only, out of 瘦哥's phone held to his ear: apply load_deep first, then the same speaker_eq as 丝雨's phone filter, a little quieter than a speakerphone (the phone is at his ear, we overhear it)."
+ },
+ "胖哥": {
+  "key": "pang",
+  "voice": "zh-CN-Yunfan:DragonHDLatestNeural",
+  "source": "ep01/scene6/scripts/tts6.mjs (lines 097, 099), the last scene he spoke in; he has no lines in ep02",
+  "zh": {
+   "wrap": "<prosody rate=\"-6%\">…</prosody>",
+   "rate_default": "-6%",
+   "rate_range_used": "-4% to -6%",
+   "pitch": "none",
+   "style": "none"
+  },
+  "note": "ep01 used no silence prefix on this HD voice; keep it that way. He said the English word 'weights' inside a Chinese line with this same voice in ep01/scene3 (031a), plain text, no lang tag.",
+  "post": "none"
+ },
+ "瘦哥": {
+  "key": "shou",
+  "voice": "zh-CN-YunhaoNeural",
+  "source": "ep01/scene3/scripts/tts3.mjs (lines 029, 031b); the same entry is in ep01/scene6/scripts/tts6.mjs; he has no lines in ep02",
+  "zh": {
+   "wrap": "<prosody rate=\"+2%\" pitch=\"+6%\">…</prosody>",
+   "rate_default": "+0% to +2%",
+   "pitch": "+6%",
+   "style": "none"
+  },
+  "mixed_language_only": {
+   "key": "shouML",
+   "voice": "zh-CN-YunyiMultilingualNeural",
+   "pitch": "+4%",
+   "rate": "+2%",
+   "source": "ep01/scene6/scripts/tts6.mjs line 098",
+   "note": "only for a line with an English word in it; none of his ep03 lines has one, so use zh-CN-YunhaoNeural for all of them"
+  },
+  "post": "none"
+ },
+ "陆野": {
+  "key": "luye",
+  "voice": "zh-CN-YunxiaoMultilingualNeural",
+  "new": true,
+  "zh": {
+   "wrap": "SIL prefix + <prosody rate=\"+6%\" pitch=\"+0%\">…</prosody>",
+   "rate_default": "+6%",
+   "rate_range": "+4% to +10%",
+   "pitch": "none",
+   "style": "none (the voice has no styles)"
+  },
+  "en": {
+   "wrap": "<lang xml:lang=\"en-US\"><prosody rate=\"+4%\">…</prosody></lang> inside the same voice element",
+   "note": "scene 5 row 9 only: 'Next week. My gym. I kiss your ass.' The voice text must say kiss."
+  },
+  "post": "none",
+  "why": "A young, quick male voice that can also speak English in the same voice, which the kick / kiss joke needs. Median pitch 178 Hz in Chinese and 167 Hz in English: above 郑教练 (92 Hz), 大山 (76 Hz) and 胖哥 (134 Hz), near 阿棍 (182 Hz, zh-CN-YunjieNeural), who is not in this episode. No aired character uses zh-CN-YunxiaoMultilingualNeural. Chosen by transcription and measurement only.",
+  "verified": "speech-to-text read back 家人们今天我跟熊猫比速度你敢来吗 exactly (12 word timings, 63 visemes); the English line came back as 'Next week, my gym, I kiss your ass.' exactly (8 words, 29 visemes); 合作不行。Rex的名单上有他。 came back with REX in place (the name is pronounced as English with no tag).",
+  "test": "voice_test/luye.mp3, voice_test/luye_en.mp3, voice_test/luye_rex.mp3",
+  "watch": "scene 5 row 11: 敢 gǎn (third tone) against Logan's 干 gàn in row 12. Scene 4 row 12 is cut off mid-sentence by the crash: end the audio on 速度 with a hard cut, do not let the voice finish a falling cadence."
+ },
+ "乘务员": {
+  "key": "attendant",
+  "voice": "zh-CN-XiaoyiNeural",
+  "new": true,
+  "zh": {
+   "wrap": "SIL prefix + <mstts:express-as style=\"disgruntled\" styledegree=\"1.2\"><prosody rate=\"+14%\" pitch=\"-4%\">…</prosody></mstts:express-as>",
+   "rate_default": "+14%",
+   "rate_range": "+14% to +20% for the trolley call (row 6, one breath, sing-song); +6% for rows 7 and 8",
+   "pitch": "-4%",
+   "style": "disgruntled",
+   "styledegree": 1.2
+  },
+  "post": "none",
+  "why": "A bored, fast, nasal woman's voice. No aired character uses zh-CN-XiaoyiNeural. Median pitch 302 Hz on the test line. Chosen by transcription and measurement only; nobody has listened to it.",
+  "verified": "speech-to-text read back 啤酒饮料矿泉水花生瓜子八宝粥推收一下 (推 for 腿, same syllable); 9 word timings, 72 visemes",
+  "test": "voice_test/attendant.mp3 (+ .json, .wav)",
+  "watch": "scene 1 rows 4 and 7: 无 wú (2nd tone) must rise clearly; force {无:wu 2} and check the pitch contour against Logan's 五 wǔ in row 5."
+ },
+ "Lantern (灯)": {
+  "voice": null,
+  "text_only": true,
+  "note": "Lantern has NO spoken voice. Everything it says is HUD text drawn in code, with pings (scene 1 row 16, scene 2 row 14 x3, scene 3 row 8, scene 4 row 11, scene 5 row 19), scan sounds (scene 3 row 2, scene 4 row 6) and one glitch (scene 5 row 19). Do not generate a voice for it."
+ },
+ "白师父": {
+  "key": "bai",
+  "voice": "zh-CN-YunyangNeural",
+  "new": true,
+  "zh": {
+   "wrap": "SIL prefix + <prosody rate=\"-12%\" pitch=\"-16%\">…</prosody>",
+   "rate_default": "-12%",
+   "rate_range": "-14% to -6%; the two 低头！ shouts at -4%, same pitch",
+   "pitch": "-16%",
+   "style": "none"
+  },
+  "post": "none. Scene 3 rows 8 and 17 are off-screen: add a little outdoor slap echo, not a volume drop.",
+  "why": "A trained, resonant announcer's voice pitched down: an old film star's stage voice. It returns visemes, which he needs (he has the most lines in scenes 6 and 7). No aired character uses it (ep05/ref/cast.json only named it as an unused fallback for 蒋老板).",
+  "verified": "speech-to-text: 低头眼镜替你听，你自己不听。 (exact) and 这是修水管的师傅我是师傅，父亲的父归儿子。 (师父/师傅 and 龟/归 are the same sounds). Median pitch about 104 Hz and 130 Hz on the two lines; the tracker made octave errors on this voice, so treat those as rough. 9 and 13 word timings, 53 and 76 visemes.",
+  "test": "voice_test/baishifu.mp3, voice_test/baishifu_2.mp3",
+  "alternate": "zh-CN-Yunyi:DragonHDFlashLatestNeural style captain, rate -6% (147 Hz, read back exactly, but no visemes): voice_test/alternates/baishifu_yunyi_cap.mp3",
+  "watch": "低 dī (scene 3 rows 8, 17) must be high and level against Logan's 地 dì. The pitch tracker could not read 低 on the test line; speech-to-text heard 低头 on every take. Check it again on the real line. 师父 and 师傅 (scene 7 row 15) are the same sound on purpose: only the caption differs."
+ },
+ "铁兰": {
+  "key": "tielan",
+  "voice": "zh-CN-XiaohanNeural",
+  "new": true,
+  "zh": {
+   "wrap": "SIL prefix + <mstts:express-as style=\"calm\" styledegree=\"1.2\"><prosody rate=\"-4%\" pitch=\"-10%\">…</prosody></mstts:express-as>",
+   "rate_default": "-4%",
+   "rate_range": "-6% to +4% (让一下 at +4%)",
+   "pitch": "-10%",
+   "style": "calm",
+   "styledegree": 1.2
+  },
+  "post": "none",
+  "why": "Low, level, unhurried. No aired character uses zh-CN-XiaohanNeural; ep05 only rejected it (in other styles) for the panda keeper. Median pitch 203 Hz and 213 Hz.",
+  "verified": "speech-to-text: 那个名单我看过，写的是不准合作没写不准打他。 (exact); 师傅Rex在电视上说过功夫是跳舞。 (exact; Rex is read as English with no tag). 15 and 10 word timings, 79 and 56 visemes.",
+  "test": "voice_test/tielan.mp3, voice_test/tielan_2.mp3",
+  "alternate": "zh-CN-XiaorouNeural (227 Hz, slower and softer): voice_test/alternates/tielan_xiaorou.mp3",
+  "watch": "She never raises her voice. No breath sounds even after the laps (scene 5 row 3 says she is not breathing hard)."
+ },
+ "周师傅": {
+  "key": "zhou6",
+  "voice": "zh-CN-YunyiMultilingualNeural",
+  "new": true,
+  "zh": {
+   "wrap": "SIL prefix + <prosody rate=\"+16%\" pitch=\"-10%\">…</prosody>",
+   "rate_default": "+16%",
+   "rate_range": "+10% to +22% (row 18, the three rules, is the fastest)",
+   "pitch": "-10%",
+   "style": "none"
+  },
+  "post": "Deepen with tempo kept: ffmpeg asetrate=SR*0.92,aresample=SR,atempo=1/0.92 (the same trick as Rex's load_deep, k=0.92). Word and viseme times do not move.",
+  "why": "The Sichuan flavour is in the WORDS (莫, 没得, 啥子), not the accent, and that is deliberate: scene 2 row 17 teaches the tones of 抢, 枪 and 墙. Azure's Sichuan voice speaks them with Sichuan tones: measured on that row, 抢 fell from 228 to 116 Hz, 枪 rose from 154 to 204 and 墙 fell from 195 to 118, which contradicts the card. This voice gives 抢 low and dipping (131, 95, 127), 枪 high and level (205 to 194) and 墙 rising (94 to 147).",
+  "verified": "speech-to-text after the post filter: 啥子枪，哪只那只叫老六莫追莫喊拿吃的跟它换听懂没的。 (exact); row 17 came back 是桥三声枪，他没的墙在那边。 (枪 and 墙 right; the lone 抢 was heard as 桥, 强 without the filter). 129 to 135 Hz after the filter. 21 and 9 word timings, 100 and 50 visemes.",
+  "test": "voice_test/zhoushifu_post.mp3, voice_test/zhoushifu_2_post.mp3 (unfiltered: without _post)",
+  "alternate": "A true Sichuan accent: zh-CN-sichuan-YunxiNeural, rate +6%, pitch -6%, post k=0.86. voice_test/alternates/zhou_sichuan_post.mp3 and zhou_sichuan_2_post.mp3. It is also 蒋老板's voice from Episode 5, and it breaks the tone lesson in row 17.",
+  "watch": "瘦哥 spoke one mixed Chinese/English line with this voice in ep01 scene 6 (pitch +4%). 瘦哥 has no lines in scene 2, and all his Episode 6 lines use zh-CN-YunhaoNeural. Do not confuse the key with an older 'zhou' in the ep01 tables. 抢 in row 17 needs its own 。 or ！ after it."
+ },
+ "婆婆": {
+  "key": "popo",
+  "voice": "zh-CN-XiaorouNeural",
+  "new": true,
+  "zh": {
+   "wrap": "SIL prefix + <prosody rate=\"+4%\" pitch=\"-14%\">…</prosody>",
+   "rate_default": "+4%",
+   "rate_range": "+0% to +10% (row 5 is a sales call)",
+   "pitch": "-14%",
+   "style": "none (the voice has no styles)"
+  },
+  "post": "Ages it and makes her small: asetrate=SR*1.08,aresample=SR,atempo=1/1.08,vibrato=f=5.5:d=0.12",
+  "why": "No aired character uses zh-CN-XiaorouNeural. The older-sounding voices are taken: XiaoruiNeural is the bun auntie (ep02), XiaomoNeural is 何奶奶 (ep04).",
+  "verified": "speech-to-text after the post filter: 打猴子的，打孩子用拖鞋。 (exact); 大猴棍十块一根，不买药后悔。 (大 for 打 and 药 for 要, near-homophones). 猴 and 孩 both rise. 216 Hz and 261 Hz after the filter. 7 and 10 word timings, 37 and 47 visemes.",
+  "test": "voice_test/popo_post.mp3, voice_test/popo_2_post.mp3 (unfiltered: without _post)",
+  "alternate": "zh-CN-XiaomengNeural, pitch -18% (175 Hz, read back exactly): voice_test/alternates/popo_xiaomeng.mp3",
+  "watch": "Whether it sounds 75 cannot be measured: this is the new voice most in need of the owner's ear."
+ },
+ "缆车师傅": {
+  "key": "lanche",
+  "voice": "zh-CN-Yunhan:DragonHDFlashLatestNeural",
+  "new": true,
+  "zh": {
+   "wrap": "SIL prefix + <prosody rate=\"+2%\" pitch=\"-4%\">…</prosody>",
+   "rate_default": "+2%",
+   "pitch": "-4%",
+   "style": "none"
+  },
+  "post": "Always through the cabin speaker: highpass 350 Hz, lowpass 3300 Hz, compress (threshold -20 dB, ratio 6, makeup 6 dB); add a click before and after each announcement.",
+  "why": "A voice with no face: this HD voice returns NO visemes, which does not matter here and rules it out for anyone on screen. No aired character uses it.",
+  "verified": "speech-to-text after the filter: 欢迎乘坐缆车，全程12分钟，请不要喂猴子。 (exact); 烂车去年才换的是缆车翻生。 (缆车 against 烂车 right; the ending 三声 was misheard on this take). 145 Hz on the announcement.",
+  "test": "voice_test/lanche_post.mp3, voice_test/lanche_2_post.mp3",
+  "alternate": "zh-CN-YunyangNeural cannot be used: it is 白师父.",
+  "watch": "HD Flash voices vary from take to take (ep01/voice-lab/REPORT.md): row 4 measured 137 Hz and row 6 measured 293 Hz, high enough to sound like someone else. Generate row 6 again (up to 4 takes) until it is under about 200 Hz and speech-to-text returns 三声; an earlier take at 167 Hz is in voice_test/alternates/driver_yunxia.mp3 (despite its file name it is this Yunhan voice)."
+ },
+ "_not_speaking_but_voiced_before": {
+  "雷总": "zh-CN-YunjianNeural pitch -6%",
+  "大山": "zh-CN-YunyeNeural",
+  "阿棍": "zh-CN-YunjieNeural",
+  "面馆老板": "zh-CN-liaoning-YunbiaoNeural",
+  "医生": "zh-CN-XiaozhenNeural",
+  "郑教练": "zh-CN-YunzeNeural",
+  "拳馆老板": "zh-CN-shandong-YunxiangNeural",
+  "何奶奶": "zh-CN-XiaomoNeural",
+  "妈妈 (Logan's mother, key mom)": "en-US-NancyNeural",
+  "_note": "Full settings for these are in ep04/ref/cast.json and ep05/ref/cast.json. None of them speaks in Episode 6; do not reuse their voices for anyone new.",
+  "蒋老板": "zh-CN-sichuan-YunxiNeural",
+  "饲养员": "zh-CN-XiaoyanNeural",
+  "小孩": "zh-CN-XiaoshuangNeural",
+  "小孩的妈妈": "zh-CN-XiaoqiuNeural"
+ },
+ "_rules": [
+  "No screams, laughs, groans, breaths, 哎哟-type noises or monkey sounds in voice text. 哎哟 in scene 6 row 12 may be tried as a word; if it sounds read out, synthesise it and voice only 我的腰。 嗷 in scene 6 row 9 and the panting in scenes 3 and 5 are effects.",
+  "Check every line by speech-to-text (stt.mjs) and the tone lines by pitch contour.",
+  "Tones that must be right: 孩子 háizi / 猴子 hóuzi (scene 1 rows 6, 7); 眼睛 yǎnjing / 眼镜 yǎnjìng (scene 1 rows 11 to 13); 枪 qiāng (scene 2 row 14), 墙 qiáng (row 16), all three in row 17; 低 dī (scene 3 rows 8, 17) / 地 dì (row 9); 烂 làn (scene 4 row 5) / 缆 lǎn (rows 4, 6); 胸毛 xiōngmáo (scene 4 row 8, scene 6 row 10) / 熊猫 xióngmāo (scene 4 rows 3, 9). Force with {字:pin1 yin1}.",
+  "Third tones on Logan's voice (抢 in scene 4 row 11): say the syllable on its own after a short gap and end it with 。, or it falls like a fourth tone.",
+  "Logan's fillers stay English: [en]Ummm[/en] (scene 2 row 5, scene 5 row 5). Do not add 呃.",
+  "English lines: Logan scene 1 row 17, scene 2 row 8, scene 3 row 14, scene 4 row 17, scene 6 row 17, scene 7 row 16, scene 8 row 8; Rex scene 8 row 4; 陆野 the one word Eyes in scene 1 row 13. Captions-only Chinese on those Logan and Rex rows is never sent to TTS.",
+  "Scene 5 row 10 and scene 3 row 19 are cut off mid-sentence: hard-cut the audio, do not let the voice finish a falling cadence.",
+  "The five new voices were tested on Dec 29 with two lines each. Rejected auditions are in voice_test/alternates/. Nobody has listened to any of them."
+ ]
+}

@@ -5,7 +5,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from times import *  # noqa
 from lib3 import flap
 mp4 = sys.argv[1]; pre = sys.argv[2] if len(sys.argv) > 2 else 'fin'
-Q = '/private/tmp/claude-501/s/727487045136/scratchpad/e5s3/' + pre + '/'; os.makedirs(Q, exist_ok=True)
+Q = '/private/tmp/claude-501/s/727487045136/scratchpad/e5fix/qc3_' + pre + '/'; os.makedirs(Q, exist_ok=True)
 for f in os.listdir(Q): os.remove(Q + f)
 ts = []
 for n, t0 in SHOTS:

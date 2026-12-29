@@ -571,10 +571,16 @@ def S_sixh(t, t0):
     img, M = view(SPOV_PAD, 1130, 812, 1.5 + 0.08 * (1 - k))                   # framed past the drawing's bottom edge so the whole hand clears the caption
     img = pov(img, status=False)
     return emph_marks(img, *pt(M, 1290, 760), 44, t, 0.9, col=(1, 1, 1))
+def face_sweat(img, M, xy, s, slide, u, a):
+    """a sweat drop ON the face (v2, owner note: the drops floated in the air to the right of his head).  xy = a measured skin point at the temple
+    hairline on the drawing (source px, read off a gridded enlargement); size s and the slide down the face are in SOURCE px, so it stays on the skin."""
+    x, y = pt(M, xy[0], xy[1] + slide * u)
+    return sweat_drop(img, x, y, s * M[0, 0], a)
+SWEAT_AT = {'logan_close': (952, 276), 'logan_fist': (808, 128), 'logan_dip': (628, 122)}      # temple skin, viewer's right, just inside the hairline
 def S_sixl(t, t0):
     img, M = mv(IM['logan_close'], (790, 470, 1.25), (790, 478, 1.31), U('sixl', t))
     img = gloom_lines(img, t, t0, a=0.4, avoid=(560, 1400))
-    return sweat_drop(img, *pt(M, 1035, 300), 46, smooth((t - t0 - 0.1) / 0.2))
+    return face_sweat(img, M, SWEAT_AT['logan_close'], 27, 15, clamp01((t - t0) / 0.9), smooth((t - t0 - 0.1) / 0.2))
 def S_six2(t, t0):
     hand = (math.sin(twos(t) * 5) * 2, math.cos(twos(t) * 4) * 2)
     img, M = mv(lids('siyu_pov', t, '06'), (560, 300, 1.6), (556, 296, 1.66), U('six2', t), sh=hand)
@@ -627,7 +633,7 @@ def S_shut(t, t0):
 def S_fist2(t, t0):
     f = FISTC['face']
     img, M = mv(IM['logan_fist'], f, (f[0], f[1] + 6, f[2] + 0.06), U('fist2', t))
-    return sweat_drop(img, *pt(M, f[0] + 95, f[1] - 60), 44, smooth((t - t0 - 0.15) / 0.2))
+    return face_sweat(img, M, SWEAT_AT['logan_fist'], 16, 11, clamp01((t - t0) / 1.6), smooth((t - t0 - 0.15) / 0.2))
 def S_w14(t, t0):
     img, M = mv(lids('two', t, '14'), (440, 235, 1.9), (446, 230, 1.98), U('w14', t)); return img
 def S_slap(t, t0):
@@ -644,7 +650,7 @@ def S_slap(t, t0):
 def S_dip(t, t0):
     tr = (math.sin(fr(twos(t)) * 2.4) * 2.2, math.cos(fr(twos(t)) * 1.7) * 1.6)
     img, M = mv(IM['logan_dip'], (768, 470, 1.0), (768, 476, 1.04), U('dip', t), sh=tr)
-    img = sweat_drop(img, *pt(M, 690, 120), 40, smooth((t - t0 - 0.2) / 0.2))
+    img = face_sweat(img, M, SWEAT_AT['logan_dip'], 18, 9, clamp01((t - t0) / 2.0), smooth((t - t0 - 0.2) / 0.2))
     for i, (x, y) in enumerate(((515, 186), (612, 180))):                      # his eyes water
         img = sparkle_glint(img, *pt(M, x, y), t, t0 + 0.35 + 0.5 * i, 26); img = sparkle_glint(img, *pt(M, x, y), t, SPARK15 + 0.12 * i, 30)
     return card(img, 'yd', t, CARD_YD)

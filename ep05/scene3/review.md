@@ -107,3 +107,8 @@ I cannot hear. Every audio statement below comes from measurements and speech-to
 ## Anything broken
 
 - The shared Python environment in the old scratch folder (`…/204119412458/scratchpad/illustrated/venv`) lost most of its packages around midnight on Dec 29, probably the system's cleanup of old files under `/private/tmp`. My first render failed on it. I built a replacement in my own scratch folder (`…/727487045136/scratchpad/e5s3/venv`) and `scripts/render_all.sh` points at that. It will also disappear eventually; `pip install numpy opencv-python-headless pillow scipy requests` recreates it.
+
+## v2 (owner's notes, 2026-12-29)
+- The panda was a pasted cut-out and looked wrong. The establishing shot, HUD view, sleeping shot and back view are redrawn with the panda painted into the set. Old drawings are in `gen/v1_replaced/`.
+- Sweat drops are anchored to measured points on the forehead instead of floating beside the head.
+- Checked by frames and a full decode. Shots, timing and audio are unchanged.

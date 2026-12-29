@@ -2,8 +2,8 @@
 # Full render of ep04 scene 5 under the shared render lock: picture -> captions -> mux.   usage: render_all.sh
 # The lock is removed on exit (including failure) only if this run created it.
 S=/Users/loganbishop/Documents/Personal/lantern-series/ep05/scene3
-PY=/private/tmp/claude-501/s/727487045136/scratchpad/e5s3/venv/bin/python
-T=/private/tmp/claude-501/s/727487045136/scratchpad/e5s3
+PY=/Users/loganbishop/Documents/Personal/lantern-series/venv/bin/python   # the project venv (the scratch venvs get cleaned away)
+T=/private/tmp/claude-501/s/727487045136/scratchpad/e5fix/s3; mkdir -p $T; export PATH=/opt/homebrew/bin:$PATH
 LOCK=/Users/loganbishop/Documents/Personal/lantern-series/ep02/.render.lock
 MINE=0
 trap '[ "$MINE" = 1 ] && rmdir "$LOCK"; rm -f $T/LOCK_MINE' EXIT

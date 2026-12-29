@@ -1,0 +1,54 @@
+{
+ "voice": "zh-CN-Yunhan:DragonHDFlashLatestNeural",
+ "text": "欢迎乘坐缆车。全程十二分钟。请不要喂猴子。",
+ "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"zh-CN\"><voice name=\"zh-CN-Yunhan:DragonHDFlashLatestNeural\"><mstts:silence type=\"Sentenceboundary-exact\" value=\"0ms\"/><mstts:silence type=\"Tailing-exact\" value=\"80ms\"/><prosody rate=\"+2%\" pitch=\"-4%\">欢迎乘坐缆车。全程十二分钟。请不要喂猴子。</prosody></voice></speak>",
+ "dur": 3.508,
+ "words": [
+  [
+   0.1,
+   0.254,
+   "欢迎"
+  ],
+  [
+   0.354,
+   0.313,
+   "乘坐"
+  ],
+  [
+   0.668,
+   0.49,
+   "缆车"
+  ],
+  [
+   1.335,
+   0.372,
+   "全程"
+  ],
+  [
+   1.707,
+   0.647,
+   "十二分钟"
+  ],
+  [
+   2.462,
+   0.196,
+   "请"
+  ],
+  [
+   2.658,
+   0.274,
+   "不要"
+  ],
+  [
+   2.933,
+   0.098,
+   "喂"
+  ],
+  [
+   3.031,
+   0.46,
+   "猴子"
+  ]
+ ],
+ "visemes": []
+}

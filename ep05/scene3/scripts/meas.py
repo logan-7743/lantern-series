@@ -9,4 +9,7 @@ MEAS.update({
     'gulu': (330, 720),
     'q16': (610, 150),
     'collar': ((800, 470, 1.05), (768, 470, 1.0), (775, 462, 1.04)),
+    # v2: sweat drops sit ON the skin at the temple hairline (viewer's right), measured on a gridded enlargement; they were floating beside the head
+    'frz_sweat': (784, 160),                  # logan_wave: forehead skin just inside the hairline, above the outer end of the eyebrow
+    'crowd_sweat': (793, 262),                # crowd: Logan's temple, inside the head outline (hair edge at x 808)
 })

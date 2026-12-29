@@ -1,0 +1,44 @@
+{
+ "voice": "zh-CN-Xiaomo:DragonHDFlashLatestNeural",
+ "text": "打猴子的！打孩子，用拖鞋。",
+ "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"zh-CN\"><voice name=\"zh-CN-Xiaomo:DragonHDFlashLatestNeural\"><mstts:silence type=\"Sentenceboundary-exact\" value=\"0ms\"/><mstts:silence type=\"Tailing-exact\" value=\"80ms\"/><prosody rate=\"+0%\" pitch=\"-8%\">打猴子的！打孩子，用拖鞋。</prosody></voice></speak>",
+ "dur": 2.55,
+ "words": [
+  [
+   0.102,
+   0.18,
+   "打"
+  ],
+  [
+   0.282,
+   0.35,
+   "猴子"
+  ],
+  [
+   0.632,
+   0.13,
+   "的"
+  ],
+  [
+   0.762,
+   0.22,
+   "打"
+  ],
+  [
+   0.982,
+   0.42,
+   "孩子"
+  ],
+  [
+   1.402,
+   0.54,
+   "用"
+  ],
+  [
+   1.942,
+   0.58,
+   "拖鞋"
+  ]
+ ],
+ "visemes": []
+}

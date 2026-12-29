@@ -96,3 +96,6 @@ Built by an agent that cannot hear. Every audio claim below comes from speech-to
 ## Environment note
 
 The shared Python venv under the other session's scratch folder lost its packages at midnight (tmp cleaner). This scene's `render_all.sh` uses its own venv in the scene's scratch folder; that venv is also temporary.
+
+## v2 (owner's notes, 2026-12-29)
+- Sweat drops are anchored to measured points on the forehead or temple instead of floating beside the head. No new drawings.

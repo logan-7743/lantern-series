@@ -1,0 +1,54 @@
+{
+ "voice": "zh-CN-Yunyi:DragonHDFlashLatestNeural",
+ "text": "是抢！三声！枪，它没得。墙，在那边。",
+ "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"zh-CN\"><voice name=\"zh-CN-Yunyi:DragonHDFlashLatestNeural\"><mstts:silence type=\"Sentenceboundary-exact\" value=\"0ms\"/><mstts:silence type=\"Tailing-exact\" value=\"80ms\"/><mstts:express-as style=\"captain\" styledegree=\"1.2\"><prosody rate=\"+4%\" pitch=\"-4%\">是抢！三声！枪，它没得。墙，在那边。</prosody></mstts:express-as></voice></speak>",
+ "dur": 4.508,
+ "words": [
+  [
+   0.117,
+   0.182,
+   "是"
+  ],
+  [
+   0.3,
+   0.288,
+   "抢"
+  ],
+  [
+   0.78,
+   0.394,
+   "三声"
+  ],
+  [
+   1.559,
+   0.259,
+   "枪"
+  ],
+  [
+   1.992,
+   0.115,
+   "它"
+  ],
+  [
+   2.117,
+   0.355,
+   "没得"
+  ],
+  [
+   2.857,
+   0.278,
+   "墙"
+  ],
+  [
+   3.559,
+   0.144,
+   "在"
+  ],
+  [
+   3.703,
+   0.701,
+   "那边"
+  ]
+ ],
+ "visemes": []
+}

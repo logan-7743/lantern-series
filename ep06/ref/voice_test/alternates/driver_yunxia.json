@@ -1,0 +1,54 @@
+{
+ "voice": "zh-CN-Yunhan:DragonHDFlashLatestNeural",
+ "text": "烂车？去年才换的！是缆车！三声！",
+ "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"zh-CN\"><voice name=\"zh-CN-Yunhan:DragonHDFlashLatestNeural\"><mstts:silence type=\"Sentenceboundary-exact\" value=\"0ms\"/><mstts:silence type=\"Tailing-exact\" value=\"80ms\"/><prosody rate=\"+4%\" pitch=\"-4%\">烂车？去年才换的！是缆车！三声！</prosody></voice></speak>",
+ "dur": 2.957,
+ "words": [
+  [
+   0.069,
+   0.211,
+   "烂"
+  ],
+  [
+   0.28,
+   0.278,
+   "车"
+  ],
+  [
+   0.742,
+   0.336,
+   "去年"
+  ],
+  [
+   1.078,
+   0.125,
+   "才"
+  ],
+  [
+   1.203,
+   0.23,
+   "换"
+  ],
+  [
+   1.434,
+   0.096,
+   "的"
+  ],
+  [
+   1.761,
+   0.173,
+   "是"
+  ],
+  [
+   1.934,
+   0.394,
+   "缆车"
+  ],
+  [
+   2.415,
+   0.565,
+   "三声"
+  ]
+ ],
+ "visemes": []
+}

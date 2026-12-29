@@ -1,3 +1,4 @@
+# UNUSED since v2 (the panda is drawn into the yard: gen/pov2, sleep2, back2; see mkjobs3_v2.py).  Kept for the record.
 # Rigid cut-outs of the panda from the approved sheet (ep05/ref/panda.png): asleep on its back, and from behind.  They are pasted, opaque, on the
 # empty set painting (ep05/ref/set_panda.png) for the wide / POV shots, so the panda in those shots IS the sheet.  out: gen/layers/sp_<name>.png (RGBA)
 import numpy as np, cv2

@@ -1,6 +1,7 @@
 # Ep05 scene 3 renderer ("滚滚", the panda base: script rows 1-21).  Pipeline copied from ep04/scene5/scripts/render.py.
 # Held key drawings + camera moves, mouth flaps on twos from aligned masked-edit patches, code-drawn FX / cards / HUD / sign.
-# The panda in the wide and POV-over-the-rail shots is a rigid opaque cut-out of the approved sheet (ep05/ref/panda.png) on the empty set painting.
+# v2 (owner note "the panda looked terrible"): the panda in the wide / POV / insert shots is DRAWN INTO the yard (gen/pov2, sleep2, back2, est),
+# no longer a cut-out of the sheet pasted on the set painting.  Code-drawn sweat drops are anchored to a measured skin point (face_sweat).
 # Rules from ep01/qc-lessons.md: no warps of drawings, gestures are separate keys joined by hard cuts, overlays are opaque, small punctuation
 # drawn as shapes, on-screen text drawn in code.   usage: render.py OUT_clean.mp4 [--preview t1,t2,...]
 import sys, os, math, subprocess
@@ -25,36 +26,9 @@ KEYS = ['est', 'two', 'logan_cond', 'keeper_mega', 'keeper_pov', 'logan_wave', '
         'panda_sit', 'logan_gurgle', 'pov_belly']
 IM = {k: rd(G + k + '.png') for k in KEYS}
 SET = rd(E + 'ref/set_panda.png')
-# ------------------------------------------------------------------ plates: the empty set + the panda cut-out from the sheet (rigid, opaque)
-PX0, PY0, PS = 250, 240, 2.1                       # plate = set region (250,240)-(1350,859) at 2.1x  -> 2310 x 1300
-def P2(x, y): return ((x - PX0) * PS, (y - PY0) * PS)
-PANDA_AT = {'sleep': (694, 507, 70), 'back': (700, 508, 98)}        # set px: centre x, bottom y, height
-PANDA_ROT = {'sleep': 9.0, 'back': 0.0}                              # rigid rotation of the cut-out (degrees, clockwise on screen): head end down onto the logs
-def _top(x): return 510.0 - (min(max(x, 560.0), 695.0) - 560.0) * 9.5 / 135.0   # set px: the top line of the platform's front logs (seen edge-on)
-PANDA_SINK = {'sleep': 8.0, 'back': 5.0}                             # set px of the cut-out hidden behind the front logs: it lies ON the platform, a little back from the edge
-def mk_plate(kind):
-    reg = cv2.resize(SET[PY0:PY0 + 619, PX0:PX0 + 1100], (2310, 1300), interpolation=cv2.INTER_CUBIC)
-    reg = np.clip(reg + (reg - cv2.GaussianBlur(reg, (0, 0), 2.0)) * 0.5, 0, 1)
-    sp = np.array(Image.open(G + f'layers/sp_{kind}.png')).astype(np.float32) / 255
-    cx, by, h = PANDA_AT[kind]; s = h * PS / sp.shape[0]
-    sp = cv2.resize(sp, None, fx=s, fy=s, interpolation=cv2.INTER_AREA if s < 1 else cv2.INTER_CUBIC)
-    if PANDA_ROT[kind]:
-        pad = int(max(sp.shape[:2]) * 0.3); sp = cv2.copyMakeBorder(sp, pad, pad, pad, pad, cv2.BORDER_CONSTANT, value=(0, 0, 0, 0))
-        Mr = cv2.getRotationMatrix2D((sp.shape[1] / 2, sp.shape[0] / 2), -PANDA_ROT[kind], 1.0); sp = cv2.warpAffine(sp, Mr, (sp.shape[1], sp.shape[0]), flags=cv2.INTER_CUBIC)
-        ys, xs = np.where(sp[..., 3] > 0.5); sp = sp[ys.min():ys.max() + 1, xs.min():xs.max() + 1]
-    hh, ww = sp.shape[:2]
-    X, Y = P2(cx, by + PANDA_SINK[kind]); x = int(X - ww / 2); y = int(Y - hh)
-    al = (sp[..., 3] > 0.5)
-    for i in range(ww):                                               # the front logs cover whatever is below their top line
-        yt = int(round(P2(0, _top(PX0 + (x + i) / PS))[1])) + 1 - y
-        if yt < hh: al[max(0, yt):, i] = False
-    a = _bin_alpha(al, 0.7)
-    rgb = np.clip(sp[..., :3] * np.array([0.90, 0.93, 0.91], np.float32) + np.array([0.02, 0.035, 0.035], np.float32), 0, 1)       # a touch of the morning haze
-    reg[y:y + hh, x:x + ww] = reg[y:y + hh, x:x + ww] * (1 - a) + rgb * a
-    m = np.zeros(reg.shape[:2], np.float32); m[y:y + hh, x:x + ww] = al
-    return reg.astype(np.float32), m
-IM['plate_sleep'], M_SLEEP = mk_plate('sleep')
-IM['plate_back'], M_BACK = mk_plate('back')
+# ------------------------------------------------------------------ plates (v2): the panda drawn into the yard, one pose (on its back), one spot
+for _k in ('pov2', 'sleep2', 'back2'): IM[_k] = rd(G + _k + '.png')
+M_SLEEP = np.array(Image.open(G + 'layers/pov2_mask.png').convert('L')).astype(np.float32) / 255      # its silhouette in pov2 (traced: prep_panda_mask.py)
 # fixes painted as aligned masked edits: his sore right arm hangs (row 9); her phone is not in her left hand (row 17)
 IM['crowd'] = patch_on(IM['crowd'], 'crowd_arm'); IM['collar'] = patch_on(IM['collar'], 'collar_phone')
 OPEN = {'two': None, 'logan_cond': 'cond_open', 'logan_wave': 'wave_open', 'kid_mum': 'kid_open', 'logan_point': 'point_open', 'keeper_plain': 'kplain_open',
@@ -293,9 +267,9 @@ def day_card(img, t, t0):
 def S_est(t, t0):
     img, M = mv(IM['est'], (768, 520, 1.0), (768, 490, 1.07), U('est', t))
     return day_card(img, t, t0)
-PV = ((1155, 640, 1.0), (1090, 600, 1.22))                                  # plate coords (2310 x 1300)
+PV = ((768, 520, 1.0), (705, 506, 1.2))                                     # pov2 (source px): the panda is at about (575, 485)
 def S_pov(t, t0):
-    img, M = mv(IM['plate_sleep'], *PV, U('pov', t))
+    img, M = mv(IM['pov2'], *PV, U('pov', t))
     if t >= SCAN:
         u = clamp01((t - SCAN) / 0.55); y = int(u * H)
         if u < 1:
@@ -348,11 +322,15 @@ def S_kpov(t, t0):
         img = card_in(img, HEARD_P, t, HEARD, (1435, 190))
         if t - HEARD < 0.25: img = flash(img, 0.10 * (1 - (t - HEARD) / 0.25), (1.0, 0.3, 0.2))
     return img
+def face_sweat(img, M, xy, s, slide, u, a):
+    """a sweat drop ON the face: xy = a measured skin point at the temple hairline (source px); size s and the slide down the face are in SOURCE px too,
+    so the drop stays on the skin at any zoom.  (v1 anchored it by eye in the air beside the head.)"""
+    x, y = pt(M, xy[0], xy[1] + slide * u)
+    return sweat_drop(img, x, y, s * M[0, 0], a)
 def S_frz(t, t0):
     a, b = MEAS.get('frz', ((760, 330, 1.55), (760, 326, 1.6)))
     img, M = mv(IM['logan_wave'], a, b, U('frz', t))
-    sx, sy = pt(M, *MEAS.get('frz_sweat', (900, 200)))
-    img = sweat_drop(img, sx, sy + 40 * clamp01((t - t0) / 1.2), 38, smooth((t - t0 - 0.1) / 0.2))
+    img = face_sweat(img, M, MEAS['frz_sweat'], 17, 13, clamp01((t - t0) / 1.2), smooth((t - t0 - 0.1) / 0.2))
     return rec_pill(img, t)
 def S_kpov2(t, t0):
     img, M = mv(IM['keeper_pov'], KPV[1], KPV[2], U('kpov2', t))
@@ -370,8 +348,7 @@ def S_crowd(t, t0):
     tt = t - t0
     img, M = mv(IM['crowd'], (768, 500, 1.0), (768, 470, 1.1), ease_out(clamp01(tt / 2.6)), sh=shake(t, t0, 9, 0.3, 7))
     if tt < 0.45: m_, c_ = focus_lines(t, alpha=0.4 * (1 - tt / 0.45), seed=5, inner=(0.8, 0.75), cx=MEAS.get('crowd_fx', 960), cy=440); img = over(img, c_, m_)
-    lx, ly = pt(M, *MEAS.get('crowd_sweat', (830, 300)))
-    return sweat_drop(img, lx, ly + 30 * clamp01((tt - 0.5) / 1.5), 30 * M[0, 0] / 1.25, smooth((tt - 0.5) / 0.25))
+    return face_sweat(img, M, MEAS['crowd_sweat'], 14, 8, clamp01((tt - 0.5) / 1.5), smooth((tt - 0.5) / 0.25))
 KD = MEAS.get('kid', ((560, 470, 1.3), (575, 455, 1.36), (900, 470, 1.12)))
 def S_kid(t, t0):
     u = ease_io(clamp01((t - PAN11) / 0.55))                                   # one move: off the boy, along the arm that has his backpack, to his mother
@@ -386,9 +363,9 @@ def S_point(t, t0):
     u = clamp01((t - POINT0) / max(0.1, T_PT_END - POINT0))
     img, M = mv(lids('logan_point', t, '12'), *PT, ease_io(u)); return rec_pill(img, t)
 T_PT_END = None
-INSC = (P2(735, 455) + (2.0,), P2(725, 462) + (2.25,))
+INSC = ((700, 560, 1.12), (690, 565, 1.2))                                   # sleep2 (source px): the panda spans x 365-1230, y 405-715
 def S_ins12(t, t0):
-    img, M = mv(IM['plate_sleep'], *INSC, U('ins12', t)); return img
+    img, M = mv(IM['sleep2'], *INSC, U('ins12', t)); return img
 def S_kid13(t, t0):
     a, b = MEAS.get('kid13', ((540, 440, 1.6), (548, 432, 1.68)))
     img, M = mv(lids('kid_mum', t, '13'), a, b, U('kid13', t))
@@ -405,19 +382,19 @@ def S_log14(t, t0):
 KPC = MEAS.get('kp', ((768, 440, 1.12), (768, 428, 1.2), (768, 400, 1.34), (768, 392, 1.4)))
 def S_kp15(t, t0):
     img, M = mv(lids('keeper_plain', t, '15'), KPC[0], KPC[1], U('kp15', t), sh=shake(t, t0 + 0.05, 8, 0.25, 3)); return img
-SL15 = (P2(760, 470) + (1.75,), P2(748, 468) + (1.95,))
-def zzz(img, x, y, t, t0):
+SL15 = ((740, 575, 1.08), (722, 570, 1.15)); ZHEAD = (540, 440)                # sleep2; the Z's rise from just above its open mouth
+def zzz(img, x, y, t, t0, rise=150):
     """three small Z shapes drifting up from the sleeping panda (drawn as lines, not font glyphs)."""
     m = np.zeros((H, W), np.float32)
     for i in range(3):
-        u = ((twos(t) - t0) * 0.45 + i * 0.33) % 1.0; s = 16 + 26 * u; cx = x + 70 * u + 14 * math.sin(u * 6 + i); cy = y - 150 * u
+        u = ((twos(t) - t0) * 0.45 + i * 0.33) % 1.0; s = 16 + 26 * u; cx = x + 70 * u + 14 * math.sin(u * 6 + i); cy = y - rise * u
         pts = np.array([[cx - s, cy - s], [cx + s, cy - s], [cx - s, cy + s], [cx + s, cy + s]], np.int32)
         cv2.polylines(m, [pts], False, float(math.sin(math.pi * u)), max(3, int(s * 0.22)), cv2.LINE_AA)
     img = over(img, np.array([0.15, 0.2, 0.3], np.float32), cv2.dilate(m, np.ones((5, 5), np.uint8)) * 0.6)
     return over(img, np.ones(3, np.float32), m)
 def S_sleep15(t, t0):
-    img, M = mv(IM['plate_sleep'], *SL15, U('sleep15', t))
-    hx, hy = pt(M, *P2(650, 462)); return zzz(img, hx, hy, t, t0)
+    img, M = mv(IM['sleep2'], *SL15, U('sleep15', t))
+    hx, hy = pt(M, *ZHEAD); return zzz(img, hx, hy, t, t0)
 LG16 = MEAS.get('log16', ((480, 400, 1.62), (486, 392, 1.7)))
 def S_log16(t, t0):
     img, M = mv(lids('two', t, '16', sfx='_lo'), *LG16, U('log16', t))
@@ -430,10 +407,10 @@ def S_collar(t, t0):
     if tt < 0.3:
         m_, c_ = speed_lines_h(t, n=26, alpha=0.4 * (1 - tt / 0.3), seed=5); img = over(img, c_, m_)
     return img
-G17 = (P2(722, 432) + (1.7,), P2(716, 436) + (1.82,))
+G17 = ((742, 445, 1.04), (746, 446, 1.07))                                    # sleep2, the panda low in the frame: the card has the bamboo above it
 def S_gun17(t, t0):
-    img, M = mv(IM['plate_sleep'], *G17, U('gun17', t))
-    hx, hy = pt(M, *P2(650, 462)); img = zzz(img, hx, hy, t, t0)
+    img, M = mv(IM['sleep2'], *G17, U('gun17', t))
+    hx, hy = pt(M, ZHEAD[0] + 50, ZHEAD[1] + 12); img = zzz(img, hx, hy, t, t0, rise=50)
     return card_in(img, CARD_GUN, t, CARD17, (490, 280))
 def S_eyes(t, t0):
     a, b = MEAS.get('eyes', ((768, 512, 1.0), (740, 500, 1.12)))
@@ -452,26 +429,29 @@ def S_sit(t, t0):
     return card_in(img, BITE, t, HUD18, (510, 215))
 def S_kp19(t, t0):
     img, M = mv(lids('keeper_plain', t, '19'), KPC[2], KPC[3], U('kp19', t)); return img
-BK = (P2(760, 468) + (1.7,), P2(742, 470) + (1.86,))
-LUMP_FROM = P2(700, 480); LUMP_TO = P2(700, 505.5)
+BK = ((768, 470, 1.0), (742, 476, 1.08))                                     # back2 (source px): the panda sits at x 300-735, its tail at (490, 630)
+LUMP_FROM = (520, 652); LUMP_TO = (606, 687); LUMP_R = (36, 24)              # v2: about 95 px wide on screen (v1 was about 30 and could not be read on a phone)
 def lump(img, M, t):
-    """one green lump the size of a bread roll (code-drawn, opaque, rigid): it drops from under the tail onto the platform and stays there."""
+    """one plain green lump (code-drawn, opaque, rigid): it drops from under the tail onto the platform beside the panda and stays there."""
     if t < LUMP: return img
-    u = clamp01((t - LUMP) / 0.22); x = LUMP_FROM[0]; y = lerp(LUMP_FROM[1], LUMP_TO[1], u * u)
-    if u >= 1: y -= 5 * max(0, math.sin(math.pi * clamp01((t - LUMP - 0.22) / 0.14)))
-    sx, sy = pt(M, x, y); s = M[0, 0] * PS
-    m = np.zeros((H, W), np.float32); o = np.zeros((H, W), np.float32); hi = np.zeros((H, W), np.float32)
-    ax = (int(7.2 * s), int(5.2 * s) if u < 1 else int(4.6 * s))
-    cv2.ellipse(m, (int(sx), int(sy - ax[1])), ax, 0, 0, 360, 1.0, -1, cv2.LINE_AA); cv2.ellipse(o, (int(sx), int(sy - ax[1])), ax, 0, 0, 360, 1.0, max(2, int(0.9 * s)), cv2.LINE_AA)
+    u = clamp01((t - LUMP) / 0.22); x = lerp(LUMP_FROM[0], LUMP_TO[0], u); y = lerp(LUMP_FROM[1], LUMP_TO[1], u * u)
+    if u >= 1: y -= 6 * max(0, math.sin(math.pi * clamp01((t - LUMP - 0.22) / 0.14)))
+    sx, sy = pt(M, x, y); s = M[0, 0]
+    m = np.zeros((H, W), np.float32); o = np.zeros((H, W), np.float32); hi = np.zeros((H, W), np.float32); sh = np.zeros((H, W), np.float32)
+    ax = (int(LUMP_R[0] * s), int(LUMP_R[1] * s) if u < 1 else int(LUMP_R[1] * 0.9 * s))
+    if u >= 1:                                                              # its contact shadow on the logs
+        gx, gy = pt(M, *LUMP_TO); cv2.ellipse(sh, (int(gx + ax[0] * 0.12), int(gy - ax[1] * 0.12)), (int(ax[0] * 1.12), int(ax[1] * 0.42)), 0, 0, 360, 1.0, -1, cv2.LINE_AA)
+        img = over(img, np.array([0.10, 0.08, 0.06], np.float32), cv2.GaussianBlur(sh, (0, 0), 4) * 0.5)
+    cv2.ellipse(m, (int(sx), int(sy - ax[1])), ax, 0, 0, 360, 1.0, -1, cv2.LINE_AA); cv2.ellipse(o, (int(sx), int(sy - ax[1])), ax, 0, 0, 360, 1.0, max(2, int(2.0 * s)), cv2.LINE_AA)
     cv2.ellipse(hi, (int(sx - ax[0] * 0.3), int(sy - ax[1] * 1.3)), (int(ax[0] * 0.35), max(1, int(ax[1] * 0.22))), -10, 0, 360, 1.0, -1, cv2.LINE_AA)
-    img = over(img, np.array([0.36, 0.47, 0.20], np.float32), m)
-    img = over(img, np.array([0.52, 0.62, 0.30], np.float32), cv2.GaussianBlur(hi, (0, 0), 1.2) * m)
-    return over(img, np.array([0.16, 0.22, 0.10], np.float32), o)
+    img = over(img, np.array([0.33, 0.42, 0.19], np.float32), m)                                   # matte olive, like the bamboo it used to be
+    img = over(img, np.array([0.43, 0.52, 0.26], np.float32), cv2.GaussianBlur(hi, (0, 0), 2.5) * m * 0.8)
+    return over(img, np.array([0.14, 0.19, 0.09], np.float32), o)
 def S_back(t, t0):
-    img, M = mv(IM['plate_back'], *BK, U('back', t))
+    img, M = mv(IM['back2'], *BK, U('back', t))
     img = lump(img, M, t)
     if 0 <= t - LUMP - 0.22 < 0.3:
-        lx, ly = pt(M, *LUMP_TO); img = emph_marks(img, lx + 30, ly - 20, 44, t, 0.9, col=(1, 1, 1))
+        lx, ly = pt(M, *LUMP_TO); img = emph_marks(img, lx + 70, ly - 50, 60, t, 0.9, col=(1, 1, 1))
     return img
 def S_si20(t, t0):
     a, b = MEAS.get('si20', ((1085, 380, 1.7), (1092, 374, 1.78)))

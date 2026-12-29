@@ -1,0 +1,82 @@
+[
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep06/ref/baishifu.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep06/ref/prompts/baishifu.prompt.txt",
+  "size": "1536x1024",
+  "quality": "medium"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep06/ref/tielan.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep06/ref/prompts/tielan.prompt.txt",
+  "size": "1536x1024",
+  "quality": "medium"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep06/ref/laoliu.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep06/ref/prompts/laoliu.prompt.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep06/ref/lantern_glasses.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep06/ref/troop.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep06/ref/prompts/troop.prompt.txt",
+  "size": "1536x1024",
+  "quality": "medium"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep06/ref/minors.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep06/ref/prompts/minors.prompt.txt",
+  "size": "1536x1024",
+  "quality": "medium"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep06/ref/logan_ep06_noglasses.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep06/ref/prompts/logan_ep06_noglasses.prompt.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep06/ref/logan_ep05.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep06/ref/props.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep06/ref/prompts/props.prompt.txt",
+  "size": "1536x1024",
+  "quality": "medium"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep06/ref/set_gate.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep06/ref/prompts/set_gate.prompt.txt",
+  "size": "1536x1024",
+  "quality": "medium"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep06/ref/set_bridge.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep06/ref/prompts/set_bridge.prompt.txt",
+  "size": "1536x1024",
+  "quality": "medium"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep06/ref/set_steps.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep06/ref/prompts/set_steps.prompt.txt",
+  "size": "1536x1024",
+  "quality": "medium"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep06/ref/set_gondola.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep06/ref/prompts/set_gondola.prompt.txt",
+  "size": "1536x1024",
+  "quality": "medium"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep06/ref/set_summit.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep06/ref/prompts/set_summit.prompt.txt",
+  "size": "1536x1024",
+  "quality": "medium"
+ }
+]
