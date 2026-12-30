@@ -39,6 +39,7 @@ def ramp_(a, b, x): return np.clip((x - a) / (b - a), 0, 1)
 def tq(d): n = int(d * SR); return n, np.arange(n) / SR
 # ---------------------------------------------------------------- SFX palette (from the test + v2)
 def whoosh(t0, d=0.35, g=0.12, lo=500, hi=6000, pan=0.0, up=True):
+    g *= 0.60                                  # hiss reads as wind: Logan's second note, Dec 30
     n, t = tq(d); e = np.sin(np.pi * np.clip(t / d, 0, 1)) ** (2 if up else 1)
     add(bp(noise(n), lo, hi) * e * g, t0, 1, pan)
 def chime(t0, g=0.05, notes=(1568.0, 1975.5, 2349.3, 2637.0, 3136.0), step=0.055, pan=0.0):
@@ -390,7 +391,7 @@ def sad_ping(t0, g=0.05, pan=-0.3):
 # ================================================================ ep06 scene 6: new SFX
 def cwind(t0, t1, g=0.05, seed=2, fc=(250, 1400)):
     """wind: slowly swelling band noise with a whistling edge, decorrelated left / right."""
-    g *= 0.28                                  # 11 dB down: Logan, Dec 30, "the background noise of the wind is super loud"
+    g *= 0.14                                  # 17 dB down in two steps: Logan, Dec 30, "the background noise of the wind is super loud"
     n = int((t1 - t0) * SR); t = np.arange(n) / SR; r = np.random.default_rng(seed)
     out = []
     for c in (0, 1):
@@ -425,6 +426,7 @@ def chatter(t0, k=5, g=0.03, pan=0.0, f0=620):
         add(np.tanh(y).astype(np.float32) * g * rng.uniform(0.6, 1), t0 + i * rng.uniform(0.11, 0.15), 1, pan)
 def breath(t0, d=0.6, g=0.05, out=True, pan=0.0, lo=500, hi=2600):
     """one breath of air through an open mouth: band-limited noise; exhale = fast attack, long fall; inhale = slow rise, brighter."""
+    g *= 0.30                                  # hiss reads as wind: Logan's second note, Dec 30
     n, t = tq(d)
     e = (np.minimum(t / 0.05, 1) * np.exp(-t / (d * 0.38))) if out else (np.sin(np.pi * np.clip(t / d, 0, 1)) ** 1.6)
     y = bp(noise(n), lo if out else lo * 1.5, hi if out else hi * 1.6) * e
@@ -434,11 +436,13 @@ def pant(t0, n_=3, period=1.15, g=0.05, pan=0.0):
 def cloth(t0, d=0.3, g=0.05, pan=0.0):
     n, t = tq(d); add(bp(noise(n), 900, 5000) * np.sin(np.pi * t / d) ** 0.8 * (0.6 + 0.4 * np.sin(2 * np.pi * 19 * t)) * g, t0, 1, pan)
 def scuff(t0, g=0.06, pan=0.0):
+    g *= 0.60                                  # hiss reads as wind: Logan's second note, Dec 30
     n, t = tq(0.16); add(bp(noise(n), 1200, 6000) * np.exp(-t * 22) * np.minimum(t / 0.01, 1) * g, t0, 1, pan); step(t0, g * 0.8, pan, 120)
 def bodyslam(t0, g=1.0, pan=0.0):
     boom(t0, 0.5 * g, 55); thud(t0, 2.2 * g, pan); hit(t0 + 0.005, 0.22 * g, 82)
 def swish(t0, g=0.2, pan=0.0, d=0.22):
     """a limb cutting the air: a narrow fast band sweep."""
+    g *= 0.45                                  # hiss reads as wind: Logan's second note, Dec 30
     n, t = tq(d); u = t / d; y = np.zeros(n, np.float32)
     for lo, hi, a_, b_ in ((900, 2600, 0.0, 0.55), (2000, 6000, 0.25, 0.85), (4000, 11000, 0.5, 1.0)):
         y += bp(noise(n), lo, hi) * np.exp(-((u - (a_ + b_) / 2) / 0.22) ** 2)

@@ -51,7 +51,8 @@ Use the chosen drawing as the reference for every closer framing of the same mom
 - The copied `audio.py` files have the corrected background levels. Keep them; do not turn a bed up.
 - Background (train, gym hum, wall screen, bulb) about 30 dB under the voices. If it can be noticed under a line, it is too loud. No wind, except half a second in 2.9.
 - **No single effect louder than the voices, hits included**, and no hit on a word. The script lets a hit peak above the voices for a tenth of a second; this brief is stricter and wins. The limiter in `audio.py` allows effects about 1 dB over the voice level: lower it so they stay at or under.
-- Music at least 13 dB under every line. Fights are loud through hits, drums and breath.
+- Music at least 13 dB under every line. Fights are loud through hits and drums.
+- **Hiss reads as wind.** The owner complained twice about Episode 6; the second time the wind was already 23 dB under the voices, and what they heard was panting made of filtered noise, 8 dB under them. In your `audio.py`, as the first line of each function body: `g *= 0.30` in `breath` (and any `breathe`), `0.45` in `swish`, `0.60` in `whoosh` and `scuff`. Keep breaths at least 18 dB under the voices, and never run panting for more than about two seconds without a break. Where the script asks for audible breath (scene 6, the silence), one or two single breaths may sit about 12 dB under.
 - Two real silences: 4.16, and 6.11 to 6.12. The rib is one low thud, with no crack on top.
 - **Every scene must pass the background check:**
 

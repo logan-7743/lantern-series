@@ -39,6 +39,7 @@ def ramp_(a, b, x): return np.clip((x - a) / (b - a), 0, 1)
 def tq(d): n = int(d * SR); return n, np.arange(n) / SR
 # ---------------------------------------------------------------- SFX palette (from the test + v2)
 def whoosh(t0, d=0.35, g=0.12, lo=500, hi=6000, pan=0.0, up=True):
+    g *= 0.60                                  # hiss reads as wind: Logan's second note, Dec 30
     n, t = tq(d); e = np.sin(np.pi * np.clip(t / d, 0, 1)) ** (2 if up else 1)
     add(bp(noise(n), lo, hi) * e * g, t0, 1, pan)
 def chime(t0, g=0.05, notes=(1568.0, 1975.5, 2349.3, 2637.0, 3136.0), step=0.055, pan=0.0):
@@ -390,7 +391,7 @@ def sad_ping(t0, g=0.05, pan=-0.3):
 # ================================================================ ep06 scene 4: new SFX
 def cwind(t0, t1, g=0.05, seed=2, fc=(250, 1400)):
     """wind: slowly swelling band noise with a whistling edge, decorrelated left / right."""
-    g *= 0.28                                  # 11 dB down: Logan, Dec 30, "the background noise of the wind is super loud"
+    g *= 0.14                                  # 17 dB down in two steps: Logan, Dec 30, "the background noise of the wind is super loud"
     n = int((t1 - t0) * SR); t = np.arange(n) / SR; r = np.random.default_rng(seed)
     out = []
     for c in (0, 1):

@@ -39,6 +39,7 @@ def ramp_(a, b, x): return np.clip((x - a) / (b - a), 0, 1)
 def tq(d): n = int(d * SR); return n, np.arange(n) / SR
 # ---------------------------------------------------------------- SFX palette (from the test + v2)
 def whoosh(t0, d=0.35, g=0.12, lo=500, hi=6000, pan=0.0, up=True):
+    g *= 0.60                                  # hiss reads as wind: Logan's second note, Dec 30
     n, t = tq(d); e = np.sin(np.pi * np.clip(t / d, 0, 1)) ** (2 if up else 1)
     add(bp(noise(n), lo, hi) * e * g, t0, 1, pan)
 def chime(t0, g=0.05, notes=(1568.0, 1975.5, 2349.3, 2637.0, 3136.0), step=0.055, pan=0.0):
