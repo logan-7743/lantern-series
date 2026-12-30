@@ -1,0 +1,12 @@
+[
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep07/ref/set_ring.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep07/ref/prompts/set_ring.prompt.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep07/ref/set_gym.png"
+  ],
+  "fidelity": "high"
+ }
+]

@@ -1,0 +1,4 @@
+{"name": "ep05-bili", "video_start": 182.49, "audio_start": 182.42, "frames": 56, "fps": 24, "speech_end": 2.27,
+ "crop": "1000:562:490:0", "font": "/System/Library/Fonts/STHeiti Medium.ttc", "size": 140, "y": 820, "nudge": 30,
+ "caption": [["你好！我想摸你的", "white"], ["胸毛", "#FFC83C"], ["！", "white"]],
+ "cue": {"s": "安守仁", "zh": "你好！我想摸你的胸毛！", "py": "Nǐ hǎo! Wǒ xiǎng mō nǐ de xiōngmáo!", "en": "Hi! I'd like to stroke your CHEST HAIR!"}}

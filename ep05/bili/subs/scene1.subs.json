@@ -1,0 +1,802 @@
+{
+ "id": "ep05-scene1-bili",
+ "kind": "theater-video",
+ "title": "玉米地来的老外 · 第5集 · 第一场 (scene 1)",
+ "duration": 79.17,
+ "targets": [
+  "休息",
+  "四川",
+  "座位",
+  "无座",
+  "硬座",
+  "站",
+  "素材",
+  "赞助"
+ ],
+ "cues": [
+  {
+   "i": 0,
+   "s": "刘丝雨",
+   "zh": "家人们，我们去四川。",
+   "py": "Jiārénmen, wǒmen qù Sìchuān.",
+   "en": "Fam, we're going to Sichuan.",
+   "tokens": [
+    {
+     "t": "家人们",
+     "p": "jiārénmen",
+     "e": "\"fam\" (how streamers greet viewers)"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "我们",
+     "p": "wǒmen",
+     "e": "we"
+    },
+    {
+     "t": "去",
+     "p": "qù",
+     "e": "go to"
+    },
+    {
+     "t": "四川",
+     "p": "Sìchuān",
+     "e": "Sichuan",
+     "target": true
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 4.35,
+   "end": 6.17,
+   "en_audio": false
+  },
+  {
+   "i": 1,
+   "s": "刘丝雨",
+   "zh": "他需要休息，我需要素材。",
+   "py": "Tā xūyào xiūxi, wǒ xūyào sùcái.",
+   "en": "He needs rest. I need content.",
+   "tokens": [
+    {
+     "t": "他",
+     "p": "tā",
+     "e": "he"
+    },
+    {
+     "t": "需要",
+     "p": "xūyào",
+     "e": "needs"
+    },
+    {
+     "t": "休息",
+     "p": "xiūxi",
+     "e": "rest",
+     "target": true
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "需要",
+     "p": "xūyào",
+     "e": "need"
+    },
+    {
+     "t": "素材",
+     "p": "sùcái",
+     "e": "footage, material",
+     "target": true
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 6.27,
+   "end": 8.865,
+   "en_audio": false
+  },
+  {
+   "i": 2,
+   "s": "安守仁",
+   "zh": "丝雨，我的座位在哪儿？",
+   "py": "Sīyǔ, wǒ de zuòwèi zài nǎr?",
+   "en": "Siyu, where's my seat?",
+   "tokens": [
+    {
+     "t": "丝雨",
+     "p": "Sīyǔ",
+     "e": "Siyu"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "我的",
+     "p": "wǒ de",
+     "e": "my"
+    },
+    {
+     "t": "座位",
+     "p": "zuòwèi",
+     "e": "seat",
+     "target": true
+    },
+    {
+     "t": "在",
+     "p": "zài",
+     "e": "is at"
+    },
+    {
+     "t": "哪儿",
+     "p": "nǎr",
+     "e": "where"
+    },
+    {
+     "t": "？"
+    }
+   ],
+   "start": 9.494,
+   "end": 11.912,
+   "en_audio": false
+  },
+  {
+   "i": 3,
+   "s": "刘丝雨",
+   "zh": "你的票是无座。",
+   "py": "Nǐ de piào shì wú zuò.",
+   "en": "Your ticket is \"no seat\".",
+   "tokens": [
+    {
+     "t": "你的",
+     "p": "nǐ de",
+     "e": "your"
+    },
+    {
+     "t": "票",
+     "p": "piào",
+     "e": "ticket"
+    },
+    {
+     "t": "是",
+     "p": "shì",
+     "e": "is"
+    },
+    {
+     "t": "无座",
+     "p": "wú zuò",
+     "e": "no seat (a standing ticket)",
+     "target": true
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 12.554,
+   "end": 14.843,
+   "en_audio": false
+  },
+  {
+   "i": 4,
+   "s": "安守仁",
+   "zh": "五座？好！五号！",
+   "py": "Wǔ zuò? Hǎo! Wǔ hào!",
+   "en": "Seat five? Great! Number five!",
+   "tokens": [
+    {
+     "t": "五",
+     "p": "wǔ",
+     "e": "five (he heard wǔ, not wú)"
+    },
+    {
+     "t": "座",
+     "p": "zuò",
+     "e": "seat"
+    },
+    {
+     "t": "？"
+    },
+    {
+     "t": "好",
+     "p": "hǎo",
+     "e": "good"
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "五",
+     "p": "wǔ",
+     "e": "five"
+    },
+    {
+     "t": "号",
+     "p": "hào",
+     "e": "number"
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 19.107,
+   "end": 22.007,
+   "en_audio": false
+  },
+  {
+   "i": 5,
+   "s": "乘务员",
+   "zh": "啤酒饮料矿泉水，花生瓜子八宝粥！",
+   "py": "Píjiǔ yǐnliào kuàngquánshuǐ, huāshēng guāzǐ bābǎozhōu!",
+   "en": "Beer, soft drinks, mineral water! Peanuts, sunflower seeds, eight-treasure porridge!",
+   "tokens": [
+    {
+     "t": "啤酒",
+     "p": "píjiǔ",
+     "e": "beer"
+    },
+    {
+     "t": "饮料",
+     "p": "yǐnliào",
+     "e": "soft drinks"
+    },
+    {
+     "t": "矿泉水",
+     "p": "kuàngquánshuǐ",
+     "e": "mineral water"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "花生",
+     "p": "huāshēng",
+     "e": "peanuts"
+    },
+    {
+     "t": "瓜子",
+     "p": "guāzǐ",
+     "e": "sunflower seeds"
+    },
+    {
+     "t": "八宝粥",
+     "p": "bābǎozhōu",
+     "e": "eight-treasure porridge"
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 23.917,
+   "end": 27.213,
+   "en_audio": false
+  },
+  {
+   "i": 6,
+   "s": "乘务员",
+   "zh": "票。无座。",
+   "py": "Piào. Wú zuò.",
+   "en": "Ticket. \"No seat.\"",
+   "tokens": [
+    {
+     "t": "票",
+     "p": "piào",
+     "e": "ticket"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "无座",
+     "p": "wú zuò",
+     "e": "no seat (a standing ticket)",
+     "target": true
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 27.462,
+   "end": 28.925,
+   "en_audio": false
+  },
+  {
+   "i": 7,
+   "s": "乘务员",
+   "zh": "“没有”的“无”。你没有座位。",
+   "py": "\"Méiyǒu\" de \"wú\". Nǐ méiyǒu zuòwèi.",
+   "en": "\"Wú\" as in \"there is none\". You have no seat.",
+   "tokens": [
+    {
+     "t": "“"
+    },
+    {
+     "t": "没有",
+     "p": "méiyǒu",
+     "e": "there is none"
+    },
+    {
+     "t": "”"
+    },
+    {
+     "t": "的",
+     "p": "de",
+     "e": "(as in)"
+    },
+    {
+     "t": "“"
+    },
+    {
+     "t": "无",
+     "p": "wú",
+     "e": "none, without"
+    },
+    {
+     "t": "”"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "you"
+    },
+    {
+     "t": "没有",
+     "p": "méiyǒu",
+     "e": "do not have"
+    },
+    {
+     "t": "座位",
+     "p": "zuòwèi",
+     "e": "seat",
+     "target": true
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 28.985,
+   "end": 31.153,
+   "en_audio": false
+  },
+  {
+   "i": 8,
+   "s": "乘务员",
+   "zh": "站着。腿收一下。",
+   "py": "Zhànzhe. Tuǐ shōu yíxià.",
+   "en": "Stand. Mind your legs.",
+   "tokens": [
+    {
+     "t": "站",
+     "p": "zhàn",
+     "e": "stand",
+     "target": true
+    },
+    {
+     "t": "着",
+     "p": "zhe",
+     "e": "(keep -ing)"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "腿",
+     "p": "tuǐ",
+     "e": "legs"
+    },
+    {
+     "t": "收",
+     "p": "shōu",
+     "e": "pull in"
+    },
+    {
+     "t": "一下",
+     "p": "yíxià",
+     "e": "a bit"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 31.78,
+   "end": 33.419,
+   "en_audio": false
+  },
+  {
+   "i": 9,
+   "s": "安守仁",
+   "zh": "你说我需要休息！",
+   "py": "Nǐ shuō wǒ xūyào xiūxi!",
+   "en": "You said I need rest!",
+   "tokens": [
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "you"
+    },
+    {
+     "t": "说",
+     "p": "shuō",
+     "e": "said"
+    },
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "需要",
+     "p": "xūyào",
+     "e": "need"
+    },
+    {
+     "t": "休息",
+     "p": "xiūxi",
+     "e": "rest",
+     "target": true
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 39.48,
+   "end": 41.356,
+   "en_audio": false
+  },
+  {
+   "i": 10,
+   "s": "刘丝雨",
+   "zh": "站着也能睡。马就是这样。",
+   "py": "Zhànzhe yě néng shuì. Mǎ jiù shì zhèyàng.",
+   "en": "You can sleep standing up. Horses do.",
+   "tokens": [
+    {
+     "t": "站",
+     "p": "zhàn",
+     "e": "stand",
+     "target": true
+    },
+    {
+     "t": "着",
+     "p": "zhe",
+     "e": "(-ing)"
+    },
+    {
+     "t": "也",
+     "p": "yě",
+     "e": "also"
+    },
+    {
+     "t": "能",
+     "p": "néng",
+     "e": "can"
+    },
+    {
+     "t": "睡",
+     "p": "shuì",
+     "e": "sleep"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "马",
+     "p": "mǎ",
+     "e": "horses"
+    },
+    {
+     "t": "就是",
+     "p": "jiù shì",
+     "e": "are exactly"
+    },
+    {
+     "t": "这样",
+     "p": "zhèyàng",
+     "e": "like this"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 42.09,
+   "end": 44.69,
+   "en_audio": false
+  },
+  {
+   "i": 11,
+   "s": "安守仁",
+   "zh": "我不是在农场长大的！",
+   "py": "Wǒ bú shì zài nóngchǎng zhǎngdà de!",
+   "en": "I didn't grow up on a farm!",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "不是",
+     "p": "bú shì",
+     "e": "did not (it was not)"
+    },
+    {
+     "t": "在",
+     "p": "zài",
+     "e": "on, at"
+    },
+    {
+     "t": "农场",
+     "p": "nóngchǎng",
+     "e": "farm"
+    },
+    {
+     "t": "长大",
+     "p": "zhǎngdà",
+     "e": "grow up"
+    },
+    {
+     "t": "的",
+     "p": "de",
+     "e": "(that is how it was)"
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 45.279,
+   "end": 47.705,
+   "en_audio": false
+  },
+  {
+   "i": 12,
+   "s": "安守仁",
+   "zh": "耳光哥？是我吗？",
+   "py": "Ěrguāng gē? Shì wǒ ma?",
+   "en": "\"Slap Bro\"? Is that me?",
+   "tokens": [
+    {
+     "t": "耳光",
+     "p": "ěrguāng",
+     "e": "a slap in the face"
+    },
+    {
+     "t": "哥",
+     "p": "gē",
+     "e": "bro"
+    },
+    {
+     "t": "？"
+    },
+    {
+     "t": "是",
+     "p": "shì",
+     "e": "is"
+    },
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "me"
+    },
+    {
+     "t": "吗",
+     "p": "ma",
+     "e": "(question)"
+    },
+    {
+     "t": "？"
+    }
+   ],
+   "start": 54.059,
+   "end": 56.429,
+   "en_audio": false
+  },
+  {
+   "i": 13,
+   "s": "刘丝雨",
+   "zh": "是你。有名字，就有赞助。",
+   "py": "Shì nǐ. Yǒu míngzi, jiù yǒu zànzhù.",
+   "en": "It's you. Get a name, get a sponsor.",
+   "tokens": [
+    {
+     "t": "是",
+     "p": "shì",
+     "e": "is"
+    },
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "you"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "有",
+     "p": "yǒu",
+     "e": "have"
+    },
+    {
+     "t": "名字",
+     "p": "míngzi",
+     "e": "a name"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "就",
+     "p": "jiù",
+     "e": "then"
+    },
+    {
+     "t": "有",
+     "p": "yǒu",
+     "e": "have"
+    },
+    {
+     "t": "赞助",
+     "p": "zànzhù",
+     "e": "sponsorship",
+     "target": true
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 56.609,
+   "end": 59.422,
+   "en_audio": false
+  },
+  {
+   "i": 14,
+   "s": "刘丝雨",
+   "zh": "包吃包住。",
+   "py": "Bāo chī bāo zhù.",
+   "en": "Food and bed included.",
+   "tokens": [
+    {
+     "t": "包吃",
+     "p": "bāo chī",
+     "e": "meals included"
+    },
+    {
+     "t": "包住",
+     "p": "bāo zhù",
+     "e": "a bed included"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 59.492,
+   "end": 60.759,
+   "en_audio": false
+  },
+  {
+   "i": 15,
+   "s": "瘦哥",
+   "zh": "别挥手。我们在跟踪。",
+   "py": "Bié huīshǒu. Wǒmen zài gēnzōng.",
+   "en": "Don't wave. We're tailing them.",
+   "tokens": [
+    {
+     "t": "别",
+     "p": "bié",
+     "e": "do not"
+    },
+    {
+     "t": "挥手",
+     "p": "huīshǒu",
+     "e": "wave"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "我们",
+     "p": "wǒmen",
+     "e": "we"
+    },
+    {
+     "t": "在",
+     "p": "zài",
+     "e": "(are -ing)"
+    },
+    {
+     "t": "跟踪",
+     "p": "gēnzōng",
+     "e": "tail, follow"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 65.772,
+   "end": 67.667,
+   "en_audio": false
+  },
+  {
+   "i": 16,
+   "s": "刘丝雨",
+   "zh": "过来。赞助商不要胶布。",
+   "py": "Guòlái. Zànzhùshāng bú yào jiāobù.",
+   "en": "Come here. Sponsors don't want tape.",
+   "tokens": [
+    {
+     "t": "过来",
+     "p": "guòlái",
+     "e": "come here"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "赞助",
+     "p": "zànzhù",
+     "e": "sponsorship",
+     "target": true
+    },
+    {
+     "t": "商",
+     "p": "shāng",
+     "e": "(business: sponsor)"
+    },
+    {
+     "t": "不要",
+     "p": "bú yào",
+     "e": "do not want"
+    },
+    {
+     "t": "胶布",
+     "p": "jiāobù",
+     "e": "medical tape"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 69.312,
+   "end": 71.789,
+   "en_audio": false
+  },
+  {
+   "i": 17,
+   "s": "安守仁",
+   "zh": "疼死我了！",
+   "py": "Téng sǐ wǒ le!",
+   "en": "\"Son of a [beep]!\"",
+   "tokens": [
+    {
+     "t": "疼死",
+     "p": "téng sǐ",
+     "e": "hurts like crazy"
+    },
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "me"
+    },
+    {
+     "t": "了",
+     "p": "le",
+     "e": "(so much)"
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 73.549,
+   "end": 75.202,
+   "en_audio": true
+  }
+ ]
+}

@@ -1,0 +1,82 @@
+[
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep07/cand/bodylock_A.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep07/cand/prompts/bodylock_A.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep07/cand/refs_fighters.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep07/cand/bodylock_B.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep07/cand/prompts/bodylock_B.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep07/cand/refs_fighters.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep07/cand/single_A.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep07/cand/prompts/single_A.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep07/cand/refs_fighters.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep07/cand/single_B.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep07/cand/prompts/single_B.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep07/cand/refs_fighters.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep07/cand/kob_A.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep07/cand/prompts/kob_A.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep07/cand/refs_fighters.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep07/cand/kob_B.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep07/cand/prompts/kob_B.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep07/cand/refs_fighters.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep07/cand/standup_A.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep07/cand/prompts/standup_A.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep07/cand/refs_fighters.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep07/cand/standup_B.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep07/cand/prompts/standup_B.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep07/cand/refs_fighters.png"
+  ],
+  "fidelity": "high"
+ }
+]

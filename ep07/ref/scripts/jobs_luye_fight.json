@@ -1,0 +1,56 @@
+[
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep07/ref/luye_fight.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep07/ref/prompts/luye_fight.prompt.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep07/ref/luye.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep07/ref/logan_fight.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep07/ref/prompts/logan_fight.prompt.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep07/ref/logan_ep06_noglasses.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep07/ref/logan_training_ep01.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep07/ref/logan_hoodie.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep07/ref/prompts/logan_hoodie.prompt.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep07/ref/logan_ep05.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep07/ref/lantern_glasses.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep07/ref/frontdesk.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep07/ref/prompts/frontdesk.prompt.txt",
+  "size": "1536x1024",
+  "quality": "medium"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep07/ref/set_gym.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep07/ref/prompts/set_gym.prompt.txt",
+  "size": "1536x1024",
+  "quality": "medium"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep07/ref/set_corridor.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep07/ref/prompts/set_corridor.prompt.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep07/ref/chair_ep04.png"
+  ],
+  "fidelity": "high"
+ }
+]
