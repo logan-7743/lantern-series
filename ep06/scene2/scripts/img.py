@@ -17,7 +17,7 @@ def cost(u):
     d = u.get('input_tokens_details', {})
     return d.get('text_tokens', 0) * 5e-6 + d.get('image_tokens', 0) * 10e-6 + u.get('output_tokens', 0) * 40e-6
 
-CAP = 2.90   # ep06 scene 2 image budget (USD)
+CAP = 3.30   # ep06 scene 2 image budget (USD): 2.90 + 0.45 for the re-cut of the theft, rounded down by the coordinator
 EST = {'low': 0.03, 'medium': 0.085, 'high': 0.25}
 def spent():
     p = CT + 'gen/spend.log'

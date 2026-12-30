@@ -35,11 +35,12 @@ MARK0 = shot('mark', SLAP0 + 1.0)                         #    the hand is gone,
 SI7_0 = shot('siyu7', SLAP0 + 1.62)                        # 7
 L['07'] = SI7_0 + 0.3; CARD7 = L['07'] + 0.1
 GLARE0 = shot('glare', max(end('07') + 0.35, CARD7 + 2.7)) # 8: BEAT 2, the glare
-L['08'] = GLARE0 + 0.55
-POV8 = shot('pov8', end('08') + 0.15); TAG8 = POV8 + 0.25
-HAND1 = shot('hand1', POV8 + 2.5)                          # 9: BEAT 3a, a human hand, two centimetres short
-HAND2 = shot('hand2', HAND1 + 1.35)                        #    BEAT 3b, a monkey's hand got there first
-TUMB0 = shot('tumble', HAND2 + 1.45)                       # 10: the glasses' own view, tumbling away
+L['08'] = GLARE0 + 0.42
+POV8 = shot('pov8', L['08'] + speech_end('08') + 0.06); TAG8 = POV8 + 0.1; EYES8 = POV8 + 16 / 24        # cut on the end of the line; closer on the eyes after 0.67 s
+HAND1 = shot('hand1', POV8 + 1.4)                          # 9: BEAT 3a, a human hand, two centimetres short
+REACH0 = shot('reach', HAND1 + 0.84)                       #    ... and something else is quicker
+HAND2 = shot('hand2', REACH0 + 0.46)                        #    BEAT 3b, a monkey's hand got there first
+TUMB0 = shot('tumble', HAND2 + 0.75)                       # 10: the glasses' own view, tumbling away
 BLUR0 = shot('blur', TUMB0 + 2.15)                         #    BEAT 4: his view, bare, silent
 LSLAP0 = shot('lao_slap', BLUR0 + 1.75)                    # 11
 PANG0 = shot('pang', LSLAP0 + 1.7)

@@ -1,0 +1,12 @@
+[
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene2/gen/reach.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene2/prompts/reach.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene2/gen/layers/key_hand2.png"
+  ],
+  "fidelity": "high"
+ }
+]

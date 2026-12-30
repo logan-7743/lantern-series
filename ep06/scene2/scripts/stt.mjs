@@ -8,7 +8,7 @@ const [dir, ...ids] = process.argv.slice(2)
 for (const it of ids) {
   const [id, lang = 'zh-CN'] = it.split(':')
   const cfg = sdk.SpeechConfig.fromSubscription(process.env.AZURE_SPEECH_KEY, process.env.AZURE_SPEECH_REGION)
-  cfg.speechRecognitionLanguage = lang
+  cfg.speechRecognitionLanguage = lang; cfg.setProfanity(sdk.ProfanityOption.Raw)     // Raw: masking once hid a spelled-out S-H-I-T
   const ac = sdk.AudioConfig.fromWavFileInput(readFileSync(dir + '/' + id + '.wav'))
   const r = new sdk.SpeechRecognizer(cfg, ac); let out = []
   await new Promise(done => {

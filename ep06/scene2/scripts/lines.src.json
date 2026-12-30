@@ -34,10 +34,10 @@
  [
   "08",
   "an",
-  "You little SHIT!",
+  "You little shit!",
   {
    "en": true,
-   "rate": "-4%"
+   "raw": "<prosody rate=\"-6%\">You little </prosody><prosody rate=\"-15%\" pitch=\"+12%\" volume=\"+20%\">shit!</prosody>"
   }
  ],
  [

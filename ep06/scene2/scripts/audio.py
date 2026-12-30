@@ -394,6 +394,11 @@ def chain(t0, g=0.05, n_=6, pan=0.0, d=0.35):
     for i in range(n_):
         n, t = tq(0.25); f = rng.uniform(700, 1500); y = sum(np.sin(2 * np.pi * f * r * t) * np.exp(-t * dc) * a_ for r, a_, dc in ((1, 1, 26), (2.3, .5, 34), (3.9, .3, 50)))
         add(y.astype(np.float32) * g * rng.uniform(0.3, 1), t0 + rng.uniform(0, d), 1, pan + rng.uniform(-0.2, 0.2))
+def riser(t0, t1, g=0.15):
+    """rising tension: a sliding cluster with quickening beats and a noise swell, cut dead at t1."""
+    d = t1 - t0; n, t = tq(d); u = t / d; f = 150 * 2 ** (2.3 * u ** 1.3); ph = 2 * np.pi * np.cumsum(f) / SR; trem = 0.65 + 0.35 * np.sin(2 * np.pi * np.cumsum(7 + 15 * u) / SR)
+    y = (np.sin(ph) + 0.7 * np.sin(ph * 1.059) + 0.4 * np.sin(ph * 2.01)) * 0.4 * trem + bp(noise(n), 900, 7000) * 0.9 * u ** 2
+    add((y * (0.12 + 0.88 * u ** 1.6) * np.minimum(t / 0.04, 1) * np.clip((d - t) / 0.004, 0, 1)).astype(np.float32) * g, t0, 1, 0)
 def startup(t0, g=0.05):
     """Lantern's start-up chime (four rising bells)."""
     for i, f in enumerate((1046.5, 1318.5, 1568.0, 2093.0)): bell(t0 + i * 0.13, f, g, -0.15 + 0.1 * i, 3.0)
@@ -439,9 +444,10 @@ whoosh(TAKEN0 - 0.06, 0.18, 0.10, 700, 7000, 0.2); rustle(TAKEN0 + 0.02, 0.25, 0
 whoosh(SLAP0 - 0.16, 0.17, 0.12, 500, 6000, 0.4); slap(SLAP0, 0.62); hit(SLAP0 + 0.01, 0.14, 130)        # 6b
 for dt, gg in ((0.24, 0.10), (0.47, 0.04)): slap(SLAP0 + dt, gg)                                         # it comes back off the gorge
 pop(CARD7, 0.08, -0.3)                                                                                   # 7
-growl(GLARE0 + 0.05, 0.5, 0.03, 0.0); growl(POV8 + 0.05, 1.5, 0.11, 0.0); screech(POV8 + 0.3, 0.6, 0.05, 0.0, 900); buzz(TAG8, 0.06, 0.22); scan_beep(TAG8 + 0.25, 0.05)        # 8
-heartbeat(HAND1 + 0.1, 2, 0.16); rustle(HAND1 + 0.05, 0.5, 0.025, 0.4)                                   # 9: two hands
-click(HAND2 + 0.02, 0.10, 0.0); tok(HAND2 + 0.02, 0.10, 520, 0.0); plip(HAND2 + 0.5, 1300, 0.03, 0.1)
+growl(GLARE0 + 0.02, 0.4, 0.03, 0.0); growl(POV8 + 0.02, 1.35, 0.13, 0.0); screech(EYES8, 0.6, 0.07, 0.0, 900); hit(EYES8, 0.10, 90); buzz(TAG8, 0.06, 0.22); scan_beep(TAG8 + 0.25, 0.05)        # 8
+riser(HAND1 - 0.02, HAND2 - 0.01, 0.16); heartbeat(HAND1 + 0.02, 1, 0.20); heartbeat(HAND1 + 0.44, 1, 0.24); rustle(HAND1 + 0.05, 0.5, 0.03, 0.4)
+whoosh(REACH0 - 0.02, 0.44, 0.26, 500, 9000, 0.45); rustle(REACH0 + 0.1, 0.25, 0.05, 0.3); screech(REACH0 + 0.06, 0.3, 0.05, 0.5, 1500)                                  # 9: two hands
+hit(HAND2, 0.34, 105); boom(HAND2, 0.30, 58); click(HAND2, 0.26, 0.0); click(HAND2 + 0.055, 0.16, 0.1); tok(HAND2 + 0.005, 0.30, 760, 0.0); tok(HAND2 + 0.06, 0.16, 1250, 0.1); clink(HAND2 + 0.08, 0.06, 0.1); clink(HAND2 + 0.3, 0.03, 0.0)
 whoosh(TUMB0 - 0.05, 0.4, 0.22, 400, 8000, 0.0)                                                          # 10: a whip of air
 for i in range(4): whoosh(TUMB0 + 0.35 + i * 0.32, 0.26, 0.07 * (1 - 0.18 * i), 500, 5000, 0.5 * (-1) ** i)
 scan_beep(TUMB0 + 0.92, 0.035)
@@ -544,6 +550,9 @@ def soft(x):   # transparent below -4 dBFS, tanh knee above, never over -1.6 dBF
     return np.sign(x) * y
 from scipy.signal import resample_poly
 def soft4(x): return resample_poly(soft(resample_poly(x, 4, 1, axis=0)), 1, 4, axis=0).astype(np.float32)      # 4x oversampled, so the true peak is held too
+# scene 3 is built on the first cut's hand-off numbers, so the music keeps EXACTLY that gain: the hand-off files are frozen and only read here
+HO = json.load(open(AU + 'scene2.chase_handoff.json')); kf = HO['linear_gain_on_chase()'] / (CH_G * gain); print('music trim to the frozen hand-off gain: %.2f dB' % (20 * math.log10(kf)))
+music = music * kf; raw_music = raw_music * kf; mix = dry + music; rep = [(a, round(b - 20 * math.log10(kf), 1) if b < 99 else b) for a, b in rep]
 wr(out, soft4(mix * gain)); wr(base + '.sfx_dialogue.wav', soft4(dry * gain)); wr(base + '.music.wav', music * gain)
 wr(base + '.music_unducked.wav', raw_music * gain)
 os.remove(tmp)
@@ -554,8 +563,4 @@ print(' '.join(x.strip() for x in s_.splitlines() if 'I:' in x or 'Peak:' in x o
 print('dialogue+SFX minus music, dB, per line:', rep, ' min', min(r[1] for r in rep))
 json.dump({'lufs_target': -16, 'gain_db': round(20 * math.log10(gain), 2), 'margin_db_per_line': rep, 'summary': s_}, open(base + '.report.json', 'w'), ensure_ascii=False, indent=1)
 
-# hand-off for the scene 3 builder: the ring-out of bar 8 past the cut, at the level it has in this mix, and the numbers
-wr(base + '.chase_tail.wav', (ch_[nd_:] * CH_G * gain))
-json.dump({'generator': 'ep06/scene2/scripts/chase_music.py  chase(bars, first_bar)', 'bpm': BPM, 'key': 'D minor', 'progression_per_bar': ['Dm', 'Dm', 'Bb', 'C'], 'bar_seconds': BAR, 'starts_at': round(MUS0, 3),
-           'bars_played': NBARS, 'cut_at': round(T_END, 3), 'next_bar_index': NBARS, 'linear_gain_on_chase()': round(float(CH_G * gain), 5), 'music_level_last_bar_db': round(float(lvl(music[-int(BAR * SR):] * gain)), 1)},
-          open(base + '.chase_handoff.json', 'w'), indent=1)
+# audio/scene2.chase_tail.wav and scene2.chase_handoff.json were written by the first cut (v1) and are frozen: scene 3 uses them.  Their starts_at / cut_at are v1 times.

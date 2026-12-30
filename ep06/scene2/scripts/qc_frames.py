@@ -16,7 +16,7 @@ for lid in L:
         if flap(lid, t): ts.append((t - 0.005, f'L{lid}_flap{k}')); k += 1; t += 0.5
         t += 1 / 24
 ts += [(TAG4 + 0.5, 'tag4'), (ADV4 + 0.6, 'adv4'), (SPARK5 + 0.2, 'spark5'), (SLAP0 + 0.02, 'impact'), (SLAP0 + 0.3, 'slapfx'), (TUMB0 + 0.2, 'sky'), (TUMB0 + 1.0, 'tag10'), (LSLAP0 + 0.3, 'lslap'),
-       (TICK19 + 0.5, 'tick19'), (TAG20 + 0.8, 'tag20'), (LIVE0 - 0.1, 'rec'), (LIVE0 + 0.3, 'live'), (T_END - 0.05, 'last')]
+       (TICK19 + 0.5, 'tick19'), (TAG20 + 0.8, 'tag20'), (LIVE0 - 0.1, 'rec'), (EYES8 + 0.2, 'eyes8'), (ADV4 + 1.5, 'adv4b'), (LIVE0 + 0.3, 'live'), (T_END - 0.05, 'last')]
 ts = [(min(t, T_END - 0.13), n) for t, n in ts]; ts.sort()
 fs = []
 for i, (t, nm) in enumerate(ts):

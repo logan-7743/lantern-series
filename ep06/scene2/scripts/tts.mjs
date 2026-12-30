@@ -20,6 +20,8 @@ const SIL = '<mstts:silence type="Sentenceboundary-exact" value="0ms"/><mstts:si
 const ssml = ([, who, text, o = {}]) => {
   const [voice, role, pitch0] = V[who]
   if (who === 'an') {
+    // raw: hand-written prosody.  Never send CAPITALS for stress: the voice spells them letter by letter
+    if (o.raw) return `${HDR('en-US')}<voice name="${voice}"><lang xml:lang="en-US">${o.raw}</lang></voice></speak>`
     if (o.en) return `${HDR('en-US')}<voice name="${voice}"><lang xml:lang="en-US"><prosody rate="${o.rate || '+0%'}">${brk(text)}</prosody></lang></voice></speak>`
     // ep03: an English filler gets its OWN <voice> element (a forced-pinyin phoneme tag fails with "Unknown phoneme" if English shares the element)
     const zr = o.rate || '-7%', parts = text.split(/(\[en\].*?\[\/en\]|\|\d+\|)/).filter(Boolean)

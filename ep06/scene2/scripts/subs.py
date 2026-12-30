@@ -30,7 +30,7 @@ C = [
   toks('你好|nǐ hǎo|hello ; …… ; Ummm ; …… ; 一只|yì zhī|one (the right measure word for most animals) ; 猴子|hóuzi|monkey ; 。 ; 给|gěi|to give, for ; 你|nǐ|you ; 。'), L['05'], end_('05', 0.25), False),
  (SI, '连猴子都知道你叫耳光哥。', 'Lián hóuzi dōu zhīdào nǐ jiào Ěrguāng gē.', "Even the monkeys know you're Slap Bro.",
   toks('连|lián|even… ; 猴子|hóuzi|monkeys ; 都|dōu|(goes with 连) ; 知道|zhīdào|know ; 你|nǐ|you ; 叫|jiào|are called ; 耳光哥|Ěrguāng gē|Slap Bro ; 。'), L['07'], end_('07', 0.5), False),
- (AN, '你这个小混蛋！', 'Nǐ zhège xiǎo húndàn!', 'You little SHIT!', toks('你|nǐ|you ; 这个|zhège|this ; 小|xiǎo|little ; 混蛋|húndàn|bastard, shit ; ！'), L['08'], end_('08', 0.7), True),
+ (AN, '你这个小混蛋！', 'Nǐ zhège xiǎo húndàn!', 'You little SHIT!', toks('你|nǐ|you ; 这个|zhège|this ; 小|xiǎo|little ; 混蛋|húndàn|bastard, shit ; ！'), L['08'], end_('08', 0.55), True),
  (AN, '我的眼镜！丝雨，我看不清！', 'Wǒ de yǎnjìng! Sīyǔ, wǒ kàn bu qīng!', "My glasses! Siyu, I can't see!",
   toks("我的|wǒ de|my ; 眼镜|yǎnjìng|glasses ; ！ ; 丝雨|Sīyǔ|Siyu ; ， ; 我|wǒ|I ; 看不清|kàn bu qīng|can't see clearly ; ！"), L['12'], end_('12', 0.8), False),
  (SI, '别动。这个角度很好。', 'Bié dòng. Zhège jiǎodù hěn hǎo.', "Don't move. This is a great angle.",

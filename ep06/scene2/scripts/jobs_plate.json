@@ -1,0 +1,13 @@
+[
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene2/gen/reach_plate.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene2/prompts/reach_plate.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene2/gen/reach.png"
+  ],
+  "mask": "/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene2/gen/crops/reach_mask.png",
+  "fidelity": "high"
+ }
+]
