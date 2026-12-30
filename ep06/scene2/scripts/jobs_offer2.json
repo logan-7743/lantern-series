@@ -1,0 +1,49 @@
+[
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene2/gen/offer2.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene2/prompts/offer2.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene2/gen/refs/logan_glasses.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene2/gen/refs/laoliu_s.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene2/gen/refs/corn.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene2/gen/refs/bridge_s.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene2/gen/run2.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene2/prompts/run2.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene2/gen/refs/logan_bare_s.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene2/gen/refs/bridge_s.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene2/gen/wrong2.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene2/prompts/wrong2.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene2/gen/refs/logan_bare_s.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene2/gen/refs/bridge_s.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene2/gen/thumb2.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene2/prompts/thumb2.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene2/gen/refs/logan_bare_s.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene2/gen/refs/troop.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene2/gen/refs/bridge_s.png"
+  ],
+  "fidelity": "high"
+ }
+]

@@ -1,0 +1,18 @@
+{
+ "generator": "ep06/scene2/scripts/chase_music.py  chase(bars, first_bar)",
+ "bpm": 160.0,
+ "key": "D minor",
+ "progression_per_bar": [
+  "Dm",
+  "Dm",
+  "Bb",
+  "C"
+ ],
+ "bar_seconds": 1.5,
+ "starts_at": 84.917,
+ "bars_played": 8,
+ "cut_at": 96.917,
+ "next_bar_index": 8,
+ "linear_gain_on_chase()": 0.29429,
+ "music_level_last_bar_db": -18.3
+}
