@@ -123,3 +123,4 @@ After a build or a notes pass, tell the owner:
 ## Bundled scripts
 
 - `scripts/join_scenes.sh out.mp4 scene1.mp4 scene2.mp4 ...` joins finished scenes into one cut with a re-encode, so mismatched streams do not break playback.
+- `scripts/export_srt.py episode.mp4 scene1.mp4 scene2.mp4 ...` joins the scene captions into whole-episode `.zh.srt`, `.en.srt` and `.subs.json` files for upload or for a study page. It stops if the scene lengths do not add up to the episode.
