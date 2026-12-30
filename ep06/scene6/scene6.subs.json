@@ -1,0 +1,932 @@
+{
+ "id": "ep06-scene6",
+ "kind": "theater-video",
+ "title": "玉米地来的老外 · 第6集 · 第六场 (scene 6)",
+ "duration": 99.96,
+ "targets": [
+  "坐",
+  "姿势",
+  "师傅",
+  "替",
+  "没听懂",
+  "活着",
+  "筷子",
+  "腰"
+ ],
+ "cues": [
+  {
+   "i": 0,
+   "s": "白师父",
+   "zh": "眼镜。",
+   "py": "Yǎnjìng.",
+   "en": "Glasses.",
+   "tokens": [
+    {
+     "t": "眼镜",
+     "p": "yǎnjìng",
+     "e": "glasses"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 1.78,
+   "end": 2.693,
+   "en_audio": false
+  },
+  {
+   "i": 1,
+   "s": "白师父",
+   "zh": "也是你的？",
+   "py": "Yě shì nǐ de?",
+   "en": "Yours as well?",
+   "tokens": [
+    {
+     "t": "也",
+     "p": "yě",
+     "e": "also"
+    },
+    {
+     "t": "是",
+     "p": "shì",
+     "e": "is"
+    },
+    {
+     "t": "你的",
+     "p": "nǐ de",
+     "e": "yours"
+    },
+    {
+     "t": "？"
+    }
+   ],
+   "start": 2.713,
+   "end": 3.704,
+   "en_audio": false
+  },
+  {
+   "i": 2,
+   "s": "安守仁",
+   "zh": "是我的！谢谢师傅！",
+   "py": "Shì wǒ de! Xièxie shīfu!",
+   "en": "Mine! Thank you, shīfu!",
+   "tokens": [
+    {
+     "t": "是",
+     "p": "shì",
+     "e": "is"
+    },
+    {
+     "t": "我的",
+     "p": "wǒ de",
+     "e": "mine"
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "谢谢",
+     "p": "xièxie",
+     "e": "thank you"
+    },
+    {
+     "t": "师傅",
+     "p": "shīfu",
+     "e": "shīfu (polite address for a skilled worker)",
+     "target": true
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 4.08,
+   "end": 6.372,
+   "en_audio": false
+  },
+  {
+   "i": 3,
+   "s": "白师父",
+   "zh": "老六。",
+   "py": "Lǎo Liù.",
+   "en": "Number Six.",
+   "tokens": [
+    {
+     "t": "老六",
+     "p": "Lǎo Liù",
+     "e": "Number Six (a nickname)"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 8.58,
+   "end": 9.495,
+   "en_audio": false
+  },
+  {
+   "i": 4,
+   "s": "白师父",
+   "zh": "坐。",
+   "py": "Zuò.",
+   "en": "Sit.",
+   "tokens": [
+    {
+     "t": "坐",
+     "p": "zuò",
+     "e": "to sit",
+     "target": true
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 9.545,
+   "end": 10.895,
+   "en_audio": false
+  },
+  {
+   "i": 5,
+   "s": "白师父",
+   "zh": "管猴的没教你？",
+   "py": "Guǎn hóu de méi jiāo nǐ?",
+   "en": "Didn't the warden teach you?",
+   "tokens": [
+    {
+     "t": "管猴的",
+     "p": "guǎn hóu de",
+     "e": "the monkey warden"
+    },
+    {
+     "t": "没",
+     "p": "méi",
+     "e": "did not"
+    },
+    {
+     "t": "教",
+     "p": "jiāo",
+     "e": "to teach"
+    },
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "you"
+    },
+    {
+     "t": "？"
+    }
+   ],
+   "start": 16.293,
+   "end": 17.764,
+   "en_audio": false
+  },
+  {
+   "i": 6,
+   "s": "白师父",
+   "zh": "拿吃的换。",
+   "py": "Ná chī de huàn.",
+   "en": "You TRADE them food.",
+   "tokens": [
+    {
+     "t": "拿",
+     "p": "ná",
+     "e": "with, to take"
+    },
+    {
+     "t": "吃的",
+     "p": "chī de",
+     "e": "food"
+    },
+    {
+     "t": "换",
+     "p": "huàn",
+     "e": "to trade"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 17.784,
+   "end": 19.236,
+   "en_audio": false
+  },
+  {
+   "i": 7,
+   "s": "安守仁",
+   "zh": "他教了。",
+   "py": "Tā jiāo le.",
+   "en": "He did.",
+   "tokens": [
+    {
+     "t": "他",
+     "p": "tā",
+     "e": "he"
+    },
+    {
+     "t": "教",
+     "p": "jiāo",
+     "e": "to teach"
+    },
+    {
+     "t": "了",
+     "p": "le",
+     "e": "(done)"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 19.826,
+   "end": 21.240000000000002,
+   "en_audio": false
+  },
+  {
+   "i": 8,
+   "s": "安守仁",
+   "zh": "我……没听懂。",
+   "py": "Wǒ… méi tīng dǒng.",
+   "en": "I… didn't understand him.",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "……"
+    },
+    {
+     "t": "没听懂",
+     "p": "méi tīng dǒng",
+     "e": "didn't understand (by listening)",
+     "target": true
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 21.26,
+   "end": 24.294,
+   "en_audio": false
+  },
+  {
+   "i": 9,
+   "s": "瘦哥",
+   "zh": "老人家，那个眼镜是我们的。",
+   "py": "Lǎorénjia, nàge yǎnjìng shì wǒmen de.",
+   "en": "Sir. Those glasses are ours.",
+   "tokens": [
+    {
+     "t": "老人家",
+     "p": "lǎorénjia",
+     "e": "sir (polite, to an old person)"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "那个",
+     "p": "nàge",
+     "e": "that"
+    },
+    {
+     "t": "眼镜",
+     "p": "yǎnjìng",
+     "e": "glasses"
+    },
+    {
+     "t": "是",
+     "p": "shì",
+     "e": "are"
+    },
+    {
+     "t": "我们的",
+     "p": "wǒmen de",
+     "e": "ours"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 25.046,
+   "end": 27.271,
+   "en_audio": false
+  },
+  {
+   "i": 10,
+   "s": "胖哥",
+   "zh": "……告诉老板。",
+   "py": "…Gàosu lǎobǎn.",
+   "en": "…Tell the boss.",
+   "tokens": [
+    {
+     "t": "……"
+    },
+    {
+     "t": "告诉",
+     "p": "gàosu",
+     "e": "to tell"
+    },
+    {
+     "t": "老板",
+     "p": "lǎobǎn",
+     "e": "boss"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 32.331,
+   "end": 33.54,
+   "en_audio": false
+  },
+  {
+   "i": 11,
+   "s": "胖哥",
+   "zh": "胸毛，找到了。",
+   "py": "Xiōngmáo, zhǎodào le.",
+   "en": "We found the chest hair.",
+   "tokens": [
+    {
+     "t": "胸毛",
+     "p": "xiōngmáo",
+     "e": "chest hair"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "找到",
+     "p": "zhǎodào",
+     "e": "to find"
+    },
+    {
+     "t": "了",
+     "p": "le",
+     "e": "(done)"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 33.56,
+   "end": 35.508,
+   "en_audio": false
+  },
+  {
+   "i": 12,
+   "s": "瘦哥",
+   "zh": "我们是游客。",
+   "py": "Wǒmen shì yóukè.",
+   "en": "We are tourists.",
+   "tokens": [
+    {
+     "t": "我们",
+     "p": "wǒmen",
+     "e": "we"
+    },
+    {
+     "t": "是",
+     "p": "shì",
+     "e": "are"
+    },
+    {
+     "t": "游客",
+     "p": "yóukè",
+     "e": "tourists"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 37.406,
+   "end": 38.673,
+   "en_audio": false
+  },
+  {
+   "i": 13,
+   "s": "白师父",
+   "zh": "哎哟……我的腰。",
+   "py": "Āiyō… wǒ de yāo.",
+   "en": "Aiyo… my back.",
+   "tokens": [
+    {
+     "t": "哎哟",
+     "p": "āiyō",
+     "e": "ouch"
+    },
+    {
+     "t": "……"
+    },
+    {
+     "t": "我的",
+     "p": "wǒ de",
+     "e": "my"
+    },
+    {
+     "t": "腰",
+     "p": "yāo",
+     "e": "lower back",
+     "target": true
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 40.176,
+   "end": 42.307,
+   "en_audio": false
+  },
+  {
+   "i": 14,
+   "s": "铁兰",
+   "zh": "师父。",
+   "py": "Shīfu.",
+   "en": "Master.",
+   "tokens": [
+    {
+     "t": "师父",
+     "p": "shīfu",
+     "e": "master (one's own teacher)"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 43.256,
+   "end": 44.147,
+   "en_audio": false
+  },
+  {
+   "i": 15,
+   "s": "铁兰",
+   "zh": "说了多少次，别摆姿势。",
+   "py": "Shuō le duōshao cì, bié bǎi zīshì.",
+   "en": "How many times have I told you: stop POSING.",
+   "tokens": [
+    {
+     "t": "说",
+     "p": "shuō",
+     "e": "to say"
+    },
+    {
+     "t": "了",
+     "p": "le",
+     "e": "(done)"
+    },
+    {
+     "t": "多少",
+     "p": "duōshao",
+     "e": "how many"
+    },
+    {
+     "t": "次",
+     "p": "cì",
+     "e": "times"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "别",
+     "p": "bié",
+     "e": "don't"
+    },
+    {
+     "t": "摆",
+     "p": "bǎi",
+     "e": "to strike (a pose)"
+    },
+    {
+     "t": "姿势",
+     "p": "zīshì",
+     "e": "pose",
+     "target": true
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 44.167,
+   "end": 46.576,
+   "en_audio": false
+  },
+  {
+   "i": 16,
+   "s": "刘丝雨",
+   "zh": "……谁？",
+   "py": "…Shéi?",
+   "en": "…Who?",
+   "tokens": [
+    {
+     "t": "……"
+    },
+    {
+     "t": "谁",
+     "p": "shéi",
+     "e": "who"
+    },
+    {
+     "t": "？"
+    }
+   ],
+   "start": 51.184,
+   "end": 52.351,
+   "en_audio": false
+  },
+  {
+   "i": 17,
+   "s": "白师父",
+   "zh": "“他还活着”？",
+   "py": "\"Tā hái huózhe\"?",
+   "en": "\"He's still ALIVE\"?",
+   "tokens": [
+    {
+     "t": "“"
+    },
+    {
+     "t": "他",
+     "p": "tā",
+     "e": "he"
+    },
+    {
+     "t": "还",
+     "p": "hái",
+     "e": "still"
+    },
+    {
+     "t": "活着",
+     "p": "huózhe",
+     "e": "alive",
+     "target": true
+    },
+    {
+     "t": "”"
+    },
+    {
+     "t": "？"
+    }
+   ],
+   "start": 55.964,
+   "end": 57.145999999999994,
+   "en_audio": false
+  },
+  {
+   "i": 18,
+   "s": "白师父",
+   "zh": "龟儿子。",
+   "py": "Guī érzi.",
+   "en": "Little bastards.",
+   "tokens": [
+    {
+     "t": "龟儿子",
+     "p": "guī érzi",
+     "e": "son of a bitch (Sichuan, rude)"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 57.166,
+   "end": 58.527,
+   "en_audio": false
+  },
+  {
+   "i": 19,
+   "s": "安守仁",
+   "zh": "……猴子有百分之九十六？",
+   "py": "…Hóuzi yǒu bǎi fēn zhī jiǔshíliù?",
+   "en": "…The MONKEY got ninety-six?",
+   "tokens": [
+    {
+     "t": "……"
+    },
+    {
+     "t": "猴子",
+     "p": "hóuzi",
+     "e": "monkey"
+    },
+    {
+     "t": "有",
+     "p": "yǒu",
+     "e": "to have"
+    },
+    {
+     "t": "百分之九十六",
+     "p": "bǎi fēn zhī jiǔshíliù",
+     "e": "96 percent"
+    },
+    {
+     "t": "？"
+    }
+   ],
+   "start": 68.271,
+   "end": 70.291,
+   "en_audio": true
+  },
+  {
+   "i": 20,
+   "s": "白师父",
+   "zh": "我喊了两次“低头”。",
+   "py": "Wǒ hǎn le liǎng cì \"dī tóu\".",
+   "en": "I shouted \"duck\" twice.",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "喊",
+     "p": "hǎn",
+     "e": "to shout"
+    },
+    {
+     "t": "了",
+     "p": "le",
+     "e": "(done)"
+    },
+    {
+     "t": "两次",
+     "p": "liǎng cì",
+     "e": "twice"
+    },
+    {
+     "t": "“"
+    },
+    {
+     "t": "低头",
+     "p": "dī tóu",
+     "e": "to lower the head, to duck"
+    },
+    {
+     "t": "”"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 70.771,
+   "end": 72.438,
+   "en_audio": false
+  },
+  {
+   "i": 21,
+   "s": "白师父",
+   "zh": "第一次，你说“地图”。",
+   "py": "Dì yī cì, nǐ shuō \"dìtú\".",
+   "en": "The first time, you said \"map\".",
+   "tokens": [
+    {
+     "t": "第一次",
+     "p": "dì yī cì",
+     "e": "the first time"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "you"
+    },
+    {
+     "t": "说",
+     "p": "shuō",
+     "e": "to say"
+    },
+    {
+     "t": "“"
+    },
+    {
+     "t": "地图",
+     "p": "dìtú",
+     "e": "map"
+    },
+    {
+     "t": "”"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 72.458,
+   "end": 74.139,
+   "en_audio": false
+  },
+  {
+   "i": 22,
+   "s": "白师父",
+   "zh": "第二次，你听懂了。",
+   "py": "Dì èr cì, nǐ tīng dǒng le.",
+   "en": "The second time, you UNDERSTOOD.",
+   "tokens": [
+    {
+     "t": "第二次",
+     "p": "dì èr cì",
+     "e": "the second time"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "you"
+    },
+    {
+     "t": "听懂",
+     "p": "tīng dǒng",
+     "e": "to understand (by listening)"
+    },
+    {
+     "t": "了",
+     "p": "le",
+     "e": "(done)"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 74.616,
+   "end": 76.446,
+   "en_audio": false
+  },
+  {
+   "i": 23,
+   "s": "白师父",
+   "zh": "没戴眼镜。",
+   "py": "Méi dài yǎnjìng.",
+   "en": "With no glasses on.",
+   "tokens": [
+    {
+     "t": "没",
+     "p": "méi",
+     "e": "not"
+    },
+    {
+     "t": "戴",
+     "p": "dài",
+     "e": "to wear"
+    },
+    {
+     "t": "眼镜",
+     "p": "yǎnjìng",
+     "e": "glasses"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 76.656,
+   "end": 77.978,
+   "en_audio": false
+  },
+  {
+   "i": 24,
+   "s": "白师父",
+   "zh": "眼镜替你听。",
+   "py": "Yǎnjìng tì nǐ tīng.",
+   "en": "The glasses listen FOR you.",
+   "tokens": [
+    {
+     "t": "眼镜",
+     "p": "yǎnjìng",
+     "e": "glasses"
+    },
+    {
+     "t": "替",
+     "p": "tì",
+     "e": "in place of, for",
+     "target": true
+    },
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "you"
+    },
+    {
+     "t": "听",
+     "p": "tīng",
+     "e": "to listen"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 78.726,
+   "end": 80.60300000000001,
+   "en_audio": false
+  },
+  {
+   "i": 25,
+   "s": "白师父",
+   "zh": "你自己，不听。",
+   "py": "Nǐ zìjǐ, bù tīng.",
+   "en": "So you don't.",
+   "tokens": [
+    {
+     "t": "你自己",
+     "p": "nǐ zìjǐ",
+     "e": "you yourself"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "不",
+     "p": "bù",
+     "e": "not"
+    },
+    {
+     "t": "听",
+     "p": "tīng",
+     "e": "to listen"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 80.623,
+   "end": 82.972,
+   "en_audio": false
+  },
+  {
+   "i": 26,
+   "s": "白师父",
+   "zh": "手机。",
+   "py": "Shǒujī.",
+   "en": "Your phone.",
+   "tokens": [
+    {
+     "t": "手机",
+     "p": "shǒujī",
+     "e": "mobile phone"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 86.169,
+   "end": 87.107,
+   "en_audio": false
+  },
+  {
+   "i": 27,
+   "s": "白师父",
+   "zh": "牛肉面味的。",
+   "py": "Niúròu miàn wèi de.",
+   "en": "Beef-noodle flavour.",
+   "tokens": [
+    {
+     "t": "牛肉面",
+     "p": "niúròu miàn",
+     "e": "beef noodles"
+    },
+    {
+     "t": "味的",
+     "p": "wèi de",
+     "e": "-flavoured"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 87.127,
+   "end": 88.64,
+   "en_audio": false
+  },
+  {
+   "i": 28,
+   "s": "白师父",
+   "zh": "……你要走？",
+   "py": "…Nǐ yào zǒu?",
+   "en": "…You're leaving?",
+   "tokens": [
+    {
+     "t": "……"
+    },
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "you"
+    },
+    {
+     "t": "要",
+     "p": "yào",
+     "e": "to be about to, to want"
+    },
+    {
+     "t": "走",
+     "p": "zǒu",
+     "e": "to leave"
+    },
+    {
+     "t": "？"
+    }
+   ],
+   "start": 92.21,
+   "end": 93.4,
+   "en_audio": false
+  }
+ ]
+}

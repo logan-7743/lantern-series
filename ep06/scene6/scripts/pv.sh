@@ -1,0 +1,3 @@
+#!/bin/zsh
+# preview frames -> one sheet.   pv.sh name t1,t2,...
+source $(dirname $0)/env.sh; setopt null_glob; rm -f $T/pv_$1_*; $PY $(dirname $0)/render.py $T/pv_$1 --preview $2 && $PY $(dirname $0)/sheet.py $T/pv_$1_sheet 3 4 $T/pv_$1_[0-9]*.jpg

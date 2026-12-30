@@ -1,0 +1,36 @@
+[
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene6/gen/landed.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene6/prompts/landed.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene6/gen/air3.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene6/gen/refs/troop.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene6/gen/pocket.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene6/prompts/pocket.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene6/gen/refs/bai_face.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene6/gen/refs/glasses_only.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene6/gen/logan23.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene6/prompts/logan23.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene6/gen/refs/rail.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene6/gen/refs/logan_lump.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene6/gen/refs/glasses.png"
+  ],
+  "fidelity": "high"
+ }
+]
