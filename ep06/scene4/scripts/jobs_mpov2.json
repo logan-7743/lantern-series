@@ -1,0 +1,12 @@
+[
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene4/gen/mpov2.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene4/prompts/mpov2.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene4/gen/mpov.png"
+  ],
+  "fidelity": "high"
+ }
+]

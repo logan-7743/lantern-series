@@ -1,0 +1,853 @@
+{
+ "id": "ep06-scene4",
+ "kind": "theater-video",
+ "title": "玉米地来的老外 · 第6集 · 第四场 (scene 4)",
+ "duration": 80.15,
+ "targets": [
+  "师傅",
+  "快",
+  "摄像头",
+  "游客",
+  "烂车",
+  "熊猫",
+  "缆车",
+  "被"
+ ],
+ "cues": [
+  {
+   "i": 0,
+   "s": "安守仁",
+   "zh": "你们好！你们也是游客吗？",
+   "py": "Nǐmen hǎo! Nǐmen yě shì yóukè ma?",
+   "en": "Hi there! Are you tourists as well?",
+   "tokens": [
+    {
+     "t": "你们",
+     "p": "nǐmen",
+     "e": "you (plural)"
+    },
+    {
+     "t": "好",
+     "p": "hǎo",
+     "e": "good, hello"
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "你们",
+     "p": "nǐmen",
+     "e": "you (plural)"
+    },
+    {
+     "t": "也",
+     "p": "yě",
+     "e": "also"
+    },
+    {
+     "t": "是",
+     "p": "shì",
+     "e": "to be"
+    },
+    {
+     "t": "游客",
+     "p": "yóukè",
+     "e": "tourist",
+     "target": true
+    },
+    {
+     "t": "吗",
+     "p": "ma",
+     "e": "(question)"
+    },
+    {
+     "t": "？"
+    }
+   ],
+   "start": 5.7,
+   "end": 8.592,
+   "en_audio": false
+  },
+  {
+   "i": 1,
+   "s": "瘦哥",
+   "zh": "……是。游客。我们喜欢熊猫。",
+   "py": "…Shì. Yóukè. Wǒmen xǐhuan xióngmāo.",
+   "en": "…Yes. Tourists. We like pandas.",
+   "tokens": [
+    {
+     "t": "……"
+    },
+    {
+     "t": "是",
+     "p": "shì",
+     "e": "yes, to be"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "游客",
+     "p": "yóukè",
+     "e": "tourist",
+     "target": true
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "我们",
+     "p": "wǒmen",
+     "e": "we"
+    },
+    {
+     "t": "喜欢",
+     "p": "xǐhuan",
+     "e": "to like"
+    },
+    {
+     "t": "熊猫",
+     "p": "xióngmāo",
+     "e": "panda",
+     "target": true
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 9.46,
+   "end": 12.355,
+   "en_audio": false
+  },
+  {
+   "i": 2,
+   "s": "缆车师傅",
+   "zh": "欢迎乘坐缆车。全程十二分钟。",
+   "py": "Huānyíng chéngzuò lǎnchē. Quánchéng shí'èr fēnzhōng.",
+   "en": "Welcome aboard the cable car. The ride takes twelve minutes.",
+   "tokens": [
+    {
+     "t": "欢迎",
+     "p": "huānyíng",
+     "e": "welcome"
+    },
+    {
+     "t": "乘坐",
+     "p": "chéngzuò",
+     "e": "to ride (formal)"
+    },
+    {
+     "t": "缆车",
+     "p": "lǎnchē",
+     "e": "cable car",
+     "target": true
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "全程",
+     "p": "quánchéng",
+     "e": "the whole trip"
+    },
+    {
+     "t": "十二",
+     "p": "shí'èr",
+     "e": "twelve"
+    },
+    {
+     "t": "分钟",
+     "p": "fēnzhōng",
+     "e": "minutes"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 13.083,
+   "end": 15.463000000000001,
+   "en_audio": false
+  },
+  {
+   "i": 3,
+   "s": "缆车师傅",
+   "zh": "请不要喂猴子。",
+   "py": "Qǐng búyào wèi hóuzi.",
+   "en": "Please do not feed the monkeys.",
+   "tokens": [
+    {
+     "t": "请",
+     "p": "qǐng",
+     "e": "please"
+    },
+    {
+     "t": "不要",
+     "p": "búyào",
+     "e": "do not"
+    },
+    {
+     "t": "喂",
+     "p": "wèi",
+     "e": "to feed"
+    },
+    {
+     "t": "猴子",
+     "p": "hóuzi",
+     "e": "monkey"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 15.483,
+   "end": 17.023,
+   "en_audio": false
+  },
+  {
+   "i": 4,
+   "s": "安守仁",
+   "zh": "师傅！这个烂车，能快一点吗？",
+   "py": "Shīfu! Zhège làn chē, néng kuài yìdiǎn ma?",
+   "en": "Driver! Can this piece-of-junk car go any faster?",
+   "tokens": [
+    {
+     "t": "师傅",
+     "p": "shīfu",
+     "e": "driver, skilled worker (polite)",
+     "target": true
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "这个",
+     "p": "zhège",
+     "e": "this"
+    },
+    {
+     "t": "烂车",
+     "p": "làn chē",
+     "e": "piece-of-junk car",
+     "target": true
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "能",
+     "p": "néng",
+     "e": "can"
+    },
+    {
+     "t": "快",
+     "p": "kuài",
+     "e": "fast",
+     "target": true
+    },
+    {
+     "t": "一点",
+     "p": "yìdiǎn",
+     "e": "a bit"
+    },
+    {
+     "t": "吗",
+     "p": "ma",
+     "e": "(question)"
+    },
+    {
+     "t": "？"
+    }
+   ],
+   "start": 17.622,
+   "end": 21.518,
+   "en_audio": false
+  },
+  {
+   "i": 5,
+   "s": "缆车师傅",
+   "zh": "烂车？！去年才换的！",
+   "py": "Làn chē?! Qùnián cái huàn de!",
+   "en": "JUNK car?! It was replaced LAST YEAR!",
+   "tokens": [
+    {
+     "t": "烂车",
+     "p": "làn chē",
+     "e": "piece-of-junk car",
+     "target": true
+    },
+    {
+     "t": "？！"
+    },
+    {
+     "t": "去年",
+     "p": "qùnián",
+     "e": "last year"
+    },
+    {
+     "t": "才",
+     "p": "cái",
+     "e": "only just"
+    },
+    {
+     "t": "换",
+     "p": "huàn",
+     "e": "to replace"
+    },
+    {
+     "t": "的",
+     "p": "de",
+     "e": "(emphasis)"
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 21.972,
+   "end": 23.73,
+   "en_audio": false
+  },
+  {
+   "i": 6,
+   "s": "缆车师傅",
+   "zh": "是缆车！三声！",
+   "py": "Shì lǎnchē! Sān shēng!",
+   "en": "It's lǎn-chē! Third tone!",
+   "tokens": [
+    {
+     "t": "是",
+     "p": "shì",
+     "e": "it is"
+    },
+    {
+     "t": "缆车",
+     "p": "lǎnchē",
+     "e": "cable car",
+     "target": true
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "三声",
+     "p": "sān shēng",
+     "e": "third tone"
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 23.75,
+   "end": 25.472,
+   "en_audio": false
+  },
+  {
+   "i": 7,
+   "s": "缆车师傅",
+   "zh": "再说一次，我就停在这儿。",
+   "py": "Zài shuō yí cì, wǒ jiù tíng zài zhèr.",
+   "en": "Say it once more and I stop it right here.",
+   "tokens": [
+    {
+     "t": "再",
+     "p": "zài",
+     "e": "again"
+    },
+    {
+     "t": "说",
+     "p": "shuō",
+     "e": "to say"
+    },
+    {
+     "t": "一次",
+     "p": "yí cì",
+     "e": "one time"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "就",
+     "p": "jiù",
+     "e": "then"
+    },
+    {
+     "t": "停",
+     "p": "tíng",
+     "e": "to stop"
+    },
+    {
+     "t": "在",
+     "p": "zài",
+     "e": "at"
+    },
+    {
+     "t": "这儿",
+     "p": "zhèr",
+     "e": "here"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 25.68,
+   "end": 27.937,
+   "en_audio": false
+  },
+  {
+   "i": 8,
+   "s": "胖哥",
+   "zh": "请问……你的胸毛，在哪里？",
+   "py": "Qǐngwèn… nǐ de xiōngmáo, zài nǎlǐ?",
+   "en": "Excuse me… your chest hair. Where is it?",
+   "tokens": [
+    {
+     "t": "请问",
+     "p": "qǐngwèn",
+     "e": "excuse me, may I ask"
+    },
+    {
+     "t": "……"
+    },
+    {
+     "t": "你的",
+     "p": "nǐ de",
+     "e": "your"
+    },
+    {
+     "t": "胸毛",
+     "p": "xiōngmáo",
+     "e": "chest hair"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "在",
+     "p": "zài",
+     "e": "to be at"
+    },
+    {
+     "t": "哪里",
+     "p": "nǎlǐ",
+     "e": "where"
+    },
+    {
+     "t": "？"
+    }
+   ],
+   "start": 32.026,
+   "end": 35.68,
+   "en_audio": false
+  },
+  {
+   "i": 9,
+   "s": "安守仁",
+   "zh": "是“熊猫”。熊，二声。猫，一声。",
+   "py": "Shì \"xióngmāo\". Xióng, èr shēng. Māo, yī shēng.",
+   "en": "It's \"xióngmāo\". Xióng, second tone. Māo, first tone.",
+   "tokens": [
+    {
+     "t": "是",
+     "p": "shì",
+     "e": "it is"
+    },
+    {
+     "t": "“"
+    },
+    {
+     "t": "熊猫",
+     "p": "xióngmāo",
+     "e": "panda",
+     "target": true
+    },
+    {
+     "t": "”"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "熊",
+     "p": "xióng",
+     "e": "bear"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "二声",
+     "p": "èr shēng",
+     "e": "second tone"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "猫",
+     "p": "māo",
+     "e": "cat"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "一声",
+     "p": "yī shēng",
+     "e": "first tone"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 36.445,
+   "end": 40.696999999999996,
+   "en_audio": false
+  },
+  {
+   "i": 10,
+   "s": "安守仁",
+   "zh": "在成都。",
+   "py": "Zài Chéngdū.",
+   "en": "They're in Chengdu.",
+   "tokens": [
+    {
+     "t": "在",
+     "p": "zài",
+     "e": "to be at"
+    },
+    {
+     "t": "成都",
+     "p": "Chéngdū",
+     "e": "Chengdu"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 40.717,
+   "end": 42.368,
+   "en_audio": false
+  },
+  {
+   "i": 11,
+   "s": "瘦哥",
+   "zh": "你的眼镜呢？",
+   "py": "Nǐ de yǎnjìng ne?",
+   "en": "And your glasses?",
+   "tokens": [
+    {
+     "t": "你的",
+     "p": "nǐ de",
+     "e": "your"
+    },
+    {
+     "t": "眼镜",
+     "p": "yǎnjìng",
+     "e": "glasses"
+    },
+    {
+     "t": "呢",
+     "p": "ne",
+     "e": "what about"
+    },
+    {
+     "t": "？"
+    }
+   ],
+   "start": 43.847,
+   "end": 45.218,
+   "en_audio": false
+  },
+  {
+   "i": 12,
+   "s": "安守仁",
+   "zh": "被猴子抢了。抢，三声。",
+   "py": "Bèi hóuzi qiǎng le. Qiǎng, sān shēng.",
+   "en": "Robbed. By a monkey. Qiǎng, third tone.",
+   "tokens": [
+    {
+     "t": "被",
+     "p": "bèi",
+     "e": "by (something done to you)",
+     "target": true
+    },
+    {
+     "t": "猴子",
+     "p": "hóuzi",
+     "e": "monkey"
+    },
+    {
+     "t": "抢",
+     "p": "qiǎng",
+     "e": "to rob, to snatch"
+    },
+    {
+     "t": "了",
+     "p": "le",
+     "e": "(done)"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "抢",
+     "p": "qiǎng",
+     "e": "to rob, to snatch"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "三声",
+     "p": "sān shēng",
+     "e": "third tone"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 45.807,
+   "end": 49.397,
+   "en_audio": false
+  },
+  {
+   "i": 13,
+   "s": "胖哥",
+   "zh": "他看不见。现在打他？",
+   "py": "Tā kàn bu jiàn. Xiànzài dǎ tā?",
+   "en": "He can't see. Do we hit him now?",
+   "tokens": [
+    {
+     "t": "他",
+     "p": "tā",
+     "e": "he"
+    },
+    {
+     "t": "看不见",
+     "p": "kàn bu jiàn",
+     "e": "cannot see"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "现在",
+     "p": "xiànzài",
+     "e": "now"
+    },
+    {
+     "t": "打",
+     "p": "dǎ",
+     "e": "to hit"
+    },
+    {
+     "t": "他",
+     "p": "tā",
+     "e": "him"
+    },
+    {
+     "t": "？"
+    }
+   ],
+   "start": 54.537,
+   "end": 56.721,
+   "en_audio": false
+  },
+  {
+   "i": 14,
+   "s": "瘦哥",
+   "zh": "有摄像头。",
+   "py": "Yǒu shèxiàngtóu.",
+   "en": "There's a camera.",
+   "tokens": [
+    {
+     "t": "有",
+     "p": "yǒu",
+     "e": "there is"
+    },
+    {
+     "t": "摄像头",
+     "p": "shèxiàngtóu",
+     "e": "security camera",
+     "target": true
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 57.37,
+   "end": 58.546,
+   "en_audio": false
+  },
+  {
+   "i": 15,
+   "s": "缆车师傅",
+   "zh": "我也听得见。",
+   "py": "Wǒ yě tīng de jiàn.",
+   "en": "I can hear you, too.",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "也",
+     "p": "yě",
+     "e": "also"
+    },
+    {
+     "t": "听得见",
+     "p": "tīng de jiàn",
+     "e": "can hear"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 59.05,
+   "end": 60.549,
+   "en_audio": false
+  },
+  {
+   "i": 16,
+   "s": "妈妈",
+   "zh": "你爸说九百美元的机票，你那边今晚十二点截止。你说一声就行。",
+   "py": "Nǐ bà shuō jiǔbǎi měiyuán de jīpiào, nǐ nàbiān jīnwǎn shí'èr diǎn jiézhǐ. Nǐ shuō yì shēng jiù xíng.",
+   "en": "(text message) \"Dad says the $900 fare ends at midnight your time. Just say the word.\"",
+   "tokens": [
+    {
+     "t": "你爸",
+     "p": "nǐ bà",
+     "e": "your dad"
+    },
+    {
+     "t": "说",
+     "p": "shuō",
+     "e": "to say"
+    },
+    {
+     "t": "九百",
+     "p": "jiǔbǎi",
+     "e": "nine hundred"
+    },
+    {
+     "t": "美元",
+     "p": "měiyuán",
+     "e": "US dollars"
+    },
+    {
+     "t": "的"
+    },
+    {
+     "t": "机票",
+     "p": "jīpiào",
+     "e": "plane ticket"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "你那边",
+     "p": "nǐ nàbiān",
+     "e": "where you are"
+    },
+    {
+     "t": "今晚",
+     "p": "jīnwǎn",
+     "e": "tonight"
+    },
+    {
+     "t": "十二点",
+     "p": "shí'èr diǎn",
+     "e": "twelve o'clock"
+    },
+    {
+     "t": "截止",
+     "p": "jiézhǐ",
+     "e": "to end, to close"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "you"
+    },
+    {
+     "t": "说一声",
+     "p": "shuō yì shēng",
+     "e": "say the word"
+    },
+    {
+     "t": "就行",
+     "p": "jiù xíng",
+     "e": "is enough"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 63.655,
+   "end": 65.765,
+   "en_audio": false
+  },
+  {
+   "i": 17,
+   "s": "安守仁",
+   "zh": "……妈，我连山都看不见。",
+   "py": "…Mā, wǒ lián shān dōu kàn bu jiàn.",
+   "en": "\"…Mom, I can't even see the mountain.\"",
+   "tokens": [
+    {
+     "t": "……"
+    },
+    {
+     "t": "妈",
+     "p": "mā",
+     "e": "Mom"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "连",
+     "p": "lián",
+     "e": "even"
+    },
+    {
+     "t": "山",
+     "p": "shān",
+     "e": "mountain"
+    },
+    {
+     "t": "都",
+     "p": "dōu",
+     "e": "(goes with 连)"
+    },
+    {
+     "t": "看不见",
+     "p": "kàn bu jiàn",
+     "e": "cannot see"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 69.055,
+   "end": 72.227,
+   "en_audio": true
+  }
+ ]
+}

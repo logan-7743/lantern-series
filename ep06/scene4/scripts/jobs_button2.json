@@ -1,0 +1,101 @@
+[
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene4/gen/button2.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene4/prompts/button2.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene4/gen/button.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene4/gen/ahead.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene4/prompts/ahead.txt",
+  "size": "1024x1536",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep06/ref/laoliu.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep06/ref/lantern_glasses.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep06/ref/set_gondola.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene4/gen/shou.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene4/prompts/shou.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep06/ref/spies_ep05.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep06/ref/set_gondola.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene4/gen/mpov.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene4/prompts/mpov.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene4/gen/trio.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep06/ref/spies_ep05.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene4/gen/whisper.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene4/prompts/whisper.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene4/gen/trio.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep06/ref/spies_ep05.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene4/gen/up.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene4/prompts/up.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep06/ref/spies_ep05.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep06/ref/set_gondola.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene4/gen/tilt.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene4/prompts/tilt.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep06/ref/spies_ep05.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep06/ref/set_gondola.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene4/gen/doors.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene4/prompts/doors.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep06/ref/laoliu.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep06/ref/lantern_glasses.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene4/gen/wedge.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene4/prompts/wedge.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep06/ref/logan_ep06_noglasses.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep06/ref/spies_ep05.png"
+  ],
+  "fidelity": "high"
+ }
+]
