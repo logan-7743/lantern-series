@@ -3,7 +3,7 @@ import os
 import numpy as np, cv2
 from PIL import Image, ImageDraw, ImageFont
 H = '/Users/loganbishop/Documents/Personal/lantern-series/ep07/cand/'; F = lambda s: ImageFont.truetype('/System/Library/Fonts/Hiragino Sans GB.ttc', s, index=2)
-T = {'bodylock': 'BODY LOCK  5.10', 'single': 'STANDING SINGLE LEG  5.19', 'kob': 'KNEE ON BELLY  6.1', 'standup': 'TECHNICAL STAND-UP  6.8'}; PICK = {'bodylock': 'C', 'single': 'D', 'kob': 'C', 'standup': 'C'}
+T = {'bodylock': 'BODY LOCK  5.10', 'single': 'STANDING SINGLE LEG  5.19', 'kob': 'KNEE ON BELLY  6.1', 'standup': 'TECHNICAL STAND-UP  6.8'}; PICK = {'bodylock': 'C', 'single': 'D', 'kob': 'D', 'standup': 'C'}
 for k, t in T.items():
     s = Image.new('RGB', (2120, 1510), (245, 245, 242)); d = ImageDraw.Draw(s); d.text((24, 14), t, font=F(44), fill=(20, 20, 20)); d.text((2096, 14), f'my pick: {PICK[k]}', font=F(44), fill=(170, 60, 20), anchor='ra')
     for i, c in enumerate('ABCD'):

@@ -32,11 +32,11 @@ The candidates cost US$1.18, taken off scenes 5 and 6 in equal halves (0.59 each
 The scripts copied are a pipeline, not a scene: `lines.src.json`, `times.py`, `shots.py` and the shot code in `render.py` and `audio.py` are yours to write. `lines.src.example.json` shows the format. Rate and style have to be given on every line; `tts.mjs` does not take them from `cast.json`.
 
 ## Which scenes can start now
-Scenes 1, 2, 3, 4, 7 and 8: all of it. Scenes 5 and 6: voices, timing, sound, code graphics and every row except these, which wait until the owner has chosen the positions:
+All scenes, all rows. The owner chose the fight positions on Dec 30 (body lock C, single leg D, knee on belly D, stand-up C; see the top of `ep07/cand/README.md`). They set the pose for these rows:
 - Scene 5: rows 10, 12 to 16 (body lock) and 19 to 21 (single leg)
 - Scene 6: rows 1 to 4 (knee on belly) and 8, 9, 11 to 14 (stand-up)
 
-A placeholder from `ep07/cand/` is fine for timing.
+Use the chosen drawing as the reference for every closer framing of the same moment.
 
 ## Pipeline
 - Python is `venv/bin/python` in the project root. No other environment, no packages in temp folders. ffmpeg: add `/opt/homebrew/bin` to PATH. node: `~/.nvm/versions/node/v24.12.0/bin`.

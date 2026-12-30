@@ -1,5 +1,12 @@
 # Fight positions, Episode 7: four poses, four candidates each
 
+## CHOSEN by Logan, Dec 30: body lock C, single leg D, knee on belly **D**, stand-up C
+
+These win over "my pick" anywhere below. Logan also confirmed the single-leg finish (the attacker's right foot hooks behind the other man's standing heel).
+Repairs, by small masked edits that leave the pose alone:
+- Knee on belly D: the glove behind Logan's knee has no arm. Hide it, or give it a clear forearm. Do not move the knee, the posted foot or the faces: Logan chose this drawing as it is.
+- Stand-up C: give it D's guarding left forearm, in front of the face (one edit, about US$0.07). If it fails twice, use C unchanged.
+
 Logan chooses. One labelled sheet per pose: `bodylock.jpg`, `single.jpg`, `kob.jpg`, `standup.jpg` (A to D). Full-size drawings: `POSE_A.png` to `POSE_D.png`. The orders sent are in `prompts/`. 16 image calls, US$1.18 (`spend.log`). Each drawing was looked at whole at full size, and arms and legs counted. I judged them against the script's table, not from mat experience.
 
 | Pose | My pick | In one line |
