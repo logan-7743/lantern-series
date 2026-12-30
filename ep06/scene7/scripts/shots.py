@@ -17,17 +17,7 @@ OPEN = {'logan_table': 'logan_table_open', 'logan_worry': 'logan_worry_open', 'l
         'si_shut': 'si_shut_open', 'tielan_talk': 'tielan_talk_open', 'tielan_close': 'tielan_close_open', 'tl_cloud': 'tl_cloud_open', 'luye_in': 'luye_in_open', 'bai_bowl': 'bai_bowl_open', 'bai_title': 'bai_title_open',
         'bai_talk': 'bai_talk_open', 'bai_gaze': 'bai_gaze_open', 'bai_horizon': 'bai_horizon_open', 'shake': 'shake_open', 'bai_stand': 'bai_stand_open', 'ly_point': 'ly_point_open'}
 for _k, _p in OPEN.items(): IM[_k + '_o'] = patch_on(IM[_k], _p)
-def _brow_up():
-    """the same eyebrow, cut out and turned up about its inner end; the skin it leaves is the clean skin of the edited crop, the rest is inpainted."""
-    src = IM['brow']; h, w = src.shape[:2]; g = src.mean(2); reg = np.zeros((h, w), np.uint8)
-    cv2.fillPoly(reg, [np.int32([(560, 440), (560, 385), (700, 300), (800, 215), (900, 180), (965, 200), (965, 330), (900, 330), (800, 372), (700, 402), (640, 424)])], 1)
-    m = ((cv2.GaussianBlur(g, (0, 0), 1.0) < 0.17) & (reg > 0)).astype(np.uint8); m = cv2.morphologyEx(m, cv2.MORPH_CLOSE, np.ones((7, 7), np.uint8))
-    n, lab, st, _ = cv2.connectedComponentsWithStats(m); m = (lab == 1 + int(np.argmax(st[1:, 4]))).astype(np.uint8)
-    ed = patch_on(src, 'brow_up'); hs = np.clip(cv2.GaussianBlur(cv2.dilate(m, np.ones((17, 17), np.uint8)).astype(np.float32), (0, 0), 2.5), 0, 1)[..., None]; fill = src * (1 - hs) + ed * hs      # clean skin only where the brow was
-    a = cv2.GaussianBlur(m.astype(np.float32), (0, 0), 0.9); M = cv2.getRotationMatrix2D((575, 418), 8.0, 1.0); M[1, 2] -= 12
-    A = np.clip(cv2.warpAffine(a, M, (w, h), flags=cv2.INTER_CUBIC), 0, 1)[..., None]; B = cv2.warpAffine(src, M, (w, h), flags=cv2.INTER_CUBIC, borderMode=cv2.BORDER_REPLICATE)
-    return fill * (1 - A) + np.minimum(B.mean(2, keepdims=True), 0.075) * np.array([1.0, 0.98, 1.0], np.float32) * A
-IM['brow_u'] = _brow_up()
+IM['brow_u'] = rd(G + 'brow_raised.png')       # row 19: the raised eyebrow is its own drawing (brow_edit.py), hard cuts between the two
 
 def sway(t):
     """a hand-held camera: every shot drifts a little, always."""

@@ -45,7 +45,6 @@ I cannot hear. Every audio statement comes from transcription, pitch tracking an
 - The sun is on the left in 白师父's horizon shot (88.5) and on the right elsewhere.
 - 65.5: the cracked-chopstick splinters look a little like confetti.
 - 101.3: the broken ring lights look folded rather than broken; 陆野's open mouth has a slight fang look.
-- 108.4: the raised eyebrow is a cut-out with a slightly rough edge (two flicks of 0.17 s).
 - 121.9: 铁兰's shorts look like a skirt.
 - 96.9: the arm is raised but at an angle, not straight up.
 - 49.6: the gold module is hidden by his fingertip.
@@ -60,4 +59,10 @@ I cannot hear. Every audio statement comes from transcription, pitch tracking an
 - 226 frames of the final file on contact sheets, one frame of every shot at half size, four at full size (28.6, 77.7, 86.6, 108.5).
 - First render had captions over mouths at 28, 72, 77 and 85 s and a card touching a face at 82 s. Fixed by moving the camera, then rendered again.
 
-Images: 29 calls, US$2.337 of 2.60. No redraw was needed after the final review; fixes were camera and code.
+## Version 2: the eyebrow
+- 108.1 to 109.4: the raised eyebrow is now its own drawing (`gen/brow_raised.png`, a masked edit of `gen/brow.png`; `scripts/brow_edit.py`), hard cuts between the two states. It replaces a cut-out with a rough edge. Clean on the first try.
+- Everything else, the timing and the audio are unchanged. The earlier version is `scene7.v1.mp4` and `scene7.v1.clean.mp4`.
+- Checked: both files decode with 0 errors, no holds of 1 s, -16.1 LUFS, peak -3.0 dBFS. Audio is identical to version 1. A frame-by-frame comparison with version 1 differs clearly only on the 8 raised-brow frames. Both brow states viewed at full size in the final file (108.40, 108.56).
+- The transcription and contact-sheet checks above were made on version 1.
+
+Images: 30 calls, US$2.408 of 2.60 (the eyebrow: 1 call, US$0.071).

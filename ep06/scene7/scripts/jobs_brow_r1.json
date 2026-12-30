@@ -1,0 +1,13 @@
+[
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene7/gen/crops/brow_r1.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene7/prompts/brow_raised.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene7/gen/crops/brow_r_base.png"
+  ],
+  "mask": "/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene7/gen/crops/brow_r_mask.png",
+  "fidelity": "high"
+ }
+]
