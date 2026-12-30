@@ -1,0 +1,785 @@
+{
+ "d1": {
+  "file": "d1.mp3",
+  "speaker": "安守仁",
+  "voice": "en-US-BrianMultilingualNeural",
+  "text": "灯！",
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"en-US\"><voice name=\"en-US-BrianMultilingualNeural\"><lang xml:lang=\"zh-CN\"><prosody rate=\"-6%\"><phoneme alphabet=\"sapi\" ph=\"deng 1\">灯</phoneme>！</prosody></lang></voice></speak>",
+  "dur": 0.825,
+  "visemes": [
+   [
+    0,
+    0
+   ],
+   [
+    0.053,
+    19
+   ],
+   [
+    0.12,
+    1
+   ],
+   [
+    0.306,
+    20
+   ],
+   [
+    0.492,
+    0
+   ]
+  ],
+  "words": [
+   [
+    0.093,
+    0.399,
+    "灯"
+   ]
+  ]
+ },
+ "d2": {
+  "file": "d2.mp3",
+  "speaker": "安守仁",
+  "voice": "en-US-BrianMultilingualNeural",
+  "text": "灯。",
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"en-US\"><voice name=\"en-US-BrianMultilingualNeural\"><lang xml:lang=\"zh-CN\"><prosody rate=\"-6%\">灯。</prosody></lang></voice></speak>",
+  "dur": 0.825,
+  "visemes": [
+   [
+    0,
+    0
+   ],
+   [
+    0.053,
+    19
+   ],
+   [
+    0.12,
+    1
+   ],
+   [
+    0.279,
+    20
+   ],
+   [
+    0.492,
+    0
+   ]
+  ],
+  "words": [
+   [
+    0.093,
+    0.399,
+    "灯"
+   ]
+  ]
+ },
+ "d3": {
+  "file": "d3.mp3",
+  "speaker": "安守仁",
+  "voice": "en-US-BrianMultilingualNeural",
+  "text": "灯！灯！",
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"en-US\"><voice name=\"en-US-BrianMultilingualNeural\"><lang xml:lang=\"zh-CN\"><prosody rate=\"-4%\">灯！灯！</prosody></lang></voice></speak>",
+  "dur": 1.617,
+  "visemes": [
+   [
+    0,
+    0
+   ],
+   [
+    0.052,
+    19
+   ],
+   [
+    0.117,
+    1
+   ],
+   [
+    0.299,
+    20
+   ],
+   [
+    0.481,
+    0
+   ],
+   [
+    0.807,
+    0
+   ],
+   [
+    0.859,
+    19
+   ],
+   [
+    0.924,
+    1
+   ],
+   [
+    1.107,
+    20
+   ],
+   [
+    1.288,
+    0
+   ]
+  ],
+  "words": [
+   [
+    0.091,
+    0.391,
+    "灯"
+   ],
+   [
+    0.898,
+    0.391,
+    "灯"
+   ]
+  ]
+ },
+ "d4": {
+  "file": "d4.mp3",
+  "speaker": "安守仁",
+  "voice": "en-US-BrianMultilingualNeural",
+  "text": "灯，灯！",
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"en-US\"><voice name=\"en-US-BrianMultilingualNeural\"><lang xml:lang=\"zh-CN\"><prosody rate=\"-15%\"><phoneme alphabet=\"sapi\" ph=\"deng 1\">灯</phoneme>，</prosody></lang><break time=\"400ms\"/><lang xml:lang=\"zh-CN\"><prosody rate=\"-15%\">灯！</prosody></lang></voice></speak>",
+  "dur": 1.643,
+  "visemes": [
+   [
+    0,
+    0
+   ],
+   [
+    0.059,
+    19
+   ],
+   [
+    0.118,
+    1
+   ],
+   [
+    0.25,
+    20
+   ],
+   [
+    0.325,
+    0
+   ],
+   [
+    0.782,
+    0
+   ],
+   [
+    0.782,
+    19
+   ],
+   [
+    0.856,
+    1
+   ],
+   [
+    1.062,
+    20
+   ],
+   [
+    1.267,
+    0
+   ]
+  ],
+  "words": [
+   [
+    0.088,
+    0.237,
+    "灯"
+   ],
+   [
+    0.826,
+    0.441,
+    "灯"
+   ]
+  ]
+ },
+ "d5": {
+  "file": "d5.mp3",
+  "speaker": "安守仁",
+  "voice": "en-US-BrianMultilingualNeural",
+  "text": "是灯！",
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"en-US\"><voice name=\"en-US-BrianMultilingualNeural\"><lang xml:lang=\"zh-CN\"><prosody rate=\"-10%\">是灯！</prosody></lang></voice></speak>",
+  "dur": 1.141,
+  "visemes": [
+   [
+    0,
+    0
+   ],
+   [
+    0.056,
+    15
+   ],
+   [
+    0.25,
+    6
+   ],
+   [
+    0.319,
+    6
+   ],
+   [
+    0.417,
+    19
+   ],
+   [
+    0.472,
+    1
+   ],
+   [
+    0.625,
+    20
+   ],
+   [
+    0.791,
+    0
+   ]
+  ],
+  "words": [
+   [
+    0.083,
+    0.333,
+    "是"
+   ],
+   [
+    0.417,
+    0.375,
+    "灯"
+   ]
+  ]
+ },
+ "b1": {
+  "file": "b1.mp3",
+  "speaker": "白师父",
+  "voice": "zh-CN-YunyangNeural",
+  "text": "低头！",
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"zh-CN\"><voice name=\"zh-CN-YunyangNeural\"><mstts:silence type=\"Sentenceboundary-exact\" value=\"0ms\"/><mstts:silence type=\"Tailing-exact\" value=\"80ms\"/><prosody rate=\"-18%\" pitch=\"-16%\">低头！</prosody></voice></speak>",
+  "dur": 0.705,
+  "visemes": [
+   [
+    0.05,
+    0
+   ],
+   [
+    0.111,
+    19
+   ],
+   [
+    0.164,
+    6
+   ],
+   [
+    0.218,
+    6
+   ],
+   [
+    0.294,
+    6
+   ],
+   [
+    0.355,
+    19
+   ],
+   [
+    0.446,
+    8
+   ],
+   [
+    0.584,
+    7
+   ],
+   [
+    0.735,
+    0
+   ]
+  ],
+  "words": [
+   [
+    0.061,
+    0.549,
+    "低头"
+   ]
+  ]
+ },
+ "b2": {
+  "file": "b2.mp3",
+  "speaker": "白师父",
+  "voice": "zh-CN-YunyangNeural",
+  "text": "低，头！",
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"zh-CN\"><voice name=\"zh-CN-YunyangNeural\"><mstts:silence type=\"Sentenceboundary-exact\" value=\"0ms\"/><mstts:silence type=\"Tailing-exact\" value=\"80ms\"/><prosody rate=\"-4%\" pitch=\"-16%\"><phoneme alphabet=\"sapi\" ph=\"di 1\">低</phoneme>，头！</prosody></voice></speak>",
+  "dur": 0.874,
+  "visemes": [
+   [
+    0.05,
+    0
+   ],
+   [
+    0.102,
+    19
+   ],
+   [
+    0.141,
+    6
+   ],
+   [
+    0.18,
+    6
+   ],
+   [
+    0.271,
+    6
+   ],
+   [
+    0.414,
+    0
+   ],
+   [
+    0.571,
+    19
+   ],
+   [
+    0.675,
+    8
+   ],
+   [
+    0.792,
+    7
+   ],
+   [
+    0.922,
+    0
+   ]
+  ],
+  "words": [
+   [
+    0.052,
+    0.313,
+    "低"
+   ],
+   [
+    0.521,
+    0.286,
+    "头"
+   ]
+  ]
+ },
+ "b3": {
+  "file": "b3.mp3",
+  "speaker": "白师父",
+  "voice": "zh-CN-YunyangNeural",
+  "text": "低头。",
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"zh-CN\"><voice name=\"zh-CN-YunyangNeural\"><mstts:silence type=\"Sentenceboundary-exact\" value=\"0ms\"/><mstts:silence type=\"Tailing-exact\" value=\"80ms\"/><prosody rate=\"-20%\" pitch=\"-16%\"><phoneme alphabet=\"sapi\" ph=\"di 1 tou 2\">低头</phoneme>。</prosody></voice></speak>",
+  "dur": 0.734,
+  "visemes": [
+   [
+    0.05,
+    0
+   ],
+   [
+    0.113,
+    19
+   ],
+   [
+    0.167,
+    6
+   ],
+   [
+    0.222,
+    6
+   ],
+   [
+    0.316,
+    6
+   ],
+   [
+    0.378,
+    19
+   ],
+   [
+    0.472,
+    8
+   ],
+   [
+    0.597,
+    7
+   ],
+   [
+    0.753,
+    0
+   ]
+  ],
+  "words": [
+   [
+    0.063,
+    0.578,
+    "低头"
+   ]
+  ]
+ },
+ "b4": {
+  "file": "b4.mp3",
+  "speaker": "白师父",
+  "voice": "zh-CN-YunyangNeural",
+  "text": "低头！",
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"zh-CN\"><voice name=\"zh-CN-YunyangNeural\"><mstts:silence type=\"Sentenceboundary-exact\" value=\"0ms\"/><mstts:silence type=\"Tailing-exact\" value=\"80ms\"/><prosody rate=\"-30%\" pitch=\"-10%\">低头！</prosody></voice></speak>",
+  "dur": 0.801,
+  "visemes": [
+   [
+    0.05,
+    0
+   ],
+   [
+    0.121,
+    19
+   ],
+   [
+    0.184,
+    6
+   ],
+   [
+    0.246,
+    6
+   ],
+   [
+    0.336,
+    6
+   ],
+   [
+    0.407,
+    19
+   ],
+   [
+    0.514,
+    8
+   ],
+   [
+    0.675,
+    7
+   ],
+   [
+    0.853,
+    0
+   ]
+  ],
+  "words": [
+   [
+    0.071,
+    0.643,
+    "低头"
+   ]
+  ]
+ },
+ "b5": {
+  "file": "b5.mp3",
+  "speaker": "白师父",
+  "voice": "zh-CN-YunyangNeural",
+  "text": "小心，低头！",
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"zh-CN\"><voice name=\"zh-CN-YunyangNeural\"><mstts:silence type=\"Sentenceboundary-exact\" value=\"0ms\"/><mstts:silence type=\"Tailing-exact\" value=\"80ms\"/><prosody rate=\"-14%\" pitch=\"-16%\">小心，<break time=\"300ms\"/>低头！</prosody></voice></speak>",
+  "dur": 1.466,
+  "visemes": [
+   [
+    0.05,
+    0
+   ],
+   [
+    0.108,
+    16
+   ],
+   [
+    0.188,
+    6
+   ],
+   [
+    0.268,
+    2
+   ],
+   [
+    0.326,
+    8
+   ],
+   [
+    0.384,
+    16
+   ],
+   [
+    0.428,
+    6
+   ],
+   [
+    0.472,
+    6
+   ],
+   [
+    0.573,
+    19
+   ],
+   [
+    0.704,
+    0
+   ],
+   [
+    0.954,
+    0
+   ],
+   [
+    0.954,
+    19
+   ],
+   [
+    0.969,
+    6
+   ],
+   [
+    0.983,
+    6
+   ],
+   [
+    1.056,
+    6
+   ],
+   [
+    1.114,
+    19
+   ],
+   [
+    1.201,
+    8
+   ],
+   [
+    1.332,
+    7
+   ],
+   [
+    1.477,
+    0
+   ]
+  ],
+  "words": [
+   [
+    0.058,
+    0.596,
+    "小心"
+   ],
+   [
+    0.969,
+    0.436,
+    "低头"
+   ]
+  ]
+ },
+ "c0": {
+  "file": "c0.mp3",
+  "speaker": "白师父",
+  "voice": "zh-CN-YunyangNeural",
+  "text": "低头！",
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"zh-CN\"><voice name=\"zh-CN-YunyangNeural\"><mstts:silence type=\"Sentenceboundary-exact\" value=\"0ms\"/><mstts:silence type=\"Tailing-exact\" value=\"80ms\"/><prosody rate=\"-10%\" pitch=\"+0%\">低头！</prosody></voice></speak>",
+  "dur": 0.636,
+  "visemes": [
+   [
+    0.05,
+    0
+   ],
+   [
+    0.106,
+    19
+   ],
+   [
+    0.154,
+    6
+   ],
+   [
+    0.203,
+    6
+   ],
+   [
+    0.272,
+    6
+   ],
+   [
+    0.328,
+    19
+   ],
+   [
+    0.411,
+    8
+   ],
+   [
+    0.536,
+    7
+   ],
+   [
+    0.674,
+    0
+   ]
+  ],
+  "words": [
+   [
+    0.056,
+    0.5,
+    "低头"
+   ]
+  ]
+ },
+ "c1": {
+  "file": "c1.mp3",
+  "speaker": "白师父",
+  "voice": "zh-CN-YunyangNeural",
+  "text": "低头！",
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"zh-CN\"><voice name=\"zh-CN-YunyangNeural\"><mstts:silence type=\"Sentenceboundary-exact\" value=\"0ms\"/><mstts:silence type=\"Tailing-exact\" value=\"80ms\"/><prosody rate=\"-10%\" pitch=\"-8%\">低头！</prosody></voice></speak>",
+  "dur": 0.637,
+  "visemes": [
+   [
+    0.05,
+    0
+   ],
+   [
+    0.106,
+    19
+   ],
+   [
+    0.154,
+    6
+   ],
+   [
+    0.203,
+    6
+   ],
+   [
+    0.272,
+    6
+   ],
+   [
+    0.328,
+    19
+   ],
+   [
+    0.411,
+    8
+   ],
+   [
+    0.536,
+    7
+   ],
+   [
+    0.674,
+    0
+   ]
+  ],
+  "words": [
+   [
+    0.056,
+    0.5,
+    "低头"
+   ]
+  ]
+ },
+ "c2": {
+  "file": "c2.mp3",
+  "speaker": "白师父",
+  "voice": "zh-CN-YunyangNeural",
+  "text": "低头！",
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"zh-CN\"><voice name=\"zh-CN-YunyangNeural\"><mstts:silence type=\"Sentenceboundary-exact\" value=\"0ms\"/><mstts:silence type=\"Tailing-exact\" value=\"80ms\"/><prosody rate=\"-10%\" pitch=\"-12%\">低头！</prosody></voice></speak>",
+  "dur": 0.635,
+  "visemes": [
+   [
+    0.05,
+    0
+   ],
+   [
+    0.106,
+    19
+   ],
+   [
+    0.154,
+    6
+   ],
+   [
+    0.203,
+    6
+   ],
+   [
+    0.272,
+    6
+   ],
+   [
+    0.328,
+    19
+   ],
+   [
+    0.411,
+    8
+   ],
+   [
+    0.536,
+    7
+   ],
+   [
+    0.674,
+    0
+   ]
+  ],
+  "words": [
+   [
+    0.056,
+    0.5,
+    "低头"
+   ]
+  ]
+ },
+ "c3": {
+  "file": "c3.mp3",
+  "speaker": "白师父",
+  "voice": "zh-CN-YunyangNeural",
+  "text": "低头！",
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"zh-CN\"><voice name=\"zh-CN-YunyangNeural\"><mstts:silence type=\"Sentenceboundary-exact\" value=\"0ms\"/><mstts:silence type=\"Tailing-exact\" value=\"80ms\"/><prosody rate=\"-10%\" pitch=\"+10%\">低头！</prosody></voice></speak>",
+  "dur": 0.64,
+  "visemes": [
+   [
+    0.05,
+    0
+   ],
+   [
+    0.106,
+    19
+   ],
+   [
+    0.154,
+    6
+   ],
+   [
+    0.203,
+    6
+   ],
+   [
+    0.272,
+    6
+   ],
+   [
+    0.328,
+    19
+   ],
+   [
+    0.411,
+    8
+   ],
+   [
+    0.536,
+    7
+   ],
+   [
+    0.674,
+    0
+   ]
+  ],
+  "words": [
+   [
+    0.056,
+    0.5,
+    "低头"
+   ]
+  ]
+ }
+}

@@ -1,0 +1,531 @@
+{
+ "id": "ep06-scene3",
+ "kind": "theater-video",
+ "title": "玉米地来的老外 · 第6集 · 第三场 (scene 3)",
+ "duration": 66.96,
+ "targets": [
+  "低头",
+  "公斤",
+  "地图",
+  "帮忙",
+  "没关系",
+  "灯",
+  "让",
+  "躲"
+ ],
+ "cues": [
+  {
+   "i": 0,
+   "s": "瘦哥",
+   "zh": "对不起。……不是！别动！",
+   "py": "Duìbuqǐ. …Bú shì! Bié dòng!",
+   "en": "Sorry. …No! I mean, FREEZE!",
+   "tokens": [
+    {
+     "t": "对不起",
+     "p": "duìbuqǐ",
+     "e": "sorry"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "……"
+    },
+    {
+     "t": "不是",
+     "p": "bú shì",
+     "e": "no, not that"
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "别",
+     "p": "bié",
+     "e": "don't"
+    },
+    {
+     "t": "动",
+     "p": "dòng",
+     "e": "move"
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 10.65,
+   "end": 12.617,
+   "en_audio": false
+  },
+  {
+   "i": 1,
+   "s": "安守仁",
+   "zh": "没关系！谢谢帮忙！",
+   "py": "Méi guānxi! Xièxie bāngmáng!",
+   "en": "No problem! Thanks for helping!",
+   "tokens": [
+    {
+     "t": "没关系",
+     "p": "méi guānxi",
+     "e": "no problem",
+     "target": true
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "谢谢",
+     "p": "xièxie",
+     "e": "thanks"
+    },
+    {
+     "t": "帮忙",
+     "p": "bāngmáng",
+     "e": "to help out",
+     "target": true
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 12.95,
+   "end": 15.336,
+   "en_audio": false
+  },
+  {
+   "i": 2,
+   "s": "白师父",
+   "zh": "低头！",
+   "py": "Dī tóu!",
+   "en": "Duck!",
+   "tokens": [
+    {
+     "t": "低头",
+     "p": "dī tóu",
+     "e": "lower your head, duck",
+     "target": true
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 18.12,
+   "end": 18.969,
+   "en_audio": false
+  },
+  {
+   "i": 3,
+   "s": "安守仁",
+   "zh": "地图？我没有地图！",
+   "py": "Dìtú? Wǒ méiyǒu dìtú!",
+   "en": "A map? I don't HAVE a map!",
+   "tokens": [
+    {
+     "t": "地图",
+     "p": "dìtú",
+     "e": "a map (he misheard 低头 dī tóu)",
+     "target": true
+    },
+    {
+     "t": "？"
+    },
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "没有",
+     "p": "méiyǒu",
+     "e": "don't have"
+    },
+    {
+     "t": "地图",
+     "p": "dìtú",
+     "e": "a map",
+     "target": true
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 19.205,
+   "end": 21.0,
+   "en_audio": false
+  },
+  {
+   "i": 4,
+   "s": "铁兰",
+   "zh": "让一下。",
+   "py": "Ràng yíxià.",
+   "en": "Coming through.",
+   "tokens": [
+    {
+     "t": "让",
+     "p": "ràng",
+     "e": "make way",
+     "target": true
+    },
+    {
+     "t": "一下",
+     "p": "yíxià",
+     "e": "a moment"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 26.175,
+   "end": 27.45,
+   "en_audio": false
+  },
+  {
+   "i": 5,
+   "s": "安守仁",
+   "zh": "……哦。没有眼镜，我也会。",
+   "py": "…Ò. Méiyǒu yǎnjìng, wǒ yě huì.",
+   "en": "…Huh. Didn't need the glasses for that.",
+   "tokens": [
+    {
+     "t": "……"
+    },
+    {
+     "t": "哦",
+     "p": "ò",
+     "e": "huh"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "没有",
+     "p": "méiyǒu",
+     "e": "without"
+    },
+    {
+     "t": "眼镜",
+     "p": "yǎnjìng",
+     "e": "glasses"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "也",
+     "p": "yě",
+     "e": "still"
+    },
+    {
+     "t": "会",
+     "p": "huì",
+     "e": "know how to"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 32.775,
+   "end": 35.201,
+   "en_audio": true
+  },
+  {
+   "i": 6,
+   "s": "安守仁",
+   "zh": "对不起！你没事吧？",
+   "py": "Duìbuqǐ! Nǐ méi shì ba?",
+   "en": "Sorry! Are you all right?",
+   "tokens": [
+    {
+     "t": "对不起",
+     "p": "duìbuqǐ",
+     "e": "sorry"
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "you"
+    },
+    {
+     "t": "没事",
+     "p": "méi shì",
+     "e": "be all right"
+    },
+    {
+     "t": "吧",
+     "p": "ba",
+     "e": "right?"
+    },
+    {
+     "t": "？"
+    }
+   ],
+   "start": 35.37,
+   "end": 37.143,
+   "en_audio": false
+  },
+  {
+   "i": 7,
+   "s": "胖哥",
+   "zh": "没事。……七十八公斤。没变。",
+   "py": "Méi shì. …Qīshíbā gōngjīn. Méi biàn.",
+   "en": "I'm fine. …Seventy-eight kilos. No change.",
+   "tokens": [
+    {
+     "t": "没事",
+     "p": "méi shì",
+     "e": "I'm fine"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "……"
+    },
+    {
+     "t": "七十八",
+     "p": "qīshíbā",
+     "e": "seventy-eight"
+    },
+    {
+     "t": "公斤",
+     "p": "gōngjīn",
+     "e": "kilos",
+     "target": true
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "没",
+     "p": "méi",
+     "e": "has not"
+    },
+    {
+     "t": "变",
+     "p": "biàn",
+     "e": "changed"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 37.245,
+   "end": 40.012,
+   "en_audio": false
+  },
+  {
+   "i": 8,
+   "s": "白师父",
+   "zh": "低头！",
+   "py": "Dī tóu!",
+   "en": "Duck!",
+   "tokens": [
+    {
+     "t": "低头",
+     "p": "dī tóu",
+     "e": "lower your head, duck",
+     "target": true
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 42.85,
+   "end": 44.059,
+   "en_audio": false
+  },
+  {
+   "i": 9,
+   "s": "陆野",
+   "zh": "家人们，第二条！我跟猴子比——",
+   "py": "Jiārenmen, dì èr tiáo! Wǒ gēn hóuzi bǐ——",
+   "en": "Fam, video two! Me against a monkey for—",
+   "tokens": [
+    {
+     "t": "家人们",
+     "p": "jiārenmen",
+     "e": "fam (to viewers)"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "第二条",
+     "p": "dì èr tiáo",
+     "e": "the second (video)"
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "跟",
+     "p": "gēn",
+     "e": "with"
+    },
+    {
+     "t": "猴子",
+     "p": "hóuzi",
+     "e": "a monkey"
+    },
+    {
+     "t": "比",
+     "p": "bǐ",
+     "e": "compete"
+    },
+    {
+     "t": "——"
+    }
+   ],
+   "start": 48.85,
+   "end": 51.375,
+   "en_audio": false
+  },
+  {
+   "i": 10,
+   "s": "安守仁",
+   "zh": "灯！",
+   "py": "Dēng!",
+   "en": "LIGHT!",
+   "tokens": [
+    {
+     "t": "灯",
+     "p": "dēng",
+     "e": "a light, a lamp",
+     "target": true
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 51.495,
+   "end": 52.455,
+   "en_audio": false
+  },
+  {
+   "i": 11,
+   "s": "陆野",
+   "zh": "……躲了。",
+   "py": "…Duǒ le.",
+   "en": "…He dodged.",
+   "tokens": [
+    {
+     "t": "……"
+    },
+    {
+     "t": "躲",
+     "p": "duǒ",
+     "e": "to dodge",
+     "target": true
+    },
+    {
+     "t": "了",
+     "p": "le",
+     "e": "(done)"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 55.1,
+   "end": 56.104,
+   "en_audio": false
+  },
+  {
+   "i": 12,
+   "s": "陆野",
+   "zh": "耳光哥！两个了！",
+   "py": "Ěrguāng gē! Liǎng ge le!",
+   "en": "SLAP BRO! That's TWO!",
+   "tokens": [
+    {
+     "t": "耳光哥",
+     "p": "Ěrguāng gē",
+     "e": "Slap Bro"
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "两个",
+     "p": "liǎng ge",
+     "e": "two of them"
+    },
+    {
+     "t": "了",
+     "p": "le",
+     "e": "(now)"
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 60.05,
+   "end": 61.54,
+   "en_audio": false
+  },
+  {
+   "i": 13,
+   "s": "陆野",
+   "zh": "一万三千六！",
+   "py": "Yí wàn sān qiān liù!",
+   "en": "Thirteen thousand six hundred!",
+   "tokens": [
+    {
+     "t": "一万三千六",
+     "p": "yí wàn sān qiān liù",
+     "e": "13,600"
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 61.56,
+   "end": 63.0,
+   "en_audio": false
+  },
+  {
+   "i": 14,
+   "s": "安守仁",
+   "zh": "那个不是我！",
+   "py": "Nàge bú shì wǒ!",
+   "en": "That one WASN'T ME!",
+   "tokens": [
+    {
+     "t": "那个",
+     "p": "nàge",
+     "e": "that one"
+    },
+    {
+     "t": "不是",
+     "p": "bú shì",
+     "e": "was not"
+    },
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "me"
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 63.3,
+   "end": 64.981,
+   "en_audio": false
+  }
+ ]
+}

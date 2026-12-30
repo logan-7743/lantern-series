@@ -1,0 +1,22 @@
+[
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene3/gen/shut.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene3/prompts/shut.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene3/gen/dive.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene3/gen/flight_bun.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene3/prompts/flight_bun.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene3/gen/flight.png"
+  ],
+  "fidelity": "high"
+ }
+]

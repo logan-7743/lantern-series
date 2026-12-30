@@ -1,0 +1,13 @@
+[
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene3/gen/crops/sheet_out.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene3/prompts/mouths.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene3/gen/crops/sheet_base.png"
+  ],
+  "mask": "/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene3/gen/crops/sheet_mask.png",
+  "fidelity": "high"
+ }
+]

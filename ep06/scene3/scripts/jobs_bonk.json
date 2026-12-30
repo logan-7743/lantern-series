@@ -1,0 +1,14 @@
+[
+ {
+  "out": "bonk.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene3/prompts/bonk.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene3/gen/turn.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene3/../ref/logan_ep06_noglasses.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene3/../ref/set_gate.png"
+  ],
+  "fidelity": "high"
+ }
+]
