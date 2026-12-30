@@ -1,0 +1,897 @@
+{
+ "id": "ep06-scene1",
+ "kind": "theater-video",
+ "title": "玉米地来的老外 · 第6集 · 第一场 (scene 1)",
+ "duration": 84.82,
+ "targets": [
+  "一根",
+  "后悔",
+  "孩子",
+  "摘",
+  "猴子",
+  "眼睛",
+  "眼镜",
+  "胆子"
+ ],
+ "cues": [
+  {
+   "i": 0,
+   "s": "刘丝雨",
+   "zh": "家人们，今天耳光哥喂猴子。",
+   "py": "Jiārenmen, jīntiān Ěrguāng gē wèi hóuzi.",
+   "en": "Fam, today Slap Bro feeds the monkeys.",
+   "tokens": [
+    {
+     "t": "家人们",
+     "p": "jiārenmen",
+     "e": "fam, everyone"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "今天",
+     "p": "jīntiān",
+     "e": "today"
+    },
+    {
+     "t": "耳光哥",
+     "p": "Ěrguāng gē",
+     "e": "Slap Bro"
+    },
+    {
+     "t": "喂",
+     "p": "wèi",
+     "e": "to feed"
+    },
+    {
+     "t": "猴子",
+     "p": "hóuzi",
+     "e": "monkey",
+     "target": true
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 6.0,
+   "end": 9.158,
+   "en_audio": false
+  },
+  {
+   "i": 1,
+   "s": "安守仁",
+   "zh": "我不喂。牌子上写了：不准喂。",
+   "py": "Wǒ bú wèi. Páizi shang xiě le: bù zhǔn wèi.",
+   "en": "I'm not feeding anything. The sign says: no feeding.",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "不",
+     "p": "bú",
+     "e": "not"
+    },
+    {
+     "t": "喂",
+     "p": "wèi",
+     "e": "to feed"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "牌子",
+     "p": "páizi",
+     "e": "sign"
+    },
+    {
+     "t": "上",
+     "p": "shang",
+     "e": "on"
+    },
+    {
+     "t": "写了",
+     "p": "xiě le",
+     "e": "is written"
+    },
+    {
+     "t": "："
+    },
+    {
+     "t": "不准",
+     "p": "bù zhǔn",
+     "e": "not allowed"
+    },
+    {
+     "t": "喂",
+     "p": "wèi",
+     "e": "to feed"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 9.573,
+   "end": 13.321,
+   "en_audio": false
+  },
+  {
+   "i": 2,
+   "s": "刘丝雨",
+   "zh": "门票，大巴，缆车。六百九。",
+   "py": "Ménpiào, dàbā, lǎnchē. Liù bǎi jiǔ.",
+   "en": "Entry, bus, cable car. Six ninety.",
+   "tokens": [
+    {
+     "t": "门票",
+     "p": "ménpiào",
+     "e": "entry ticket"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "大巴",
+     "p": "dàbā",
+     "e": "coach, bus"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "缆车",
+     "p": "lǎnchē",
+     "e": "cable car"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "六百九",
+     "p": "liù bǎi jiǔ",
+     "e": "690"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 15.533,
+   "end": 19.2,
+   "en_audio": false
+  },
+  {
+   "i": 3,
+   "s": "婆婆",
+   "zh": "打猴棍！十块一根！不买要后悔！",
+   "py": "Dǎ hóu gùn! Shí kuài yì gēn! Bù mǎi yào hòuhuǐ!",
+   "en": "Monkey sticks! Ten kuai each! Don't buy one, you'll be sorry!",
+   "tokens": [
+    {
+     "t": "打",
+     "p": "dǎ",
+     "e": "to hit"
+    },
+    {
+     "t": "猴",
+     "p": "hóu",
+     "e": "monkey"
+    },
+    {
+     "t": "棍",
+     "p": "gùn",
+     "e": "stick"
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "十块",
+     "p": "shí kuài",
+     "e": "ten kuai"
+    },
+    {
+     "t": "一根",
+     "p": "yì gēn",
+     "e": "one (long thin thing)",
+     "target": true
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "不",
+     "p": "bù",
+     "e": "not"
+    },
+    {
+     "t": "买",
+     "p": "mǎi",
+     "e": "buy"
+    },
+    {
+     "t": "要",
+     "p": "yào",
+     "e": "will"
+    },
+    {
+     "t": "后悔",
+     "p": "hòuhuǐ",
+     "e": "to regret",
+     "target": true
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 21.553,
+   "end": 25.181,
+   "en_audio": false
+  },
+  {
+   "i": 4,
+   "s": "安守仁",
+   "zh": "阿姨，这个棍子……是打孩子的吗？",
+   "py": "Āyí, zhège gùnzi… shì dǎ háizi de ma?",
+   "en": "Auntie, this stick… is it for hitting CHILDREN?",
+   "tokens": [
+    {
+     "t": "阿姨",
+     "p": "āyí",
+     "e": "auntie"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "这个",
+     "p": "zhège",
+     "e": "this"
+    },
+    {
+     "t": "棍子",
+     "p": "gùnzi",
+     "e": "stick"
+    },
+    {
+     "t": "……"
+    },
+    {
+     "t": "是",
+     "p": "shì",
+     "e": "is it"
+    },
+    {
+     "t": "打",
+     "p": "dǎ",
+     "e": "to hit"
+    },
+    {
+     "t": "孩子",
+     "p": "háizi",
+     "e": "child (he means 猴子 hóuzi)",
+     "target": true
+    },
+    {
+     "t": "的",
+     "p": "de",
+     "e": "(for)"
+    },
+    {
+     "t": "吗",
+     "p": "ma",
+     "e": "?"
+    },
+    {
+     "t": "？"
+    }
+   ],
+   "start": 26.559,
+   "end": 30.409,
+   "en_audio": false
+  },
+  {
+   "i": 5,
+   "s": "婆婆",
+   "zh": "打猴子的！打孩子，用拖鞋。",
+   "py": "Dǎ hóuzi de! Dǎ háizi, yòng tuōxié.",
+   "en": "It's for hitting MONKEYS! For children, you use a slipper.",
+   "tokens": [
+    {
+     "t": "打",
+     "p": "dǎ",
+     "e": "to hit"
+    },
+    {
+     "t": "猴子",
+     "p": "hóuzi",
+     "e": "monkey",
+     "target": true
+    },
+    {
+     "t": "的",
+     "p": "de",
+     "e": "(for)"
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "打",
+     "p": "dǎ",
+     "e": "to hit"
+    },
+    {
+     "t": "孩子",
+     "p": "háizi",
+     "e": "child",
+     "target": true
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "用",
+     "p": "yòng",
+     "e": "use"
+    },
+    {
+     "t": "拖鞋",
+     "p": "tuōxié",
+     "e": "slipper"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 30.809,
+   "end": 34.169,
+   "en_audio": false
+  },
+  {
+   "i": 6,
+   "s": "刘丝雨",
+   "zh": "棍不买。玉米，一根。",
+   "py": "Gùn bù mǎi. Yùmǐ, yì gēn.",
+   "en": "No stick. One corn cob.",
+   "tokens": [
+    {
+     "t": "棍",
+     "p": "gùn",
+     "e": "stick"
+    },
+    {
+     "t": "不",
+     "p": "bù",
+     "e": "not"
+    },
+    {
+     "t": "买",
+     "p": "mǎi",
+     "e": "buy"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "玉米",
+     "p": "yùmǐ",
+     "e": "corn"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "一根",
+     "p": "yì gēn",
+     "e": "one (long thin thing)",
+     "target": true
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 34.709,
+   "end": 37.328,
+   "en_audio": false
+  },
+  {
+   "i": 7,
+   "s": "刘丝雨",
+   "zh": "标题有了。《玉米地来的老外，喂猴子》。",
+   "py": "Biāotí yǒu le. \"Yùmǐdì lái de lǎowài, wèi hóuzi\".",
+   "en": "Got the title. \"The Foreigner from the Cornfield Feeds the Monkeys.\"",
+   "tokens": [
+    {
+     "t": "标题",
+     "p": "biāotí",
+     "e": "title"
+    },
+    {
+     "t": "有了",
+     "p": "yǒu le",
+     "e": "got it"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "《"
+    },
+    {
+     "t": "玉米地",
+     "p": "yùmǐdì",
+     "e": "cornfield"
+    },
+    {
+     "t": "来的",
+     "p": "lái de",
+     "e": "who came from"
+    },
+    {
+     "t": "老外",
+     "p": "lǎowài",
+     "e": "foreigner"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "喂",
+     "p": "wèi",
+     "e": "to feed"
+    },
+    {
+     "t": "猴子",
+     "p": "hóuzi",
+     "e": "monkey",
+     "target": true
+    },
+    {
+     "t": "》"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 39.956,
+   "end": 43.767,
+   "en_audio": false
+  },
+  {
+   "i": 8,
+   "s": "陆野",
+   "zh": "家人们！今天，我跟猴子比胆子！",
+   "py": "Jiārenmen! Jīntiān, wǒ gēn hóuzi bǐ dǎnzi!",
+   "en": "Fam! Today I out-nerve a monkey!",
+   "tokens": [
+    {
+     "t": "家人们",
+     "p": "jiārenmen",
+     "e": "fam"
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "今天",
+     "p": "jīntiān",
+     "e": "today"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "跟",
+     "p": "gēn",
+     "e": "with"
+    },
+    {
+     "t": "猴子",
+     "p": "hóuzi",
+     "e": "monkey",
+     "target": true
+    },
+    {
+     "t": "比",
+     "p": "bǐ",
+     "e": "compare, compete"
+    },
+    {
+     "t": "胆子",
+     "p": "dǎnzi",
+     "e": "nerve, guts",
+     "target": true
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 44.682,
+   "end": 48.272,
+   "en_audio": false
+  },
+  {
+   "i": 9,
+   "s": "陆野",
+   "zh": "耳光哥！记住：别看它们的眼睛。",
+   "py": "Ěrguāng gē! Jìzhu: bié kàn tāmen de yǎnjing.",
+   "en": "Slap Bro! Remember: do NOT look at their eyes.",
+   "tokens": [
+    {
+     "t": "耳光哥",
+     "p": "Ěrguāng gē",
+     "e": "Slap Bro"
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "记住",
+     "p": "jìzhu",
+     "e": "remember"
+    },
+    {
+     "t": "："
+    },
+    {
+     "t": "别",
+     "p": "bié",
+     "e": "do not"
+    },
+    {
+     "t": "看",
+     "p": "kàn",
+     "e": "look at"
+    },
+    {
+     "t": "它们的",
+     "p": "tāmen de",
+     "e": "their"
+    },
+    {
+     "t": "眼睛",
+     "p": "yǎnjing",
+     "e": "eyes",
+     "target": true
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 49.957,
+   "end": 53.387,
+   "en_audio": false
+  },
+  {
+   "i": 10,
+   "s": "安守仁",
+   "zh": "眼镜？猴子不戴眼镜。",
+   "py": "Yǎnjìng? Hóuzi bú dài yǎnjìng.",
+   "en": "Their glasses? Monkeys don't wear glasses.",
+   "tokens": [
+    {
+     "t": "眼镜",
+     "p": "yǎnjìng",
+     "e": "glasses (he misheard 眼睛 yǎnjing)",
+     "target": true
+    },
+    {
+     "t": "？"
+    },
+    {
+     "t": "猴子",
+     "p": "hóuzi",
+     "e": "monkey",
+     "target": true
+    },
+    {
+     "t": "不",
+     "p": "bú",
+     "e": "not"
+    },
+    {
+     "t": "戴",
+     "p": "dài",
+     "e": "to wear"
+    },
+    {
+     "t": "眼镜",
+     "p": "yǎnjìng",
+     "e": "glasses",
+     "target": true
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 53.837,
+   "end": 57.015,
+   "en_audio": false
+  },
+  {
+   "i": 11,
+   "s": "陆野",
+   "zh": "眼睛！Eyes！",
+   "py": "Yǎnjing! Eyes!",
+   "en": "Yǎnjing! EYES!",
+   "tokens": [
+    {
+     "t": "眼睛",
+     "p": "yǎnjing",
+     "e": "eyes",
+     "target": true
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "Eyes"
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 57.367,
+   "end": 58.984,
+   "en_audio": false
+  },
+  {
+   "i": 12,
+   "s": "陆野",
+   "zh": "……算了。它们会教你。",
+   "py": "…Suàn le. Tāmen huì jiāo nǐ.",
+   "en": "…Forget it. They'll teach you.",
+   "tokens": [
+    {
+     "t": "……"
+    },
+    {
+     "t": "算了",
+     "p": "suàn le",
+     "e": "forget it"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "它们",
+     "p": "tāmen",
+     "e": "they (animals)"
+    },
+    {
+     "t": "会",
+     "p": "huì",
+     "e": "will"
+    },
+    {
+     "t": "教",
+     "p": "jiāo",
+     "e": "to teach"
+    },
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "you"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 59.477,
+   "end": 61.779,
+   "en_audio": false
+  },
+  {
+   "i": 13,
+   "s": "瘦哥",
+   "zh": "桥上人多。我拿眼镜，你拿香蕉。",
+   "py": "Qiáo shang rén duō. Wǒ ná yǎnjìng, nǐ ná xiāngjiāo.",
+   "en": "The bridge is crowded. I take the glasses, you hold the bananas.",
+   "tokens": [
+    {
+     "t": "桥",
+     "p": "qiáo",
+     "e": "bridge"
+    },
+    {
+     "t": "上",
+     "p": "shang",
+     "e": "on"
+    },
+    {
+     "t": "人",
+     "p": "rén",
+     "e": "people"
+    },
+    {
+     "t": "多",
+     "p": "duō",
+     "e": "many"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "拿",
+     "p": "ná",
+     "e": "take"
+    },
+    {
+     "t": "眼镜",
+     "p": "yǎnjìng",
+     "e": "glasses",
+     "target": true
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "you"
+    },
+    {
+     "t": "拿",
+     "p": "ná",
+     "e": "hold"
+    },
+    {
+     "t": "香蕉",
+     "p": "xiāngjiāo",
+     "e": "banana"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 69.407,
+   "end": 72.16,
+   "en_audio": false
+  },
+  {
+   "i": 14,
+   "s": "瘦哥",
+   "zh": "把耳朵摘了。",
+   "py": "Bǎ ěrduo zhāi le.",
+   "en": "And take those ears off.",
+   "tokens": [
+    {
+     "t": "把",
+     "p": "bǎ",
+     "e": "(object marker)"
+    },
+    {
+     "t": "耳朵",
+     "p": "ěrduo",
+     "e": "ears"
+    },
+    {
+     "t": "摘",
+     "p": "zhāi",
+     "e": "to take off",
+     "target": true
+    },
+    {
+     "t": "了",
+     "p": "le",
+     "e": "(done)"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 72.2,
+   "end": 73.22,
+   "en_audio": false
+  },
+  {
+   "i": 15,
+   "s": "胖哥",
+   "zh": "三十块一个。不摘。",
+   "py": "Sānshí kuài yí ge. Bù zhāi.",
+   "en": "They were thirty kuai each. They stay on.",
+   "tokens": [
+    {
+     "t": "三十块",
+     "p": "sānshí kuài",
+     "e": "thirty kuai"
+    },
+    {
+     "t": "一个",
+     "p": "yí ge",
+     "e": "each"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "不",
+     "p": "bù",
+     "e": "not"
+    },
+    {
+     "t": "摘",
+     "p": "zhāi",
+     "e": "to take off",
+     "target": true
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 73.816,
+   "end": 76.308,
+   "en_audio": false
+  },
+  {
+   "i": 16,
+   "s": "安守仁",
+   "zh": "……灯，它们为什么都在看我？",
+   "py": "…Dēng, tāmen wèishénme dōu zài kàn wǒ?",
+   "en": "…Lantern. Why are they all looking at ME?",
+   "tokens": [
+    {
+     "t": "……"
+    },
+    {
+     "t": "灯",
+     "p": "dēng",
+     "e": "Lantern (lamp)"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "它们",
+     "p": "tāmen",
+     "e": "they (animals)"
+    },
+    {
+     "t": "为什么",
+     "p": "wèishénme",
+     "e": "why"
+    },
+    {
+     "t": "都",
+     "p": "dōu",
+     "e": "all"
+    },
+    {
+     "t": "在",
+     "p": "zài",
+     "e": "(right now)"
+    },
+    {
+     "t": "看",
+     "p": "kàn",
+     "e": "look at"
+    },
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "me"
+    },
+    {
+     "t": "？"
+    }
+   ],
+   "start": 76.716,
+   "end": 79.356,
+   "en_audio": true
+  }
+ ]
+}

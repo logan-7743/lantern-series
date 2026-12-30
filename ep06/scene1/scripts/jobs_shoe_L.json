@@ -1,0 +1,12 @@
+[
+ {
+  "out": "popo_shoe_L.png",
+  "prompt": "Hand-drawn 2D anime illustration, clean line art, flat cel shading. Redraw the attached picture with exactly the same composition, place, colours, light and people: the crouching young man with glasses on the LEFT, the old woman on the stool on the RIGHT with the black cloth shoe raised in her hand and one foot in a white sock, the corn basket, the tied bamboo bundle, the awning, the wet stones. ONE change only, the young man's arms:\nHe now covers his nose with the OTHER hand. His far arm, the one on the side toward the old woman (it starts at the shoulder on the RIGHT side of his body in the picture, beside the corn basket), is bent sharply: elbow low in front of the corn basket side, forearm going up and to the left, hand cupped over his nose. His near arm (it starts at the shoulder on the LEFT side of his body, at the left edge of the picture) hangs straight down and its empty hand rests on the knee at the far LEFT of the picture. No sleeve crosses his chest from the left; the black t-shirt is visible on the left half of his chest.\nThe old woman's mouth stays closed. The tiny gold barrel stays on the temple arm of his glasses nearest us. Exactly two people, four arms, four legs, one raised shoe. Clean faces. No text, no letters.",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene1/gen/popo_shoe.png"
+  ],
+  "fidelity": "high"
+ }
+]

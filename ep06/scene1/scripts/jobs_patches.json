@@ -1,0 +1,36 @@
+[
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene1/gen/crops/sheet1.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene1/prompts/sheet1.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene1/gen/crops/sheet1_base.png"
+  ],
+  "mask": "/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene1/gen/crops/sheet1_mask.png",
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene1/gen/crops/sheet2.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene1/prompts/sheet2.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene1/gen/crops/sheet2_base.png"
+  ],
+  "mask": "/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene1/gen/crops/sheet2_mask.png",
+  "fidelity": "high"
+ },
+ {
+  "out": "popo_shoe_L.png",
+  "prompt": "Hand-drawn 2D anime illustration, clean line art, flat cel shading. Edit the FIRST attached image. Change ONLY the crouching young man on the left; the old woman, the raised shoe, the stall, the corn basket, the bamboo and the wet stones stay exactly as they are, pixel for pixel.\nThe young man keeps the same face, hair, glasses with the one tiny gold barrel on the temple arm nearest us, tan-brown corduroy jacket with cream fleece collar, black t-shirt, belt, blue jeans, white sneakers, the same crouch, the same place, the same size and the same startled look to the right. SWAP HIS ARMS:\n- the arm on the LEFT side of the picture (his RIGHT arm, the one nearest the left edge) now hangs DOWN: upper arm along his side, forearm resting on the knee on the left side of the picture, that hand relaxed and empty in front of the knee.\n- the arm on the RIGHT side of the picture (his LEFT arm, from the shoulder nearest the old woman) is now BENT UP: its elbow points down to the right, its sleeve rises from the right shoulder's side, and that LEFT hand is cupped over his nose and mouth, thumb toward the left side of the picture.\nNothing crosses his chest from the left. Exactly two arms, two hands, two legs. The second attached image shows the same man, to keep him identical. Clean face, no marks. No text, no letters.",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene1/gen/popo_shoe.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep06/ref/logan_ep05.png"
+  ],
+  "mask": "/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene1/gen/crops/shoe_L_mask.png",
+  "fidelity": "high"
+ }
+]
