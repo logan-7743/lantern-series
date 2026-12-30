@@ -1,0 +1,3482 @@
+{
+ "id": "ep02-bili",
+ "video": "ep02-bili.mp4",
+ "duration": 298.5,
+ "scenes": [
+  {
+   "scene": 1,
+   "start": 0.0
+  },
+  {
+   "scene": 2,
+   "start": 74.833
+  },
+  {
+   "scene": 3,
+   "start": 165.958
+  }
+ ],
+ "targets": [
+  "外国人",
+  "支付",
+  "熊猫",
+  "胸毛",
+  "装",
+  "越快越好",
+  "青",
+  "马上",
+  "一样",
+  "信封",
+  "又",
+  "够",
+  "害怕",
+  "忘不了",
+  "打开",
+  "记得",
+  "买",
+  "八千八",
+  "卖",
+  "吉利",
+  "完蛋",
+  "帽子",
+  "麻烦"
+ ],
+ "cues": [
+  {
+   "i": 0,
+   "s": "安守仁",
+   "zh": "真是[哔——]！",
+   "py": "Zhēn shi [bì——]!",
+   "en": "Son of a [BLEEP].",
+   "tokens": [
+    {
+     "t": "真是",
+     "p": "zhēn shi",
+     "e": "really"
+    },
+    {
+     "t": "[哔——]"
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 4.65,
+   "end": 6.192,
+   "en_audio": true,
+   "scene": 1
+  },
+  {
+   "i": 1,
+   "s": "安守仁",
+   "zh": "不。先跑步。",
+   "py": "Bù. Xiān pǎobù.",
+   "en": "Nope. Run first.",
+   "tokens": [
+    {
+     "t": "不",
+     "p": "bù",
+     "e": "no"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "先",
+     "p": "xiān",
+     "e": "first"
+    },
+    {
+     "t": "跑步",
+     "p": "pǎobù",
+     "e": "go for a run"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 10.15,
+   "end": 12.092,
+   "en_audio": true,
+   "scene": 1
+  },
+  {
+   "i": 2,
+   "s": "包子阿姨",
+   "zh": "帅哥！包子！刚出锅的包子！",
+   "py": "Shuàigē! Bāozi! Gāng chū guō de bāozi!",
+   "en": "Handsome! Buns! Fresh out of the steamer!",
+   "tokens": [
+    {
+     "t": "帅哥",
+     "p": "shuàigē",
+     "e": "handsome"
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "包子",
+     "p": "bāozi",
+     "e": "steamed buns"
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "刚",
+     "p": "gāng",
+     "e": "just"
+    },
+    {
+     "t": "出锅",
+     "p": "chū guō",
+     "e": "out of the pot"
+    },
+    {
+     "t": "的",
+     "p": "de",
+     "e": "(that)"
+    },
+    {
+     "t": "包子",
+     "p": "bāozi",
+     "e": "buns"
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 16.28,
+   "end": 19.128,
+   "en_audio": false,
+   "scene": 1
+  },
+  {
+   "i": 3,
+   "s": "包子阿姨",
+   "zh": "哎哟，这眼睛！被老婆打的吧？",
+   "py": "Āiyō, zhè yǎnjing! Bèi lǎopo dǎ de ba?",
+   "en": "Ooh, that eye! Wife hit you, huh?",
+   "tokens": [
+    {
+     "t": "哎哟",
+     "p": "āiyō",
+     "e": "ooh, oh my"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "这",
+     "p": "zhè",
+     "e": "this"
+    },
+    {
+     "t": "眼睛",
+     "p": "yǎnjing",
+     "e": "eye"
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "被",
+     "p": "bèi",
+     "e": "by (passive)"
+    },
+    {
+     "t": "老婆",
+     "p": "lǎopo",
+     "e": "wife"
+    },
+    {
+     "t": "打",
+     "p": "dǎ",
+     "e": "hit"
+    },
+    {
+     "t": "的",
+     "p": "de",
+     "e": "(it was)"
+    },
+    {
+     "t": "吧",
+     "p": "ba",
+     "e": "(I bet)"
+    },
+    {
+     "t": "？"
+    }
+   ],
+   "start": 20.553,
+   "end": 23.288,
+   "en_audio": false,
+   "scene": 1
+  },
+  {
+   "i": 4,
+   "s": "小孩",
+   "zh": "妈妈，快看！外国人！",
+   "py": "Māma, kuài kàn! Wàiguó rén!",
+   "en": "Mum, look! A foreigner!",
+   "tokens": [
+    {
+     "t": "妈妈",
+     "p": "māma",
+     "e": "mum"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "快",
+     "p": "kuài",
+     "e": "quick"
+    },
+    {
+     "t": "看",
+     "p": "kàn",
+     "e": "look"
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "外国人",
+     "p": "wàiguó rén",
+     "e": "foreigner",
+     "target": true
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 23.686,
+   "end": 26.11,
+   "en_audio": false,
+   "scene": 1
+  },
+  {
+   "i": 5,
+   "s": "安守仁",
+   "zh": "你好！对，我是外国人！",
+   "py": "Nǐ hǎo! Duì, wǒ shì wàiguó rén!",
+   "en": "Hi! Yep, I'm a foreigner!",
+   "tokens": [
+    {
+     "t": "你好",
+     "p": "nǐ hǎo",
+     "e": "hello"
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "对",
+     "p": "duì",
+     "e": "right"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "是",
+     "p": "shì",
+     "e": "am"
+    },
+    {
+     "t": "外国人",
+     "p": "wàiguó rén",
+     "e": "foreigner",
+     "target": true
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 26.466,
+   "end": 29.129,
+   "en_audio": false,
+   "scene": 1
+  },
+  {
+   "i": 6,
+   "s": "小孩",
+   "zh": "哇！他会说中文！",
+   "py": "Wā! Tā huì shuō Zhōngwén!",
+   "en": "Whoa! He speaks Chinese!",
+   "tokens": [
+    {
+     "t": "哇",
+     "p": "wā",
+     "e": "whoa"
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "他",
+     "p": "tā",
+     "e": "he"
+    },
+    {
+     "t": "会",
+     "p": "huì",
+     "e": "can"
+    },
+    {
+     "t": "说",
+     "p": "shuō",
+     "e": "speak"
+    },
+    {
+     "t": "中文",
+     "p": "Zhōngwén",
+     "e": "Chinese"
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 29.516,
+   "end": 31.429,
+   "en_audio": false,
+   "scene": 1
+  },
+  {
+   "i": 7,
+   "s": "小孩",
+   "zh": "叔叔，你的眼睛怎么了？",
+   "py": "Shūshu, nǐ de yǎnjing zěnme le?",
+   "en": "Mister, what happened to your eye?",
+   "tokens": [
+    {
+     "t": "叔叔",
+     "p": "shūshu",
+     "e": "uncle, mister"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "你的",
+     "p": "nǐ de",
+     "e": "your"
+    },
+    {
+     "t": "眼睛",
+     "p": "yǎnjing",
+     "e": "eye"
+    },
+    {
+     "t": "怎么了",
+     "p": "zěnme le",
+     "e": "what happened"
+    },
+    {
+     "t": "？"
+    }
+   ],
+   "start": 31.742,
+   "end": 34.082,
+   "en_audio": false,
+   "scene": 1
+  },
+  {
+   "i": 8,
+   "s": "安守仁",
+   "zh": "Ummm……我的眼睛……很……黑色。",
+   "py": "Ummm… wǒ de yǎnjing… hěn… hēisè.",
+   "en": "Ummm… my eye is… very… the colour black.",
+   "tokens": [
+    {
+     "t": "Ummm"
+    },
+    {
+     "t": "……"
+    },
+    {
+     "t": "我的",
+     "p": "wǒ de",
+     "e": "my"
+    },
+    {
+     "t": "眼睛",
+     "p": "yǎnjing",
+     "e": "eye"
+    },
+    {
+     "t": "……"
+    },
+    {
+     "t": "很",
+     "p": "hěn",
+     "e": "very"
+    },
+    {
+     "t": "……"
+    },
+    {
+     "t": "黑色",
+     "p": "hēisè",
+     "e": "the colour black"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 34.406,
+   "end": 38.041,
+   "en_audio": false,
+   "scene": 1
+  },
+  {
+   "i": 9,
+   "s": "小孩",
+   "zh": "不对！是\"青了\"！熊猫眼！",
+   "py": "Bú duì! Shì \"qīng le\"! Xióngmāo yǎn!",
+   "en": "Wrong! It's \"qīng le\"! Panda eye!",
+   "tokens": [
+    {
+     "t": "不对",
+     "p": "bú duì",
+     "e": "wrong"
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "是",
+     "p": "shì",
+     "e": "it is"
+    },
+    {
+     "t": "\""
+    },
+    {
+     "t": "青",
+     "p": "qīng",
+     "e": "bruised (black and blue)",
+     "target": true
+    },
+    {
+     "t": "了",
+     "p": "le",
+     "e": "(has become)"
+    },
+    {
+     "t": "\""
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "熊猫",
+     "p": "xióngmāo",
+     "e": "panda",
+     "target": true
+    },
+    {
+     "t": "眼",
+     "p": "yǎn",
+     "e": "eye"
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 38.366,
+   "end": 41.339,
+   "en_audio": false,
+   "scene": 1
+  },
+  {
+   "i": 10,
+   "s": "安守仁",
+   "zh": "对！胸毛！我有很大的胸毛！",
+   "py": "Duì! Xiōngmáo! Wǒ yǒu hěn dà de xiōngmáo!",
+   "en": "Right! Chest hair! I have really big CHEST HAIR!",
+   "tokens": [
+    {
+     "t": "对",
+     "p": "duì",
+     "e": "right"
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "胸毛",
+     "p": "xiōngmáo",
+     "e": "chest hair",
+     "target": true
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "有",
+     "p": "yǒu",
+     "e": "have"
+    },
+    {
+     "t": "很",
+     "p": "hěn",
+     "e": "very"
+    },
+    {
+     "t": "大",
+     "p": "dà",
+     "e": "big"
+    },
+    {
+     "t": "的",
+     "p": "de",
+     "e": "(of)"
+    },
+    {
+     "t": "胸毛",
+     "p": "xiōngmáo",
+     "e": "chest hair",
+     "target": true
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 41.794,
+   "end": 45.01,
+   "en_audio": false,
+   "scene": 1
+  },
+  {
+   "i": 11,
+   "s": "妈妈",
+   "zh": "走了走了！",
+   "py": "Zǒu le zǒu le!",
+   "en": "Come on, let's go!",
+   "tokens": [
+    {
+     "t": "走了",
+     "p": "zǒu le",
+     "e": "let's go"
+    },
+    {
+     "t": "走了",
+     "p": "zǒu le",
+     "e": "let's go"
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 45.444,
+   "end": 46.346,
+   "en_audio": false,
+   "scene": 1
+  },
+  {
+   "i": 12,
+   "s": "小孩",
+   "zh": "胸毛叔叔再见！",
+   "py": "Xiōngmáo shūshu zàijiàn!",
+   "en": "Bye, Uncle Chest Hair!",
+   "tokens": [
+    {
+     "t": "胸毛",
+     "p": "xiōngmáo",
+     "e": "chest hair",
+     "target": true
+    },
+    {
+     "t": "叔叔",
+     "p": "shūshu",
+     "e": "uncle, mister"
+    },
+    {
+     "t": "再见",
+     "p": "zàijiàn",
+     "e": "goodbye"
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 46.366,
+   "end": 47.666,
+   "en_audio": false,
+   "scene": 1
+  },
+  {
+   "i": 13,
+   "s": "刘丝雨",
+   "zh": "守仁！你在哪儿？！雷总打电话来了！",
+   "py": "Shǒurén! Nǐ zài nǎr?! Léi zǒng dǎ diànhuà lái le!",
+   "en": "Shouren! Where are you?! Boss Lei just called!",
+   "tokens": [
+    {
+     "t": "守仁",
+     "p": "Shǒurén",
+     "e": "Shouren"
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "you"
+    },
+    {
+     "t": "在",
+     "p": "zài",
+     "e": "at"
+    },
+    {
+     "t": "哪儿",
+     "p": "nǎr",
+     "e": "where"
+    },
+    {
+     "t": "？！"
+    },
+    {
+     "t": "雷总",
+     "p": "Léi zǒng",
+     "e": "Boss Lei"
+    },
+    {
+     "t": "打电话",
+     "p": "dǎ diànhuà",
+     "e": "phoned"
+    },
+    {
+     "t": "来了",
+     "p": "lái le",
+     "e": "(came in)"
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 51.616,
+   "end": 54.58,
+   "en_audio": false,
+   "scene": 1
+  },
+  {
+   "i": 14,
+   "s": "刘丝雨",
+   "zh": "他要我们今天就装好。十家店！",
+   "py": "Tā yào wǒmen jīntiān jiù zhuāng hǎo. Shí jiā diàn!",
+   "en": "He wants it installed today. All ten gyms!",
+   "tokens": [
+    {
+     "t": "他",
+     "p": "tā",
+     "e": "he"
+    },
+    {
+     "t": "要",
+     "p": "yào",
+     "e": "wants"
+    },
+    {
+     "t": "我们",
+     "p": "wǒmen",
+     "e": "us"
+    },
+    {
+     "t": "今天",
+     "p": "jīntiān",
+     "e": "today"
+    },
+    {
+     "t": "就",
+     "p": "jiù",
+     "e": "already"
+    },
+    {
+     "t": "装",
+     "p": "zhuāng",
+     "e": "install",
+     "target": true
+    },
+    {
+     "t": "好",
+     "p": "hǎo",
+     "e": "(finished)"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "十家店",
+     "p": "shí jiā diàn",
+     "e": "ten gyms"
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 54.886,
+   "end": 57.626,
+   "en_audio": false,
+   "scene": 1
+  },
+  {
+   "i": 15,
+   "s": "安守仁",
+   "zh": "今天？！十家？！",
+   "py": "Jīntiān?! Shí jiā?!",
+   "en": "Today?! Ten?!",
+   "tokens": [
+    {
+     "t": "今天",
+     "p": "jīntiān",
+     "e": "today"
+    },
+    {
+     "t": "？！"
+    },
+    {
+     "t": "十家",
+     "p": "shí jiā",
+     "e": "ten (gyms)"
+    },
+    {
+     "t": "？！"
+    }
+   ],
+   "start": 58.128,
+   "end": 59.808,
+   "en_audio": false,
+   "scene": 1
+  },
+  {
+   "i": 16,
+   "s": "刘丝雨",
+   "zh": "他说：越快越好。",
+   "py": "Tā shuō: yuè kuài yuè hǎo.",
+   "en": "He said: the sooner the better.",
+   "tokens": [
+    {
+     "t": "他",
+     "p": "tā",
+     "e": "he"
+    },
+    {
+     "t": "说",
+     "p": "shuō",
+     "e": "said"
+    },
+    {
+     "t": "："
+    },
+    {
+     "t": "越快越好",
+     "p": "yuè kuài yuè hǎo",
+     "e": "the sooner the better",
+     "target": true
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 60.378,
+   "end": 62.806,
+   "en_audio": false,
+   "scene": 1
+  },
+  {
+   "i": 17,
+   "s": "安守仁",
+   "zh": "好！我马上到！",
+   "py": "Hǎo! Wǒ mǎshàng dào!",
+   "en": "Okay! I'll be right there!",
+   "tokens": [
+    {
+     "t": "好",
+     "p": "hǎo",
+     "e": "okay"
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "马上",
+     "p": "mǎshàng",
+     "e": "right away",
+     "target": true
+    },
+    {
+     "t": "到",
+     "p": "dào",
+     "e": "arrive"
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 63.623,
+   "end": 65.373,
+   "en_audio": false,
+   "scene": 1
+  },
+  {
+   "i": 18,
+   "s": "刘丝雨",
+   "zh": "你上次说\"马上\"，就睡着了。",
+   "py": "Nǐ shàng cì shuō \"mǎshàng\", jiù shuìzháo le.",
+   "en": "Last time you said \"right away\", you fell asleep.",
+   "tokens": [
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "you"
+    },
+    {
+     "t": "上次",
+     "p": "shàng cì",
+     "e": "last time"
+    },
+    {
+     "t": "说",
+     "p": "shuō",
+     "e": "said"
+    },
+    {
+     "t": "\""
+    },
+    {
+     "t": "马上",
+     "p": "mǎshàng",
+     "e": "right away",
+     "target": true
+    },
+    {
+     "t": "\""
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "就",
+     "p": "jiù",
+     "e": "then"
+    },
+    {
+     "t": "睡着了",
+     "p": "shuìzháo le",
+     "e": "fell asleep"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 65.773,
+   "end": 68.829,
+   "en_audio": false,
+   "scene": 1
+  },
+  {
+   "i": 19,
+   "s": "安守仁",
+   "zh": "老板！你记得我！",
+   "py": "Lǎobǎn! Nǐ jìde wǒ!",
+   "en": "Boss! You remember me!",
+   "tokens": [
+    {
+     "t": "老板",
+     "p": "lǎobǎn",
+     "e": "boss"
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "you"
+    },
+    {
+     "t": "记得",
+     "p": "jìde",
+     "e": "remember",
+     "target": true
+    },
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "me"
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 92.933,
+   "end": 94.857,
+   "en_audio": false,
+   "scene": 2
+  },
+  {
+   "i": 20,
+   "s": "面馆老板",
+   "zh": "忘不了。",
+   "py": "Wàng bu liǎo.",
+   "en": "Couldn't forget.",
+   "tokens": [
+    {
+     "t": "忘不了",
+     "p": "wàng bu liǎo",
+     "e": "can't forget",
+     "target": true
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 95.463,
+   "end": 97.282,
+   "en_audio": false,
+   "scene": 2
+  },
+  {
+   "i": 21,
+   "s": "刘丝雨",
+   "zh": "十家店，一天。我们做到了。",
+   "py": "Shí jiā diàn, yì tiān. Wǒmen zuò dào le.",
+   "en": "Ten gyms, one day. We did it.",
+   "tokens": [
+    {
+     "t": "十家店",
+     "p": "shí jiā diàn",
+     "e": "ten gyms"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "一天",
+     "p": "yì tiān",
+     "e": "one day"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "我们",
+     "p": "wǒmen",
+     "e": "we"
+    },
+    {
+     "t": "做到",
+     "p": "zuò dào",
+     "e": "did it, managed"
+    },
+    {
+     "t": "了",
+     "p": "le",
+     "e": "(done)"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 98.463,
+   "end": 101.39,
+   "en_audio": false,
+   "scene": 2
+  },
+  {
+   "i": 22,
+   "s": "安守仁",
+   "zh": "我的腿……我的眼睛……我的全部……都疼。",
+   "py": "Wǒ de tuǐ… wǒ de yǎnjing… wǒ de quánbù… dōu téng.",
+   "en": "My leg… my eye… my everything… hurts.",
+   "tokens": [
+    {
+     "t": "我的",
+     "p": "wǒ de",
+     "e": "my"
+    },
+    {
+     "t": "腿",
+     "p": "tuǐ",
+     "e": "leg"
+    },
+    {
+     "t": "……"
+    },
+    {
+     "t": "我的",
+     "p": "wǒ de",
+     "e": "my"
+    },
+    {
+     "t": "眼睛",
+     "p": "yǎnjing",
+     "e": "eye"
+    },
+    {
+     "t": "……"
+    },
+    {
+     "t": "我的",
+     "p": "wǒ de",
+     "e": "my"
+    },
+    {
+     "t": "全部",
+     "p": "quánbù",
+     "e": "everything"
+    },
+    {
+     "t": "……"
+    },
+    {
+     "t": "都",
+     "p": "dōu",
+     "e": "all"
+    },
+    {
+     "t": "疼",
+     "p": "téng",
+     "e": "hurts"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 101.976,
+   "end": 106.368,
+   "en_audio": false,
+   "scene": 2
+  },
+  {
+   "i": 23,
+   "s": "刘丝雨",
+   "zh": "雷总很满意。现在我们的钱够两个月了。",
+   "py": "Léi zǒng hěn mǎnyì. Xiànzài wǒmen de qián gòu liǎng ge yuè le.",
+   "en": "Boss Lei is very happy. Now we have enough money for two months.",
+   "tokens": [
+    {
+     "t": "雷总",
+     "p": "Léi zǒng",
+     "e": "Boss Lei"
+    },
+    {
+     "t": "很",
+     "p": "hěn",
+     "e": "very"
+    },
+    {
+     "t": "满意",
+     "p": "mǎnyì",
+     "e": "satisfied"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "现在",
+     "p": "xiànzài",
+     "e": "now"
+    },
+    {
+     "t": "我们的",
+     "p": "wǒmen de",
+     "e": "our"
+    },
+    {
+     "t": "钱",
+     "p": "qián",
+     "e": "money"
+    },
+    {
+     "t": "够",
+     "p": "gòu",
+     "e": "enough",
+     "target": true
+    },
+    {
+     "t": "两个月",
+     "p": "liǎng ge yuè",
+     "e": "two months"
+    },
+    {
+     "t": "了",
+     "p": "le",
+     "e": "(now)"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 106.806,
+   "end": 110.687,
+   "en_audio": false,
+   "scene": 2
+  },
+  {
+   "i": 24,
+   "s": "安守仁",
+   "zh": "六十天。我们发财了。",
+   "py": "Liùshí tiān. Wǒmen fācái le.",
+   "en": "Sixty days. We're rich.",
+   "tokens": [
+    {
+     "t": "六十天",
+     "p": "liùshí tiān",
+     "e": "sixty days"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "我们",
+     "p": "wǒmen",
+     "e": "we"
+    },
+    {
+     "t": "发财",
+     "p": "fācái",
+     "e": "get rich"
+    },
+    {
+     "t": "了",
+     "p": "le",
+     "e": "(now)"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 111.932,
+   "end": 114.346,
+   "en_audio": true,
+   "scene": 2
+  },
+  {
+   "i": 25,
+   "s": "安守仁",
+   "zh": "丝雨……昨天晚上，有人在我门口……",
+   "py": "Sīyǔ… zuótiān wǎnshang, yǒu rén zài wǒ ménkǒu…",
+   "en": "Siyu… last night, at my door, someone…",
+   "tokens": [
+    {
+     "t": "丝雨",
+     "p": "Sīyǔ",
+     "e": "Siyu"
+    },
+    {
+     "t": "……"
+    },
+    {
+     "t": "昨天",
+     "p": "zuótiān",
+     "e": "yesterday"
+    },
+    {
+     "t": "晚上",
+     "p": "wǎnshang",
+     "e": "night"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "有人",
+     "p": "yǒu rén",
+     "e": "someone"
+    },
+    {
+     "t": "在",
+     "p": "zài",
+     "e": "at"
+    },
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "my"
+    },
+    {
+     "t": "门口",
+     "p": "ménkǒu",
+     "e": "door"
+    },
+    {
+     "t": "……"
+    }
+   ],
+   "start": 114.692,
+   "end": 118.216,
+   "en_audio": false,
+   "scene": 2
+  },
+  {
+   "i": 26,
+   "s": "安守仁",
+   "zh": "……放了一个……Ummm……信……袋子？",
+   "py": "…fàng le yí ge… Ummm… xìn… dàizi?",
+   "en": "…left a… ummm… letter… bag?",
+   "tokens": [
+    {
+     "t": "……"
+    },
+    {
+     "t": "放了",
+     "p": "fàng le",
+     "e": "put, left"
+    },
+    {
+     "t": "一个",
+     "p": "yí ge",
+     "e": "a"
+    },
+    {
+     "t": "……"
+    },
+    {
+     "t": "Ummm"
+    },
+    {
+     "t": "……"
+    },
+    {
+     "t": "信",
+     "p": "xìn",
+     "e": "letter"
+    },
+    {
+     "t": "……"
+    },
+    {
+     "t": "袋子",
+     "p": "dàizi",
+     "e": "bag"
+    },
+    {
+     "t": "？"
+    }
+   ],
+   "start": 118.236,
+   "end": 121.616,
+   "en_audio": false,
+   "scene": 2
+  },
+  {
+   "i": 27,
+   "s": "刘丝雨",
+   "zh": "信封。",
+   "py": "Xìnfēng.",
+   "en": "An envelope.",
+   "tokens": [
+    {
+     "t": "信封",
+     "p": "xìnfēng",
+     "e": "envelope",
+     "target": true
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 122.202,
+   "end": 123.155,
+   "en_audio": false,
+   "scene": 2
+  },
+  {
+   "i": 28,
+   "s": "安守仁",
+   "zh": "对！信封。金色的。上面写着 GFC。",
+   "py": "Duì! Xìnfēng. Jīnsè de. Shàngmiàn xiězhe GFC.",
+   "en": "Yes! An envelope. Gold. It says GFC on it.",
+   "tokens": [
+    {
+     "t": "对",
+     "p": "duì",
+     "e": "right"
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "信封",
+     "p": "xìnfēng",
+     "e": "envelope",
+     "target": true
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "金色的",
+     "p": "jīnsè de",
+     "e": "gold-coloured"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "上面",
+     "p": "shàngmiàn",
+     "e": "on it"
+    },
+    {
+     "t": "写着",
+     "p": "xiězhe",
+     "e": "is written"
+    },
+    {
+     "t": " GFC"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 123.612,
+   "end": 128.024,
+   "en_audio": false,
+   "scene": 2
+  },
+  {
+   "i": 29,
+   "s": "刘丝雨",
+   "zh": "GFC？！全球格斗冠军赛？！你打开了吗？！",
+   "py": "GFC?! Quánqiú Gédòu Guànjūnsài?! Nǐ dǎkāi le ma?!",
+   "en": "GFC?! The Global Fighting Championship?! Did you OPEN it?!",
+   "tokens": [
+    {
+     "t": "GFC"
+    },
+    {
+     "t": "？！"
+    },
+    {
+     "t": "全球",
+     "p": "quánqiú",
+     "e": "global"
+    },
+    {
+     "t": "格斗",
+     "p": "gédòu",
+     "e": "fighting"
+    },
+    {
+     "t": "冠军赛",
+     "p": "guànjūnsài",
+     "e": "championship"
+    },
+    {
+     "t": "？！"
+    },
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "you"
+    },
+    {
+     "t": "打开",
+     "p": "dǎkāi",
+     "e": "open",
+     "target": true
+    },
+    {
+     "t": "了",
+     "p": "le",
+     "e": "(did)"
+    },
+    {
+     "t": "吗",
+     "p": "ma",
+     "e": "?"
+    },
+    {
+     "t": "？！"
+    }
+   ],
+   "start": 128.962,
+   "end": 132.881,
+   "en_audio": false,
+   "scene": 2
+  },
+  {
+   "i": 30,
+   "s": "安守仁",
+   "zh": "没有。我……害怕。",
+   "py": "Méiyǒu. Wǒ… hàipà.",
+   "en": "No. I'm… scared.",
+   "tokens": [
+    {
+     "t": "没有",
+     "p": "méiyǒu",
+     "e": "no, did not"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "……"
+    },
+    {
+     "t": "害怕",
+     "p": "hàipà",
+     "e": "scared",
+     "target": true
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 133.48,
+   "end": 136.695,
+   "en_audio": false,
+   "scene": 2
+  },
+  {
+   "i": 31,
+   "s": "刘丝雨",
+   "zh": "你飞身三角都不怕，怕一个信封？！",
+   "py": "Nǐ fēishēn sānjiǎo dōu bú pà, pà yí ge xìnfēng?!",
+   "en": "You're not scared of a flying triangle, but you're scared of an ENVELOPE?!",
+   "tokens": [
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "you"
+    },
+    {
+     "t": "飞身三角",
+     "p": "fēishēn sānjiǎo",
+     "e": "flying triangle"
+    },
+    {
+     "t": "都",
+     "p": "dōu",
+     "e": "even"
+    },
+    {
+     "t": "不怕",
+     "p": "bú pà",
+     "e": "not afraid"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "怕",
+     "p": "pà",
+     "e": "afraid of"
+    },
+    {
+     "t": "一个",
+     "p": "yí ge",
+     "e": "an"
+    },
+    {
+     "t": "信封",
+     "p": "xìnfēng",
+     "e": "envelope",
+     "target": true
+    },
+    {
+     "t": "？！"
+    }
+   ],
+   "start": 137.18,
+   "end": 139.877,
+   "en_audio": false,
+   "scene": 2
+  },
+  {
+   "i": 32,
+   "s": "安守仁",
+   "zh": "……对。",
+   "py": "…Duì.",
+   "en": "…Yes.",
+   "tokens": [
+    {
+     "t": "……"
+    },
+    {
+     "t": "对",
+     "p": "duì",
+     "e": "right, yes"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 140.393,
+   "end": 141.526,
+   "en_audio": false,
+   "scene": 2
+  },
+  {
+   "i": 33,
+   "s": "刘丝雨",
+   "zh": "回家马上打开！然后给我打电话！听懂了吗？",
+   "py": "Huí jiā mǎshàng dǎkāi! Ránhòu gěi wǒ dǎ diànhuà! Tīng dǒng le ma?",
+   "en": "Go home and open it right away! Then call me! Got it?",
+   "tokens": [
+    {
+     "t": "回家",
+     "p": "huí jiā",
+     "e": "go home"
+    },
+    {
+     "t": "马上",
+     "p": "mǎshàng",
+     "e": "right away"
+    },
+    {
+     "t": "打开",
+     "p": "dǎkāi",
+     "e": "open",
+     "target": true
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "然后",
+     "p": "ránhòu",
+     "e": "then"
+    },
+    {
+     "t": "给我",
+     "p": "gěi wǒ",
+     "e": "(to) me"
+    },
+    {
+     "t": "打电话",
+     "p": "dǎ diànhuà",
+     "e": "phone"
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "听懂",
+     "p": "tīng dǒng",
+     "e": "understand"
+    },
+    {
+     "t": "了",
+     "p": "le",
+     "e": "(did)"
+    },
+    {
+     "t": "吗",
+     "p": "ma",
+     "e": "?"
+    },
+    {
+     "t": "？"
+    }
+   ],
+   "start": 141.903,
+   "end": 145.577,
+   "en_audio": false,
+   "scene": 2
+  },
+  {
+   "i": 34,
+   "s": "安守仁",
+   "zh": "听……懂……",
+   "py": "Tīng… dǒng…",
+   "en": "Got… it…",
+   "tokens": [
+    {
+     "t": "听",
+     "p": "tīng",
+     "e": "hear"
+    },
+    {
+     "t": "……"
+    },
+    {
+     "t": "懂",
+     "p": "dǒng",
+     "e": "understand"
+    },
+    {
+     "t": "……"
+    }
+   ],
+   "start": 146.221,
+   "end": 148.181,
+   "en_audio": false,
+   "scene": 2
+  },
+  {
+   "i": 35,
+   "s": "刘丝雨",
+   "zh": "你又在面里睡觉了！",
+   "py": "Nǐ yòu zài miàn lǐ shuìjiào le!",
+   "en": "You're asleep in the noodles AGAIN!",
+   "tokens": [
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "you"
+    },
+    {
+     "t": "又",
+     "p": "yòu",
+     "e": "again (already happened)",
+     "target": true
+    },
+    {
+     "t": "在",
+     "p": "zài",
+     "e": "in"
+    },
+    {
+     "t": "面",
+     "p": "miàn",
+     "e": "noodles"
+    },
+    {
+     "t": "里",
+     "p": "lǐ",
+     "e": "inside"
+    },
+    {
+     "t": "睡觉",
+     "p": "shuìjiào",
+     "e": "sleep"
+    },
+    {
+     "t": "了",
+     "p": "le",
+     "e": "(again)"
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 152.001,
+   "end": 154.311,
+   "en_audio": false,
+   "scene": 2
+  },
+  {
+   "i": 36,
+   "s": "面馆老板",
+   "zh": "要不要叫救护车？",
+   "py": "Yào bu yào jiào jiùhùchē?",
+   "en": "Should I call an ambulance?",
+   "tokens": [
+    {
+     "t": "要不要",
+     "p": "yào bu yào",
+     "e": "should (I) or not"
+    },
+    {
+     "t": "叫",
+     "p": "jiào",
+     "e": "call"
+    },
+    {
+     "t": "救护车",
+     "p": "jiùhùchē",
+     "e": "ambulance"
+    },
+    {
+     "t": "？"
+    }
+   ],
+   "start": 155.251,
+   "end": 156.829,
+   "en_audio": false,
+   "scene": 2
+  },
+  {
+   "i": 37,
+   "s": "刘丝雨",
+   "zh": "不用。跟上次一样。",
+   "py": "Búyòng. Gēn shàng cì yíyàng.",
+   "en": "No need. Same as last time.",
+   "tokens": [
+    {
+     "t": "不用",
+     "p": "búyòng",
+     "e": "no need"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "跟",
+     "p": "gēn",
+     "e": "with, as"
+    },
+    {
+     "t": "上次",
+     "p": "shàng cì",
+     "e": "last time"
+    },
+    {
+     "t": "一样",
+     "p": "yíyàng",
+     "e": "the same",
+     "target": true
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 157.311,
+   "end": 159.352,
+   "en_audio": false,
+   "scene": 2
+  },
+  {
+   "i": 38,
+   "s": "刘丝雨",
+   "zh": "家人们，他没死。点个赞。",
+   "py": "Jiārenmen, tā méi sǐ. Diǎn ge zàn.",
+   "en": "Fam, he's not dead. Smash that like.",
+   "tokens": [
+    {
+     "t": "家人们",
+     "p": "jiārenmen",
+     "e": "fam (how streamers address viewers)"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "他",
+     "p": "tā",
+     "e": "he"
+    },
+    {
+     "t": "没",
+     "p": "méi",
+     "e": "not"
+    },
+    {
+     "t": "死",
+     "p": "sǐ",
+     "e": "dead"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "点",
+     "p": "diǎn",
+     "e": "tap"
+    },
+    {
+     "t": "个",
+     "p": "ge",
+     "e": "a"
+    },
+    {
+     "t": "赞",
+     "p": "zàn",
+     "e": "like"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 162.595,
+   "end": 165.712,
+   "en_audio": false,
+   "scene": 2
+  },
+  {
+   "i": 39,
+   "s": "Rex Calloway",
+   "zh": "洛根！我是你的粉丝。大粉丝。",
+   "py": "Luògēn! Wǒ shì nǐ de fěnsī. Dà fěnsī.",
+   "en": "\"Logan! Big fan. BIG fan.\"",
+   "tokens": [
+    {
+     "t": "洛根",
+     "p": "Luògēn",
+     "e": "Logan"
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "是",
+     "p": "shì",
+     "e": "am"
+    },
+    {
+     "t": "你的",
+     "p": "nǐ de",
+     "e": "your"
+    },
+    {
+     "t": "粉丝",
+     "p": "fěnsī",
+     "e": "fan"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "大",
+     "p": "dà",
+     "e": "big"
+    },
+    {
+     "t": "粉丝",
+     "p": "fěnsī",
+     "e": "fan"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 174.208,
+   "end": 176.963,
+   "en_audio": true,
+   "scene": 3
+  },
+  {
+   "i": 40,
+   "s": "安守仁",
+   "zh": "……你怎么进我的楼的？",
+   "py": "…Nǐ zěnme jìn wǒ de lóu de?",
+   "en": "\"…How the hell did you get in my building?\"",
+   "tokens": [
+    {
+     "t": "……"
+    },
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "you"
+    },
+    {
+     "t": "怎么",
+     "p": "zěnme",
+     "e": "how (the hell)"
+    },
+    {
+     "t": "进",
+     "p": "jìn",
+     "e": "enter"
+    },
+    {
+     "t": "我的",
+     "p": "wǒ de",
+     "e": "my"
+    },
+    {
+     "t": "楼",
+     "p": "lóu",
+     "e": "building"
+    },
+    {
+     "t": "的",
+     "p": "de",
+     "e": "(how it happened)"
+    },
+    {
+     "t": "？"
+    }
+   ],
+   "start": 177.983,
+   "end": 180.256,
+   "en_audio": true,
+   "scene": 3
+  },
+  {
+   "i": 41,
+   "s": "Rex Calloway",
+   "zh": "这栋楼是我的。今天早上买的。",
+   "py": "Zhè dòng lóu shì wǒ de. Jīntiān zǎoshang mǎi de.",
+   "en": "\"I own the building. Bought it this morning.\"",
+   "tokens": [
+    {
+     "t": "这",
+     "p": "zhè",
+     "e": "this"
+    },
+    {
+     "t": "栋",
+     "p": "dòng",
+     "e": "(measure word for buildings)"
+    },
+    {
+     "t": "楼",
+     "p": "lóu",
+     "e": "building"
+    },
+    {
+     "t": "是",
+     "p": "shì",
+     "e": "is"
+    },
+    {
+     "t": "我的",
+     "p": "wǒ de",
+     "e": "mine"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "今天",
+     "p": "jīntiān",
+     "e": "today"
+    },
+    {
+     "t": "早上",
+     "p": "zǎoshang",
+     "e": "morning"
+    },
+    {
+     "t": "买",
+     "p": "mǎi",
+     "e": "buy",
+     "target": true
+    },
+    {
+     "t": "的",
+     "p": "de",
+     "e": "(it was)"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 180.743,
+   "end": 183.349,
+   "en_audio": true,
+   "scene": 3
+  },
+  {
+   "i": 42,
+   "s": "Rex Calloway",
+   "zh": "你房东哭了。我挺喜欢的。",
+   "py": "Nǐ fángdōng kū le. Wǒ tǐng xǐhuan de.",
+   "en": "\"Your landlord cried. I liked that.\"",
+   "tokens": [
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "your"
+    },
+    {
+     "t": "房东",
+     "p": "fángdōng",
+     "e": "landlord"
+    },
+    {
+     "t": "哭",
+     "p": "kū",
+     "e": "cry"
+    },
+    {
+     "t": "了",
+     "p": "le",
+     "e": "(did)"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "挺",
+     "p": "tǐng",
+     "e": "quite"
+    },
+    {
+     "t": "喜欢",
+     "p": "xǐhuan",
+     "e": "like"
+    },
+    {
+     "t": "的",
+     "p": "de",
+     "e": "(really)"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 183.449,
+   "end": 186.42,
+   "en_audio": true,
+   "scene": 3
+  },
+  {
+   "i": 43,
+   "s": "Rex Calloway",
+   "zh": "那顶帽子？",
+   "py": "Nà dǐng màozi?",
+   "en": "\"That hat?\"",
+   "tokens": [
+    {
+     "t": "那",
+     "p": "nà",
+     "e": "that"
+    },
+    {
+     "t": "顶",
+     "p": "dǐng",
+     "e": "(measure word for hats)"
+    },
+    {
+     "t": "帽子",
+     "p": "màozi",
+     "e": "hat",
+     "target": true
+    },
+    {
+     "t": "？"
+    }
+   ],
+   "start": 187.104,
+   "end": 188.415,
+   "en_audio": true,
+   "scene": 3
+  },
+  {
+   "i": 44,
+   "s": "Rex Calloway",
+   "zh": "是我跟信封一起放在你门口的。",
+   "py": "Shì wǒ gēn xìnfēng yìqǐ fàng zài nǐ ménkǒu de.",
+   "en": "\"I left it on your doormat. With the envelope.\"",
+   "tokens": [
+    {
+     "t": "是",
+     "p": "shì",
+     "e": "(it was)"
+    },
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "跟",
+     "p": "gēn",
+     "e": "together with"
+    },
+    {
+     "t": "信封",
+     "p": "xìnfēng",
+     "e": "envelope",
+     "target": true
+    },
+    {
+     "t": "一起",
+     "p": "yìqǐ",
+     "e": "together"
+    },
+    {
+     "t": "放",
+     "p": "fàng",
+     "e": "put"
+    },
+    {
+     "t": "在",
+     "p": "zài",
+     "e": "at"
+    },
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "your"
+    },
+    {
+     "t": "门口",
+     "p": "ménkǒu",
+     "e": "doorway"
+    },
+    {
+     "t": "的",
+     "p": "de",
+     "e": "(who did it)"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 188.862,
+   "end": 191.3,
+   "en_audio": true,
+   "scene": 3
+  },
+  {
+   "i": 45,
+   "s": "Rex Calloway",
+   "zh": "免费的帽子你戴了，信你不看。",
+   "py": "Miǎnfèi de màozi nǐ dài le, xìn nǐ bú kàn.",
+   "en": "\"You wore the free hat and skipped the letter.\"",
+   "tokens": [
+    {
+     "t": "免费",
+     "p": "miǎnfèi",
+     "e": "free (no charge)"
+    },
+    {
+     "t": "的",
+     "p": "de",
+     "e": "(describing)"
+    },
+    {
+     "t": "帽子",
+     "p": "màozi",
+     "e": "hat",
+     "target": true
+    },
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "you"
+    },
+    {
+     "t": "戴",
+     "p": "dài",
+     "e": "wear"
+    },
+    {
+     "t": "了",
+     "p": "le",
+     "e": "(did)"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "信",
+     "p": "xìn",
+     "e": "letter"
+    },
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "you"
+    },
+    {
+     "t": "不",
+     "p": "bú",
+     "e": "not"
+    },
+    {
+     "t": "看",
+     "p": "kàn",
+     "e": "read"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 191.4,
+   "end": 194.021,
+   "en_audio": true,
+   "scene": 3
+  },
+  {
+   "i": 46,
+   "s": "安守仁",
+   "zh": "……我以为是送的。",
+   "py": "…Wǒ yǐwéi shì sòng de.",
+   "en": "\"…I thought it was a free hat.\"",
+   "tokens": [
+    {
+     "t": "……"
+    },
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "以为",
+     "p": "yǐwéi",
+     "e": "thought (wrongly)"
+    },
+    {
+     "t": "是",
+     "p": "shì",
+     "e": "it was"
+    },
+    {
+     "t": "送",
+     "p": "sòng",
+     "e": "give for free"
+    },
+    {
+     "t": "的",
+     "p": "de",
+     "e": "(one that is)"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 194.721,
+   "end": 196.499,
+   "en_audio": true,
+   "scene": 3
+  },
+  {
+   "i": 47,
+   "s": "Rex Calloway",
+   "zh": "小子，世上没有免费的帽子。",
+   "py": "Xiǎozi, shìshàng méiyǒu miǎnfèi de màozi.",
+   "en": "\"Kid. There's no such thing as a free hat.\"",
+   "tokens": [
+    {
+     "t": "小子",
+     "p": "xiǎozi",
+     "e": "kid"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "世上",
+     "p": "shìshàng",
+     "e": "in this world"
+    },
+    {
+     "t": "没有",
+     "p": "méiyǒu",
+     "e": "there is no"
+    },
+    {
+     "t": "免费",
+     "p": "miǎnfèi",
+     "e": "free (no charge)"
+    },
+    {
+     "t": "的",
+     "p": "de",
+     "e": "(describing)"
+    },
+    {
+     "t": "帽子",
+     "p": "màozi",
+     "e": "hat",
+     "target": true
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 196.799,
+   "end": 200.211,
+   "en_audio": true,
+   "scene": 3
+  },
+  {
+   "i": 48,
+   "s": "Rex Calloway",
+   "zh": "我来告诉你，我要为你做什么。",
+   "py": "Wǒ lái gàosu nǐ, wǒ yào wèi nǐ zuò shénme.",
+   "en": "\"Here's what I'm gonna do for you.\"",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "来",
+     "p": "lái",
+     "e": "(let me)"
+    },
+    {
+     "t": "告诉",
+     "p": "gàosu",
+     "e": "tell"
+    },
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "you"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "要",
+     "p": "yào",
+     "e": "am going to"
+    },
+    {
+     "t": "为",
+     "p": "wèi",
+     "e": "for"
+    },
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "you"
+    },
+    {
+     "t": "做",
+     "p": "zuò",
+     "e": "do"
+    },
+    {
+     "t": "什么",
+     "p": "shénme",
+     "e": "what"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 205.911,
+   "end": 207.787,
+   "en_audio": true,
+   "scene": 3
+  },
+  {
+   "i": 49,
+   "s": "Rex Calloway",
+   "zh": "我买下灯笼。全部。",
+   "py": "Wǒ mǎi xià Dēnglong. Quánbù.",
+   "en": "\"I buy Lantern. All of it.\"",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "买",
+     "p": "mǎi",
+     "e": "buy",
+     "target": true
+    },
+    {
+     "t": "下",
+     "p": "xià",
+     "e": "(up, outright)"
+    },
+    {
+     "t": "灯笼",
+     "p": "Dēnglong",
+     "e": "Lantern"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "全部",
+     "p": "quánbù",
+     "e": "all of it"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 209.571,
+   "end": 211.457,
+   "en_audio": true,
+   "scene": 3
+  },
+  {
+   "i": 50,
+   "s": "Rex Calloway",
+   "zh": "模型、权重、还有这个小灯。",
+   "py": "Móxíng, quánzhòng, hái yǒu zhège xiǎo dēng.",
+   "en": "\"The model, the weights, the little lamp.\"",
+   "tokens": [
+    {
+     "t": "模型",
+     "p": "móxíng",
+     "e": "model"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "权重",
+     "p": "quánzhòng",
+     "e": "weights"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "还有",
+     "p": "hái yǒu",
+     "e": "and also"
+    },
+    {
+     "t": "这个",
+     "p": "zhège",
+     "e": "this"
+    },
+    {
+     "t": "小",
+     "p": "xiǎo",
+     "e": "little"
+    },
+    {
+     "t": "灯",
+     "p": "dēng",
+     "e": "lamp"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 211.487,
+   "end": 214.65,
+   "en_audio": true,
+   "scene": 3
+  },
+  {
+   "i": 51,
+   "s": "Rex Calloway",
+   "zh": "Bah chee-en bah！很……吉利！",
+   "py": "(bā qiān bā?)  Hěn… jílì!",
+   "en": "\"Eight thousand eight hundred eighty-eight! Very… lucky!\"",
+   "tokens": [
+    {
+     "t": "Bah chee-en bah"
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "很",
+     "p": "hěn",
+     "e": "very"
+    },
+    {
+     "t": "……"
+    },
+    {
+     "t": "吉利",
+     "p": "jílì",
+     "e": "lucky, auspicious",
+     "target": true
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 219.584,
+   "end": 223.217,
+   "en_audio": false,
+   "scene": 3
+  },
+  {
+   "i": 52,
+   "s": "安守仁",
+   "zh": "是“八千八”。bā qiān bā。",
+   "py": "Shì \"bā qiān bā\".",
+   "en": "It's \"bā qiān bā\".",
+   "tokens": [
+    {
+     "t": "是",
+     "p": "shì",
+     "e": "it is"
+    },
+    {
+     "t": "“"
+    },
+    {
+     "t": "八千八",
+     "p": "bā qiān bā",
+     "e": "eight thousand eight (hundred)",
+     "target": true
+    },
+    {
+     "t": "”"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "bā qiān bā"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 223.844,
+   "end": 227.824,
+   "en_audio": false,
+   "scene": 3
+  },
+  {
+   "i": 53,
+   "s": "安守仁",
+   "zh": "八千八……才一千两百美元。",
+   "py": "Bā qiān bā… cái yì qiān liǎng bǎi měiyuán.",
+   "en": "\"Eight thousand eight… that's twelve hundred bucks.\"",
+   "tokens": [
+    {
+     "t": "八千八",
+     "p": "bā qiān bā",
+     "e": "eight thousand eight (hundred)",
+     "target": true
+    },
+    {
+     "t": "……"
+    },
+    {
+     "t": "才",
+     "p": "cái",
+     "e": "only"
+    },
+    {
+     "t": "一千两百",
+     "p": "yì qiān liǎng bǎi",
+     "e": "twelve hundred"
+    },
+    {
+     "t": "美元",
+     "p": "měiyuán",
+     "e": "US dollars"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 228.924,
+   "end": 231.787,
+   "en_audio": true,
+   "scene": 3
+  },
+  {
+   "i": 54,
+   "s": "安守仁",
+   "zh": "我的电脑都比这贵。",
+   "py": "Wǒ de diànnǎo dōu bǐ zhè guì.",
+   "en": "\"My laptop cost more than that.\"",
+   "tokens": [
+    {
+     "t": "我的",
+     "p": "wǒ de",
+     "e": "my"
+    },
+    {
+     "t": "电脑",
+     "p": "diànnǎo",
+     "e": "computer, laptop"
+    },
+    {
+     "t": "都",
+     "p": "dōu",
+     "e": "even"
+    },
+    {
+     "t": "比",
+     "p": "bǐ",
+     "e": "than"
+    },
+    {
+     "t": "这",
+     "p": "zhè",
+     "e": "this"
+    },
+    {
+     "t": "贵",
+     "p": "guì",
+     "e": "expensive"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 231.887,
+   "end": 234.175,
+   "en_audio": true,
+   "scene": 3
+  },
+  {
+   "i": 55,
+   "s": "Rex Calloway",
+   "zh": "还有一顶帽子。",
+   "py": "Hái yǒu yì dǐng màozi.",
+   "en": "\"AND a hat.\"",
+   "tokens": [
+    {
+     "t": "还有",
+     "p": "hái yǒu",
+     "e": "and also"
+    },
+    {
+     "t": "一",
+     "p": "yì",
+     "e": "one"
+    },
+    {
+     "t": "顶",
+     "p": "dǐng",
+     "e": "(measure word for hats)"
+    },
+    {
+     "t": "帽子",
+     "p": "màozi",
+     "e": "hat",
+     "target": true
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 234.454,
+   "end": 235.684,
+   "en_audio": true,
+   "scene": 3
+  },
+  {
+   "i": 56,
+   "s": "Rex Calloway",
+   "zh": "小子，你在一个脚臭味的拳馆里赢了一个叫阿彪的。",
+   "py": "Xiǎozi, nǐ zài yí ge jiǎochòu wèi de quánguǎn lǐ yíng le yí ge jiào Ā-Biāo de.",
+   "en": "\"Kid, you beat a guy named A-Biao in a gym that smells like feet.\"",
+   "tokens": [
+    {
+     "t": "小子",
+     "p": "xiǎozi",
+     "e": "kid"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "you"
+    },
+    {
+     "t": "在",
+     "p": "zài",
+     "e": "in"
+    },
+    {
+     "t": "一个",
+     "p": "yí ge",
+     "e": "a"
+    },
+    {
+     "t": "脚臭味",
+     "p": "jiǎochòu wèi",
+     "e": "smell of stinky feet"
+    },
+    {
+     "t": "的",
+     "p": "de",
+     "e": "(that has)"
+    },
+    {
+     "t": "拳馆",
+     "p": "quánguǎn",
+     "e": "fight gym"
+    },
+    {
+     "t": "里",
+     "p": "lǐ",
+     "e": "inside"
+    },
+    {
+     "t": "赢了",
+     "p": "yíng le",
+     "e": "beat"
+    },
+    {
+     "t": "一个",
+     "p": "yí ge",
+     "e": "a"
+    },
+    {
+     "t": "叫",
+     "p": "jiào",
+     "e": "named"
+    },
+    {
+     "t": "阿彪",
+     "p": "Ā-Biāo",
+     "e": "A-Biao"
+    },
+    {
+     "t": "的",
+     "p": "de",
+     "e": "(guy)"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 235.704,
+   "end": 240.296,
+   "en_audio": true,
+   "scene": 3
+  },
+  {
+   "i": 57,
+   "s": "Rex Calloway",
+   "zh": "一千两百块，比你现在值的多。",
+   "py": "Yì qiān liǎng bǎi kuài, bǐ nǐ xiànzài zhí de duō.",
+   "en": "\"Twelve hundred bucks is more than your ass is worth.\"",
+   "tokens": [
+    {
+     "t": "一千两百",
+     "p": "yì qiān liǎng bǎi",
+     "e": "twelve hundred"
+    },
+    {
+     "t": "块",
+     "p": "kuài",
+     "e": "bucks"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "比",
+     "p": "bǐ",
+     "e": "than"
+    },
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "you"
+    },
+    {
+     "t": "现在",
+     "p": "xiànzài",
+     "e": "right now"
+    },
+    {
+     "t": "值",
+     "p": "zhí",
+     "e": "are worth"
+    },
+    {
+     "t": "的",
+     "p": "de",
+     "e": "(what)"
+    },
+    {
+     "t": "多",
+     "p": "duō",
+     "e": "more"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 240.546,
+   "end": 243.624,
+   "en_audio": true,
+   "scene": 3
+  },
+  {
+   "i": 58,
+   "s": "安守仁",
+   "zh": "不卖。",
+   "py": "Bú mài.",
+   "en": "\"It's not for sale.\"",
+   "tokens": [
+    {
+     "t": "不",
+     "p": "bú",
+     "e": "not"
+    },
+    {
+     "t": "卖",
+     "p": "mài",
+     "e": "sell",
+     "target": true
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 248.294,
+   "end": 249.927,
+   "en_audio": true,
+   "scene": 3
+  },
+  {
+   "i": 59,
+   "s": "Rex Calloway",
+   "zh": "每个人都会卖的，小子。",
+   "py": "Měi ge rén dōu huì mài de, xiǎozi.",
+   "en": "\"Everybody sells, kid.\"",
+   "tokens": [
+    {
+     "t": "每个人",
+     "p": "měi ge rén",
+     "e": "everybody"
+    },
+    {
+     "t": "都",
+     "p": "dōu",
+     "e": "all"
+    },
+    {
+     "t": "会",
+     "p": "huì",
+     "e": "will"
+    },
+    {
+     "t": "卖",
+     "p": "mài",
+     "e": "sell",
+     "target": true
+    },
+    {
+     "t": "的",
+     "p": "de",
+     "e": "(for sure)"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "小子",
+     "p": "xiǎozi",
+     "e": "kid"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 250.777,
+   "end": 252.407,
+   "en_audio": true,
+   "scene": 3
+  },
+  {
+   "i": 60,
+   "s": "Rex Calloway",
+   "zh": "聪明人趁早卖。",
+   "py": "Cōngmíng rén chèn zǎo mài.",
+   "en": "\"The smart ones do it.\"",
+   "tokens": [
+    {
+     "t": "聪明人",
+     "p": "cōngmíng rén",
+     "e": "smart people"
+    },
+    {
+     "t": "趁早",
+     "p": "chèn zǎo",
+     "e": "early, while they can"
+    },
+    {
+     "t": "卖",
+     "p": "mài",
+     "e": "sell",
+     "target": true
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 252.557,
+   "end": 254.427,
+   "en_audio": true,
+   "scene": 3
+  },
+  {
+   "i": 61,
+   "s": "Rex Calloway",
+   "zh": "你有时间，到星期五。",
+   "py": "Nǐ yǒu shíjiān, dào xīngqīwǔ.",
+   "en": "\"You've got till Friday.\"",
+   "tokens": [
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "you"
+    },
+    {
+     "t": "有",
+     "p": "yǒu",
+     "e": "have"
+    },
+    {
+     "t": "时间",
+     "p": "shíjiān",
+     "e": "time"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "到",
+     "p": "dào",
+     "e": "until"
+    },
+    {
+     "t": "星期五",
+     "p": "xīngqīwǔ",
+     "e": "Friday"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 255.067,
+   "end": 256.817,
+   "en_audio": true,
+   "scene": 3
+  },
+  {
+   "i": 62,
+   "s": "Rex Calloway",
+   "zh": "帽子你留着。",
+   "py": "Màozi nǐ liúzhe.",
+   "en": "\"Keep the hat.\"",
+   "tokens": [
+    {
+     "t": "帽子",
+     "p": "màozi",
+     "e": "hat",
+     "target": true
+    },
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "you"
+    },
+    {
+     "t": "留着",
+     "p": "liúzhe",
+     "e": "keep"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 257.763,
+   "end": 259.301,
+   "en_audio": true,
+   "scene": 3
+  },
+  {
+   "i": 63,
+   "s": "刘丝雨",
+   "zh": "你打开了吗？里面是什么？",
+   "py": "Nǐ dǎkāi le ma? Lǐmiàn shì shénme?",
+   "en": "Did you open it? What's inside?",
+   "tokens": [
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "you"
+    },
+    {
+     "t": "打开",
+     "p": "dǎkāi",
+     "e": "open"
+    },
+    {
+     "t": "了",
+     "p": "le",
+     "e": "(done)"
+    },
+    {
+     "t": "吗",
+     "p": "ma",
+     "e": "(question)"
+    },
+    {
+     "t": "？"
+    },
+    {
+     "t": "里面",
+     "p": "lǐmiàn",
+     "e": "inside"
+    },
+    {
+     "t": "是",
+     "p": "shì",
+     "e": "is"
+    },
+    {
+     "t": "什么",
+     "p": "shénme",
+     "e": "what"
+    },
+    {
+     "t": "？"
+    }
+   ],
+   "start": 268.121,
+   "end": 270.193,
+   "en_audio": false,
+   "scene": 3
+  },
+  {
+   "i": 64,
+   "s": "安守仁",
+   "zh": "Rex Calloway刚才在我家。",
+   "py": "Rex Calloway gāngcái zài wǒ jiā.",
+   "en": "Rex Calloway was just in my apartment.",
+   "tokens": [
+    {
+     "t": "Rex Calloway"
+    },
+    {
+     "t": "刚才",
+     "p": "gāngcái",
+     "e": "just now"
+    },
+    {
+     "t": "在",
+     "p": "zài",
+     "e": "was at"
+    },
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "my"
+    },
+    {
+     "t": "家",
+     "p": "jiā",
+     "e": "home"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 270.416,
+   "end": 272.854,
+   "en_audio": false,
+   "scene": 3
+  },
+  {
+   "i": 65,
+   "s": "安守仁",
+   "zh": "他想买我们的公司。",
+   "py": "Tā xiǎng mǎi wǒmen de gōngsī.",
+   "en": "He wants to buy our company.",
+   "tokens": [
+    {
+     "t": "他",
+     "p": "tā",
+     "e": "he"
+    },
+    {
+     "t": "想",
+     "p": "xiǎng",
+     "e": "wants to"
+    },
+    {
+     "t": "买",
+     "p": "mǎi",
+     "e": "buy",
+     "target": true
+    },
+    {
+     "t": "我们的",
+     "p": "wǒmen de",
+     "e": "our"
+    },
+    {
+     "t": "公司",
+     "p": "gōngsī",
+     "e": "company"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 273.074,
+   "end": 274.905,
+   "en_audio": false,
+   "scene": 3
+  },
+  {
+   "i": 66,
+   "s": "安守仁",
+   "zh": "我说：我不买！",
+   "py": "Wǒ shuō: wǒ bù mǎi!",
+   "en": "I said: I'm not BUYING!",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "说",
+     "p": "shuō",
+     "e": "said"
+    },
+    {
+     "t": "："
+    },
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "不",
+     "p": "bù",
+     "e": "not"
+    },
+    {
+     "t": "买",
+     "p": "mǎi",
+     "e": "buy (wrong tone!)",
+     "target": true
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 275.224,
+   "end": 277.281,
+   "en_audio": false,
+   "scene": 3
+  },
+  {
+   "i": 67,
+   "s": "刘丝雨",
+   "zh": "是“不卖”！四声！",
+   "py": "Shì \"bú mài\"! Sì shēng!",
+   "en": "It's \"bú MÀI\"! Fourth tone!",
+   "tokens": [
+    {
+     "t": "是",
+     "p": "shì",
+     "e": "it is"
+    },
+    {
+     "t": "“"
+    },
+    {
+     "t": "不",
+     "p": "bú",
+     "e": "not"
+    },
+    {
+     "t": "卖",
+     "p": "mài",
+     "e": "sell",
+     "target": true
+    },
+    {
+     "t": "”"
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "四声",
+     "p": "sì shēng",
+     "e": "fourth tone"
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 277.524,
+   "end": 279.809,
+   "en_audio": false,
+   "scene": 3
+  },
+  {
+   "i": 68,
+   "s": "安守仁",
+   "zh": "不卖！",
+   "py": "Bú mài!",
+   "en": "Not for sale!",
+   "tokens": [
+    {
+     "t": "不",
+     "p": "bú",
+     "e": "not"
+    },
+    {
+     "t": "卖",
+     "p": "mài",
+     "e": "sell",
+     "target": true
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 280.793,
+   "end": 281.866,
+   "en_audio": false,
+   "scene": 3
+  },
+  {
+   "i": 69,
+   "s": "安守仁",
+   "zh": "……没事，我跟他说的是英文。",
+   "py": "…Méi shì, wǒ gēn tā shuō de shì Yīngwén.",
+   "en": "…It's fine, I said it to him in English.",
+   "tokens": [
+    {
+     "t": "……"
+    },
+    {
+     "t": "没事",
+     "p": "méi shì",
+     "e": "it's fine"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "跟",
+     "p": "gēn",
+     "e": "to"
+    },
+    {
+     "t": "他",
+     "p": "tā",
+     "e": "him"
+    },
+    {
+     "t": "说",
+     "p": "shuō",
+     "e": "said"
+    },
+    {
+     "t": "的",
+     "p": "de",
+     "e": "(what I)"
+    },
+    {
+     "t": "是",
+     "p": "shì",
+     "e": "was"
+    },
+    {
+     "t": "英文",
+     "p": "Yīngwén",
+     "e": "English"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 282.433,
+   "end": 285.378,
+   "en_audio": false,
+   "scene": 3
+  },
+  {
+   "i": 70,
+   "s": "刘丝雨",
+   "zh": "等一下。Rex Calloway去你家了？！",
+   "py": "Děng yíxià. Rex Calloway qù nǐ jiā le?!",
+   "en": "Wait. Rex Calloway came to your APARTMENT?!",
+   "tokens": [
+    {
+     "t": "等一下",
+     "p": "děng yíxià",
+     "e": "wait a moment"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "Rex Calloway"
+    },
+    {
+     "t": "去",
+     "p": "qù",
+     "e": "went to"
+    },
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "your"
+    },
+    {
+     "t": "家",
+     "p": "jiā",
+     "e": "home"
+    },
+    {
+     "t": "了",
+     "p": "le",
+     "e": "(did)"
+    },
+    {
+     "t": "？！"
+    }
+   ],
+   "start": 285.728,
+   "end": 288.509,
+   "en_audio": false,
+   "scene": 3
+  },
+  {
+   "i": 71,
+   "s": "安守仁",
+   "zh": "丝雨……我觉得……我们有麻烦了。",
+   "py": "Sīyǔ… wǒ juéde… wǒmen yǒu máfan le.",
+   "en": "Siyu… I think… we're in trouble.",
+   "tokens": [
+    {
+     "t": "丝雨",
+     "p": "Sīyǔ",
+     "e": "Siyu"
+    },
+    {
+     "t": "……"
+    },
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "觉得",
+     "p": "juéde",
+     "e": "think"
+    },
+    {
+     "t": "……"
+    },
+    {
+     "t": "我们",
+     "p": "wǒmen",
+     "e": "we"
+    },
+    {
+     "t": "有",
+     "p": "yǒu",
+     "e": "have"
+    },
+    {
+     "t": "麻烦",
+     "p": "máfan",
+     "e": "trouble",
+     "target": true
+    },
+    {
+     "t": "了",
+     "p": "le",
+     "e": "(now)"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 289.114,
+   "end": 293.146,
+   "en_audio": false,
+   "scene": 3
+  },
+  {
+   "i": 72,
+   "s": "刘丝雨",
+   "zh": "那不叫麻烦。那叫完蛋了。",
+   "py": "Nà bú jiào máfan. Nà jiào wándàn le.",
+   "en": "That's not \"trouble\". That's \"screwed\".",
+   "tokens": [
+    {
+     "t": "那",
+     "p": "nà",
+     "e": "that"
+    },
+    {
+     "t": "不",
+     "p": "bú",
+     "e": "not"
+    },
+    {
+     "t": "叫",
+     "p": "jiào",
+     "e": "is called"
+    },
+    {
+     "t": "麻烦",
+     "p": "máfan",
+     "e": "trouble",
+     "target": true
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "那",
+     "p": "nà",
+     "e": "that"
+    },
+    {
+     "t": "叫",
+     "p": "jiào",
+     "e": "is called"
+    },
+    {
+     "t": "完蛋",
+     "p": "wándàn",
+     "e": "done for, screwed",
+     "target": true
+    },
+    {
+     "t": "了",
+     "p": "le",
+     "e": "(now)"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 294.63,
+   "end": 298.065,
+   "en_audio": false,
+   "scene": 3
+  }
+ ]
+}

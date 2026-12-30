@@ -14,7 +14,7 @@ sys.dont_write_bytecode = True
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 import soft_config as CFG
 B = os.path.dirname(HERE) + '/'; E = os.path.dirname(B[:-1]) + '/'
-TMP = os.environ.get('BILI_TMP', '/private/tmp/claude-501/s/727487045136/scratchpad/bili12/ep01/'); os.makedirs(TMP, exist_ok=True)
+TMP = os.environ.get('BILI_TMP', os.path.join(os.environ.get('TMPDIR', '/tmp'), 'bili-ep01', '')); os.makedirs(TMP, exist_ok=True)
 SR = 48000
 
 def rd(p, ch=1): return np.frombuffer(subprocess.run(['ffmpeg', '-v', 'error', '-i', p, '-vn', '-ac', str(ch), '-ar', str(SR), '-f', 'f32le', '-'], capture_output=True, check=True).stdout, np.float32).reshape(-1, ch).copy()

@@ -1,0 +1,4 @@
+{"name": "ep02-bili", "video_start": 58.16, "audio_start": 58.06, "frames": 46, "fps": 24, "speech_end": 1.6,
+ "crop": "1160:652:145:0", "font": "/System/Library/Fonts/STHeiti Medium.ttc", "size": 150, "y": 830, "nudge": 30,
+ "caption": [["今天？！", "white"], ["十家", "#FFC83C"], ["？！", "white"]],
+ "cue": {"s": "安守仁", "zh": "今天？！十家？！", "py": "Jīntiān?! Shí jiā?!", "en": "Today?! Ten?!"}}

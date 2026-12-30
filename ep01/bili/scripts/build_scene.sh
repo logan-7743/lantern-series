@@ -4,7 +4,7 @@
 set -eu
 export PATH=/opt/homebrew/bin:$PATH
 N=$1; B=$(cd "$(dirname "$0")/.." && pwd); R=$(cd "$B/../.." && pwd); PY=${PY:-$R/venv/bin/python}; LOCK=$R/ep02/.render.lock
-export BILI_TMP=${BILI_TMP:-/private/tmp/claude-501/s/727487045136/scratchpad/bili12/ep01/}; T=${BILI_TMP}build$N; mkdir -p "$T" "$B/qc" "$B/scenes"
+export BILI_TMP=${BILI_TMP:-${TMPDIR:-/tmp}/bili-ep01/}; T=${BILI_TMP}build$N; mkdir -p "$T" "$B/qc" "$B/scenes"
 b() { nice "$PY" "$B/scripts/build.py" "$@"; }
 b audio $N; b subs $N
 MINE=0; trap 'if [ $MINE = 1 ]; then rmdir "$LOCK"; fi' EXIT
