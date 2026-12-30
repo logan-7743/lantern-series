@@ -345,7 +345,7 @@ def S_scream(t, t0):                                                          # 
 def S_station(t, t0): return mv(IM['station'], (768, 480, 1.0), (880, 380, 1.42), U('station', t), sh=bob(t, 9))[0]                                                                             # 25
 def S_dive(t, t0):
     img, M = mv(IM['dive'], (700, 480, 1.06), (880, 440, 1.3), U('dive', t)); m_, c_ = speed_lines_h(t, n=26, alpha=0.32, seed=7); return over(img, c_, m_)
-def S_shut(t, t0): return view(IM['shut'], 880, 440, 1.3, sh=jolt(t, t0, 26, 0.55, 22))[0]                                                                                                     # the same camera, the doors shut, nobody
+def S_shut(t, t0): return view(IM['shut'], 845, 620, 1.15, sh=jolt(t, t0, 26, 0.55, 22))[0]   # v2: lower and wider, so his soles show through the closed doors
 
 FN = {'wide': S_wide, 'pov2': S_pov2, 'mpov': S_mpov, 'net_miss': S_net_miss, 'net_logan': S_net_logan, 'sorry': S_sorry, 'gpov': S_gpov, 'give': S_give, 'left': S_left, 'flight': S_flight, 'beam_low': S_beam_low,
       'turn': S_turn, 'bonk': S_bonk, 'on_back': S_on_back, 'bai_back': S_bai, 'tielan': S_tielan, 'sway': S_sway, 'ppov': S_ppov, 'sprawl': S_sprawl, 'oh': S_oh, 'pat': S_pat, 'finger': S_finger, 'cob': S_cob,

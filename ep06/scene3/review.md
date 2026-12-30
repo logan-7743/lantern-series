@@ -1,6 +1,12 @@
 # Ep06 scene 3 (低头): review notes
 
-`scene3.mp4` (captions) · `scene3.clean.mp4` (no captions) · `scene3.subs.json` · 67.0 s, 1920x1080, 24 fps, 39 shots, script rows 1 to 25. 33 key drawings and one mouth sheet, 160 BPM, every shot starts on a beat.
+`scene3.mp4` (captions) · `scene3.clean.mp4` (no captions) · `scene3.subs.json` · 67.0 s, 1920x1080, 24 fps, 39 shots, script rows 1 to 25. 35 drawing calls (two of them replacements in v2) and one mouth sheet, 160 BPM, every shot starts on a beat.
+
+## v2: row 25 matched to scene 4
+The previous files are `scene3.v1.mp4` and `scene3.v1.clean.mp4`; the previous drawings are in `gen/v1/`. Sound, timing and captions are unchanged.
+- station (63.0): both gondolas recoloured from red to white in code (`scripts/fix_station.py`); 老六 stays on the roof.
+- dive (65.3): was red with snowy peaks too, so it was also redrawn: white cabin, clear glass, green misty forest. Same pose and camera.
+- shut (66.4): redrawn from the new dive with `set_gondola.png` and scene 4's `mpov.png`. Doors closed; Logan's soles, jeans and jacket show on the cabin floor. The view is lower and wider so that he is in frame.
 
 ## Shots
 | Row | Start | Shot (drawing) |
@@ -35,13 +41,14 @@
 1. 67.0 s against about 84 s: the short rows are cut to one to three seconds on the beat.
 2. Row 9: Logan turns toward HIS RIGHT shoulder, not his left. On the set the ledge and the voice are on his right; this also shows the slap mark.
 3. Row 13: his near (left) hand is on the ground and the other forearm is folded across 胖哥's back. That is how the chosen drawing is; only 1,812 px of the face were changed.
-4. Row 10 has a side-on drawing of the hit (bonk), lifted to white, and row 25 has an extra one (shut, doors closed, nobody).
+4. Row 10 has a side-on drawing of the hit (bonk), lifted to white, and row 25 has an extra one (shut, doors closed, Logan on the floor inside).
 5. Row 16: 瘦哥 gets his own one-second cut while 胖哥 gives his weight.
 6. Row 12: 胖哥 in the blurred view is a crop of the row 18 drawing, so he is running, not diving at the knees.
 7. The 直播 mark is on two shots only (15.0 and 35.3), the ones that could be her picture. Not scripted.
 8. Row 25: 老六 is already sitting on the gondola, not landing. The doors are shown open, then shut.
 
 ## Weak spots
+- shut: the cabin faces us squarely, while in dive it stands side-on. The two spies, whose boots are beside him when scene 4 opens, are not in the cabin; the benches are visibly empty for 14 frames.
 - The old gate stands in the background of several places that should be further up or down (rows 5, 6, 16, 19, 21 to 24).
 - Row 24 has no lip movement (mouth drawn open; two cuts in instead). Row 25 has none either; he is tiny.
 - Row 18: 瘦哥's forehead is a little below the beam and beside it, not across it. The impact frame reuses the row 18 drawing.
@@ -62,4 +69,4 @@
 ## For scene 7
 `gen/logan_on_back.png`: Logan on his back at the foot of the twelve steps, lump and slap mark in place.
 
-34 image calls, US$2.70 of 3.20 (`gen/spend.log`).
+36 image calls, US$2.90 of 3.20 (`gen/spend.log`).

@@ -1,0 +1,14 @@
+[
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene3/gen/dive2.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene3/prompts/dive2.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "fidelity": "high",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene3/gen/v1/dive.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene3/../ref/set_gondola.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene3/../scene4/gen/mpov.png"
+  ]
+ }
+]
