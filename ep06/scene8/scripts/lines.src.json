@@ -1,5 +1,5 @@
 [
- ["02", "si", "打赏一千零三十五。|350|三张{无:wu 2}座，|150|一千零三十五。", {"rate": "-2%"}],
+ ["02", "si", "打赏一千零三十五。|350|三张|60|{无座:wu 2 zuo 4}，|150|一千零三十五。", {"rate": "-2%"}],
  ["03", "shou", "老板，|200|眼镜没拿到。|350|他有{师:shi 1}{父:fu 5}了。", {"rate": "+0%"}],
  ["04", "rex", "That fossil's still alive?|600| Call 陆野.|350| Next week is not sparring.|300| I want something broken on camera.", {"en": true, "rate": "-11%"}],
  ["08", "an", "Not tonight, Mom.|500| I found a coach.|500| He sleeps standing up.", {"en": true, "rate": "-10%"}],

@@ -3,9 +3,14 @@
 - `scene8.mp4`: captions, 1920x1080, 24 fps, 81.0 s: story 70.7 s, then black, gold words and title 10.3 s (script estimate about 53 s)
 - `scene8.clean.mp4`: same, no captions. `scene8.subs.json`: 13 cues
 - `audio/scene8.wav` (mix), `audio/scene8.sfx_dialogue.wav` (music-free stem), `audio/scene8.music.wav`
+- `scene8.v1.mp4`, `scene8.v1.clean.mp4`: the first version, before the two fixes below
 - `gen/` drawings and patches, `scripts/`, `prompts/`, `qc/fin_*.jpg` (contact sheets of the final file)
 
 I cannot hear. Every audio statement comes from transcription, pitch tracking and level meters.
+
+## Version 2: two fixes
+- Captions over white phone screens. The chat phones (52.6 to 56.7 and 63.0 to 66.4) are smaller and end above the captions. In the fare shot (39.2 to 43.5) the picture below the 预订 button falls into the dark; the button, price and countdown are untouched. The clean file has the same dark lower part in that shot.
+- 无座 at 11 s: new take of the whole line, same voice and rate, with a 60 ms pause before the word. 无 now rises (measured 210 to 232 Hz; it fell from 292 to 186 Hz before). 13 takes tried. The old one is `audio/02.v1.mp3`.
 
 ## Shots
 | time | shot |
@@ -49,8 +54,10 @@ I cannot hear. Every audio statement comes from transcription, pitch tracking an
 - No capitals in the text sent to the voice.
 - One frame per story shot from the final file viewed at about full size, plus the second gold-word page and the title; the rest on contact sheets.
 
+- Version 2 re-checks: both files decode with 0 errors; freezedetect at n=0.001 again finds only the gold-word pages and title; loudness is unchanged; the 打赏 line was transcribed and pitch-tracked again from the final file. The other four lines are the same recordings, transcribed from version 1. The three phone shots and the 无座 shot were viewed at about full size.
+
 ## Listen to
-- 11 s, 无座: 无 measured falling although second tone was forced.
+- 11 s, 无座: the new take. The rise is real but gentle, and the tiny pause before it is new.
 - 20 to 28 s, Rex through the phone filter, especially 陆野 inside the English.
 - The synthesized snore, trolley and piano.
 

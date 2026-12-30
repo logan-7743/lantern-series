@@ -199,6 +199,13 @@ def hand_view(k, ui, cx, cy, z, t):
     return img * (1 - al) + scr * al, M, UPT
 # ------------------------------------------------------------------ shots
 def bgdrift(bg, t): r, s = sway(t); return view(bg, W / 2 + 26 * math.sin(t * 1.1), H / 2, 1.07, rot=r, sh=s)[0]
+_yb = np.clip((np.arange(H) - 768) / 70.0, 0, 1); BANDK = (_yb * _yb * (3 - 2 * _yb))[:, None, None].astype(np.float32)
+def capband(img):
+    """row 6: below the button the picture falls into the dark, brightest parts most, so all four caption lines (from y 842) sit on near-black, never on white glass."""
+    return img * (1 - BANDK) + BANDK * img * 0.5 / (1 + 5 * np.clip(img, 0, 1))
+def short(ui, wpx, bottom=822, top=20):
+    """a chat phone that ends above the captions: same screen, less empty glass under it."""
+    return ui.crop((0, 0, UW, int((bottom - top) * (UW + 44) / wpx) - 44))
 def phone_shot(t, t0, ui, bgk, bgcam, w=556, cx=960, top=30, rot=-1.5, rise=True, z=0.012, still=False):
     r, s = (0.25 * math.sin(t * 1.3), (3 * math.sin(t * 1.1), 3 * math.sin(t * 1.7))) if still else sway(t); bg = blurred(bgk, bgcam, 18, 0.45); k = back_out(clamp01((t - t0) / 0.22), 1.2) if rise else 1.0
     return phone_over(bgdrift(bg, t) if still else sweep(bgdrift(bg, t), t), ui, cx + s[0] * 1.4, top + s[1] * 1.6 + (1 - k) * 500, w * (1 + z * (t - t0)), rot + r * 1.4)
@@ -255,7 +262,7 @@ def S_gymd(t, t0):
     """nothing moves; then the screen times out and the light goes off his face."""
     img = cam(IM['luye_close'], 'gymd', U('gymd', t), t, still=True)[0]; k = 0.45 * clamp01((t - DIM + 0.5) / 0.1) + 0.55 * smooth((t - DIM) / 0.12); dk = img * np.array([0.13, 0.17, 0.26], np.float32); return img * (1 - k) + dk * k
 def S_fare(t, t0):
-    u = U('fare', t); ui = ui_page(left(t), clamp01((t - BAN6) / 0.3), 0.5 + 0.5 * math.sin(t * 6)); img, M, Q = hand_view('hand', ui, 768, lerp(462, 458, u), 1.0 + 0.02 * u, t); img = pov(img, status('2'))
+    u = U('fare', t); ui = ui_page(left(t), clamp01((t - BAN6) / 0.3), 0.5 + 0.5 * math.sin(t * 6)); img, M, Q = hand_view('hand', ui, 768, lerp(462, 458, u), 1.0 + 0.02 * u, t); img = pov(capband(img), status('2'))
     if t >= TAG6 - 0.2:
         x0, y0 = Q(100, 1160); x1, y1 = Q(505, 1320); g = 60 * (1 - ease_out((t - TAG6 + 0.2) / 0.18)); img = brackets(img, x0 - g - 8, y0 - g - 8, x1 + g + 8, y1 + g + 8, 1.0, 34, th=5)
     if t >= TAG6: img = leader(img, Q(50, 1240), (532, 600)); img = card_in(img, HUD_Q, t, TAG6, (312, 595))
@@ -275,12 +282,12 @@ def typed(t):
         k = clamp01((tl - ws[i][0]) / max(0.08, ws[i][1])); s += parts[i][:int(math.ceil(len(parts[i]) * k))] if k > 0 else ''
     return s
 def S_type(t, t0):
-    ui = ui_chat(typed(t), caret=int(t * 2.4) % 2 == 0) if t < SEND else ui_chat('', sent=clamp01((t - SEND) / 0.28)); return phone_shot(t, t0, ui, 'logan_face', (768, 700, 1.3), 650, 960, 22, 1.0)
+    ui = ui_chat(typed(t), caret=int(t * 2.4) % 2 == 0) if t < SEND else ui_chat('', sent=clamp01((t - SEND) / 0.28)); return phone_shot(t, t0, short(ui, 590 * 1.05), 'logan_face', (768, 700, 1.3), 590, 960, 20, 1.0)
 def S_page(t, t0):
     roll = clamp01((t - FLIP) / 0.42) if t >= FLIP else -1.0; spin = t - ZERO - 0.18 if ZERO + 0.18 <= t < FLIP - 0.02 else -1.0; z = 0.012; k = math.exp(-((t - PAGE0) % 1.0) * 10) * (t < ZERO + 0.1)
     img = phone_shot(t, t0, ui_page(left(t), 0, 0, roll, spin), 'logan_face', (768, 700, 1.3), 700 * (1 + 0.008 * k), 640, 24, -0.8, z=z); return card_in(img, HUD_T, t, TAG8, (1480, 520))
 def S_msg9(t, t0):
-    REPTICK[0] = int(twos(t) * 6) % 3; return phone_shot(t, t0, ui_chat(None, 1.0, 2 if t >= REPLY else 1), 'logan_face', (768, 700, 1.3), 660, 960, 22, 1.0, rise=False, z=0.018)
+    REPTICK[0] = int(twos(t) * 6) % 3; return phone_shot(t, t0, short(ui_chat(None, 1.0, 2 if t >= REPLY else 1), 590 * 1.05), 'logan_face', (768, 700, 1.3), 590, 960, 20, 1.0, rise=False, z=0.012)
 def S_away(t, t0): return sweep(cam(IM['away'], 'away', U('away', t), t)[0], t)
 def S_smile(t, t0): img, M = cam(lids('shut', t, '10'), 'smile', U('smile', t), t); return town(sweep(img, t, 0.2), M, t, 'sleep')
 # ------------------------------------------------------------------ end card: ep05's layout, two pages of four columns because this episode has 60 gold words
