@@ -1,0 +1,159 @@
+[
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene5/gen/pass2.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene5/prompts/pass2.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene5/gen/pass1.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene5/gen/refs/tielan.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene5/gen/pass3.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene5/prompts/pass3.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene5/gen/pass1.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene5/gen/refs/tielan.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene5/gen/two_b.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene5/prompts/two_b.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene5/gen/two_a.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene5/gen/refs/tielan.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene5/gen/siyu.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene5/prompts/siyu.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene5/gen/refs/summit.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene5/gen/refs/siyu.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene5/gen/palms.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene5/prompts/palms.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene5/gen/refs/summit.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene5/gen/refs/logan_lump.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene5/gen/champ.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene5/prompts/champ.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene5/gen/refs/siyu.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene5/gen/refs/rail.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene5/gen/lens.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene5/prompts/lens.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene5/gen/refs/tielan.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene5/gen/refs/siyu.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene5/gen/point.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene5/prompts/point.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene5/gen/refs/rail.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene5/gen/refs/logan_lump.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene5/gen/tieup.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene5/prompts/tieup.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene5/gen/refs/tielan_f.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene5/gen/refs/tielan.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene5/gen/refs/rail.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene5/gen/threeway2.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene5/prompts/threeway2.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene5/gen/threeway.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene5/gen/refs/spies.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene5/gen/mpov.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene5/prompts/mpov.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene5/gen/refs/logan_lump.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene5/gen/refs/pang.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene5/gen/refs/rail.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene5/gen/phoneup.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene5/prompts/phoneup.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene5/gen/refs/logan_lump.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene5/gen/refs/rail.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene5/gen/grab.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene5/prompts/grab.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene5/gen/refs/temple.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene5/gen/refs/laoliu_s.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene5/gen/refs/glasses.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene5/gen/refs/logan_lump.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene5/gen/finger.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene5/prompts/finger.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene5/gen/refs/laoliu_s.png"
+  ],
+  "fidelity": "high"
+ }
+]

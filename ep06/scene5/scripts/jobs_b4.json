@@ -1,0 +1,45 @@
+[
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene5/gen/settled.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene5/prompts/settled.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene5/gen/splash.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene5/gen/pass3b.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene5/prompts/pass3b.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene5/gen/pass2b.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene5/gen/refs/tielan.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene5/gen/crops/sheet1.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene5/prompts/sheet1.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene5/gen/crops/sheet1_base.png"
+  ],
+  "mask": "/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene5/gen/crops/sheet1_mask.png",
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene5/gen/crops/sheet2.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene5/prompts/sheet2.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene5/gen/crops/sheet2_base.png"
+  ],
+  "mask": "/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene5/gen/crops/sheet2_mask.png",
+  "fidelity": "high"
+ }
+]
