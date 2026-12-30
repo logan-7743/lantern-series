@@ -90,6 +90,8 @@ This Mac has crashed under load. Take the shared lock for every full render, enc
 
 Never remove a lock you did not take.
 
+**The hold comes first.** Other jobs on this Mac with a deadline sometimes need the lock. While the file `ep02/.render.hold` exists, do not take the lock: use `until [ ! -e ep02/.render.hold ] && mkdir "$L" 2>/dev/null; do sleep 5; done`, in `render_all.sh` too. Do not create or remove that file. Drawings, voices, stills and other light work go on as usual.
+
 **Quiet.** The owner may be in a meeting: play no sound, open no window, no media file, no image viewer.
 
 **Disk.** About 10 GB is free for everything. No scene folder over 450 MB: keep one final and one clean video, delete your own old versions and raw frames, stream frames into ffmpeg. Check `df -h .` before each render; stop and report under 3 GB free.
