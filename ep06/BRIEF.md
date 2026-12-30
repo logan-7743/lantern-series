@@ -35,6 +35,8 @@ Never remove a lock you did not take. Disk is short: check `df -h .` before rend
 - The gold module anywhere but the wearer's RIGHT temple arm.
 - Extra or missing limbs, two mouths, cards over a face or hair, text drawn by the image model, warped backgrounds, crossfades between two poses.
 - A framing held past four seconds with nothing to cut to.
+- An English word in CAPITALS sent to the voice: it gets spelled out letter by letter. Capitals are for captions only; send lower case.
+- An action beat that looks frozen. Nothing sits still for more than half a second in one; elsewhere, no hold over 1.5 seconds without visible camera movement. Check with ffmpeg `freezedetect`.
 Tone is the top of TV-14: keep the swearing and the rude jokes as written. No blood.
 
 ## Deliver in `ep06/sceneN/`
