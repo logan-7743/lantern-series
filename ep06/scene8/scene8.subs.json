@@ -1,0 +1,650 @@
+{
+ "id": "ep06-scene8",
+ "kind": "theater-video",
+ "title": "玉米地来的老外 · 第6集 · 第八场 (scene 8)",
+ "duration": 81.04,
+ "targets": [
+  "打赏",
+  "教练",
+  "无座",
+  "机票",
+  "起床",
+  "马步"
+ ],
+ "cues": [
+  {
+   "i": 0,
+   "s": "刘丝雨",
+   "zh": "打赏一千零三十五。",
+   "py": "Dǎshǎng yì qiān líng sānshíwǔ.",
+   "en": "Tips: one thousand and thirty-five.",
+   "tokens": [
+    {
+     "t": "打赏",
+     "p": "dǎshǎng",
+     "e": "a tip from a viewer",
+     "target": true
+    },
+    {
+     "t": "一千",
+     "p": "yì qiān",
+     "e": "one thousand"
+    },
+    {
+     "t": "零",
+     "p": "líng",
+     "e": "and (zero)"
+    },
+    {
+     "t": "三十五",
+     "p": "sānshíwǔ",
+     "e": "thirty-five"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 8.6,
+   "end": 10.356,
+   "en_audio": false
+  },
+  {
+   "i": 1,
+   "s": "刘丝雨",
+   "zh": "三张无座，一千零三十五。",
+   "py": "Sān zhāng wúzuò, yì qiān líng sānshíwǔ.",
+   "en": "Three standing tickets: one thousand and thirty-five.",
+   "tokens": [
+    {
+     "t": "三",
+     "p": "sān",
+     "e": "three"
+    },
+    {
+     "t": "张",
+     "p": "zhāng",
+     "e": "(counting tickets)"
+    },
+    {
+     "t": "无座",
+     "p": "wúzuò",
+     "e": "no seat, standing",
+     "target": true
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "一千",
+     "p": "yì qiān",
+     "e": "one thousand"
+    },
+    {
+     "t": "零",
+     "p": "líng",
+     "e": "and (zero)"
+    },
+    {
+     "t": "三十五",
+     "p": "sānshíwǔ",
+     "e": "thirty-five"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 10.376,
+   "end": 13.223,
+   "en_audio": false
+  },
+  {
+   "i": 2,
+   "s": "瘦哥",
+   "zh": "老板，眼镜没拿到。他有师父了。",
+   "py": "Lǎobǎn, yǎnjìng méi nádào. Tā yǒu shīfu le.",
+   "en": "Boss. We didn't get the glasses. He's got a master now.",
+   "tokens": [
+    {
+     "t": "老板",
+     "p": "lǎobǎn",
+     "e": "boss"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "眼镜",
+     "p": "yǎnjìng",
+     "e": "glasses"
+    },
+    {
+     "t": "没",
+     "p": "méi",
+     "e": "did not"
+    },
+    {
+     "t": "拿到",
+     "p": "nádào",
+     "e": "to get hold of"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "他",
+     "p": "tā",
+     "e": "he"
+    },
+    {
+     "t": "有",
+     "p": "yǒu",
+     "e": "to have"
+    },
+    {
+     "t": "师父",
+     "p": "shīfu",
+     "e": "master, teacher"
+    },
+    {
+     "t": "了",
+     "p": "le",
+     "e": "(now)"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 16.926,
+   "end": 19.909,
+   "en_audio": false
+  },
+  {
+   "i": 3,
+   "s": "Rex Calloway",
+   "zh": "那个老古董还活着？",
+   "py": "Nàge lǎo gǔdǒng hái huózhe?",
+   "en": "\"That fossil's still alive?\"",
+   "tokens": [
+    {
+     "t": "那个",
+     "p": "nàge",
+     "e": "that"
+    },
+    {
+     "t": "老古董",
+     "p": "lǎo gǔdǒng",
+     "e": "old fossil, antique"
+    },
+    {
+     "t": "还",
+     "p": "hái",
+     "e": "still"
+    },
+    {
+     "t": "活着",
+     "p": "huózhe",
+     "e": "alive"
+    },
+    {
+     "t": "？"
+    }
+   ],
+   "start": 20.399,
+   "end": 22.397000000000002,
+   "en_audio": true
+  },
+  {
+   "i": 4,
+   "s": "Rex Calloway",
+   "zh": "……给陆野打电话。下个星期不是切磋。",
+   "py": "…Gěi Lù Yě dǎ diànhuà. Xià ge xīngqī bú shì qiēcuō.",
+   "en": "\"…Call Lu Ye. Next week is not sparring.\"",
+   "tokens": [
+    {
+     "t": "……"
+    },
+    {
+     "t": "给",
+     "p": "gěi",
+     "e": "to"
+    },
+    {
+     "t": "陆野",
+     "p": "Lù Yě",
+     "e": "Lu Ye"
+    },
+    {
+     "t": "打电话",
+     "p": "dǎ diànhuà",
+     "e": "to phone"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "下个星期",
+     "p": "xià ge xīngqī",
+     "e": "next week"
+    },
+    {
+     "t": "不是",
+     "p": "bú shì",
+     "e": "is not"
+    },
+    {
+     "t": "切磋",
+     "p": "qiēcuō",
+     "e": "friendly sparring"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 22.417,
+   "end": 26.638,
+   "en_audio": true
+  },
+  {
+   "i": 5,
+   "s": "Rex Calloway",
+   "zh": "我要镜头里有东西断。",
+   "py": "Wǒ yào jìngtóu lǐ yǒu dōngxi duàn.",
+   "en": "\"I want something BROKEN on camera.\"",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "要",
+     "p": "yào",
+     "e": "to want"
+    },
+    {
+     "t": "镜头里",
+     "p": "jìngtóu lǐ",
+     "e": "on camera"
+    },
+    {
+     "t": "有",
+     "p": "yǒu",
+     "e": "there is"
+    },
+    {
+     "t": "东西",
+     "p": "dōngxi",
+     "e": "something"
+    },
+    {
+     "t": "断",
+     "p": "duàn",
+     "e": "to break, to snap"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 26.658,
+   "end": 28.619,
+   "en_audio": true
+  },
+  {
+   "i": 6,
+   "s": "Rex Calloway",
+   "zh": "下周不是切磋。打断点什么。直播。",
+   "py": "Xià zhōu bú shì qiēcuō. Dǎduàn diǎn shénme. Zhíbō.",
+   "en": "(text message) \"Next week is not sparring. Break something. Live.\"",
+   "tokens": [
+    {
+     "t": "下周",
+     "p": "xià zhōu",
+     "e": "next week"
+    },
+    {
+     "t": "不是",
+     "p": "bú shì",
+     "e": "is not"
+    },
+    {
+     "t": "切磋",
+     "p": "qiēcuō",
+     "e": "friendly sparring"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "打断",
+     "p": "dǎduàn",
+     "e": "to break (by hitting)"
+    },
+    {
+     "t": "点",
+     "p": "diǎn",
+     "e": "a bit"
+    },
+    {
+     "t": "什么",
+     "p": "shénme",
+     "e": "something"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "直播",
+     "p": "zhíbō",
+     "e": "live stream"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 33.269,
+   "end": 35.049,
+   "en_audio": false
+  },
+  {
+   "i": 7,
+   "s": "Rex Calloway",
+   "zh": "合同第9条。",
+   "py": "Hétong dì jiǔ tiáo.",
+   "en": "(text message) \"Contract, clause 9.\"",
+   "tokens": [
+    {
+     "t": "合同",
+     "p": "hétong",
+     "e": "contract"
+    },
+    {
+     "t": "第9条",
+     "p": "dì jiǔ tiáo",
+     "e": "clause nine"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 35.069,
+   "end": 36.879,
+   "en_audio": false
+  },
+  {
+   "i": 8,
+   "s": "妈妈",
+   "zh": "你爸还没睡。你说一声就行，宝贝。",
+   "py": "Nǐ bà hái méi shuì. Nǐ shuō yì shēng jiù xíng, bǎobèi.",
+   "en": "(text message) \"Dad's still up. Just say the word, honey.\"",
+   "tokens": [
+    {
+     "t": "你爸",
+     "p": "nǐ bà",
+     "e": "your dad"
+    },
+    {
+     "t": "还没",
+     "p": "hái méi",
+     "e": "still not"
+    },
+    {
+     "t": "睡",
+     "p": "shuì",
+     "e": "to sleep"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "you"
+    },
+    {
+     "t": "说一声",
+     "p": "shuō yì shēng",
+     "e": "say the word"
+    },
+    {
+     "t": "就行",
+     "p": "jiù xíng",
+     "e": "is enough"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "宝贝",
+     "p": "bǎobèi",
+     "e": "honey"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 40.219,
+   "end": 43.479,
+   "en_audio": false
+  },
+  {
+   "i": 9,
+   "s": "安守仁",
+   "zh": "今晚不回。妈，",
+   "py": "Jīnwǎn bù huí. Mā,",
+   "en": "\"Not tonight, Mom.\"",
+   "tokens": [
+    {
+     "t": "今晚",
+     "p": "jīnwǎn",
+     "e": "tonight"
+    },
+    {
+     "t": "不",
+     "p": "bù",
+     "e": "not"
+    },
+    {
+     "t": "回",
+     "p": "huí",
+     "e": "to go back"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "妈",
+     "p": "mā",
+     "e": "Mom"
+    },
+    {
+     "t": "，"
+    }
+   ],
+   "start": 50.719,
+   "end": 52.525999999999996,
+   "en_audio": true
+  },
+  {
+   "i": 10,
+   "s": "安守仁",
+   "zh": "我找到教练了。他站着睡觉。",
+   "py": "Wǒ zhǎodào jiàoliàn le. Tā zhànzhe shuìjiào.",
+   "en": "\"I found a coach. He sleeps standing up.\"",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "找到",
+     "p": "zhǎodào",
+     "e": "to find"
+    },
+    {
+     "t": "教练",
+     "p": "jiàoliàn",
+     "e": "coach",
+     "target": true
+    },
+    {
+     "t": "了",
+     "p": "le",
+     "e": "(done)"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "他",
+     "p": "tā",
+     "e": "he"
+    },
+    {
+     "t": "站着",
+     "p": "zhànzhe",
+     "e": "standing"
+    },
+    {
+     "t": "睡觉",
+     "p": "shuìjiào",
+     "e": "to sleep"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 52.546,
+   "end": 56.155,
+   "en_audio": true
+  },
+  {
+   "i": 11,
+   "s": "妈妈",
+   "zh": "好的，宝贝。你爸会继续盯着机票。……教练是马吗？",
+   "py": "Hǎo de, bǎobèi. Nǐ bà huì jìxù dīngzhe jīpiào. …Jiàoliàn shì mǎ ma?",
+   "en": "(text message) \"OK honey. Dad'll keep watching fares. …Is the coach a horse?\"",
+   "tokens": [
+    {
+     "t": "好的",
+     "p": "hǎo de",
+     "e": "OK"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "宝贝",
+     "p": "bǎobèi",
+     "e": "honey"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "你爸",
+     "p": "nǐ bà",
+     "e": "your dad"
+    },
+    {
+     "t": "会",
+     "p": "huì",
+     "e": "will"
+    },
+    {
+     "t": "继续",
+     "p": "jìxù",
+     "e": "to keep on"
+    },
+    {
+     "t": "盯着",
+     "p": "dīngzhe",
+     "e": "to watch closely"
+    },
+    {
+     "t": "机票",
+     "p": "jīpiào",
+     "e": "plane ticket",
+     "target": true
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "……"
+    },
+    {
+     "t": "教练",
+     "p": "jiàoliàn",
+     "e": "coach",
+     "target": true
+    },
+    {
+     "t": "是",
+     "p": "shì",
+     "e": "to be"
+    },
+    {
+     "t": "马",
+     "p": "mǎ",
+     "e": "horse"
+    },
+    {
+     "t": "吗",
+     "p": "ma",
+     "e": "(question)"
+    },
+    {
+     "t": "？"
+    }
+   ],
+   "start": 63.469,
+   "end": 66.329,
+   "en_audio": false
+  },
+  {
+   "i": 12,
+   "s": "刘丝雨",
+   "zh": "明天早上，拍师父起床。",
+   "py": "Míngtiān zǎoshang, pāi shīfu qǐchuáng.",
+   "en": "Tomorrow morning we film the master getting out of bed.",
+   "tokens": [
+    {
+     "t": "明天",
+     "p": "míngtiān",
+     "e": "tomorrow"
+    },
+    {
+     "t": "早上",
+     "p": "zǎoshang",
+     "e": "morning"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "拍",
+     "p": "pāi",
+     "e": "to film"
+    },
+    {
+     "t": "师父",
+     "p": "shīfu",
+     "e": "master, teacher"
+    },
+    {
+     "t": "起床",
+     "p": "qǐchuáng",
+     "e": "to get out of bed",
+     "target": true
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 67.219,
+   "end": 70.199,
+   "en_audio": false
+  }
+ ]
+}

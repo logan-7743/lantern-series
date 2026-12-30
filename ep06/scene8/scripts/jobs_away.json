@@ -1,0 +1,12 @@
+[
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene8/gen/away.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene8/prompts/away.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene8/gen/logan_face.png"
+  ],
+  "fidelity": "high"
+ }
+]
