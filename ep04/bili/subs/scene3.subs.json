@@ -1,0 +1,1082 @@
+{
+ "id": "ep04-scene3-bili",
+ "kind": "theater-video",
+ "title": "玉米地来的老外 · 第4集 · 第三场 (scene 3)",
+ "duration": 88.59,
+ "targets": [
+  "九",
+  "吐",
+  "干杯",
+  "房租",
+  "挨打",
+  "相信",
+  "脱",
+  "酒"
+ ],
+ "cues": [
+  {
+   "i": 0,
+   "s": "新房东",
+   "zh": "您的房租由 ¥2,400 调整为 ¥7,200，",
+   "py": "Nín de fángzū yóu ¥2,400 tiáozhěng wéi ¥7,200,",
+   "en": "(text message) Dear tenant: your rent goes from ¥2,400 to ¥7,200.",
+   "tokens": [
+    {
+     "t": "您的",
+     "p": "nín de",
+     "e": "your (polite)"
+    },
+    {
+     "t": "房租",
+     "p": "fángzū",
+     "e": "rent",
+     "target": true
+    },
+    {
+     "t": "由",
+     "p": "yóu",
+     "e": "from"
+    },
+    {
+     "t": "¥2,400"
+    },
+    {
+     "t": "调整为",
+     "p": "tiáozhěng wéi",
+     "e": "is adjusted to"
+    },
+    {
+     "t": "¥7,200"
+    },
+    {
+     "t": "，"
+    }
+   ],
+   "start": 9.15,
+   "end": 11.0,
+   "en_audio": false
+  },
+  {
+   "i": 1,
+   "s": "新房东",
+   "zh": "三天内付清，逾期换锁。祝您生活愉快。",
+   "py": "Sān tiān nèi fù qīng, yúqī huàn suǒ. Zhù nín shēnghuó yúkuài.",
+   "en": "Pay within three days, or the locks get changed. Have a wonderful day.",
+   "tokens": [
+    {
+     "t": "三天内",
+     "p": "sān tiān nèi",
+     "e": "within three days"
+    },
+    {
+     "t": "付清",
+     "p": "fù qīng",
+     "e": "pay in full"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "逾期",
+     "p": "yúqī",
+     "e": "past the deadline"
+    },
+    {
+     "t": "换锁",
+     "p": "huàn suǒ",
+     "e": "change the locks"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "祝",
+     "p": "zhù",
+     "e": "wishing"
+    },
+    {
+     "t": "您",
+     "p": "nín",
+     "e": "you (polite)"
+    },
+    {
+     "t": "生活",
+     "p": "shēnghuó",
+     "e": "life"
+    },
+    {
+     "t": "愉快",
+     "p": "yúkuài",
+     "e": "happy"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 11.02,
+   "end": 12.55,
+   "en_audio": false
+  },
+  {
+   "i": 2,
+   "s": "新房东",
+   "zh": "附言：没人把帽子还回去。",
+   "py": "Fùyán: méi rén bǎ màozi huán huíqù.",
+   "en": "\"P.S. Nobody gives the hat back. — R\"",
+   "tokens": [
+    {
+     "t": "附言",
+     "p": "fùyán",
+     "e": "P.S."
+    },
+    {
+     "t": "："
+    },
+    {
+     "t": "没人",
+     "p": "méi rén",
+     "e": "nobody"
+    },
+    {
+     "t": "把",
+     "p": "bǎ",
+     "e": "(takes)"
+    },
+    {
+     "t": "帽子",
+     "p": "màozi",
+     "e": "hat"
+    },
+    {
+     "t": "还回去",
+     "p": "huán huíqù",
+     "e": "give back"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 12.95,
+   "end": 15.3,
+   "en_audio": false
+  },
+  {
+   "i": 3,
+   "s": "安守仁",
+   "zh": "他把我的房租涨了三倍。就为了一顶帽子。",
+   "py": "Tā bǎ wǒ de fángzū zhǎng le sān bèi. Jiù wèile yì dǐng màozi.",
+   "en": "\"He tripled my rent. Over a HAT.\"",
+   "tokens": [
+    {
+     "t": "他",
+     "p": "tā",
+     "e": "he"
+    },
+    {
+     "t": "把",
+     "p": "bǎ",
+     "e": "(took)"
+    },
+    {
+     "t": "我的",
+     "p": "wǒ de",
+     "e": "my"
+    },
+    {
+     "t": "房租",
+     "p": "fángzū",
+     "e": "rent",
+     "target": true
+    },
+    {
+     "t": "涨了",
+     "p": "zhǎng le",
+     "e": "raised"
+    },
+    {
+     "t": "三倍",
+     "p": "sān bèi",
+     "e": "threefold"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "就",
+     "p": "jiù",
+     "e": "just"
+    },
+    {
+     "t": "为了",
+     "p": "wèile",
+     "e": "for"
+    },
+    {
+     "t": "一顶",
+     "p": "yì dǐng",
+     "e": "one (measure word for hats)"
+    },
+    {
+     "t": "帽子",
+     "p": "màozi",
+     "e": "hat"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 15.85,
+   "end": 18.603,
+   "en_audio": true
+  },
+  {
+   "i": 4,
+   "s": "刘丝雨",
+   "zh": "十六天，变成九天。",
+   "py": "Shíliù tiān, biànchéng jiǔ tiān.",
+   "en": "Sixteen days just became nine.",
+   "tokens": [
+    {
+     "t": "十六",
+     "p": "shíliù",
+     "e": "sixteen"
+    },
+    {
+     "t": "天",
+     "p": "tiān",
+     "e": "days"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "变成",
+     "p": "biànchéng",
+     "e": "become"
+    },
+    {
+     "t": "九",
+     "p": "jiǔ",
+     "e": "nine",
+     "target": true
+    },
+    {
+     "t": "天",
+     "p": "tiān",
+     "e": "days"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 19.867,
+   "end": 22.446,
+   "en_audio": false
+  },
+  {
+   "i": 5,
+   "s": "刘丝雨",
+   "zh": "老板！酒！",
+   "py": "Lǎobǎn! Jiǔ!",
+   "en": "Boss! Booze!",
+   "tokens": [
+    {
+     "t": "老板",
+     "p": "lǎobǎn",
+     "e": "boss"
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "酒",
+     "p": "jiǔ",
+     "e": "alcohol",
+     "target": true
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 23.269,
+   "end": 24.953,
+   "en_audio": false
+  },
+  {
+   "i": 6,
+   "s": "安守仁",
+   "zh": "对，九天。",
+   "py": "Duì, jiǔ tiān.",
+   "en": "Right, nine days.",
+   "tokens": [
+    {
+     "t": "对",
+     "p": "duì",
+     "e": "right"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "九",
+     "p": "jiǔ",
+     "e": "nine",
+     "target": true
+    },
+    {
+     "t": "天",
+     "p": "tiān",
+     "e": "days"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 25.549,
+   "end": 27.134,
+   "en_audio": false
+  },
+  {
+   "i": 7,
+   "s": "安守仁",
+   "zh": "……他怎么知道？",
+   "py": "…Tā zěnme zhīdào?",
+   "en": "…How does HE know?",
+   "tokens": [
+    {
+     "t": "……"
+    },
+    {
+     "t": "他",
+     "p": "tā",
+     "e": "he"
+    },
+    {
+     "t": "怎么",
+     "p": "zěnme",
+     "e": "how"
+    },
+    {
+     "t": "知道",
+     "p": "zhīdào",
+     "e": "know"
+    },
+    {
+     "t": "？"
+    }
+   ],
+   "start": 27.234,
+   "end": 29.007,
+   "en_audio": false
+  },
+  {
+   "i": 8,
+   "s": "刘丝雨",
+   "zh": "酒。喝的酒。",
+   "py": "Jiǔ. Hē de jiǔ.",
+   "en": "Booze. The kind you drink.",
+   "tokens": [
+    {
+     "t": "酒",
+     "p": "jiǔ",
+     "e": "alcohol",
+     "target": true
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "喝的",
+     "p": "hē de",
+     "e": "for drinking"
+    },
+    {
+     "t": "酒",
+     "p": "jiǔ",
+     "e": "alcohol",
+     "target": true
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 29.539,
+   "end": 31.475,
+   "en_audio": false
+  },
+  {
+   "i": 9,
+   "s": "刘丝雨",
+   "zh": "这次不是你的错，音一样。",
+   "py": "Zhè cì bú shì nǐ de cuò, yīn yíyàng.",
+   "en": "Not your fault for once: same sound.",
+   "tokens": [
+    {
+     "t": "这次",
+     "p": "zhè cì",
+     "e": "this time"
+    },
+    {
+     "t": "不是",
+     "p": "bú shì",
+     "e": "is not"
+    },
+    {
+     "t": "你的",
+     "p": "nǐ de",
+     "e": "your"
+    },
+    {
+     "t": "错",
+     "p": "cuò",
+     "e": "fault"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "音",
+     "p": "yīn",
+     "e": "sound"
+    },
+    {
+     "t": "一样",
+     "p": "yíyàng",
+     "e": "the same"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 31.575,
+   "end": 34.198,
+   "en_audio": false
+  },
+  {
+   "i": 10,
+   "s": "安守仁",
+   "zh": "医生说……不能喝酒？",
+   "py": "Yīshēng shuō… bù néng hē jiǔ?",
+   "en": "Did the doctor say… no drinking?",
+   "tokens": [
+    {
+     "t": "医生",
+     "p": "yīshēng",
+     "e": "doctor"
+    },
+    {
+     "t": "说",
+     "p": "shuō",
+     "e": "said"
+    },
+    {
+     "t": "……"
+    },
+    {
+     "t": "不能",
+     "p": "bù néng",
+     "e": "must not"
+    },
+    {
+     "t": "喝",
+     "p": "hē",
+     "e": "drink"
+    },
+    {
+     "t": "酒",
+     "p": "jiǔ",
+     "e": "alcohol",
+     "target": true
+    },
+    {
+     "t": "？"
+    }
+   ],
+   "start": 35.265,
+   "end": 37.903,
+   "en_audio": false
+  },
+  {
+   "i": 11,
+   "s": "刘丝雨",
+   "zh": "她说了。你说“听懂了”。",
+   "py": "Tā shuō le. Nǐ shuō \"tīng dǒng le\".",
+   "en": "She did. You said \"totally got it\".",
+   "tokens": [
+    {
+     "t": "她",
+     "p": "tā",
+     "e": "she"
+    },
+    {
+     "t": "说了",
+     "p": "shuō le",
+     "e": "said so"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "you"
+    },
+    {
+     "t": "说",
+     "p": "shuō",
+     "e": "said"
+    },
+    {
+     "t": "“"
+    },
+    {
+     "t": "听懂了",
+     "p": "tīng dǒng le",
+     "e": "understood"
+    },
+    {
+     "t": "”"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 38.405,
+   "end": 41.159,
+   "en_audio": false
+  },
+  {
+   "i": 12,
+   "s": "刘丝雨",
+   "zh": "干杯。",
+   "py": "Gānbēi.",
+   "en": "Cheers.",
+   "tokens": [
+    {
+     "t": "干杯",
+     "p": "gānbēi",
+     "e": "cheers (\"dry the cup\")",
+     "target": true
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 41.933,
+   "end": 43.296,
+   "en_audio": false
+  },
+  {
+   "i": 13,
+   "s": "安守仁",
+   "zh": "十家拳馆。没人要我们。",
+   "py": "Shí jiā quánguǎn. Méi rén yào wǒmen.",
+   "en": "Ten gyms. Nobody wants us.",
+   "tokens": [
+    {
+     "t": "十",
+     "p": "shí",
+     "e": "ten"
+    },
+    {
+     "t": "家",
+     "p": "jiā",
+     "e": "(measure word for businesses)"
+    },
+    {
+     "t": "拳馆",
+     "p": "quánguǎn",
+     "e": "fight gym"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "没人",
+     "p": "méi rén",
+     "e": "nobody"
+    },
+    {
+     "t": "要",
+     "p": "yào",
+     "e": "wants"
+    },
+    {
+     "t": "我们",
+     "p": "wǒmen",
+     "e": "us"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 46.828,
+   "end": 50.084,
+   "en_audio": false
+  },
+  {
+   "i": 14,
+   "s": "刘丝雨",
+   "zh": "我也掉了两千个粉丝。",
+   "py": "Wǒ yě diào le liǎng qiān ge fěnsī.",
+   "en": "I lost two thousand followers, too.",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "也",
+     "p": "yě",
+     "e": "too"
+    },
+    {
+     "t": "掉了",
+     "p": "diào le",
+     "e": "lost, dropped"
+    },
+    {
+     "t": "两千",
+     "p": "liǎng qiān",
+     "e": "two thousand"
+    },
+    {
+     "t": "个",
+     "p": "ge",
+     "e": "(measure word)"
+    },
+    {
+     "t": "粉丝",
+     "p": "fěnsī",
+     "e": "followers, fans"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 50.668,
+   "end": 52.554,
+   "en_audio": false
+  },
+  {
+   "i": 15,
+   "s": "刘丝雨",
+   "zh": "因为我没发你挨打的视频。",
+   "py": "Yīnwèi wǒ méi fā nǐ ái dǎ de shìpín.",
+   "en": "Because I never posted the video of you getting beaten up.",
+   "tokens": [
+    {
+     "t": "因为",
+     "p": "yīnwèi",
+     "e": "because"
+    },
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "没",
+     "p": "méi",
+     "e": "did not"
+    },
+    {
+     "t": "发",
+     "p": "fā",
+     "e": "post"
+    },
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "you"
+    },
+    {
+     "t": "挨打",
+     "p": "ái dǎ",
+     "e": "get beaten up",
+     "target": true
+    },
+    {
+     "t": "的",
+     "p": "de",
+     "e": "(of)"
+    },
+    {
+     "t": "视频",
+     "p": "shìpín",
+     "e": "video"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 52.654,
+   "end": 55.475,
+   "en_audio": false
+  },
+  {
+   "i": 16,
+   "s": "安守仁",
+   "zh": "那你发吧。",
+   "py": "Nà nǐ fā ba.",
+   "en": "Then post it.",
+   "tokens": [
+    {
+     "t": "那",
+     "p": "nà",
+     "e": "then"
+    },
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "you"
+    },
+    {
+     "t": "发",
+     "p": "fā",
+     "e": "post"
+    },
+    {
+     "t": "吧",
+     "p": "ba",
+     "e": "(go on)"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 56.526,
+   "end": 57.903,
+   "en_audio": false
+  },
+  {
+   "i": 17,
+   "s": "刘丝雨",
+   "zh": "我只拍到你挨打。没拍到你赢。",
+   "py": "Wǒ zhǐ pāi dào nǐ ái dǎ. Méi pāi dào nǐ yíng.",
+   "en": "I only got you losing. I didn't get you winning.",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "只",
+     "p": "zhǐ",
+     "e": "only"
+    },
+    {
+     "t": "拍到",
+     "p": "pāi dào",
+     "e": "caught on camera"
+    },
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "you"
+    },
+    {
+     "t": "挨打",
+     "p": "ái dǎ",
+     "e": "get beaten up",
+     "target": true
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "没",
+     "p": "méi",
+     "e": "did not"
+    },
+    {
+     "t": "拍到",
+     "p": "pāi dào",
+     "e": "catch on camera"
+    },
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "you"
+    },
+    {
+     "t": "赢",
+     "p": "yíng",
+     "e": "win"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 58.696,
+   "end": 61.903,
+   "en_audio": false
+  },
+  {
+   "i": 18,
+   "s": "刘丝雨",
+   "zh": "我相信你赢了。",
+   "py": "Wǒ xiāngxìn nǐ yíng le.",
+   "en": "I believe you won.",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "相信",
+     "p": "xiāngxìn",
+     "e": "believe",
+     "target": true
+    },
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "you"
+    },
+    {
+     "t": "赢了",
+     "p": "yíng le",
+     "e": "won"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 62.527,
+   "end": 63.857,
+   "en_audio": false
+  },
+  {
+   "i": 19,
+   "s": "刘丝雨",
+   "zh": "可是“相信”没有播放量。",
+   "py": "Kěshì \"xiāngxìn\" méiyǒu bōfàngliàng.",
+   "en": "But \"believe\" doesn't get views.",
+   "tokens": [
+    {
+     "t": "可是",
+     "p": "kěshì",
+     "e": "but"
+    },
+    {
+     "t": "“"
+    },
+    {
+     "t": "相信",
+     "p": "xiāngxìn",
+     "e": "believe",
+     "target": true
+    },
+    {
+     "t": "”"
+    },
+    {
+     "t": "没有",
+     "p": "méiyǒu",
+     "e": "has no"
+    },
+    {
+     "t": "播放量",
+     "p": "bōfàngliàng",
+     "e": "view count"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 63.957,
+   "end": 66.419,
+   "en_audio": false
+  },
+  {
+   "i": 20,
+   "s": "安守仁",
+   "zh": "丝雨……我想脱……",
+   "py": "Sīyǔ… wǒ xiǎng tuō…",
+   "en": "Siyu… I want to take off my…",
+   "tokens": [
+    {
+     "t": "丝雨",
+     "p": "Sīyǔ",
+     "e": "Siyu"
+    },
+    {
+     "t": "……"
+    },
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "想",
+     "p": "xiǎng",
+     "e": "want to"
+    },
+    {
+     "t": "脱",
+     "p": "tuō",
+     "e": "take off (clothes)",
+     "target": true
+    },
+    {
+     "t": "……"
+    }
+   ],
+   "start": 67.827,
+   "end": 70.266,
+   "en_audio": false
+  },
+  {
+   "i": 21,
+   "s": "刘丝雨",
+   "zh": "……在这儿？！",
+   "py": "…Zài zhèr?!",
+   "en": "…HERE?!",
+   "tokens": [
+    {
+     "t": "……"
+    },
+    {
+     "t": "在",
+     "p": "zài",
+     "e": "at"
+    },
+    {
+     "t": "这儿",
+     "p": "zhèr",
+     "e": "here"
+    },
+    {
+     "t": "？！"
+    }
+   ],
+   "start": 70.767,
+   "end": 71.937,
+   "en_audio": false
+  },
+  {
+   "i": 22,
+   "s": "面馆老板",
+   "zh": "是“吐”。四声。",
+   "py": "Shì \"tù\". Sì shēng.",
+   "en": "It's \"tù\". Fourth tone.",
+   "tokens": [
+    {
+     "t": "是",
+     "p": "shì",
+     "e": "it is"
+    },
+    {
+     "t": "“"
+    },
+    {
+     "t": "吐",
+     "p": "tù",
+     "e": "to throw up",
+     "target": true
+    },
+    {
+     "t": "”"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "四声",
+     "p": "sì shēng",
+     "e": "fourth tone"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 74.105,
+   "end": 76.291,
+   "en_audio": false
+  },
+  {
+   "i": 23,
+   "s": "安守仁",
+   "zh": "……也许我该回家了。",
+   "py": "…Yěxǔ wǒ gāi huí jiā le.",
+   "en": "\"…Maybe I should just go home.\"",
+   "tokens": [
+    {
+     "t": "……"
+    },
+    {
+     "t": "也许",
+     "p": "yěxǔ",
+     "e": "maybe"
+    },
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "该",
+     "p": "gāi",
+     "e": "should"
+    },
+    {
+     "t": "回家",
+     "p": "huí jiā",
+     "e": "go home"
+    },
+    {
+     "t": "了",
+     "p": "le",
+     "e": "(now)"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 82.025,
+   "end": 84.148,
+   "en_audio": true
+  },
+  {
+   "i": 24,
+   "s": "刘丝雨",
+   "zh": "回家？……哪个家？",
+   "py": "Huí jiā? …Nǎge jiā?",
+   "en": "Home? …Which home?",
+   "tokens": [
+    {
+     "t": "回家",
+     "p": "huí jiā",
+     "e": "go home"
+    },
+    {
+     "t": "？"
+    },
+    {
+     "t": "……"
+    },
+    {
+     "t": "哪个",
+     "p": "nǎge",
+     "e": "which"
+    },
+    {
+     "t": "家",
+     "p": "jiā",
+     "e": "home"
+    },
+    {
+     "t": "？"
+    }
+   ],
+   "start": 85.035,
+   "end": 87.869,
+   "en_audio": false
+  }
+ ]
+}
