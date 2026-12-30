@@ -442,7 +442,7 @@ nh = int((dur('04') + 0.3) * SR); add(bp(noise(nh), 500, 3000) * 0.0022, L['04']
 def gate_(a, b, f=0.03): return ramp_(a - f, a + f, tt) * (1 - ramp_(b - f, b + f, tt))
 gym = gate_(GYM0, FARE0); comp = gate_(SPY0, GYM0); on = 1 - ramp_(BLACK0 - 0.05, BLACK0 + 0.5, tt)
 room = onepole(noise(N), 95) * 0.034 + bp(noise(N), 180, 900) * 0.0028 + np.sin(2 * np.pi * 43 * tt) * 0.0013 * (1 + 0.3 * np.sin(2 * np.pi * 0.37 * tt))
-add((1.7 * room * (1 + 0.12 * np.sin(2 * np.pi * 0.21 * tt)) * (1 - gym) * (1 - 0.45 * comp) * on).astype(np.float32), 0, 1, 0)
+add((0.95 * room * (1 + 0.12 * np.sin(2 * np.pi * 0.21 * tt)) * (1 - gym) * (1 - 0.45 * comp) * on).astype(np.float32), 0, 1, 0)
 add((onepole(noise(N), 160) * 0.0045 * gym).astype(np.float32), 0, 1, 0)                                 # an empty hall
 tc = 0.2
 while tc < BLACK0:                                                                                       # the picture sways on the same joints
@@ -486,6 +486,7 @@ fx = np.stack([FL, FR], 1)
 f_rms = rms_win(fx.mean(1)).max()
 lim = v_rms * 10 ** (6 / 20)
 if f_rms > lim: fx *= lim / f_rms
+fw_ = rms_win(fx.mean(1), 0.12); fw_ = np.pad(fw_, (int(0.06 * SR), len(fx) - len(fw_) - int(0.06 * SR)), 'edge'); lg_ = np.minimum(1, v_rms * 10 ** (1 / 20) / fw_); k_ = int(0.03 * SR); lg_ = np.convolve(lg_, np.ones(k_) / k_, 'same'); fx *= lg_[:, None]      # background note, Dec 30: no single effect louder than the voices
 ceil = v_peak * 10 ** (6 / 20)
 fx = np.tanh(fx / ceil) * ceil
 NT = int(T_END * SR)

@@ -413,8 +413,9 @@ def gate(lo, a, b, x=tt, r=0.06): return 1 - (1 - lo) * ramp_(a - r, a, x) * (1 
 hole = gate(0.10, BLUR0, LSLAP0 - 0.03)                                       # BEAT 4: his view, bare.  Only the river, very low; no Lantern, no monkeys, no people
 river = (onepole(noise(N), 420) * 0.022 + bp(noise(N), 500, 2600) * 0.0028) * (1 + 0.15 * np.sin(2 * np.pi * 0.11 * tt))
 wind = bp(noise(N), 180, 700) * 0.010 * (0.6 + 0.4 * np.sin(2 * np.pi * 0.07 * tt + 1))
+river *= 0.56; wind *= 0.56                    # 5 dB down: background note, Dec 30
 add((river * hole).astype(np.float32), 0, 1.8, -0.15); add((wind * hole).astype(np.float32), 0, 1.8, 0.2)
-wl, wr = walla(0.0, T_END + 1, 0.007)
+wl, wr = walla(0.0, T_END + 1, 0.004)
 hush = hole[:len(wl)] * gate(0.15, SLAP0, TUMB0, tt[:len(wl)]) * gate(0.0, TOW1, SI21, tt[:len(wl)]) * gate(0.2, SHOUT0, WRONG0, tt[:len(wl)])
 m_ = min(len(wl), N); FL[:m_] += (wl * hush)[:m_]; FR[:m_] += (wr * hush)[:m_]
 br = np.random.default_rng(6); quiet = [(SLAP0 - 0.1, SLAP0 + 1.4), (HAND1, LSLAP0), (BLANK0 + 0.3, THUMB0)]
@@ -487,6 +488,7 @@ fx = np.stack([FL, FR], 1)
 f_rms = rms_win(fx.mean(1)).max()
 lim = v_rms * 10 ** (6 / 20)
 if f_rms > lim: fx *= lim / f_rms
+fw_ = rms_win(fx.mean(1), 0.12); fw_ = np.pad(fw_, (int(0.06 * SR), len(fx) - len(fw_) - int(0.06 * SR)), 'edge'); lg_ = np.minimum(1, v_rms * 10 ** (1 / 20) / fw_); k_ = int(0.03 * SR); lg_ = np.convolve(lg_, np.ones(k_) / k_, 'same'); fx *= lg_[:, None]      # background note, Dec 30: no single effect louder than the voices
 ceil = v_peak * 10 ** (6 / 20)
 fx = np.tanh(fx / ceil) * ceil
 NT = int(T_END * SR)
@@ -533,6 +535,7 @@ for _ in range(2):
 for kname, (a, b) in zip(L, LINES):
     ka, kb = max(0, int(a * SR)), min(NT, int(b * SR)); rep.append((kname, round(lvl(dry[ka:kb]) - lvl(music[ka:kb]), 1) if b > MUS0 else 99.0))
 music *= np.clip((NT - np.arange(NT)) / (0.002 * SR), 0, 1)[:, None].astype(np.float32)      # 2 ms only: a click guard, not a fade
+music *= 10 ** (-8 / 20)                    # background note, Dec 30.  Scenes 2 and 3 share the chase cue: keep this the same in both
 mix = dry + music
 
 # ---------------------------------------------------------------- normalise to -16 LUFS (same linear gain applied to the stems)

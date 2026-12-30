@@ -467,7 +467,7 @@ VG = {'05': 3.0, '08': 9.0, '16': 9.5, '17': 7.5}                               
 for lid in L: vadd(load(AU + lid + '.wav'), L[lid], 10 ** (VG.get(lid, 0) / 20))
 # ---------------------------------------------------------------- ambience: cedar forest, wind, a far stream; it stops for nobody
 wind = bp(noise(N), 180, 800) * 0.011 * (0.6 + 0.4 * np.sin(2 * np.pi * 0.09 * tt + 1)); leaf = hp(onepole(noise(N), 7000), 2500) * 0.0022 * (0.6 + 0.4 * np.sin(2 * np.pi * 0.17 * tt))
-add((wind + leaf).astype(np.float32), 0, 1.6, 0.1)
+add(0.56 * (wind + leaf).astype(np.float32), 0, 1.6, 0.1)
 br = np.random.default_rng(6); tb = 0.9
 while tb < STAT0:                                                             # the troop, up in the trees
     if not (BONK - 0.1 < tb < BACK0 + 0.6 or BEAM0 - 0.4 < tb < TURN0 or RUN17 - 0.4 < tb < DUCK0): (chatter(tb, int(br.integers(3, 7)), 0.020 + 0.012 * br.uniform(), br.uniform(-0.9, 0.9), br.uniform(500, 760)) if br.uniform() < 0.6 else screech(tb, br.uniform(0.25, 0.5), 0.020, br.uniform(-0.9, 0.9), br.uniform(1000, 1500)))
@@ -527,6 +527,7 @@ fx *= (10 ** (-5 * fd_ / 20))[:, None]
 f_rms = rms_win(fx.mean(1)).max()
 lim = v_rms * 10 ** (6 / 20)
 if f_rms > lim: fx *= lim / f_rms
+fw_ = rms_win(fx.mean(1), 0.12); fw_ = np.pad(fw_, (int(0.06 * SR), len(fx) - len(fw_) - int(0.06 * SR)), 'edge'); lg_ = np.minimum(1, v_rms * 10 ** (1 / 20) / fw_); k_ = int(0.03 * SR); lg_ = np.convolve(lg_, np.ones(k_) / k_, 'same'); fx *= lg_[:, None]      # background note, Dec 30: no single effect louder than the voices
 ceil = v_peak * 10 ** (6 / 20)
 fx = np.tanh(fx / ceil) * ceil
 NT = int(T_END * SR)
@@ -577,6 +578,7 @@ for _ in range(2):
 for kname, (a, b) in zip(L, LINES):
     ka, kb = max(0, int(a * SR)), min(NT, int(b * SR)); rep.append((kname, round(lvl(dry[ka:kb]) - lvl(music[ka:kb]), 1)))
 music *= np.clip((NT - np.arange(NT)) / (0.002 * SR), 0, 1)[:, None].astype(np.float32)      # 2 ms only: a click guard, not a fade
+music *= 10 ** (-8 / 20)                    # background note, Dec 30.  Scenes 2 and 3 share the chase cue: keep this the same in both
 mix = dry + music
 
 # ---------------------------------------------------------------- normalise to -16 LUFS (same linear gain applied to the stems)

@@ -390,6 +390,7 @@ def sad_ping(t0, g=0.05, pan=-0.3):
 # ================================================================ ep06 scene 4: new SFX
 def cwind(t0, t1, g=0.05, seed=2, fc=(250, 1400)):
     """wind: slowly swelling band noise with a whistling edge, decorrelated left / right."""
+    g *= 0.28                                  # 11 dB down: Logan, Dec 30, "the background noise of the wind is super loud"
     n = int((t1 - t0) * SR); t = np.arange(n) / SR; r = np.random.default_rng(seed)
     out = []
     for c in (0, 1):
@@ -463,6 +464,7 @@ fx = np.stack([FL, FR], 1)
 f_rms = rms_win(fx.mean(1)).max()
 lim = v_rms * 10 ** (6 / 20)
 if f_rms > lim: fx *= lim / f_rms
+fw_ = rms_win(fx.mean(1), 0.12); fw_ = np.pad(fw_, (int(0.06 * SR), len(fx) - len(fw_) - int(0.06 * SR)), 'edge'); lg_ = np.minimum(1, v_rms * 10 ** (1 / 20) / fw_); k_ = int(0.03 * SR); lg_ = np.convolve(lg_, np.ones(k_) / k_, 'same'); fx *= lg_[:, None]      # background note, Dec 30: no single effect louder than the voices
 ceil = v_peak * 10 ** (6 / 20)
 fx = np.tanh(fx / ceil) * ceil
 NT = int(T_END * SR)

@@ -92,6 +92,7 @@ Contents: Motion · Compositing · Pose and body · Mouth patches · Faces and i
 - **Mixed-language lines:** make sure a foreign name is pronounced in its own language; phoneme tags can fail when two languages share one voice element.
 - **A character's shout in another language** may need a different voice that still matches in pitch; test it.
 - **Trim the silence voices add after sentence punctuation.**
+- **Background sits far under the voices.** An owner's note on a finished episode: "the wind and stuff is super loud". The mix had passed its loudness target, because overall loudness says nothing about balance. Steady wind, rain or river is the worst, since it never stops; keep it about 30 dB under the voices and let a gust be brief. Chase music between lines should be about 11 dB or more under the voices, and no single effect louder than them. Do not raise the wind to fill a silence. Run `scripts/check_background.py` on every episode. It catches loud gaps, but it did not flag the summit wind in that same episode, so also look at the floor it prints for any outdoor scene and lower it when unsure.
 - **Sound from an outside generator:** read its licence for the plan in use before anything is published; a free tier is often for listening only. Test by swapping the effects into a copy of the mix with dialogue, music and loudness unchanged, so the owner compares one thing.
 
 ## Story

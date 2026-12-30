@@ -479,6 +479,7 @@ fx = np.stack([FL, FR], 1)
 f_rms = rms_win(fx.mean(1)).max()
 lim = v_rms * 10 ** (6 / 20)
 if f_rms > lim: fx *= lim / f_rms
+fw_ = rms_win(fx.mean(1), 0.12); fw_ = np.pad(fw_, (int(0.06 * SR), len(fx) - len(fw_) - int(0.06 * SR)), 'edge'); lg_ = np.minimum(1, v_rms * 10 ** (1 / 20) / fw_); k_ = int(0.03 * SR); lg_ = np.convolve(lg_, np.ones(k_) / k_, 'same'); fx *= lg_[:, None]      # background note, Dec 30: no single effect louder than the voices
 ceil = v_peak * 10 ** (6 / 20)
 fx = np.tanh(fx / ceil) * ceil
 NT = int(T_END * SR)

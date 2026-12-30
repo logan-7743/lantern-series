@@ -6,7 +6,7 @@ A milder version of episode 4, 477.25 s (the full cut is 489.26 s). The full cut
 
 | time | scene | full cut | this cut |
 |---|---|---|---|
-| 0:00 to 1:19 | 1 | blood under Logan's nose and on his lip, dark red slap marks | faint brown trace under the nose until the tape goes on, nothing on the lip, slap marks at half strength |
+| 0:00 to 1:19 | 1 | blood under Logan's nose and on his lip, dark red slap marks | faint brown trace under the nose until the tape goes on, only a small red nick on the lip, slap marks at half strength |
 | 0:23 | 1 | doctor: 你有病。 and its card | 你没事吧？ "Are you all right?", card 没事 (new voice line) |
 | 2:15 | 2 | 滚 = "Get out", card "get lost!" (rude) | same voice; caption "Go away", card "go away!" |
 | 2:33 | 2 | 您的拳馆会着火, card and call script 着火 | 您的拳馆会有麻烦, card and script 麻烦 = trouble (new voice line) |
@@ -34,6 +34,11 @@ Everything that changes is in `scripts/soft_config.py`. Each changed scene is re
 - `qc/`: contact sheets of the finished cut, `changes.jpg`
 - `spend.md`: shared cost log for the soft cuts of episodes 4, 5 and 6
 
-## Opening idea (not built)
+## Opening (v2)
 
-Logan backed against the wall, close on his face, shouting 丝雨！她要打我的屁股！ (0:31). It is the most surprising line, and the picture explains nothing.
+`ep04-bili.v2.mp4` puts a 2.4-second opening in front of this cut: Logan backed against the wall, close on his face, shouting 丝雨！她要打我的屁股！, with one large caption. The first frame of the plain cut is a fade from black, which gives a viewer nothing. Settings are in `opening.json`; all later times move by 2.417 s, and the captions have their own `.v2` files.
+
+```
+venv/bin/python skills/anime-scene/scripts/add_opening.py ep04/bili/opening.json --still sheet.jpg   # look first
+venv/bin/python skills/anime-scene/scripts/add_opening.py ep04/bili/opening.json
+```

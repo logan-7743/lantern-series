@@ -390,6 +390,7 @@ def sad_ping(t0, g=0.05, pan=-0.3):
 # ================================================================ ep06 scene 5: new SFX
 def cwind(t0, t1, g=0.05, seed=2, fc=(250, 1400)):
     """wind: slowly swelling band noise with a whistling edge, decorrelated left / right."""
+    g *= 0.28                                  # 11 dB down: Logan, Dec 30, "the background noise of the wind is super loud"
     n = int((t1 - t0) * SR); t = np.arange(n) / SR; r = np.random.default_rng(seed)
     out = []
     for c in (0, 1):
@@ -517,7 +518,7 @@ def rms_win(x, w=0.4):
 v_peak = np.abs(voice).max(); vr = rms_win(voice); v_rms = np.percentile(vr[vr > 1e-3], 95)
 fx = np.stack([FL, FR], 1)
 f_rms = rms_win(fx.mean(1)).max()
-lim = v_rms * 10 ** (6 / 20)
+lim = v_rms * 10 ** (1 / 20)      # was +6 dB: background note, Dec 30
 print('fx over limit by dB', round(20 * math.log10(f_rms / lim), 1))
 fw_ = rms_win(fx.mean(1), 0.12); fw_ = np.pad(fw_, (int(0.06 * SR), len(fx) - len(fw_) - int(0.06 * SR)), 'edge'); lg_ = np.minimum(1, lim / fw_); k_ = int(0.03 * SR); lg_ = np.convolve(lg_, np.ones(k_) / k_, 'same'); fx *= lg_[:, None]      # only the loud moment (the burst) is held down, not the whole scene
 ceil = v_peak * 10 ** (6 / 20)
@@ -569,6 +570,7 @@ for _ in range(2):
 for kname, (a, b) in zip(L, LINES):
     ka, kb = max(0, int(a * SR)), min(NT, int(b * SR)); rep.append((kname, round(lvl(dry[ka:kb]) - lvl(music[ka:kb]), 1)))
 music *= np.clip((NT - np.arange(NT)) / (0.03 * SR), 0, 1)[:, None].astype(np.float32)
+music *= 10 ** (-5 / 20)                    # background note, Dec 30.  Scenes 2 and 3 share the chase cue: keep this the same in both
 mix = dry + music
 
 # ---------------------------------------------------------------- normalise to -16 LUFS (same linear gain applied to the stems)
