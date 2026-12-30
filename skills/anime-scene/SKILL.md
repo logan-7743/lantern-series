@@ -50,6 +50,8 @@ The background moves only when the camera moves. That single rule prevents most 
 
 Not allowed: mesh or soft warps on anything that includes background; crossfades between two states of a prop or body; an in-between made by blending two drawings; painting a long thin object out of a drawing.
 
+In an action beat, no picture sits still for more than about half a second; elsewhere, avoid holds over 1.5 seconds with no visible camera movement. Check the finished file with ffmpeg's `freezedetect`.
+
 When a moment needs real movement (running, a throw, a fall), show it as two or three different shots: wide, side-on, close. Add footsteps or a whoosh. It will still read as stills, so say so in the weak-spots list.
 
 ## Drawings
@@ -77,6 +79,7 @@ Short version; the full procedure is in the rules file.
 
 - Keep the cast file from earlier scenes; a character's voice must not change. New characters get voices that differ clearly from the existing ones, listed in review.md.
 - Never put a non-verbal sound in voice text. Synthesize it or leave it out.
+- Never send a word in capitals to the voice for stress: it may be spelled out letter by letter. Capitals are for captions. Speech-to-text can hide this on swear words, because it masks them; turn the masking off.
 - Check every line with speech-to-text and redo misheard ones. Where a joke depends on tone, also look at the pitch contour, since speech-to-text often cannot tell tones apart.
 - Remove the dead air voices add after sentence punctuation.
 - You cannot hear. Say plainly in the report that audio was checked by transcription and measurement only, and list the lines the owner should listen to.
