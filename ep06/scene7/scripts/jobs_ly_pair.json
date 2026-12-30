@@ -1,0 +1,12 @@
+[
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene7/gen/ly_pair.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene7/prompts/ly_pair.txt",
+  "size": "1024x1536",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene7/gen/luye_in.png"
+  ],
+  "fidelity": "high"
+ }
+]

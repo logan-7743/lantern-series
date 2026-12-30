@@ -1,0 +1,1661 @@
+{
+ "id": "ep06-scene7",
+ "kind": "theater-video",
+ "title": "玉米地来的老外 · 第6集 · 第七场 (scene 7)",
+ "duration": 125.65,
+ "targets": [
+  "免费",
+  "回合",
+  "师傅",
+  "师父",
+  "打赌",
+  "挨打",
+  "试用",
+  "踢馆"
+ ],
+ "cues": [
+  {
+   "i": 0,
+   "s": "刘丝雨",
+   "zh": "师父，跟我们合作吧。包吃包住！",
+   "py": "Shīfu, gēn wǒmen hézuò ba. Bāo chī bāo zhù!",
+   "en": "Master, come and work with us. Food and a bed included!",
+   "tokens": [
+    {
+     "t": "师父",
+     "p": "shīfu",
+     "e": "master, teacher",
+     "target": true
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "跟",
+     "p": "gēn",
+     "e": "with"
+    },
+    {
+     "t": "我们",
+     "p": "wǒmen",
+     "e": "us"
+    },
+    {
+     "t": "合作",
+     "p": "hézuò",
+     "e": "to work together"
+    },
+    {
+     "t": "吧",
+     "p": "ba",
+     "e": "(suggestion)"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "包",
+     "p": "bāo",
+     "e": "to include"
+    },
+    {
+     "t": "吃",
+     "p": "chī",
+     "e": "food"
+    },
+    {
+     "t": "包",
+     "p": "bāo",
+     "e": "to include"
+    },
+    {
+     "t": "住",
+     "p": "zhù",
+     "e": "lodging"
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 1.7,
+   "end": 5.128,
+   "en_audio": false
+  },
+  {
+   "i": 1,
+   "s": "安守仁",
+   "zh": "没人敢跟我们合作。",
+   "py": "Méi rén gǎn gēn wǒmen hézuò.",
+   "en": "Nobody dares work with us.",
+   "tokens": [
+    {
+     "t": "没人",
+     "p": "méi rén",
+     "e": "nobody"
+    },
+    {
+     "t": "敢",
+     "p": "gǎn",
+     "e": "to dare"
+    },
+    {
+     "t": "跟",
+     "p": "gēn",
+     "e": "with"
+    },
+    {
+     "t": "我们",
+     "p": "wǒmen",
+     "e": "us"
+    },
+    {
+     "t": "合作",
+     "p": "hézuò",
+     "e": "to work together"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 6.907,
+   "end": 9.309000000000001,
+   "en_audio": false
+  },
+  {
+   "i": 2,
+   "s": "安守仁",
+   "zh": "Rex有黑名单。",
+   "py": "Rex yǒu hēimíngdān.",
+   "en": "Rex has a blacklist.",
+   "tokens": [
+    {
+     "t": "Rex",
+     "p": "Rex",
+     "e": "the owner of the GFC"
+    },
+    {
+     "t": "有",
+     "p": "yǒu",
+     "e": "to have"
+    },
+    {
+     "t": "黑名单",
+     "p": "hēimíngdān",
+     "e": "blacklist"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 9.329,
+   "end": 11.687,
+   "en_audio": false
+  },
+  {
+   "i": 3,
+   "s": "铁兰",
+   "zh": "那个名单我看过。",
+   "py": "Nàge míngdān wǒ kànguo.",
+   "en": "I've read that list.",
+   "tokens": [
+    {
+     "t": "那个",
+     "p": "nàge",
+     "e": "that"
+    },
+    {
+     "t": "名单",
+     "p": "míngdān",
+     "e": "list of names"
+    },
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "看过",
+     "p": "kànguo",
+     "e": "have seen"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 13.197,
+   "end": 14.851,
+   "en_audio": false
+  },
+  {
+   "i": 4,
+   "s": "铁兰",
+   "zh": "写的是“不准合作”。",
+   "py": "Xiě de shì, bù zhǔn hézuò.",
+   "en": "It says \"no working with him\".",
+   "tokens": [
+    {
+     "t": "写的",
+     "p": "xiě de",
+     "e": "what is written"
+    },
+    {
+     "t": "是",
+     "p": "shì",
+     "e": "is"
+    },
+    {
+     "t": "“"
+    },
+    {
+     "t": "不准",
+     "p": "bù zhǔn",
+     "e": "not allowed"
+    },
+    {
+     "t": "合作",
+     "p": "hézuò",
+     "e": "to work together"
+    },
+    {
+     "t": "”"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 14.871,
+   "end": 16.96,
+   "en_audio": false
+  },
+  {
+   "i": 5,
+   "s": "铁兰",
+   "zh": "没写“不准打他”。",
+   "py": "Méi xiě, bù zhǔn dǎ tā.",
+   "en": "It doesn't say \"no hitting him\".",
+   "tokens": [
+    {
+     "t": "没写",
+     "p": "méi xiě",
+     "e": "did not write"
+    },
+    {
+     "t": "“"
+    },
+    {
+     "t": "不准",
+     "p": "bù zhǔn",
+     "e": "not allowed"
+    },
+    {
+     "t": "打",
+     "p": "dǎ",
+     "e": "to hit"
+    },
+    {
+     "t": "他",
+     "p": "tā",
+     "e": "him"
+    },
+    {
+     "t": "”"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 16.98,
+   "end": 18.879,
+   "en_audio": false
+  },
+  {
+   "i": 6,
+   "s": "白师父",
+   "zh": "打上门，不叫合作。",
+   "py": "Dǎ shàng mén, bú jiào hézuò.",
+   "en": "Walking in to fight isn't working together.",
+   "tokens": [
+    {
+     "t": "打上门",
+     "p": "dǎ shàng mén",
+     "e": "to come to the door for a fight"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "不叫",
+     "p": "bú jiào",
+     "e": "is not called"
+    },
+    {
+     "t": "合作",
+     "p": "hézuò",
+     "e": "to work together"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 19.154,
+   "end": 21.324,
+   "en_audio": false
+  },
+  {
+   "i": 7,
+   "s": "白师父",
+   "zh": "叫，踢馆！",
+   "py": "Jiào, tīguǎn!",
+   "en": "It's called tīguǎn!",
+   "tokens": [
+    {
+     "t": "叫",
+     "p": "jiào",
+     "e": "to be called"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "踢馆",
+     "p": "tīguǎn",
+     "e": "to challenge another school",
+     "target": true
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 21.344,
+   "end": 23.166,
+   "en_audio": false
+  },
+  {
+   "i": 8,
+   "s": "安守仁",
+   "zh": "踢……馆？踢房子？",
+   "py": "Tī, guǎn? Tī fángzi?",
+   "en": "Kick… the gym? Kick a BUILDING?",
+   "tokens": [
+    {
+     "t": "踢",
+     "p": "tī",
+     "e": "to kick"
+    },
+    {
+     "t": "……"
+    },
+    {
+     "t": "馆",
+     "p": "guǎn",
+     "e": "a hall, a building"
+    },
+    {
+     "t": "？"
+    },
+    {
+     "t": "踢",
+     "p": "tī",
+     "e": "to kick"
+    },
+    {
+     "t": "房子",
+     "p": "fángzi",
+     "e": "house"
+    },
+    {
+     "t": "？"
+    }
+   ],
+   "start": 24.992,
+   "end": 27.633,
+   "en_audio": false
+  },
+  {
+   "i": 9,
+   "s": "安守仁",
+   "zh": "我的脚会疼。",
+   "py": "Wǒ de jiǎo huì téng.",
+   "en": "That's going to hurt my foot.",
+   "tokens": [
+    {
+     "t": "我的",
+     "p": "wǒ de",
+     "e": "my"
+    },
+    {
+     "t": "脚",
+     "p": "jiǎo",
+     "e": "foot"
+    },
+    {
+     "t": "会",
+     "p": "huì",
+     "e": "will"
+    },
+    {
+     "t": "疼",
+     "p": "téng",
+     "e": "to hurt"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 27.653,
+   "end": 29.116,
+   "en_audio": false
+  },
+  {
+   "i": 10,
+   "s": "白师父",
+   "zh": "规矩。一个回合。",
+   "py": "Guīju. Yí ge huíhé.",
+   "en": "The rules: one round.",
+   "tokens": [
+    {
+     "t": "规矩",
+     "p": "guīju",
+     "e": "the rules, the custom"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "一个",
+     "p": "yí ge",
+     "e": "one"
+    },
+    {
+     "t": "回合",
+     "p": "huíhé",
+     "e": "a round",
+     "target": true
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 29.722,
+   "end": 31.724,
+   "en_audio": false
+  },
+  {
+   "i": 11,
+   "s": "白师父",
+   "zh": "你还站着，他们就试用你的灯。一个月。",
+   "py": "Nǐ hái zhànzhe, tāmen jiù shìyòng nǐ de dēng. Yí ge yuè.",
+   "en": "If you're still standing, they try your Lantern. For a month.",
+   "tokens": [
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "you"
+    },
+    {
+     "t": "还",
+     "p": "hái",
+     "e": "still"
+    },
+    {
+     "t": "站着",
+     "p": "zhànzhe",
+     "e": "standing"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "他们",
+     "p": "tāmen",
+     "e": "they"
+    },
+    {
+     "t": "就",
+     "p": "jiù",
+     "e": "then"
+    },
+    {
+     "t": "试用",
+     "p": "shìyòng",
+     "e": "to try out",
+     "target": true
+    },
+    {
+     "t": "你的",
+     "p": "nǐ de",
+     "e": "your"
+    },
+    {
+     "t": "灯",
+     "p": "dēng",
+     "e": "lamp (Lantern)"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "一个月",
+     "p": "yí ge yuè",
+     "e": "one month"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 31.744,
+   "end": 35.188,
+   "en_audio": false
+  },
+  {
+   "i": 12,
+   "s": "刘丝雨",
+   "zh": "不是合同，是打赌。",
+   "py": "Bú shì hétong, shì dǎdǔ.",
+   "en": "Not a contract. A bet.",
+   "tokens": [
+    {
+     "t": "不是",
+     "p": "bú shì",
+     "e": "is not"
+    },
+    {
+     "t": "合同",
+     "p": "hétong",
+     "e": "contract"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "是",
+     "p": "shì",
+     "e": "is"
+    },
+    {
+     "t": "打赌",
+     "p": "dǎdǔ",
+     "e": "to bet",
+     "target": true
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 36.219,
+   "end": 38.242,
+   "en_audio": false
+  },
+  {
+   "i": 13,
+   "s": "刘丝雨",
+   "zh": "愿赌服输，Rex管不了。",
+   "py": "Yuàn dǔ fú shū, Rex guǎn bu liǎo.",
+   "en": "And a bet's a bet: Rex can't touch it.",
+   "tokens": [
+    {
+     "t": "愿赌服输",
+     "p": "yuàn dǔ fú shū",
+     "e": "you lose the bet, you pay up"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "Rex",
+     "p": "Rex",
+     "e": "the owner of the GFC"
+    },
+    {
+     "t": "管不了",
+     "p": "guǎn bu liǎo",
+     "e": "has no say over it"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 38.262,
+   "end": 41.278,
+   "en_audio": false
+  },
+  {
+   "i": 14,
+   "s": "铁兰",
+   "zh": "而且，Rex喜欢看你挨打。",
+   "py": "Érqiě, Rex xǐhuan kàn nǐ ái dǎ.",
+   "en": "Besides, Rex likes watching you get hit.",
+   "tokens": [
+    {
+     "t": "而且",
+     "p": "érqiě",
+     "e": "besides"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "Rex",
+     "p": "Rex",
+     "e": "the owner of the GFC"
+    },
+    {
+     "t": "喜欢",
+     "p": "xǐhuan",
+     "e": "to like"
+    },
+    {
+     "t": "看",
+     "p": "kàn",
+     "e": "to watch"
+    },
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "you"
+    },
+    {
+     "t": "挨打",
+     "p": "ái dǎ",
+     "e": "to take a beating",
+     "target": true
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 42.311,
+   "end": 44.770999999999994,
+   "en_audio": false
+  },
+  {
+   "i": 15,
+   "s": "铁兰",
+   "zh": "他不会拦。",
+   "py": "Tā bú huì lán.",
+   "en": "He won't stop it.",
+   "tokens": [
+    {
+     "t": "他",
+     "p": "tā",
+     "e": "he"
+    },
+    {
+     "t": "不会",
+     "p": "bú huì",
+     "e": "will not"
+    },
+    {
+     "t": "拦",
+     "p": "lán",
+     "e": "to stop, to block"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 44.791,
+   "end": 45.989,
+   "en_audio": false
+  },
+  {
+   "i": 16,
+   "s": "白师父",
+   "zh": "可是，踢馆要报师父的名字。",
+   "py": "Kěshì, tīguǎn yào bào shīfu de míngzi.",
+   "en": "But when you tīguǎn you give your master's name at the door.",
+   "tokens": [
+    {
+     "t": "可是",
+     "p": "kěshì",
+     "e": "but"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "踢馆",
+     "p": "tīguǎn",
+     "e": "to challenge another school",
+     "target": true
+    },
+    {
+     "t": "要",
+     "p": "yào",
+     "e": "must"
+    },
+    {
+     "t": "报",
+     "p": "bào",
+     "e": "to announce"
+    },
+    {
+     "t": "师父",
+     "p": "shīfu",
+     "e": "master, teacher",
+     "target": true
+    },
+    {
+     "t": "的",
+     "p": "de",
+     "e": "(possessive)"
+    },
+    {
+     "t": "名字",
+     "p": "míngzi",
+     "e": "name"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 46.997,
+   "end": 49.635999999999996,
+   "en_audio": false
+  },
+  {
+   "i": 17,
+   "s": "白师父",
+   "zh": "你师父，是谁？",
+   "py": "Nǐ shīfu, shì shéi?",
+   "en": "Who's your master?",
+   "tokens": [
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "you(r)"
+    },
+    {
+     "t": "师父",
+     "p": "shīfu",
+     "e": "master, teacher",
+     "target": true
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "是",
+     "p": "shì",
+     "e": "is"
+    },
+    {
+     "t": "谁",
+     "p": "shéi",
+     "e": "who"
+    },
+    {
+     "t": "？"
+    }
+   ],
+   "start": 49.656,
+   "end": 51.247,
+   "en_audio": false
+  },
+  {
+   "i": 18,
+   "s": "安守仁",
+   "zh": "那，你当我的师父，好吗？",
+   "py": "Nà, nǐ dāng wǒ de shīfu, hǎo ma?",
+   "en": "Then… would you be my master?",
+   "tokens": [
+    {
+     "t": "那",
+     "p": "nà",
+     "e": "then"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "you"
+    },
+    {
+     "t": "当",
+     "p": "dāng",
+     "e": "to act as, to be"
+    },
+    {
+     "t": "我的",
+     "p": "wǒ de",
+     "e": "my"
+    },
+    {
+     "t": "师父",
+     "p": "shīfu",
+     "e": "master, teacher",
+     "target": true
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "好吗",
+     "p": "hǎo ma",
+     "e": "all right?"
+    },
+    {
+     "t": "？"
+    }
+   ],
+   "start": 53.553,
+   "end": 56.87,
+   "en_audio": false
+  },
+  {
+   "i": 19,
+   "s": "白师父",
+   "zh": "不当。我退休了。",
+   "py": "Bù dāng. Wǒ tuìxiū le.",
+   "en": "No. I'm retired.",
+   "tokens": [
+    {
+     "t": "不",
+     "p": "bù",
+     "e": "not"
+    },
+    {
+     "t": "当",
+     "p": "dāng",
+     "e": "to act as, to be"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "退休",
+     "p": "tuìxiū",
+     "e": "to retire"
+    },
+    {
+     "t": "了",
+     "p": "le",
+     "e": "(done)"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 57.363,
+   "end": 59.698,
+   "en_audio": false
+  },
+  {
+   "i": 20,
+   "s": "铁兰",
+   "zh": "师父。Rex在电视上说过，",
+   "py": "Shīfu. Rex zài diànshì shang shuōguo,",
+   "en": "Master. Rex said on television",
+   "tokens": [
+    {
+     "t": "师父",
+     "p": "shīfu",
+     "e": "master, teacher",
+     "target": true
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "Rex",
+     "p": "Rex",
+     "e": "the owner of the GFC"
+    },
+    {
+     "t": "在",
+     "p": "zài",
+     "e": "on"
+    },
+    {
+     "t": "电视上",
+     "p": "diànshì shang",
+     "e": "on television"
+    },
+    {
+     "t": "说过",
+     "p": "shuōguo",
+     "e": "once said"
+    },
+    {
+     "t": "，"
+    }
+   ],
+   "start": 61.323,
+   "end": 64.153,
+   "en_audio": false
+  },
+  {
+   "i": 21,
+   "s": "铁兰",
+   "zh": "功夫，是跳舞。",
+   "py": "Gōngfu, shì tiàowǔ.",
+   "en": "that kung fu is dancing.",
+   "tokens": [
+    {
+     "t": "功夫",
+     "p": "gōngfu",
+     "e": "kung fu"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "是",
+     "p": "shì",
+     "e": "is"
+    },
+    {
+     "t": "跳舞",
+     "p": "tiàowǔ",
+     "e": "to dance"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 64.173,
+   "end": 66.223,
+   "en_audio": false
+  },
+  {
+   "i": 22,
+   "s": "白师父",
+   "zh": "……会打的人很多。会摔的，很少。",
+   "py": "Huì dǎ de rén, hěn duō. Huì shuāi de, hěn shǎo.",
+   "en": "Plenty of people can hit. Very few can fall.",
+   "tokens": [
+    {
+     "t": "……"
+    },
+    {
+     "t": "会",
+     "p": "huì",
+     "e": "can, to know how"
+    },
+    {
+     "t": "打",
+     "p": "dǎ",
+     "e": "to hit"
+    },
+    {
+     "t": "的",
+     "p": "de",
+     "e": "(who)"
+    },
+    {
+     "t": "人",
+     "p": "rén",
+     "e": "people"
+    },
+    {
+     "t": "很多",
+     "p": "hěn duō",
+     "e": "many"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "会",
+     "p": "huì",
+     "e": "can, to know how"
+    },
+    {
+     "t": "摔",
+     "p": "shuāi",
+     "e": "to take a fall"
+    },
+    {
+     "t": "的",
+     "p": "de",
+     "e": "(who)"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "很少",
+     "p": "hěn shǎo",
+     "e": "few"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 67.151,
+   "end": 70.65400000000001,
+   "en_audio": false
+  },
+  {
+   "i": 23,
+   "s": "白师父",
+   "zh": "十二级台阶，他自己站起来了。",
+   "py": "Shí'èr jí táijiē, tā zìjǐ zhàn qǐlai le.",
+   "en": "Twelve steps, and he got up on his own.",
+   "tokens": [
+    {
+     "t": "十二",
+     "p": "shí'èr",
+     "e": "twelve"
+    },
+    {
+     "t": "级",
+     "p": "jí",
+     "e": "(for steps)"
+    },
+    {
+     "t": "台阶",
+     "p": "táijiē",
+     "e": "stairs"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "他",
+     "p": "tā",
+     "e": "he"
+    },
+    {
+     "t": "自己",
+     "p": "zìjǐ",
+     "e": "by himself"
+    },
+    {
+     "t": "站起来",
+     "p": "zhàn qǐlai",
+     "e": "to stand up"
+    },
+    {
+     "t": "了",
+     "p": "le",
+     "e": "(done)"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 70.674,
+   "end": 73.678,
+   "en_audio": false
+  },
+  {
+   "i": 24,
+   "s": "白师父",
+   "zh": "好。我教。包吃包住。",
+   "py": "Hǎo. Wǒ jiāo. Bāo chī bāo zhù.",
+   "en": "Fine. I'll teach. Food and a bed.",
+   "tokens": [
+    {
+     "t": "好",
+     "p": "hǎo",
+     "e": "fine"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "教",
+     "p": "jiāo",
+     "e": "to teach"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "包",
+     "p": "bāo",
+     "e": "to include"
+    },
+    {
+     "t": "吃",
+     "p": "chī",
+     "e": "food"
+    },
+    {
+     "t": "包",
+     "p": "bāo",
+     "e": "to include"
+    },
+    {
+     "t": "住",
+     "p": "zhù",
+     "e": "lodging"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 74.548,
+   "end": 77.11200000000001,
+   "en_audio": false
+  },
+  {
+   "i": 25,
+   "s": "白师父",
+   "zh": "还有，叫我师父。",
+   "py": "Hái yǒu, jiào wǒ shīfu.",
+   "en": "And you call me shīfu.",
+   "tokens": [
+    {
+     "t": "还有",
+     "p": "hái yǒu",
+     "e": "also"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "叫",
+     "p": "jiào",
+     "e": "to call"
+    },
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "me"
+    },
+    {
+     "t": "师父",
+     "p": "shīfu",
+     "e": "master, teacher",
+     "target": true
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 77.132,
+   "end": 78.685,
+   "en_audio": false
+  },
+  {
+   "i": 26,
+   "s": "白师父",
+   "zh": "这是修水管的，师傅。",
+   "py": "Zhè shì xiū shuǐguǎn de, shīfu.",
+   "en": "That's shīfu the plumber.",
+   "tokens": [
+    {
+     "t": "这是",
+     "p": "zhè shì",
+     "e": "this is"
+    },
+    {
+     "t": "修",
+     "p": "xiū",
+     "e": "to repair"
+    },
+    {
+     "t": "水管",
+     "p": "shuǐguǎn",
+     "e": "water pipe"
+    },
+    {
+     "t": "的",
+     "p": "de",
+     "e": "(one who)"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "师傅",
+     "p": "shīfu",
+     "e": "\"boss\": a skilled worker",
+     "target": true
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 79.876,
+   "end": 82.171,
+   "en_audio": false
+  },
+  {
+   "i": 27,
+   "s": "白师父",
+   "zh": "我是，师父。父亲的，父。",
+   "py": "Wǒ shì, shīfu. Fùqīn de, fù.",
+   "en": "I am shīfu the master. Fù as in father.",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "是",
+     "p": "shì",
+     "e": "am"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "师父",
+     "p": "shīfu",
+     "e": "master, teacher",
+     "target": true
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "父亲",
+     "p": "fùqīn",
+     "e": "father"
+    },
+    {
+     "t": "的",
+     "p": "de",
+     "e": "(possessive)"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "父",
+     "p": "fù",
+     "e": "father"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 82.191,
+   "end": 84.898,
+   "en_audio": false
+  },
+  {
+   "i": 28,
+   "s": "安守仁",
+   "zh": "……所以我叫你“爸爸”？",
+   "py": "…Suǒyǐ wǒ jiào nǐ \"bàba\"?",
+   "en": "…So I call you DADDY?",
+   "tokens": [
+    {
+     "t": "……"
+    },
+    {
+     "t": "所以",
+     "p": "suǒyǐ",
+     "e": "so"
+    },
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "叫",
+     "p": "jiào",
+     "e": "to call"
+    },
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "you"
+    },
+    {
+     "t": "“"
+    },
+    {
+     "t": "爸爸",
+     "p": "bàba",
+     "e": "daddy"
+    },
+    {
+     "t": "”"
+    },
+    {
+     "t": "？"
+    }
+   ],
+   "start": 85.701,
+   "end": 88.166,
+   "en_audio": true
+  },
+  {
+   "i": 29,
+   "s": "白师父",
+   "zh": "一日为师，终身为父。",
+   "py": "Yí rì wéi shī, zhōngshēn wéi fù.",
+   "en": "A teacher for one day is a father for life.",
+   "tokens": [
+    {
+     "t": "一日为师",
+     "p": "yí rì wéi shī",
+     "e": "a teacher for one day"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "终身为父",
+     "p": "zhōngshēn wéi fù",
+     "e": "a father for life"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 88.971,
+   "end": 91.579,
+   "en_audio": false
+  },
+  {
+   "i": 30,
+   "s": "刘丝雨",
+   "zh": "（别叫。）",
+   "py": "(Bié jiào.)",
+   "en": "(silently) Don't.",
+   "tokens": [
+    {
+     "t": "（"
+    },
+    {
+     "t": "别",
+     "p": "bié",
+     "e": "don't"
+    },
+    {
+     "t": "叫",
+     "p": "jiào",
+     "e": "to call (him that)"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "）"
+    }
+   ],
+   "start": 91.901,
+   "end": 93.101,
+   "en_audio": false
+  },
+  {
+   "i": 31,
+   "s": "白师父",
+   "zh": "第一课。免费。",
+   "py": "Dì yī kè. Miǎnfèi.",
+   "en": "Lesson one. Free.",
+   "tokens": [
+    {
+     "t": "第一",
+     "p": "dì yī",
+     "e": "first"
+    },
+    {
+     "t": "课",
+     "p": "kè",
+     "e": "lesson"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "免费",
+     "p": "miǎnfèi",
+     "e": "free of charge",
+     "target": true
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 93.801,
+   "end": 95.591,
+   "en_audio": false
+  },
+  {
+   "i": 32,
+   "s": "陆野",
+   "zh": "耳光哥！一万三千六！",
+   "py": "Ěrguāng gē! Yí wàn sānqiān liù!",
+   "en": "SLAP BRO! Thirteen thousand six!",
+   "tokens": [
+    {
+     "t": "耳光",
+     "p": "ěrguāng",
+     "e": "a slap in the face"
+    },
+    {
+     "t": "哥",
+     "p": "gē",
+     "e": "brother"
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "一万三千六",
+     "p": "yí wàn sānqiān liù",
+     "e": "13,600"
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 101.781,
+   "end": 104.40700000000001,
+   "en_audio": false
+  },
+  {
+   "i": 33,
+   "s": "陆野",
+   "zh": "等一下。你是我爷爷的偶像！",
+   "py": "Děng yíxià. Nǐ shì wǒ yéye de ǒuxiàng!",
+   "en": "…Hang on. You're my GRANDPA's idol!",
+   "tokens": [
+    {
+     "t": "等一下",
+     "p": "děng yíxià",
+     "e": "wait a moment"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "you"
+    },
+    {
+     "t": "是",
+     "p": "shì",
+     "e": "are"
+    },
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "my"
+    },
+    {
+     "t": "爷爷",
+     "p": "yéye",
+     "e": "grandfather (dad's side)"
+    },
+    {
+     "t": "的",
+     "p": "de",
+     "e": "(possessive)"
+    },
+    {
+     "t": "偶像",
+     "p": "ǒuxiàng",
+     "e": "idol"
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 104.427,
+   "end": 107.491,
+   "en_audio": false
+  },
+  {
+   "i": 34,
+   "s": "白师父",
+   "zh": "下个星期，他去踢你的馆。",
+   "py": "Xià ge xīngqī, tā qù tī nǐ de guǎn.",
+   "en": "Next week he comes to kick your gym.",
+   "tokens": [
+    {
+     "t": "下个",
+     "p": "xià ge",
+     "e": "next"
+    },
+    {
+     "t": "星期",
+     "p": "xīngqī",
+     "e": "week"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "他",
+     "p": "tā",
+     "e": "he"
+    },
+    {
+     "t": "去",
+     "p": "qù",
+     "e": "to go"
+    },
+    {
+     "t": "踢",
+     "p": "tī",
+     "e": "to kick, to challenge"
+    },
+    {
+     "t": "你的",
+     "p": "nǐ de",
+     "e": "your"
+    },
+    {
+     "t": "馆",
+     "p": "guǎn",
+     "e": "gym, school"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 109.986,
+   "end": 112.35900000000001,
+   "en_audio": false
+  },
+  {
+   "i": 35,
+   "s": "白师父",
+   "zh": "我也去。",
+   "py": "Wǒ yě qù.",
+   "en": "And I'm coming with him.",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "也",
+     "p": "yě",
+     "e": "also"
+    },
+    {
+     "t": "去",
+     "p": "qù",
+     "e": "to go"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 112.379,
+   "end": 113.432,
+   "en_audio": false
+  },
+  {
+   "i": 36,
+   "s": "铁兰",
+   "zh": "一家一家踢。",
+   "py": "Yì jiā yì jiā tī.",
+   "en": "Gym by gym.",
+   "tokens": [
+    {
+     "t": "一家一家",
+     "p": "yì jiā yì jiā",
+     "e": "one place after another"
+    },
+    {
+     "t": "踢",
+     "p": "tī",
+     "e": "to kick, to challenge"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 116.389,
+   "end": 117.796,
+   "en_audio": false
+  },
+  {
+   "i": 37,
+   "s": "铁兰",
+   "zh": "踢到我那儿，我亲自打你。",
+   "py": "Tī dào wǒ nàr, wǒ qīnzì dǎ nǐ.",
+   "en": "And when you get to mine, I'll hit you myself.",
+   "tokens": [
+    {
+     "t": "踢",
+     "p": "tī",
+     "e": "to kick, to challenge"
+    },
+    {
+     "t": "到",
+     "p": "dào",
+     "e": "until, as far as"
+    },
+    {
+     "t": "我那儿",
+     "p": "wǒ nàr",
+     "e": "my place"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "亲自",
+     "p": "qīnzì",
+     "e": "personally"
+    },
+    {
+     "t": "打",
+     "p": "dǎ",
+     "e": "to hit"
+    },
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "you"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 117.816,
+   "end": 120.317,
+   "en_audio": false
+  },
+  {
+   "i": 38,
+   "s": "安守仁",
+   "zh": "……听懂了。",
+   "py": "…Tīng dǒng le.",
+   "en": "…Got it.",
+   "tokens": [
+    {
+     "t": "……"
+    },
+    {
+     "t": "听懂",
+     "p": "tīng dǒng",
+     "e": "to hear and understand"
+    },
+    {
+     "t": "了",
+     "p": "le",
+     "e": "(done)"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 122.621,
+   "end": 124.501,
+   "en_audio": false
+  }
+ ]
+}

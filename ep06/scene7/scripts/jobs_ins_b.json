@@ -1,0 +1,57 @@
+[
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene7/gen/ins_b.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene7/prompts/ins_b.txt",
+  "size": "1024x1536",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene7/gen/bai_bowl.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene7/gen/logan_table.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene7/gen/luye_in.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene7/prompts/luye_in.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep06/ref/luye.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep06/ref/props_ep05.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene7/gen/table_wide.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene7/gen/bai_stand.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene7/prompts/bai_stand.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene7/gen/bai_bowl.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep06/ref/baishifu.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene7/gen/tielan_close.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene7/prompts/tielan_close.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene7/gen/tielan_talk.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene7/gen/last.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene7/prompts/last.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene7/gen/logan_table.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene7/gen/tielan_talk.png"
+  ],
+  "fidelity": "high"
+ }
+]

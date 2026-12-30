@@ -1,0 +1,13 @@
+[
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene7/gen/crops/sheet4.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene7/prompts/sheet4.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene7/gen/crops/sheet4_base.png"
+  ],
+  "mask": "/Users/loganbishop/Documents/Personal/lantern-series/ep06/scene7/gen/crops/sheet4_mask.png",
+  "fidelity": "high"
+ }
+]
