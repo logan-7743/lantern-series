@@ -1,0 +1,84 @@
+[
+ {
+  "out": "rib_down.png",
+  "prompt": "@ep08/scene4/prompts/rib_down.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep08/scene4/gen/refs/logan_n.png",
+   "ep08/ref/set_roof_day.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "si_edit.png",
+  "prompt": "@ep08/scene4/prompts/si_edit.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep08/scene4/gen/refs/castN.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "lg_glasses.png",
+  "prompt": "@ep08/scene4/prompts/lg_glasses.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep08/scene4/gen/refs/castG.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "si_post.png",
+  "prompt": "@ep08/scene4/prompts/si_post.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep08/scene4/gen/refs/castN.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "ly_bun.png",
+  "prompt": "@ep08/scene4/prompts/ly_bun.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep08/scene4/gen/refs/castG.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "lg_dignity.png",
+  "prompt": "@ep08/scene4/prompts/lg_dignity.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep08/scene4/gen/refs/castG.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "wide_look.png",
+  "prompt": "@ep08/scene4/prompts/wide_look.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep08/scene4/gen/refs/castW.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "bai_nod.png",
+  "prompt": "@ep08/scene4/prompts/bai_nod.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep08/ref/baishifu.png",
+   "ep08/ref/set_roof_day.png"
+  ],
+  "fidelity": "high"
+ }
+]

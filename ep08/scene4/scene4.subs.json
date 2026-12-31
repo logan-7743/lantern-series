@@ -1,0 +1,1160 @@
+{
+ "id": "ep08-scene4",
+ "kind": "theater-video",
+ "title": "玉米地来的老外 · 第8集 · 第四场 (scene 4)",
+ "duration": 85.88,
+ "targets": [
+  "一起",
+  "介意",
+  "假",
+  "放假",
+  "真的",
+  "粉丝",
+  "证据",
+  "赔"
+ ],
+ "cues": [
+  {
+   "i": 0,
+   "s": "热搜",
+   "zh": "【硬哥踢馆是假赛】",
+   "py": "Yìng gē tīguǎn shì jiǎsài",
+   "en": "(headline) \"HARD BRO'S CHALLENGE FIGHT WAS FIXED\"",
+   "tokens": [
+    {
+     "t": "【"
+    },
+    {
+     "t": "硬哥",
+     "p": "Yìng gē",
+     "e": "Hard Bro"
+    },
+    {
+     "t": "踢馆",
+     "p": "tīguǎn",
+     "e": "to challenge a gym"
+    },
+    {
+     "t": "是",
+     "p": "shì",
+     "e": "is"
+    },
+    {
+     "t": "假赛",
+     "p": "jiǎsài",
+     "e": "a fixed match"
+    },
+    {
+     "t": "】"
+    }
+   ],
+   "start": 3.2,
+   "end": 4.78,
+   "en_audio": false
+  },
+  {
+   "i": 1,
+   "s": "安守仁",
+   "zh": "“硬哥……假……”",
+   "py": "\"Yìng gē… jià…\"",
+   "en": "\"Hard Bro… jià…\"",
+   "tokens": [
+    {
+     "t": "“"
+    },
+    {
+     "t": "硬哥",
+     "p": "Yìng gē",
+     "e": "Hard Bro"
+    },
+    {
+     "t": "……"
+    },
+    {
+     "t": "假",
+     "p": "jià",
+     "e": "holiday (his reading)",
+     "target": true
+    },
+    {
+     "t": "……”"
+    }
+   ],
+   "start": 5.1,
+   "end": 6.828,
+   "en_audio": false
+  },
+  {
+   "i": 2,
+   "s": "安守仁",
+   "zh": "放假的假！我们放假了！！",
+   "py": "Fàngjià de jià! Wǒmen fàngjià le!!",
+   "en": "Jià like HOLIDAY! We got a HOLIDAY!!",
+   "tokens": [
+    {
+     "t": "放假",
+     "p": "fàngjià",
+     "e": "to have a holiday",
+     "target": true
+    },
+    {
+     "t": "的",
+     "p": "de",
+     "e": "(of)"
+    },
+    {
+     "t": "假",
+     "p": "jià",
+     "e": "holiday",
+     "target": true
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "我们",
+     "p": "wǒmen",
+     "e": "we"
+    },
+    {
+     "t": "放假",
+     "p": "fàngjià",
+     "e": "to have a holiday",
+     "target": true
+    },
+    {
+     "t": "了",
+     "p": "le",
+     "e": "(now)"
+    },
+    {
+     "t": "！！"
+    }
+   ],
+   "start": 6.848,
+   "end": 9.938,
+   "en_audio": false
+  },
+  {
+   "i": 3,
+   "s": "刘丝雨",
+   "zh": "是“假”。假的。",
+   "py": "Shì \"jiǎ\". Jiǎ de.",
+   "en": "It's \"jiǎ\". FAKE.",
+   "tokens": [
+    {
+     "t": "是",
+     "p": "shì",
+     "e": "is"
+    },
+    {
+     "t": "“"
+    },
+    {
+     "t": "假",
+     "p": "jiǎ",
+     "e": "fake",
+     "target": true
+    },
+    {
+     "t": "”。"
+    },
+    {
+     "t": "假",
+     "p": "jiǎ",
+     "e": "fake",
+     "target": true
+    },
+    {
+     "t": "的",
+     "p": "de",
+     "e": "(one)"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 11.01,
+   "end": 13.331000000000001,
+   "en_audio": false
+  },
+  {
+   "i": 4,
+   "s": "刘丝雨",
+   "zh": "他们说，我们打的是假赛。",
+   "py": "Tāmen shuō, wǒmen dǎ de shì jiǎsài.",
+   "en": "They're saying we fixed the fight.",
+   "tokens": [
+    {
+     "t": "他们",
+     "p": "tāmen",
+     "e": "they"
+    },
+    {
+     "t": "说",
+     "p": "shuō",
+     "e": "to say"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "我们",
+     "p": "wǒmen",
+     "e": "we"
+    },
+    {
+     "t": "打",
+     "p": "dǎ",
+     "e": "to fight"
+    },
+    {
+     "t": "的",
+     "p": "de",
+     "e": "(what we)"
+    },
+    {
+     "t": "是",
+     "p": "shì",
+     "e": "is"
+    },
+    {
+     "t": "假赛",
+     "p": "jiǎsài",
+     "e": "a fixed match"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 13.351,
+   "end": 16.175,
+   "en_audio": false
+  },
+  {
+   "i": 5,
+   "s": "刘丝雨",
+   "zh": "打赏，一人一半。",
+   "py": "Dǎshǎng, yì rén yíbàn.",
+   "en": "(from the video) \"And we split the tips.\"",
+   "tokens": [
+    {
+     "t": "打赏",
+     "p": "dǎshǎng",
+     "e": "tips (on a live stream)"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "一",
+     "p": "yī",
+     "e": "one"
+    },
+    {
+     "t": "人",
+     "p": "rén",
+     "e": "person"
+    },
+    {
+     "t": "一半",
+     "p": "yíbàn",
+     "e": "half"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 16.335,
+   "end": 18.265,
+   "en_audio": false
+  },
+  {
+   "i": 6,
+   "s": "安守仁",
+   "zh": "朋友嘛。",
+   "py": "Péngyou ma.",
+   "en": "(from the video) \"We're friends.\"",
+   "tokens": [
+    {
+     "t": "朋友",
+     "p": "péngyou",
+     "e": "friend"
+    },
+    {
+     "t": "嘛",
+     "p": "ma",
+     "e": "(of course)"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 18.485,
+   "end": 19.465,
+   "en_audio": false
+  },
+  {
+   "i": 7,
+   "s": "视频",
+   "zh": "他们是朋友。他们分钱。",
+   "py": "Tāmen shì péngyou. Tāmen fēn qián.",
+   "en": "(red text) They're friends. They split the money.",
+   "tokens": [
+    {
+     "t": "他们",
+     "p": "tāmen",
+     "e": "they"
+    },
+    {
+     "t": "是",
+     "p": "shì",
+     "e": "are"
+    },
+    {
+     "t": "朋友",
+     "p": "péngyou",
+     "e": "friends"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "他们",
+     "p": "tāmen",
+     "e": "they"
+    },
+    {
+     "t": "分",
+     "p": "fēn",
+     "e": "to split"
+    },
+    {
+     "t": "钱",
+     "p": "qián",
+     "e": "money"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 19.535,
+   "end": 22.435,
+   "en_audio": false
+  },
+  {
+   "i": 8,
+   "s": "安守仁",
+   "zh": "可是这些……都是真的啊。",
+   "py": "Kěshì zhèxiē… dōu shì zhēn de a.",
+   "en": "\"But all of that… HAPPENED.\"",
+   "tokens": [
+    {
+     "t": "可是",
+     "p": "kěshì",
+     "e": "but"
+    },
+    {
+     "t": "这些",
+     "p": "zhèxiē",
+     "e": "these"
+    },
+    {
+     "t": "……"
+    },
+    {
+     "t": "都",
+     "p": "dōu",
+     "e": "all"
+    },
+    {
+     "t": "是",
+     "p": "shì",
+     "e": "are"
+    },
+    {
+     "t": "真的",
+     "p": "zhēn de",
+     "e": "real, true",
+     "target": true
+    },
+    {
+     "t": "啊",
+     "p": "a",
+     "e": "(!)"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 22.935,
+   "end": 24.997,
+   "en_audio": true
+  },
+  {
+   "i": 9,
+   "s": "刘丝雨",
+   "zh": "每一句都是真的。",
+   "py": "Měi yí jù dōu shì zhēn de.",
+   "en": "Every line of it is true.",
+   "tokens": [
+    {
+     "t": "每",
+     "p": "měi",
+     "e": "every"
+    },
+    {
+     "t": "一",
+     "p": "yí",
+     "e": "one"
+    },
+    {
+     "t": "句",
+     "p": "jù",
+     "e": "(line, sentence)"
+    },
+    {
+     "t": "都",
+     "p": "dōu",
+     "e": "all"
+    },
+    {
+     "t": "是",
+     "p": "shì",
+     "e": "is"
+    },
+    {
+     "t": "真的",
+     "p": "zhēn de",
+     "e": "true",
+     "target": true
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 25.535,
+   "end": 27.666,
+   "en_audio": false
+  },
+  {
+   "i": 10,
+   "s": "刘丝雨",
+   "zh": "放在一起，就是假的。",
+   "py": "Fàng zài yìqǐ, jiù shì jiǎ de.",
+   "en": "Put together, it's a lie.",
+   "tokens": [
+    {
+     "t": "放",
+     "p": "fàng",
+     "e": "to put"
+    },
+    {
+     "t": "在",
+     "p": "zài",
+     "e": "at"
+    },
+    {
+     "t": "一起",
+     "p": "yìqǐ",
+     "e": "together",
+     "target": true
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "就",
+     "p": "jiù",
+     "e": "then"
+    },
+    {
+     "t": "是",
+     "p": "shì",
+     "e": "is"
+    },
+    {
+     "t": "假",
+     "p": "jiǎ",
+     "e": "fake",
+     "target": true
+    },
+    {
+     "t": "的",
+     "p": "de",
+     "e": "(one)"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 27.686,
+   "end": 30.585,
+   "en_audio": false
+  },
+  {
+   "i": 11,
+   "s": "Rex Calloway",
+   "zh": "我的心都碎了。",
+   "py": "Wǒ de xīn dōu suì le.",
+   "en": "\"It breaks my heart.\"",
+   "tokens": [
+    {
+     "t": "我的",
+     "p": "wǒ de",
+     "e": "my"
+    },
+    {
+     "t": "心",
+     "p": "xīn",
+     "e": "heart"
+    },
+    {
+     "t": "都",
+     "p": "dōu",
+     "e": "(even)"
+    },
+    {
+     "t": "碎",
+     "p": "suì",
+     "e": "to shatter"
+    },
+    {
+     "t": "了",
+     "p": "le",
+     "e": "(done)"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 31.401,
+   "end": 32.580999999999996,
+   "en_audio": true
+  },
+  {
+   "i": 12,
+   "s": "Rex Calloway",
+   "zh": "假赛？在我的运动里？",
+   "py": "Jiǎsài? Zài wǒ de yùndòng lǐ?",
+   "en": "\"A fixed fight? In MY sport?\"",
+   "tokens": [
+    {
+     "t": "假赛",
+     "p": "jiǎsài",
+     "e": "a fixed match"
+    },
+    {
+     "t": "？"
+    },
+    {
+     "t": "在",
+     "p": "zài",
+     "e": "in"
+    },
+    {
+     "t": "我的",
+     "p": "wǒ de",
+     "e": "my"
+    },
+    {
+     "t": "运动",
+     "p": "yùndòng",
+     "e": "sport"
+    },
+    {
+     "t": "里",
+     "p": "lǐ",
+     "e": "inside"
+    },
+    {
+     "t": "？"
+    }
+   ],
+   "start": 32.601,
+   "end": 34.958,
+   "en_audio": true
+  },
+  {
+   "i": 13,
+   "s": "雷总",
+   "zh": "先暂停。对不起，兄弟。",
+   "py": "Xiān zàntíng. Duìbuqǐ, xiōngdi.",
+   "en": "(text message) \"On hold for now. Sorry, brother.\"",
+   "tokens": [
+    {
+     "t": "先",
+     "p": "xiān",
+     "e": "first, for now"
+    },
+    {
+     "t": "暂停",
+     "p": "zàntíng",
+     "e": "to pause"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "对不起",
+     "p": "duìbuqǐ",
+     "e": "sorry"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "兄弟",
+     "p": "xiōngdi",
+     "e": "brother"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 38.331,
+   "end": 40.431,
+   "en_audio": false
+  },
+  {
+   "i": 14,
+   "s": "陆野",
+   "zh": "我的粉丝说我收了钱。",
+   "py": "Wǒ de fěnsī shuō wǒ shōu le qián.",
+   "en": "My fans say I got paid.",
+   "tokens": [
+    {
+     "t": "我的",
+     "p": "wǒ de",
+     "e": "my"
+    },
+    {
+     "t": "粉丝",
+     "p": "fěnsī",
+     "e": "fans",
+     "target": true
+    },
+    {
+     "t": "说",
+     "p": "shuō",
+     "e": "to say"
+    },
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "收",
+     "p": "shōu",
+     "e": "to take, receive"
+    },
+    {
+     "t": "了",
+     "p": "le",
+     "e": "(done)"
+    },
+    {
+     "t": "钱",
+     "p": "qián",
+     "e": "money"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 43.031,
+   "end": 45.649,
+   "en_audio": false
+  },
+  {
+   "i": 15,
+   "s": "陆野",
+   "zh": "……我真希望我收了。",
+   "py": "…Wǒ zhēn xīwàng wǒ shōu le.",
+   "en": "…I wish I HAD.",
+   "tokens": [
+    {
+     "t": "……"
+    },
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "真",
+     "p": "zhēn",
+     "e": "really"
+    },
+    {
+     "t": "希望",
+     "p": "xīwàng",
+     "e": "to wish"
+    },
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "收",
+     "p": "shōu",
+     "e": "to take, receive"
+    },
+    {
+     "t": "了",
+     "p": "le",
+     "e": "(done)"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 45.869,
+   "end": 48.491,
+   "en_audio": false
+  },
+  {
+   "i": 16,
+   "s": "Rex",
+   "zh": "打断点什么。直播。",
+   "py": "Dǎduàn diǎn shénme. Zhíbō.",
+   "en": "(message, before the fight) \"BREAK something. Live.\"",
+   "tokens": [
+    {
+     "t": "打断",
+     "p": "dǎduàn",
+     "e": "to break"
+    },
+    {
+     "t": "点",
+     "p": "diǎn",
+     "e": "a bit"
+    },
+    {
+     "t": "什么",
+     "p": "shénme",
+     "e": "something"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "直播",
+     "p": "zhíbō",
+     "e": "live stream"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 49.641,
+   "end": 52.541,
+   "en_audio": false
+  },
+  {
+   "i": 17,
+   "s": "刘丝雨",
+   "zh": "发出去，我们就赢了。",
+   "py": "Fā chūqu, wǒmen jiù yíng le.",
+   "en": "Post this and we win.",
+   "tokens": [
+    {
+     "t": "发",
+     "p": "fā",
+     "e": "to post, send"
+    },
+    {
+     "t": "出去",
+     "p": "chūqu",
+     "e": "out"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "我们",
+     "p": "wǒmen",
+     "e": "we"
+    },
+    {
+     "t": "就",
+     "p": "jiù",
+     "e": "then"
+    },
+    {
+     "t": "赢",
+     "p": "yíng",
+     "e": "to win"
+    },
+    {
+     "t": "了",
+     "p": "le",
+     "e": "(done)"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 52.891,
+   "end": 55.286,
+   "en_audio": false
+  },
+  {
+   "i": 18,
+   "s": "陆野",
+   "zh": "发出去，我要赔五年的钱。",
+   "py": "Fā chūqu, wǒ yào péi wǔ nián de qián.",
+   "en": "Post it and I owe him five YEARS of pay.",
+   "tokens": [
+    {
+     "t": "发",
+     "p": "fā",
+     "e": "to post, send"
+    },
+    {
+     "t": "出去",
+     "p": "chūqu",
+     "e": "out"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "要",
+     "p": "yào",
+     "e": "have to"
+    },
+    {
+     "t": "赔",
+     "p": "péi",
+     "e": "to pay back damages",
+     "target": true
+    },
+    {
+     "t": "五",
+     "p": "wǔ",
+     "e": "five"
+    },
+    {
+     "t": "年",
+     "p": "nián",
+     "e": "years"
+    },
+    {
+     "t": "的",
+     "p": "de",
+     "e": "(of)"
+    },
+    {
+     "t": "钱",
+     "p": "qián",
+     "e": "money"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 55.991,
+   "end": 59.206,
+   "en_audio": false
+  },
+  {
+   "i": 19,
+   "s": "陆野",
+   "zh": "……发吧。",
+   "py": "…Fā ba.",
+   "en": "…Go ahead.",
+   "tokens": [
+    {
+     "t": "……"
+    },
+    {
+     "t": "发",
+     "p": "fā",
+     "e": "to post, send"
+    },
+    {
+     "t": "吧",
+     "p": "ba",
+     "e": "(go on)"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 59.71,
+   "end": 60.811,
+   "en_audio": false
+  },
+  {
+   "i": 20,
+   "s": "安守仁",
+   "zh": "不发。你没踢。我也不踢。",
+   "py": "Bù fā. Nǐ méi tī. Wǒ yě bù tī.",
+   "en": "No. You didn't kick. I won't either.",
+   "tokens": [
+    {
+     "t": "不",
+     "p": "bù",
+     "e": "not"
+    },
+    {
+     "t": "发",
+     "p": "fā",
+     "e": "to post, send"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "you"
+    },
+    {
+     "t": "没",
+     "p": "méi",
+     "e": "did not"
+    },
+    {
+     "t": "踢",
+     "p": "tī",
+     "e": "to kick"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "也",
+     "p": "yě",
+     "e": "also"
+    },
+    {
+     "t": "不",
+     "p": "bù",
+     "e": "not"
+    },
+    {
+     "t": "踢",
+     "p": "tī",
+     "e": "to kick"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 61.261,
+   "end": 64.997,
+   "en_audio": false
+  },
+  {
+   "i": 21,
+   "s": "品牌经理",
+   "zh": "硬哥！我们不介意！假的也行！",
+   "py": "Yìng gē! Wǒmen bú jièyì! Jiǎ de yě xíng!",
+   "en": "Hard Bro! We don't mind! Fake is fine!",
+   "tokens": [
+    {
+     "t": "硬哥",
+     "p": "Yìng gē",
+     "e": "Hard Bro"
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "我们",
+     "p": "wǒmen",
+     "e": "we"
+    },
+    {
+     "t": "不",
+     "p": "bú",
+     "e": "not"
+    },
+    {
+     "t": "介意",
+     "p": "jièyì",
+     "e": "to mind",
+     "target": true
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "假",
+     "p": "jiǎ",
+     "e": "fake",
+     "target": true
+    },
+    {
+     "t": "的",
+     "p": "de",
+     "e": "(one)"
+    },
+    {
+     "t": "也",
+     "p": "yě",
+     "e": "also"
+    },
+    {
+     "t": "行",
+     "p": "xíng",
+     "e": "OK"
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 70.311,
+   "end": 72.598,
+   "en_audio": false
+  },
+  {
+   "i": 22,
+   "s": "品牌经理",
+   "zh": "我们的也是假的！",
+   "py": "Wǒmen de yě shì jiǎ de!",
+   "en": "OURS is fake too!",
+   "tokens": [
+    {
+     "t": "我们的",
+     "p": "wǒmen de",
+     "e": "ours"
+    },
+    {
+     "t": "也",
+     "p": "yě",
+     "e": "also"
+    },
+    {
+     "t": "是",
+     "p": "shì",
+     "e": "is"
+    },
+    {
+     "t": "假",
+     "p": "jiǎ",
+     "e": "fake",
+     "target": true
+    },
+    {
+     "t": "的",
+     "p": "de",
+     "e": "(one)"
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 72.618,
+   "end": 73.953,
+   "en_audio": false
+  },
+  {
+   "i": 23,
+   "s": "安守仁",
+   "zh": "不用了。我的是真的。",
+   "py": "Búyòng le. Wǒ de shì zhēn de.",
+   "en": "No thank you. Mine is REAL.",
+   "tokens": [
+    {
+     "t": "不用",
+     "p": "búyòng",
+     "e": "no need"
+    },
+    {
+     "t": "了",
+     "p": "le",
+     "e": "(now)"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "我的",
+     "p": "wǒ de",
+     "e": "mine"
+    },
+    {
+     "t": "是",
+     "p": "shì",
+     "e": "is"
+    },
+    {
+     "t": "真的",
+     "p": "zhēn de",
+     "e": "real",
+     "target": true
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 74.476,
+   "end": 78.426,
+   "en_audio": false
+  },
+  {
+   "i": 24,
+   "s": "白师父",
+   "zh": "真的，就叫他们上来看。",
+   "py": "Zhēn de, jiù jiào tāmen shànglai kàn.",
+   "en": "If it's real, tell them to come up and look.",
+   "tokens": [
+    {
+     "t": "真的",
+     "p": "zhēn de",
+     "e": "real",
+     "target": true
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "就",
+     "p": "jiù",
+     "e": "then"
+    },
+    {
+     "t": "叫",
+     "p": "jiào",
+     "e": "to tell (someone to)"
+    },
+    {
+     "t": "他们",
+     "p": "tāmen",
+     "e": "them"
+    },
+    {
+     "t": "上来",
+     "p": "shànglai",
+     "e": "to come up"
+    },
+    {
+     "t": "看",
+     "p": "kàn",
+     "e": "to look"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 81.076,
+   "end": 83.447,
+   "en_audio": false
+  }
+ ]
+}

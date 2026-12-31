@@ -1,0 +1,13 @@
+[
+ {
+  "out": "rib_fix.png",
+  "prompt": "@ep08/scene4/prompts/rib_fix.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep08/scene4/gen/rib_down.png"
+  ],
+  "mask": "ep08/scene4/gen/crops/rib_mask.png",
+  "fidelity": "high"
+ }
+]

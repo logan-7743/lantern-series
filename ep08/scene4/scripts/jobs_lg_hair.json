@@ -1,0 +1,13 @@
+[
+ {
+  "out": "lg_hair.png",
+  "prompt": "@ep08/scene4/prompts/lg_hair.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep08/scene4/gen/lg_dignity.png"
+  ],
+  "mask": "ep08/scene4/gen/crops/hair_mask.png",
+  "fidelity": "high"
+ }
+]
