@@ -1,0 +1,12 @@
+[
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene7/gen/si_back.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene7/prompts/si_back.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene7/gen/si_talk.png"
+  ],
+  "fidelity": "high"
+ }
+]

@@ -1,0 +1,117 @@
+[
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene7/gen/logan_count.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene7/prompts/logan_count.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene7/gen/refs/lg_g.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene7/gen/logan_rib.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene7/gen/ins_a.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene7/prompts/ins_a.txt",
+  "size": "1024x1536",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep07/ref/set_ring.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene7/gen/ly_cam.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene7/prompts/ly_cam.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene7/gen/ly_phone.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene7/gen/ly_sit.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene7/prompts/ly_sit.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene7/gen/ly_phone.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep07/ref/luye_fight.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene7/gen/si_water.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene7/prompts/si_water.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene7/gen/si_talk.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene7/gen/ly_pair.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene7/prompts/ly_pair.txt",
+  "size": "1024x1536",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene7/gen/ly_phone.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene7/gen/hands_glasses.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene7/prompts/hands_glasses.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep07/ref/lantern_glasses.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene7/gen/logan_rib.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene7/gen/pov_shake.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene7/prompts/pov_shake.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene7/gen/ly_phone.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene7/gen/logan_rib.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene7/gen/ly_assist.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene7/prompts/ly_assist.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene7/gen/ly_phone.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene7/gen/assist.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene7/gen/si_back.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene7/prompts/si_back.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene7/gen/si_talk.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene7/gen/si_pair.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene7/prompts/si_pair.txt",
+  "size": "1024x1536",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene7/gen/si_talk.png"
+  ],
+  "fidelity": "high"
+ }
+]

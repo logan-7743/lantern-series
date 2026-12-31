@@ -1,0 +1,13 @@
+[
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene7/gen/logan_floor.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene7/prompts/logan_floor.txt",
+  "size": "1024x1536",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene7/gen/logan_flat.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep07/ref/set_ring.png"
+  ],
+  "fidelity": "high"
+ }
+]

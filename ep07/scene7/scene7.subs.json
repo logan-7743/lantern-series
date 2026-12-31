@@ -1,0 +1,874 @@
+{
+ "id": "ep07-scene7",
+ "kind": "theater-video",
+ "title": "玉米地来的老外 · 第7集 · 第七场 (scene 7)",
+ "duration": 94.3,
+ "targets": [
+  "坐",
+  "增长",
+  "客户",
+  "打断",
+  "没人要",
+  "破防",
+  "签约",
+  "解约"
+ ],
+ "cues": [
+  {
+   "i": 0,
+   "s": "Rex Calloway",
+   "zh": "我说了打断点什么。",
+   "py": "Wǒ shuō le dǎduàn diǎn shénme.",
+   "en": "I said BREAK something.",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "说",
+     "p": "shuō",
+     "e": "to say"
+    },
+    {
+     "t": "了",
+     "p": "le",
+     "e": "(done)"
+    },
+    {
+     "t": "打断",
+     "p": "dǎduàn",
+     "e": "1. to interrupt 2. to break",
+     "target": true
+    },
+    {
+     "t": "点",
+     "p": "diǎn",
+     "e": "a bit"
+    },
+    {
+     "t": "什么",
+     "p": "shénme",
+     "e": "something"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 3.85,
+   "end": 5.332000000000001,
+   "en_audio": true
+  },
+  {
+   "i": 1,
+   "s": "Rex Calloway",
+   "zh": "他还是一整个。",
+   "py": "Tā hái shì yì zhěng gè.",
+   "en": "He's still in one piece.",
+   "tokens": [
+    {
+     "t": "他",
+     "p": "tā",
+     "e": "he"
+    },
+    {
+     "t": "还是",
+     "p": "hái shì",
+     "e": "is still"
+    },
+    {
+     "t": "一整个",
+     "p": "yì zhěng gè",
+     "e": "one whole piece"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 5.352,
+   "end": 6.99,
+   "en_audio": true
+  },
+  {
+   "i": 2,
+   "s": "Rex Calloway",
+   "zh": "小子，我来告诉你我要为你做什——",
+   "py": "Xiǎozi, wǒ lái gàosu nǐ wǒ yào wèi nǐ zuò shén—",
+   "en": "Kid, here's what I'm gonna do for y—",
+   "tokens": [
+    {
+     "t": "小子",
+     "p": "xiǎozi",
+     "e": "kid"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "来",
+     "p": "lái",
+     "e": "(about to)"
+    },
+    {
+     "t": "告诉",
+     "p": "gàosu",
+     "e": "to tell"
+    },
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "you"
+    },
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "要",
+     "p": "yào",
+     "e": "going to"
+    },
+    {
+     "t": "为",
+     "p": "wèi",
+     "e": "for"
+    },
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "you"
+    },
+    {
+     "t": "做",
+     "p": "zuò",
+     "e": "to do"
+    },
+    {
+     "t": "什——"
+    }
+   ],
+   "start": 7.01,
+   "end": 8.898,
+   "en_audio": true
+  },
+  {
+   "i": 3,
+   "s": "陆野",
+   "zh": "他要我打断点什么。",
+   "py": "Tā yào wǒ dǎduàn diǎn shénme.",
+   "en": "He told me to dǎduàn something.",
+   "tokens": [
+    {
+     "t": "他",
+     "p": "tā",
+     "e": "he"
+    },
+    {
+     "t": "要",
+     "p": "yào",
+     "e": "to want"
+    },
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "me"
+    },
+    {
+     "t": "打断",
+     "p": "dǎduàn",
+     "e": "1. to interrupt 2. to break",
+     "target": true
+    },
+    {
+     "t": "点",
+     "p": "diǎn",
+     "e": "a bit"
+    },
+    {
+     "t": "什么",
+     "p": "shénme",
+     "e": "something"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 12.948,
+   "end": 15.757,
+   "en_audio": false
+  },
+  {
+   "i": 4,
+   "s": "陆野",
+   "zh": "……打断了。",
+   "py": "…Dǎduàn le.",
+   "en": "…Done.",
+   "tokens": [
+    {
+     "t": "……"
+    },
+    {
+     "t": "打断",
+     "p": "dǎduàn",
+     "e": "1. to interrupt 2. to break",
+     "target": true
+    },
+    {
+     "t": "了",
+     "p": "le",
+     "e": "(done)"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 15.777,
+   "end": 17.983,
+   "en_audio": false
+  },
+  {
+   "i": 5,
+   "s": "陆野",
+   "zh": "签了五年。",
+   "py": "Qiān le wǔ nián.",
+   "en": "Signed for five years.",
+   "tokens": [
+    {
+     "t": "签",
+     "p": "qiān",
+     "e": "to sign"
+    },
+    {
+     "t": "了",
+     "p": "le",
+     "e": "(done)"
+    },
+    {
+     "t": "五年",
+     "p": "wǔ nián",
+     "e": "five years"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 28.207,
+   "end": 29.377,
+   "en_audio": false
+  },
+  {
+   "i": 6,
+   "s": "陆野",
+   "zh": "五秒，没了。",
+   "py": "Wǔ miǎo, méi le.",
+   "en": "Gone in five seconds.",
+   "tokens": [
+    {
+     "t": "五秒",
+     "p": "wǔ miǎo",
+     "e": "five seconds"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "没",
+     "p": "méi",
+     "e": "not have"
+    },
+    {
+     "t": "了",
+     "p": "le",
+     "e": "(now)"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 29.397,
+   "end": 31.651,
+   "en_audio": false
+  },
+  {
+   "i": 7,
+   "s": "刘丝雨",
+   "zh": "恭喜。你也没人要了。",
+   "py": "Gōngxǐ. Nǐ yě méi rén yào le.",
+   "en": "Congratulations. Nobody wants you either.",
+   "tokens": [
+    {
+     "t": "恭喜",
+     "p": "gōngxǐ",
+     "e": "congratulations"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "you"
+    },
+    {
+     "t": "也",
+     "p": "yě",
+     "e": "too, either"
+    },
+    {
+     "t": "没人要",
+     "p": "méi rén yào",
+     "e": "nobody wants (you)",
+     "target": true
+    },
+    {
+     "t": "了",
+     "p": "le",
+     "e": "(now)"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 32.117,
+   "end": 34.919,
+   "en_audio": false
+  },
+  {
+   "i": 8,
+   "s": "陆野",
+   "zh": "等一下。名单管的是签约选手。",
+   "py": "Děng yíxià. Míngdān guǎn de shì qiānyuē xuǎnshǒu.",
+   "en": "Hang on. The list is for CONTRACTED fighters.",
+   "tokens": [
+    {
+     "t": "等一下",
+     "p": "děng yíxià",
+     "e": "wait a moment"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "名单",
+     "p": "míngdān",
+     "e": "list of names"
+    },
+    {
+     "t": "管",
+     "p": "guǎn",
+     "e": "to have a say over"
+    },
+    {
+     "t": "的",
+     "p": "de",
+     "e": "(what it)"
+    },
+    {
+     "t": "是",
+     "p": "shì",
+     "e": "is"
+    },
+    {
+     "t": "签约",
+     "p": "qiānyuē",
+     "e": "to sign a contract",
+     "target": true
+    },
+    {
+     "t": "选手",
+     "p": "xuǎnshǒu",
+     "e": "fighter, athlete"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 36.281,
+   "end": 40.309,
+   "en_audio": false
+  },
+  {
+   "i": 9,
+   "s": "陆野",
+   "zh": "我现在……没签约。",
+   "py": "Wǒ xiànzài… méi qiānyuē.",
+   "en": "And I'm… not contracted.",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "现在",
+     "p": "xiànzài",
+     "e": "now"
+    },
+    {
+     "t": "……"
+    },
+    {
+     "t": "没",
+     "p": "méi",
+     "e": "not"
+    },
+    {
+     "t": "签约",
+     "p": "qiānyuē",
+     "e": "to sign a contract",
+     "target": true
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 40.329,
+   "end": 42.991,
+   "en_audio": false
+  },
+  {
+   "i": 10,
+   "s": "陆野",
+   "zh": "愿赌服输。",
+   "py": "Yuàn dǔ fú shū.",
+   "en": "A bet's a bet.",
+   "tokens": [
+    {
+     "t": "愿赌服输",
+     "p": "yuàn dǔ fú shū",
+     "e": "you lose the bet, you pay up"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 43.241,
+   "end": 44.477,
+   "en_audio": false
+  },
+  {
+   "i": 11,
+   "s": "陆野",
+   "zh": "灯，给我装上。一个月。",
+   "py": "Dēng, gěi wǒ zhuāng shàng. Yí ge yuè.",
+   "en": "Put your Lantern in. One month.",
+   "tokens": [
+    {
+     "t": "灯",
+     "p": "dēng",
+     "e": "lamp (Lantern)"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "给",
+     "p": "gěi",
+     "e": "for"
+    },
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "me"
+    },
+    {
+     "t": "装上",
+     "p": "zhuāng shàng",
+     "e": "to install"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "一个月",
+     "p": "yí ge yuè",
+     "e": "one month"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 44.497,
+   "end": 47.751,
+   "en_audio": false
+  },
+  {
+   "i": 12,
+   "s": "刘丝雨",
+   "zh": "打赏五万四千四。",
+   "py": "Dǎshǎng wǔ wàn sì qiān sì.",
+   "en": "Tips: fifty-four thousand four hundred.",
+   "tokens": [
+    {
+     "t": "打赏",
+     "p": "dǎshǎng",
+     "e": "tips (on a live stream)"
+    },
+    {
+     "t": "五万四千四",
+     "p": "wǔ wàn sì qiān sì",
+     "e": "54,400"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 49.332,
+   "end": 51.684,
+   "en_audio": false
+  },
+  {
+   "i": 13,
+   "s": "刘丝雨",
+   "zh": "平台拿一半。",
+   "py": "Píngtái ná yíbàn.",
+   "en": "The platform takes half.",
+   "tokens": [
+    {
+     "t": "平台",
+     "p": "píngtái",
+     "e": "platform"
+    },
+    {
+     "t": "拿",
+     "p": "ná",
+     "e": "to take"
+    },
+    {
+     "t": "一半",
+     "p": "yíbàn",
+     "e": "half"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 51.704,
+   "end": 53.409,
+   "en_audio": false
+  },
+  {
+   "i": 14,
+   "s": "刘丝雨",
+   "zh": "我们的，正好一万三千六。",
+   "py": "Wǒmen de, zhènghǎo yí wàn sān qiān liù.",
+   "en": "Our share is exactly thirteen thousand six.",
+   "tokens": [
+    {
+     "t": "我们的",
+     "p": "wǒmen de",
+     "e": "ours"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "正好",
+     "p": "zhènghǎo",
+     "e": "exactly"
+    },
+    {
+     "t": "一万三千六",
+     "p": "yí wàn sān qiān liù",
+     "e": "13,600"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 53.969,
+   "end": 57.183,
+   "en_audio": false
+  },
+  {
+   "i": 15,
+   "s": "安守仁",
+   "zh": "所以……我们有客户，没有钱。",
+   "py": "Suǒyǐ… wǒmen yǒu kèhù, méiyǒu qián.",
+   "en": "So… we have a customer and no money.",
+   "tokens": [
+    {
+     "t": "所以",
+     "p": "suǒyǐ",
+     "e": "so"
+    },
+    {
+     "t": "……"
+    },
+    {
+     "t": "我们",
+     "p": "wǒmen",
+     "e": "we"
+    },
+    {
+     "t": "有",
+     "p": "yǒu",
+     "e": "to have"
+    },
+    {
+     "t": "客户",
+     "p": "kèhù",
+     "e": "customer",
+     "target": true
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "没有",
+     "p": "méiyǒu",
+     "e": "not have"
+    },
+    {
+     "t": "钱",
+     "p": "qián",
+     "e": "money"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 60.686,
+   "end": 64.304,
+   "en_audio": false
+  },
+  {
+   "i": 16,
+   "s": "刘丝雨",
+   "zh": "这叫“增长”。",
+   "py": "Zhè jiào \"zēngzhǎng\".",
+   "en": "That's called \"growth\".",
+   "tokens": [
+    {
+     "t": "这",
+     "p": "zhè",
+     "e": "this"
+    },
+    {
+     "t": "叫",
+     "p": "jiào",
+     "e": "to be called"
+    },
+    {
+     "t": "“"
+    },
+    {
+     "t": "增长",
+     "p": "zēngzhǎng",
+     "e": "growth",
+     "target": true
+    },
+    {
+     "t": "”"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 64.666,
+   "end": 66.926,
+   "en_audio": false
+  },
+  {
+   "i": 17,
+   "s": "刘丝雨",
+   "zh": "……我刚才，破防了。",
+   "py": "…Wǒ gāngcái, pòfáng le.",
+   "en": "…I sort of lost it, back there.",
+   "tokens": [
+    {
+     "t": "……"
+    },
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "刚才",
+     "p": "gāngcái",
+     "e": "just now"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "破防",
+     "p": "pòfáng",
+     "e": "(slang) it got to me",
+     "target": true
+    },
+    {
+     "t": "了",
+     "p": "le",
+     "e": "(done)"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 70.581,
+   "end": 73.268,
+   "en_audio": false
+  },
+  {
+   "i": 18,
+   "s": "安守仁",
+   "zh": "破了？！哪儿？！",
+   "py": "Pò le?! Nǎr?!",
+   "en": "It BROKE?! WHERE?!",
+   "tokens": [
+    {
+     "t": "破",
+     "p": "pò",
+     "e": "to break"
+    },
+    {
+     "t": "了",
+     "p": "le",
+     "e": "(done)"
+    },
+    {
+     "t": "？！"
+    },
+    {
+     "t": "哪儿",
+     "p": "nǎr",
+     "e": "where"
+    },
+    {
+     "t": "？！"
+    }
+   ],
+   "start": 75.336,
+   "end": 77.287,
+   "en_audio": false
+  },
+  {
+   "i": 19,
+   "s": "刘丝雨",
+   "zh": "……没哪儿。站得不错。",
+   "py": "…Méi nǎr. Zhàn de búcuò.",
+   "en": "…Nowhere. You stood all right.",
+   "tokens": [
+    {
+     "t": "……"
+    },
+    {
+     "t": "没",
+     "p": "méi",
+     "e": "no"
+    },
+    {
+     "t": "哪儿",
+     "p": "nǎr",
+     "e": "where"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "站",
+     "p": "zhàn",
+     "e": "to stand"
+    },
+    {
+     "t": "得",
+     "p": "de",
+     "e": "(how well)"
+    },
+    {
+     "t": "不错",
+     "p": "búcuò",
+     "e": "not bad"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 81.636,
+   "end": 84.343,
+   "en_audio": false
+  },
+  {
+   "i": 20,
+   "s": "安守仁",
+   "zh": "师父，现在……可以坐了吗？",
+   "py": "Shīfu, xiànzài… kěyǐ zuò le ma?",
+   "en": "Master, can I… sit down now?",
+   "tokens": [
+    {
+     "t": "师父",
+     "p": "shīfu",
+     "e": "master, teacher"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "现在",
+     "p": "xiànzài",
+     "e": "now"
+    },
+    {
+     "t": "……"
+    },
+    {
+     "t": "可以",
+     "p": "kěyǐ",
+     "e": "may"
+    },
+    {
+     "t": "坐",
+     "p": "zuò",
+     "e": "to sit",
+     "target": true
+    },
+    {
+     "t": "了",
+     "p": "le",
+     "e": "(now)"
+    },
+    {
+     "t": "吗",
+     "p": "ma",
+     "e": "(question)"
+    },
+    {
+     "t": "？"
+    }
+   ],
+   "start": 85.791,
+   "end": 89.456,
+   "en_audio": false
+  },
+  {
+   "i": 21,
+   "s": "白师父",
+   "zh": "坐。",
+   "py": "Zuò.",
+   "en": "Sit.",
+   "tokens": [
+    {
+     "t": "坐",
+     "p": "zuò",
+     "e": "to sit",
+     "target": true
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 90.431,
+   "end": 91.379,
+   "en_audio": false
+  }
+ ]
+}

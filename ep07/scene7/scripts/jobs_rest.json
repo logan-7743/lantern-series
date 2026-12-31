@@ -1,0 +1,44 @@
+[
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene7/gen/guard_pair.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene7/prompts/guard_pair.txt",
+  "size": "1024x1536",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene7/gen/logan_count.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene7/gen/si_back.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene7/prompts/si_back.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene7/gen/si_talk.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene7/gen/crops/sheet1.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene7/prompts/sheet1.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene7/gen/crops/sheet1_base.png"
+  ],
+  "mask": "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene7/gen/crops/sheet1_mask.png",
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene7/gen/crops/sheet2.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene7/prompts/sheet2.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene7/gen/crops/sheet2_base.png"
+  ],
+  "mask": "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene7/gen/crops/sheet2_mask.png",
+  "fidelity": "high"
+ }
+]
