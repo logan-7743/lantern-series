@@ -1,0 +1,57 @@
+[
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene8/gen/bai_stairs.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene8/prompts/bai_stairs.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep07/ref/set_corridor.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene8/gen/raw/board_bai.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene8/gen/hat.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene8/prompts/hat.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene8/gen/door.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene8/gen/raw/board_logan.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene8/gen/pocket.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene8/prompts/pocket.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene8/gen/raw/board_logan.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep07/ref/set_corridor.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene8/gen/siyu_saw.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene8/prompts/siyu_saw.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep07/ref/set_corridor.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene8/gen/raw/board_siyu.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene8/gen/last.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene8/prompts/last.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene8/gen/raw/board_logan.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep07/ref/set_corridor.png"
+  ],
+  "fidelity": "high"
+ }
+]

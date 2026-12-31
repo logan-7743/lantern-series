@@ -1,0 +1,921 @@
+{
+ "id": "ep07-scene8",
+ "kind": "theater-video",
+ "title": "玉米地来的老外 · 第7集 · 第八场 (scene 8)",
+ "duration": 92.35,
+ "targets": [
+  "单程",
+  "头等舱",
+  "换锁",
+  "沙发",
+  "票",
+  "租约",
+  "还",
+  "锁"
+ ],
+ "cues": [
+  {
+   "i": 0,
+   "s": "刘丝雨",
+   "zh": "“租约第9条：",
+   "py": "\"Zūyuē dì jiǔ tiáo:",
+   "en": "\"Lease, clause 9:",
+   "tokens": [
+    {
+     "t": "“"
+    },
+    {
+     "t": "租约",
+     "p": "zūyuē",
+     "e": "lease, rental contract",
+     "target": true
+    },
+    {
+     "t": "第9条",
+     "p": "dì jiǔ tiáo",
+     "e": "clause nine"
+    },
+    {
+     "t": "："
+    }
+   ],
+   "start": 6.95,
+   "end": 8.177,
+   "en_audio": false
+  },
+  {
+   "i": 1,
+   "s": "刘丝雨",
+   "zh": "只能住一个人。”",
+   "py": "zhǐ néng zhù yí ge rén.\"",
+   "en": "one occupant only.\"",
+   "tokens": [
+    {
+     "t": "只能",
+     "p": "zhǐ néng",
+     "e": "may only"
+    },
+    {
+     "t": "住",
+     "p": "zhù",
+     "e": "to live (somewhere)"
+    },
+    {
+     "t": "一个人",
+     "p": "yí ge rén",
+     "e": "one person"
+    },
+    {
+     "t": "。”"
+    }
+   ],
+   "start": 8.197,
+   "end": 9.787,
+   "en_audio": false
+  },
+  {
+   "i": 2,
+   "s": "瘦哥",
+   "zh": "椅子太响，修好了。",
+   "py": "Yǐzi tài xiǎng, xiūhǎo le.",
+   "en": "(in pencil) \"The chair squeaked. Fixed it.\"",
+   "tokens": [
+    {
+     "t": "椅子",
+     "p": "yǐzi",
+     "e": "chair"
+    },
+    {
+     "t": "太",
+     "p": "tài",
+     "e": "too"
+    },
+    {
+     "t": "响",
+     "p": "xiǎng",
+     "e": "loud, noisy"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "修好",
+     "p": "xiūhǎo",
+     "e": "to fix"
+    },
+    {
+     "t": "了",
+     "p": "le",
+     "e": "(done)"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 10.647,
+   "end": 13.157,
+   "en_audio": false
+  },
+  {
+   "i": 3,
+   "s": "白师父",
+   "zh": "我站着睡，也算？",
+   "py": "Wǒ zhànzhe shuì, yě suàn?",
+   "en": "I sleep STANDING UP. That counts?",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "站着",
+     "p": "zhànzhe",
+     "e": "standing"
+    },
+    {
+     "t": "睡",
+     "p": "shuì",
+     "e": "to sleep"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "也",
+     "p": "yě",
+     "e": "also"
+    },
+    {
+     "t": "算",
+     "p": "suàn",
+     "e": "to count"
+    },
+    {
+     "t": "？"
+    }
+   ],
+   "start": 13.597,
+   "end": 15.237,
+   "en_audio": false
+  },
+  {
+   "i": 4,
+   "s": "音效",
+   "zh": "（椅子没响。）",
+   "py": "(Yǐzi méi xiǎng.)",
+   "en": "(The chair does not squeak.)",
+   "tokens": [
+    {
+     "t": "（"
+    },
+    {
+     "t": "椅子",
+     "p": "yǐzi",
+     "e": "chair"
+    },
+    {
+     "t": "没",
+     "p": "méi",
+     "e": "did not"
+    },
+    {
+     "t": "响",
+     "p": "xiǎng",
+     "e": "to make a sound"
+    },
+    {
+     "t": "。）"
+    }
+   ],
+   "start": 16.607,
+   "end": 18.567,
+   "en_audio": false
+  },
+  {
+   "i": 5,
+   "s": "安守仁",
+   "zh": "……这王八蛋把我的椅子修好了。",
+   "py": "…Zhè wángbādàn bǎ wǒ de yǐzi xiūhǎo le.",
+   "en": "\"…Son of a bitch fixed my CHAIR.\"",
+   "tokens": [
+    {
+     "t": "……"
+    },
+    {
+     "t": "这",
+     "p": "zhè",
+     "e": "this"
+    },
+    {
+     "t": "王八蛋",
+     "p": "wángbādàn",
+     "e": "son of a bitch"
+    },
+    {
+     "t": "把",
+     "p": "bǎ",
+     "e": "(takes the object)"
+    },
+    {
+     "t": "我的",
+     "p": "wǒ de",
+     "e": "my"
+    },
+    {
+     "t": "椅子",
+     "p": "yǐzi",
+     "e": "chair"
+    },
+    {
+     "t": "修好",
+     "p": "xiūhǎo",
+     "e": "to fix"
+    },
+    {
+     "t": "了",
+     "p": "le",
+     "e": "(done)"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 19.157,
+   "end": 21.592,
+   "en_audio": true
+  },
+  {
+   "i": 6,
+   "s": "Rex Calloway",
+   "zh": "恭喜，小子。",
+   "py": "Gōngxǐ, xiǎozi.",
+   "en": "\"Congratulations, kid.\"",
+   "tokens": [
+    {
+     "t": "恭喜",
+     "p": "gōngxǐ",
+     "e": "congratulations"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "小子",
+     "p": "xiǎozi",
+     "e": "kid"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 23.517,
+   "end": 25.231,
+   "en_audio": true
+  },
+  {
+   "i": 7,
+   "s": "Rex Calloway",
+   "zh": "你还站着。我来告诉你我要为你做什么：",
+   "py": "Nǐ hái zhànzhe. Wǒ lái gàosu nǐ wǒ yào wèi nǐ zuò shénme:",
+   "en": "\"You're still standing. Here's what I'm gonna do for you.\"",
+   "tokens": [
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "you"
+    },
+    {
+     "t": "还",
+     "p": "hái",
+     "e": "still"
+    },
+    {
+     "t": "站着",
+     "p": "zhànzhe",
+     "e": "standing"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "我来",
+     "p": "wǒ lái",
+     "e": "let me"
+    },
+    {
+     "t": "告诉",
+     "p": "gàosu",
+     "e": "to tell"
+    },
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "you"
+    },
+    {
+     "t": "我要",
+     "p": "wǒ yào",
+     "e": "I am going to"
+    },
+    {
+     "t": "为你",
+     "p": "wèi nǐ",
+     "e": "for you"
+    },
+    {
+     "t": "做",
+     "p": "zuò",
+     "e": "to do"
+    },
+    {
+     "t": "什么",
+     "p": "shénme",
+     "e": "what"
+    },
+    {
+     "t": "："
+    }
+   ],
+   "start": 25.251,
+   "end": 28.463,
+   "en_audio": true
+  },
+  {
+   "i": 8,
+   "s": "Rex Calloway",
+   "zh": "我让你继续站着。",
+   "py": "Wǒ ràng nǐ jìxù zhànzhe.",
+   "en": "\"I'm gonna let you keep standing.\"",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "让",
+     "p": "ràng",
+     "e": "to let"
+    },
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "you"
+    },
+    {
+     "t": "继续",
+     "p": "jìxù",
+     "e": "to keep on"
+    },
+    {
+     "t": "站着",
+     "p": "zhànzhe",
+     "e": "standing"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 28.483,
+   "end": 30.315,
+   "en_audio": true
+  },
+  {
+   "i": 9,
+   "s": "Rex Calloway",
+   "zh": "站外面。",
+   "py": "Zhàn wàimiàn.",
+   "en": "\"OUTSIDE.\"",
+   "tokens": [
+    {
+     "t": "站",
+     "p": "zhàn",
+     "e": "to stand"
+    },
+    {
+     "t": "外面",
+     "p": "wàimiàn",
+     "e": "outside"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 30.335,
+   "end": 31.585,
+   "en_audio": true
+  },
+  {
+   "i": 10,
+   "s": "Rex Calloway",
+   "zh": "信封里有样东西。",
+   "py": "Xìnfēng lǐ yǒu yàng dōngxi.",
+   "en": "\"There's something in the envelope.\"",
+   "tokens": [
+    {
+     "t": "信封",
+     "p": "xìnfēng",
+     "e": "envelope"
+    },
+    {
+     "t": "里",
+     "p": "lǐ",
+     "e": "in"
+    },
+    {
+     "t": "有",
+     "p": "yǒu",
+     "e": "there is"
+    },
+    {
+     "t": "样",
+     "p": "yàng",
+     "e": "(counting things)"
+    },
+    {
+     "t": "东西",
+     "p": "dōngxi",
+     "e": "thing"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 31.685,
+   "end": 33.590999999999994,
+   "en_audio": true
+  },
+  {
+   "i": 11,
+   "s": "Rex Calloway",
+   "zh": "这次，别还回来。",
+   "py": "Zhè cì, bié huán huílái.",
+   "en": "\"This one, DON'T give back.\"",
+   "tokens": [
+    {
+     "t": "这次",
+     "p": "zhè cì",
+     "e": "this time"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "别",
+     "p": "bié",
+     "e": "don't"
+    },
+    {
+     "t": "还",
+     "p": "huán",
+     "e": "to give back",
+     "target": true
+    },
+    {
+     "t": "回来",
+     "p": "huílái",
+     "e": "(coming back)"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 33.611,
+   "end": 36.102,
+   "en_audio": true
+  },
+  {
+   "i": 12,
+   "s": "机票",
+   "zh": "单程，头等舱，星期五。已付款。",
+   "py": "Dānchéng, tóuděngcāng, xīngqīwǔ. Yǐ fùkuǎn.",
+   "en": "(printed) One way. First class. Friday. Paid.",
+   "tokens": [
+    {
+     "t": "单程",
+     "p": "dānchéng",
+     "e": "one way",
+     "target": true
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "头等舱",
+     "p": "tóuděngcāng",
+     "e": "first class",
+     "target": true
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "星期五",
+     "p": "xīngqīwǔ",
+     "e": "Friday"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "已",
+     "p": "yǐ",
+     "e": "already"
+    },
+    {
+     "t": "付款",
+     "p": "fùkuǎn",
+     "e": "to pay"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 39.552,
+   "end": 42.812,
+   "en_audio": false
+  },
+  {
+   "i": 13,
+   "s": "妈妈",
+   "zh": "那匹马怎么样？你吃了吗？",
+   "py": "Nà pǐ mǎ zěnmeyàng? Nǐ chī le ma?",
+   "en": "(text message) \"How's the horse? Did you eat?\"",
+   "tokens": [
+    {
+     "t": "那",
+     "p": "nà",
+     "e": "that"
+    },
+    {
+     "t": "匹",
+     "p": "pǐ",
+     "e": "(counting horses)"
+    },
+    {
+     "t": "马",
+     "p": "mǎ",
+     "e": "horse"
+    },
+    {
+     "t": "怎么样",
+     "p": "zěnmeyàng",
+     "e": "how is it"
+    },
+    {
+     "t": "？"
+    },
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "you"
+    },
+    {
+     "t": "吃",
+     "p": "chī",
+     "e": "to eat"
+    },
+    {
+     "t": "了",
+     "p": "le",
+     "e": "(done)"
+    },
+    {
+     "t": "吗",
+     "p": "ma",
+     "e": "(question)"
+    },
+    {
+     "t": "？"
+    }
+   ],
+   "start": 48.602,
+   "end": 50.802,
+   "en_audio": false
+  },
+  {
+   "i": 14,
+   "s": "安守仁",
+   "zh": "他很好。我很好。",
+   "py": "Tā hěn hǎo. Wǒ hěn hǎo.",
+   "en": "(text message) \"He's good. I'm good.\"",
+   "tokens": [
+    {
+     "t": "他",
+     "p": "tā",
+     "e": "he"
+    },
+    {
+     "t": "很好",
+     "p": "hěn hǎo",
+     "e": "very well"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "很好",
+     "p": "hěn hǎo",
+     "e": "very well"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 51.202,
+   "end": 53.852,
+   "en_audio": false
+  },
+  {
+   "i": 15,
+   "s": "安守仁",
+   "zh": "去你家，行吗？",
+   "py": "Qù nǐ jiā, xíng ma?",
+   "en": "Can we go to yours?",
+   "tokens": [
+    {
+     "t": "去",
+     "p": "qù",
+     "e": "to go"
+    },
+    {
+     "t": "你家",
+     "p": "nǐ jiā",
+     "e": "your home"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "行",
+     "p": "xíng",
+     "e": "OK"
+    },
+    {
+     "t": "吗",
+     "p": "ma",
+     "e": "(question)"
+    },
+    {
+     "t": "？"
+    }
+   ],
+   "start": 56.102,
+   "end": 58.255,
+   "en_audio": false
+  },
+  {
+   "i": 16,
+   "s": "刘丝雨",
+   "zh": "我家？六个人，两张床。",
+   "py": "Wǒ jiā? Liù ge rén, liǎng zhāng chuáng.",
+   "en": "Mine? Six people, two beds.",
+   "tokens": [
+    {
+     "t": "我家",
+     "p": "wǒ jiā",
+     "e": "my home"
+    },
+    {
+     "t": "？"
+    },
+    {
+     "t": "六个",
+     "p": "liù ge",
+     "e": "six"
+    },
+    {
+     "t": "人",
+     "p": "rén",
+     "e": "person"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "两张",
+     "p": "liǎng zhāng",
+     "e": "two (flat things)"
+    },
+    {
+     "t": "床",
+     "p": "chuáng",
+     "e": "bed"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 58.842,
+   "end": 61.988,
+   "en_audio": false
+  },
+  {
+   "i": 17,
+   "s": "刘丝雨",
+   "zh": "我睡沙发。",
+   "py": "Wǒ shuì shāfā.",
+   "en": "I've got the sofa.",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "睡",
+     "p": "shuì",
+     "e": "to sleep (on)"
+    },
+    {
+     "t": "沙发",
+     "p": "shāfā",
+     "e": "sofa",
+     "target": true
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 62.008,
+   "end": 63.49,
+   "en_audio": false
+  },
+  {
+   "i": 18,
+   "s": "白师父",
+   "zh": "我在新海有个地方。没有门。",
+   "py": "Wǒ zài Xīnhǎi yǒu ge dìfang. Méiyǒu mén.",
+   "en": "I have a place in Xinhai. It has no door.",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "在",
+     "p": "zài",
+     "e": "in"
+    },
+    {
+     "t": "新海",
+     "p": "Xīnhǎi",
+     "e": "Xinhai"
+    },
+    {
+     "t": "有",
+     "p": "yǒu",
+     "e": "to have"
+    },
+    {
+     "t": "个",
+     "p": "ge",
+     "e": "a"
+    },
+    {
+     "t": "地方",
+     "p": "dìfang",
+     "e": "place"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "没有",
+     "p": "méiyǒu",
+     "e": "not have"
+    },
+    {
+     "t": "门",
+     "p": "mén",
+     "e": "door"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 64.421,
+   "end": 67.83500000000001,
+   "en_audio": false
+  },
+  {
+   "i": 19,
+   "s": "白师父",
+   "zh": "没有门，就不用锁。",
+   "py": "Méiyǒu mén, jiù búyòng suǒ.",
+   "en": "No door, no lock.",
+   "tokens": [
+    {
+     "t": "没有",
+     "p": "méiyǒu",
+     "e": "not have"
+    },
+    {
+     "t": "门",
+     "p": "mén",
+     "e": "door"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "就",
+     "p": "jiù",
+     "e": "then"
+    },
+    {
+     "t": "不用",
+     "p": "búyòng",
+     "e": "no need"
+    },
+    {
+     "t": "锁",
+     "p": "suǒ",
+     "e": "lock; to lock",
+     "target": true
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 67.855,
+   "end": 69.963,
+   "en_audio": false
+  },
+  {
+   "i": 20,
+   "s": "刘丝雨",
+   "zh": "帽子，你还了。",
+   "py": "Màozi, nǐ huán le.",
+   "en": "The hat, you gave back.",
+   "tokens": [
+    {
+     "t": "帽子",
+     "p": "màozi",
+     "e": "hat, cap"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "you"
+    },
+    {
+     "t": "还",
+     "p": "huán",
+     "e": "to give back",
+     "target": true
+    },
+    {
+     "t": "了",
+     "p": "le",
+     "e": "(done)"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 74.354,
+   "end": 76.433,
+   "en_audio": false
+  },
+  {
+   "i": 21,
+   "s": "刘丝雨",
+   "zh": "……票呢？",
+   "py": "…Piào ne?",
+   "en": "…And the ticket?",
+   "tokens": [
+    {
+     "t": "……"
+    },
+    {
+     "t": "票",
+     "p": "piào",
+     "e": "ticket",
+     "target": true
+    },
+    {
+     "t": "呢",
+     "p": "ne",
+     "e": "and what about…?"
+    },
+    {
+     "t": "？"
+    }
+   ],
+   "start": 76.683,
+   "end": 78.062,
+   "en_audio": false
+  }
+ ]
+}

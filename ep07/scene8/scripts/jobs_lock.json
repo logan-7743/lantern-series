@@ -1,0 +1,90 @@
+[
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene8/gen/lock.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene8/prompts/lock.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep07/ref/set_corridor.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene8/gen/siyu_read.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene8/prompts/siyu_read.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep07/ref/set_corridor.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene8/gen/raw/board_siyu.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene8/gen/bai_face.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene8/prompts/bai_face.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep07/ref/set_corridor.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene8/gen/raw/board_bai.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene8/gen/logan_chair.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene8/prompts/logan_chair.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene8/gen/raw/board_logan.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep07/ref/set_corridor.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene8/gen/phone_face.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene8/prompts/phone_face.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene8/gen/raw/board_logan.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep07/ref/set_corridor.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene8/gen/open.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene8/prompts/open.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene8/gen/raw/board_logan.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene8/gen/raw/board_siyu.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep07/ref/set_corridor.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene8/gen/logan_ask.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene8/prompts/logan_ask.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene8/gen/raw/board_logan.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep07/ref/set_corridor.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene8/gen/siyu_lock.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene8/prompts/siyu_lock.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep07/ref/set_corridor.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene8/gen/raw/board_siyu.png"
+  ],
+  "fidelity": "high"
+ }
+]

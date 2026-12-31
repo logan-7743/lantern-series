@@ -1,0 +1,11 @@
+[
+ ["02", "si", "租约第九条：|250|只能住一个人。", {"rate": "-6%"}],
+ ["03", "bai", "我站着睡，|200|也算？", {"rate": "-10%"}],
+ ["4a", "an", "Son of a bitch fixed my chair.", {"en": true, "rate": "-12%"}],
+ ["05", "rex", "Congratulations, kid.|350| You're still standing.|500| Here's what I'm gonna do for you.|450| I'm gonna let you keep standing.|700| Outside.", {"en": true, "rate": "-10%"}],
+ ["06", "rex", "There's something in the envelope.|500| This one, don't give back.", {"en": true, "rate": "-12%"}],
+ ["10", "an", "去你家，|250|行吗？", {"rate": "-12%"}],
+ ["11", "si", "我家？|450|六个人，|200|两张床。|450|我睡沙发。", {"rate": "-8%"}],
+ ["12", "bai", "我在{新:xin 1}|40|海，有个地方。|400|没有门。|500|没有门，|200|就不用锁。", {"rate": "-14%"}],
+ ["13", "si", "帽子，|200|你{还:huan 2}了。|900|票呢？", {"rate": "-8%"}]
+]
