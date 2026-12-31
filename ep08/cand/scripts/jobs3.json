@@ -1,0 +1,35 @@
+[
+ {
+  "out": "hook_body_E.png",
+  "prompt": "@ep08/cand/prompts/hook_body_E.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep08/cand/hook_body_D.png",
+   "ep08/cand/refs/luye.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "hook_rib_E.png",
+  "prompt": "@ep08/cand/prompts/hook_rib_E.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep08/cand/hook_rib_D.png",
+   "ep08/cand/refs/logan.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "fall_E.png",
+  "prompt": "@ep08/cand/prompts/fall_E.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep08/cand/fall_B.png",
+   "ep08/cand/refs/bai.png"
+  ],
+  "fidelity": "high"
+ }
+]

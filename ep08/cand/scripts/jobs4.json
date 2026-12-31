@@ -1,0 +1,13 @@
+[
+ {
+  "out": "counter_E.png",
+  "prompt": "@ep08/cand/prompts/counter_E.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep08/cand/counter_C.png",
+   "ep08/cand/refs/logan.png"
+  ],
+  "fidelity": "high"
+ }
+]

@@ -1,0 +1,43 @@
+[
+ {
+  "out": "set_roof_day.png",
+  "prompt": "@ep08/ref/prompts/set_roof_day.prompt.txt",
+  "size": "1536x1024",
+  "quality": "medium"
+ },
+ {
+  "out": "stoneface.png",
+  "prompt": "@ep08/ref/prompts/stoneface.prompt.txt",
+  "size": "1536x1024",
+  "quality": "medium"
+ },
+ {
+  "out": "dama.png",
+  "prompt": "@ep08/ref/prompts/dama.prompt.txt",
+  "size": "1536x1024",
+  "quality": "medium"
+ },
+ {
+  "out": "manager.png",
+  "prompt": "@ep08/ref/prompts/manager.prompt.txt",
+  "size": "1536x1024",
+  "quality": "medium"
+ },
+ {
+  "out": "rider.png",
+  "prompt": "@ep08/ref/prompts/rider.prompt.txt",
+  "size": "1536x1024",
+  "quality": "medium"
+ },
+ {
+  "out": "logan_roof.png",
+  "prompt": "@ep08/ref/prompts/logan_roof.prompt.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep08/ref/logan_fight.png",
+   "ep08/ref/lantern_glasses.png"
+  ],
+  "fidelity": "high"
+ }
+]

@@ -1,0 +1,92 @@
+[
+ {
+  "out": "hook_body_A.png",
+  "prompt": "@ep08/cand/prompts/hook_body_A.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep08/cand/refs/luye.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "hook_body_B.png",
+  "prompt": "@ep08/cand/prompts/hook_body_B.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep08/cand/refs/luye.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "counter_A.png",
+  "prompt": "@ep08/cand/prompts/counter_A.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep08/cand/refs/logan.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "counter_B.png",
+  "prompt": "@ep08/cand/prompts/counter_B.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep08/cand/refs/logan.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "hook_rib_A.png",
+  "prompt": "@ep08/cand/prompts/hook_rib_A.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep08/cand/refs/logan.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "hook_rib_B.png",
+  "prompt": "@ep08/cand/prompts/hook_rib_B.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep08/cand/refs/logan.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "fall_A.png",
+  "prompt": "@ep08/cand/prompts/fall_A.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep08/cand/refs/bai.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "fall_C.png",
+  "prompt": "@ep08/cand/prompts/fall_C.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep08/cand/refs/bai.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "fall_D.png",
+  "prompt": "@ep08/cand/prompts/fall_D.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep08/cand/refs/bai.png"
+  ],
+  "fidelity": "high"
+ }
+]

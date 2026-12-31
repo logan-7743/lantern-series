@@ -1,0 +1,12 @@
+[
+ {
+  "out": "set_roof_night.png",
+  "prompt": "@ep08/ref/prompts/set_roof_night.prompt.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep08/ref/set_roof_day.png"
+  ],
+  "fidelity": "high"
+ }
+]
