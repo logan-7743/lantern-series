@@ -1,0 +1,22 @@
+[
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene5/gen/straight2.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene5/prompts/straight2.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene5/gen/refs/fight.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene5/gen/si_throw2.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene5/prompts/si_throw2.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene5/gen/refs/corner.png"
+  ],
+  "fidelity": "high"
+ }
+]

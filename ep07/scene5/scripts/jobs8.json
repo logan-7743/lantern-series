@@ -1,0 +1,13 @@
+[
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene5/gen/crops/wh_out.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene5/prompts/whisper_mouths.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene5/gen/crops/wh_base.png"
+  ],
+  "mask": "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene5/gen/crops/wh_mask.png",
+  "fidelity": "high"
+ }
+]

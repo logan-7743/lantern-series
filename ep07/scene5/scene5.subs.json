@@ -1,0 +1,535 @@
+{
+ "id": "ep07-scene5",
+ "kind": "theater-video",
+ "title": "玉米地来的老外 · 第7集 · 第五场 (scene 5)",
+ "duration": 58.54,
+ "targets": [
+  "地图",
+  "打断",
+  "胸毛",
+  "退",
+  "面"
+ ],
+ "cues": [
+  {
+   "i": 0,
+   "s": "刘丝雨",
+   "zh": "对的，他都听得懂。",
+   "py": "Duì de, tā dōu tīng de dǒng.",
+   "en": "He understands all the right ones.",
+   "tokens": [
+    {
+     "t": "对的",
+     "p": "duì de",
+     "e": "the right (words)"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "他",
+     "p": "tā",
+     "e": "he"
+    },
+    {
+     "t": "都",
+     "p": "dōu",
+     "e": "all"
+    },
+    {
+     "t": "听得懂",
+     "p": "tīng de dǒng",
+     "e": "can understand"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 0.55,
+   "end": 2.375,
+   "en_audio": false
+  },
+  {
+   "i": 1,
+   "s": "刘丝雨",
+   "zh": "……那我喊错的。",
+   "py": "…Nà wǒ hǎn cuò de.",
+   "en": "…So I'll shout the WRONG ones.",
+   "tokens": [
+    {
+     "t": "……"
+    },
+    {
+     "t": "那",
+     "p": "nà",
+     "e": "in that case"
+    },
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "喊",
+     "p": "hǎn",
+     "e": "shout"
+    },
+    {
+     "t": "错的",
+     "p": "cuò de",
+     "e": "the wrong ones"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 4.058,
+   "end": 5.642,
+   "en_audio": false
+  },
+  {
+   "i": 2,
+   "s": "刘丝雨",
+   "zh": "地图！",
+   "py": "Dìtú!",
+   "en": "MAP!",
+   "tokens": [
+    {
+     "t": "地图",
+     "p": "dìtú",
+     "e": "map (his old mishearing of 低头 dī tóu, duck)",
+     "target": true
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 6.832,
+   "end": 7.735,
+   "en_audio": false
+  },
+  {
+   "i": 3,
+   "s": "陆野",
+   "zh": "什么地图？！",
+   "py": "Shénme dìtú?!",
+   "en": "What MAP?!",
+   "tokens": [
+    {
+     "t": "什么",
+     "p": "shénme",
+     "e": "what"
+    },
+    {
+     "t": "地图",
+     "p": "dìtú",
+     "e": "map",
+     "target": true
+    },
+    {
+     "t": "？"
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 10.722,
+   "end": 11.791,
+   "en_audio": false
+  },
+  {
+   "i": 4,
+   "s": "刘丝雨",
+   "zh": "面！面！",
+   "py": "Miàn! Miàn!",
+   "en": "NOODLES! NOODLES!",
+   "tokens": [
+    {
+     "t": "面",
+     "p": "miàn",
+     "e": "noodles (his old mishearing of 上面 shàngmian, above)",
+     "target": true
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "面",
+     "p": "miàn",
+     "e": "noodles",
+     "target": true
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 15.207,
+   "end": 16.572,
+   "en_audio": false
+  },
+  {
+   "i": 5,
+   "s": "陆野",
+   "zh": "说人话！！",
+   "py": "Shuō rén huà!!",
+   "en": "SPEAK HUMAN!!",
+   "tokens": [
+    {
+     "t": "说",
+     "p": "shuō",
+     "e": "speak"
+    },
+    {
+     "t": "人话",
+     "p": "rén huà",
+     "e": "human language"
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 19.642,
+   "end": 20.707,
+   "en_audio": false
+  },
+  {
+   "i": 6,
+   "s": "刘丝雨",
+   "zh": "胸毛！！",
+   "py": "Xiōngmáo!!",
+   "en": "CHEST HAIR!!",
+   "tokens": [
+    {
+     "t": "胸毛",
+     "p": "xiōngmáo",
+     "e": "chest hair",
+     "target": true
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 20.727,
+   "end": 22.301,
+   "en_audio": false
+  },
+  {
+   "i": 7,
+   "s": "陆野",
+   "zh": "……对不起。他要我，打断你的胳膊。",
+   "py": "…Duìbuqǐ. Tā yào wǒ, dǎduàn nǐ de gēbo.",
+   "en": "…I'm sorry. He wants me to BREAK your arm.",
+   "tokens": [
+    {
+     "t": "……"
+    },
+    {
+     "t": "对不起",
+     "p": "duìbuqǐ",
+     "e": "I'm sorry"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "他",
+     "p": "tā",
+     "e": "he"
+    },
+    {
+     "t": "要",
+     "p": "yào",
+     "e": "wants"
+    },
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "me (to)"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "打断",
+     "p": "dǎduàn",
+     "e": "break (a bone)",
+     "target": true
+    },
+    {
+     "t": "你的",
+     "p": "nǐ de",
+     "e": "your"
+    },
+    {
+     "t": "胳膊",
+     "p": "gēbo",
+     "e": "arm"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 32.7,
+   "end": 36.512,
+   "en_audio": false
+  },
+  {
+   "i": 8,
+   "s": "安守仁",
+   "zh": "打断……我的胳膊？",
+   "py": "Dǎduàn… wǒ de gēbo?",
+   "en": "\"INTERRUPT… my ARM?\"",
+   "tokens": [
+    {
+     "t": "打断",
+     "p": "dǎduàn",
+     "e": "interrupt (he thinks)",
+     "target": true
+    },
+    {
+     "t": "……"
+    },
+    {
+     "t": "我的",
+     "p": "wǒ de",
+     "e": "my"
+    },
+    {
+     "t": "胳膊",
+     "p": "gēbo",
+     "e": "arm"
+    },
+    {
+     "t": "？"
+    }
+   ],
+   "start": 37.042,
+   "end": 39.15,
+   "en_audio": true
+  },
+  {
+   "i": 9,
+   "s": "安守仁",
+   "zh": "……哦，靠。是那个打断。",
+   "py": "…Ò, kào. Shì nàge dǎduàn.",
+   "en": "\"…Oh, shit. THAT dǎduàn.\"",
+   "tokens": [
+    {
+     "t": "……"
+    },
+    {
+     "t": "哦",
+     "p": "ò",
+     "e": "oh"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "靠",
+     "p": "kào",
+     "e": "damn, shit"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "是",
+     "p": "shì",
+     "e": "it is"
+    },
+    {
+     "t": "那个",
+     "p": "nàge",
+     "e": "that"
+    },
+    {
+     "t": "打断",
+     "p": "dǎduàn",
+     "e": "break",
+     "target": true
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 39.775,
+   "end": 42.825,
+   "en_audio": true
+  },
+  {
+   "i": 10,
+   "s": "陆野",
+   "zh": "你说可以的！",
+   "py": "Nǐ shuō kěyǐ de!",
+   "en": "You said it was OKAY!",
+   "tokens": [
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "you"
+    },
+    {
+     "t": "说",
+     "p": "shuō",
+     "e": "said"
+    },
+    {
+     "t": "可以",
+     "p": "kěyǐ",
+     "e": "okay, allowed"
+    },
+    {
+     "t": "的",
+     "p": "de",
+     "e": "(it was)"
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 43.345,
+   "end": 44.46,
+   "en_audio": false
+  },
+  {
+   "i": 11,
+   "s": "安守仁",
+   "zh": "不可以！！",
+   "py": "Bù kěyǐ!!",
+   "en": "It is NOT okay!!",
+   "tokens": [
+    {
+     "t": "不",
+     "p": "bù",
+     "e": "not"
+    },
+    {
+     "t": "可以",
+     "p": "kěyǐ",
+     "e": "okay, allowed"
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 44.613,
+   "end": 45.604,
+   "en_audio": false
+  },
+  {
+   "i": 12,
+   "s": "刘丝雨",
+   "zh": "退！退！",
+   "py": "Tuì! Tuì!",
+   "en": "RETREAT! RETREAT!",
+   "tokens": [
+    {
+     "t": "退",
+     "p": "tuì",
+     "e": "retreat (his old mishearing of 抱腿 bào tuǐ, grab the leg)",
+     "target": true
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "退",
+     "p": "tuì",
+     "e": "retreat",
+     "target": true
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 46.457,
+   "end": 48.315,
+   "en_audio": false
+  },
+  {
+   "i": 13,
+   "s": "陆野",
+   "zh": "他要退——",
+   "py": "Tā yào tuì——",
+   "en": "He's backing u—",
+   "tokens": [
+    {
+     "t": "他",
+     "p": "tā",
+     "e": "he"
+    },
+    {
+     "t": "要",
+     "p": "yào",
+     "e": "is going to"
+    },
+    {
+     "t": "退",
+     "p": "tuì",
+     "e": "retreat",
+     "target": true
+    },
+    {
+     "t": "——"
+    }
+   ],
+   "start": 49.082,
+   "end": 50.325,
+   "en_audio": false
+  },
+  {
+   "i": 14,
+   "s": "陆野",
+   "zh": "你不是要退吗？！",
+   "py": "Nǐ bú shì yào tuì ma?!",
+   "en": "I thought you were RETREATING?!",
+   "tokens": [
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "you"
+    },
+    {
+     "t": "不是",
+     "p": "bú shì",
+     "e": "weren't"
+    },
+    {
+     "t": "要",
+     "p": "yào",
+     "e": "going to"
+    },
+    {
+     "t": "退",
+     "p": "tuì",
+     "e": "retreat",
+     "target": true
+    },
+    {
+     "t": "吗",
+     "p": "ma",
+     "e": "(question)"
+    },
+    {
+     "t": "？"
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 53.703,
+   "end": 55.046,
+   "en_audio": false
+  }
+ ]
+}

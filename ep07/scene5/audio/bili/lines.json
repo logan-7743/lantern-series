@@ -1,0 +1,126 @@
+{
+ "14": {
+  "file": "14.mp3",
+  "speaker": "安守仁",
+  "voice": "en-US-BrianMultilingualNeural",
+  "text": "Oh, no. That 打断。",
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"en-US\"><voice name=\"en-US-BrianMultilingualNeural\"><lang xml:lang=\"en-US\">Oh, no.</lang></voice><voice name=\"en-US-BrianMultilingualNeural\"><break time=\"160ms\"/></voice><voice name=\"en-US-BrianMultilingualNeural\"><lang xml:lang=\"en-US\">That</lang></voice><voice name=\"en-US-BrianMultilingualNeural\"><lang xml:lang=\"zh-CN\"><prosody rate=\"-10%\"><phoneme alphabet=\"sapi\" ph=\"da 3 duan 4\">打断</phoneme>。</prosody></lang></voice></speak>",
+  "dur": 2.736,
+  "visemes": [
+   [
+    0,
+    0
+   ],
+   [
+    0.05,
+    8
+   ],
+   [
+    0.113,
+    4
+   ],
+   [
+    0.175,
+    0
+   ],
+   [
+    0.2,
+    19
+   ],
+   [
+    0.313,
+    8
+   ],
+   [
+    0.4,
+    4
+   ],
+   [
+    0.487,
+    0
+   ],
+   [
+    1.01,
+    0
+   ],
+   [
+    0.96,
+    0
+   ],
+   [
+    1.01,
+    17
+   ],
+   [
+    1.06,
+    1
+   ],
+   [
+    1.173,
+    19
+   ],
+   [
+    1.285,
+    0
+   ],
+   [
+    1.648,
+    0
+   ],
+   [
+    1.703,
+    19
+   ],
+   [
+    1.773,
+    2
+   ],
+   [
+    1.884,
+    2
+   ],
+   [
+    1.967,
+    19
+   ],
+   [
+    2.009,
+    7
+   ],
+   [
+    2.05,
+    2
+   ],
+   [
+    2.203,
+    19
+   ],
+   [
+    2.384,
+    0
+   ]
+  ],
+  "words": [
+   [
+    0.088,
+    0.088,
+    "Oh"
+   ],
+   [
+    0.2,
+    0.288,
+    "no"
+   ],
+   [
+    1.01,
+    0.275,
+    "That"
+   ],
+   [
+    1.648,
+    0.736,
+    "打断"
+   ]
+  ]
+ }
+}

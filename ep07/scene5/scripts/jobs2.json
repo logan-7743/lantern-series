@@ -1,0 +1,197 @@
+[
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene5/gen/dive.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene5/prompts/dive.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene5/gen/refs/fight.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene5/gen/parry72.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene5/prompts/parry72.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene5/gen/refs/fight.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene5/gen/shove.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene5/prompts/shove.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene5/gen/refs/fight.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene5/gen/fall.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene5/prompts/fall.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene5/gen/refs/fight.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene5/gen/down.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene5/prompts/down.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene5/gen/refs/fight.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene5/gen/level2.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene5/prompts/level2.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene5/gen/refs/fight.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene5/gen/over2.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene5/prompts/over2.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene5/gen/over1.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene5/gen/refs/fight.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene5/gen/gh_left.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene5/prompts/gh_left.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene4/gen/pov_m.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene5/gen/refs/fight.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene5/gen/pov_charge.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene5/prompts/pov_charge.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene4/gen/pov_m.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene5/gen/refs/fight.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene5/gen/ly_what.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene5/prompts/ly_what.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene5/gen/refs/fight.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene5/gen/ly_cry.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene5/prompts/ly_cry.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene5/gen/refs/fight.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep07/cand/bodylock_C.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene5/gen/lg_no.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene5/prompts/lg_no.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene5/gen/refs/fight.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep07/cand/bodylock_C.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene5/gen/ly_charge.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene5/prompts/ly_charge.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene5/gen/refs/fight.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene5/gen/teeth.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene5/prompts/teeth.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene5/gen/refs/fight.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene5/gen/hands.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene5/prompts/hands.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene5/gen/refs/fight.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene5/gen/duck_close.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene5/prompts/duck_close.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene5/gen/refs/fight.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene5/gen/lg_think.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene5/prompts/lg_think.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene5/gen/refs/fight.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene5/gen/bai_smile.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene5/prompts/bai_smile.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene5/gen/refs/corner.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene5/gen/bai_foot.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene5/prompts/bai_foot.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene5/gen/refs/corner.png"
+  ],
+  "fidelity": "high"
+ }
+]
