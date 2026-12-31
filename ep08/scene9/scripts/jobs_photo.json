@@ -1,0 +1,34 @@
+[
+ {
+  "out": "photo.png",
+  "prompt": "@ep08/scene9/prompts/photo.txt",
+  "size": "1024x1024",
+  "quality": "medium",
+  "refs": [
+   "ep08/ref/baishifu.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "plane.png",
+  "prompt": "@ep08/scene9/prompts/plane.txt",
+  "size": "1536x1024",
+  "quality": "medium"
+ },
+ {
+  "out": "phone_hand.png",
+  "prompt": "@ep08/scene9/prompts/phone_hand.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep08/ref/set_roof_day.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "sky.png",
+  "prompt": "@ep08/scene9/prompts/sky.txt",
+  "size": "1536x1024",
+  "quality": "medium"
+ }
+]

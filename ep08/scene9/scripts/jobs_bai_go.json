@@ -1,0 +1,112 @@
+[
+ {
+  "out": "bai_go.png",
+  "prompt": "@ep08/scene9/prompts/bai_go.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep08/ref/baishifu.png",
+   "ep08/ref/set_roof_day.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "street.png",
+  "prompt": "@ep08/scene9/prompts/street.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep08/ref/baishifu.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "candle.png",
+  "prompt": "@ep08/scene9/prompts/candle.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep08/ref/baishifu.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "siyu_post.png",
+  "prompt": "@ep08/scene9/prompts/siyu_post.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep08/ref/siyu_phone.png",
+   "ep08/ref/set_roof_day.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "youtiao.png",
+  "prompt": "@ep08/scene9/prompts/youtiao.txt",
+  "size": "1024x1536",
+  "quality": "medium",
+  "refs": [
+   "ep08/ref/baishifu.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "logan_plane.png",
+  "prompt": "@ep08/scene9/prompts/logan_plane.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep08/ref/logan_ep05.png",
+   "ep08/ref/lantern_glasses.png",
+   "ep08/ref/set_roof_day.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "logan_happy.png",
+  "prompt": "@ep08/scene9/prompts/logan_happy.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep08/ref/logan_ep05.png",
+   "ep08/ref/siyu_phone.png",
+   "ep08/ref/set_roof_day.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "siyu_lock.png",
+  "prompt": "@ep08/scene9/prompts/siyu_lock.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep08/ref/siyu_phone.png",
+   "ep08/ref/set_roof_day.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "bai_door.png",
+  "prompt": "@ep08/scene9/prompts/bai_door.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep08/ref/baishifu.png",
+   "ep08/ref/set_roof_day.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "logan_yes.png",
+  "prompt": "@ep08/scene9/prompts/logan_yes.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep08/ref/logan_ep05.png",
+   "ep08/ref/lantern_glasses.png",
+   "ep08/ref/set_roof_day.png"
+  ],
+  "fidelity": "high"
+ }
+]

@@ -1,0 +1,13 @@
+[
+ {
+  "out": "candle.png",
+  "prompt": "@ep08/scene9/prompts/candle.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep08/ref/baishifu.png",
+   "ep08/scene9/gen/street.png"
+  ],
+  "fidelity": "high"
+ }
+]
