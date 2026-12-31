@@ -1,0 +1,13 @@
+[
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene6/gen/wrist4.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene6/prompts/wrist4.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene6/gen/crops/wrist4_base.png"
+  ],
+  "fidelity": "high",
+  "mask": "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene6/gen/crops/wrist4_mask.png"
+ }
+]

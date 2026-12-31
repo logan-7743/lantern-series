@@ -1,0 +1,185 @@
+{
+ "17": {
+  "file": "17.mp3",
+  "speaker": "安守仁",
+  "voice": "en-US-BrianMultilingualNeural",
+  "text": "我，飞鹰了！",
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"en-US\"><voice name=\"en-US-BrianMultilingualNeural\"><lang xml:lang=\"zh-CN\"><prosody rate=\"-20%\">我，</prosody></lang><break time=\"400ms\"/><lang xml:lang=\"zh-CN\"><prosody rate=\"-20%\"><phoneme alphabet=\"sapi\" ph=\"fei 1\">飞</phoneme><phoneme alphabet=\"sapi\" ph=\"ying 1\">鹰</phoneme>了！</prosody></lang></voice></speak>",
+  "dur": 2.15,
+  "visemes": [
+   [
+    0,
+    0
+   ],
+   [
+    0.063,
+    7
+   ],
+   [
+    0.141,
+    8
+   ],
+   [
+    0.25,
+    8
+   ],
+   [
+    0.35,
+    0
+   ],
+   [
+    0.838,
+    0
+   ],
+   [
+    0.838,
+    18
+   ],
+   [
+    1.041,
+    4
+   ],
+   [
+    1.119,
+    6
+   ],
+   [
+    1.197,
+    6
+   ],
+   [
+    1.259,
+    1
+   ],
+   [
+    1.338,
+    20
+   ],
+   [
+    1.447,
+    14
+   ],
+   [
+    1.509,
+    1
+   ],
+   [
+    1.634,
+    1
+   ],
+   [
+    1.759,
+    0
+   ]
+  ],
+  "words": [
+   [
+    0.078,
+    0.272,
+    "我"
+   ],
+   [
+    0.884,
+    0.313,
+    "飞"
+   ],
+   [
+    1.197,
+    0.25,
+    "鹰"
+   ],
+   [
+    1.447,
+    0.313,
+    "了"
+   ]
+  ]
+ },
+ "19": {
+  "file": "19.mp3",
+  "speaker": "陆野",
+  "voice": "zh-CN-YunxiaoMultilingualNeural",
+  "text": "飞远一点。",
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"zh-CN\"><voice name=\"zh-CN-YunxiaoMultilingualNeural\"><mstts:silence type=\"Sentenceboundary-exact\" value=\"0ms\"/><mstts:silence type=\"Tailing-exact\" value=\"80ms\"/><prosody rate=\"-6%\">飞远一点。</prosody></voice></speak>",
+  "dur": 1.298,
+  "visemes": [
+   [
+    0.05,
+    0
+   ],
+   [
+    0.101,
+    18
+   ],
+   [
+    0.265,
+    4
+   ],
+   [
+    0.329,
+    6
+   ],
+   [
+    0.443,
+    7
+   ],
+   [
+    0.519,
+    2
+   ],
+   [
+    0.595,
+    19
+   ],
+   [
+    0.671,
+    6
+   ],
+   [
+    0.721,
+    6
+   ],
+   [
+    0.759,
+    6
+   ],
+   [
+    0.797,
+    19
+   ],
+   [
+    0.829,
+    6
+   ],
+   [
+    0.861,
+    2
+   ],
+   [
+    0.949,
+    19
+   ],
+   [
+    1.088,
+    0
+   ]
+  ],
+  "words": [
+   [
+    0.05,
+    0.393,
+    "飞"
+   ],
+   [
+    0.443,
+    0.215,
+    "远"
+   ],
+   [
+    0.671,
+    0.418,
+    "一点"
+   ]
+  ]
+ }
+}

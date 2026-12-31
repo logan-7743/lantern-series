@@ -1,0 +1,351 @@
+{
+ "id": "ep07-scene6",
+ "kind": "theater-video",
+ "title": "玉米地来的老外 · 第7集 · 第六场 站 (scene 6)",
+ "duration": 64.12,
+ "targets": [
+  "上面",
+  "也",
+  "又",
+  "才",
+  "站",
+  "算",
+  "躲"
+ ],
+ "cues": [
+  {
+   "i": 0,
+   "s": "安守仁",
+   "zh": "我在上面！",
+   "py": "Wǒ zài shàngmian!",
+   "en": "I'm on TOP!",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "在",
+     "p": "zài",
+     "e": "to be at"
+    },
+    {
+     "t": "上面",
+     "p": "shàngmian",
+     "e": "on top",
+     "target": true
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 0.62,
+   "end": 2.151,
+   "en_audio": false
+  },
+  {
+   "i": 1,
+   "s": "安守仁",
+   "zh": "打断？",
+   "py": "Dǎduàn?",
+   "en": "Break it?",
+   "tokens": [
+    {
+     "t": "打断",
+     "p": "dǎduàn",
+     "e": "to break"
+    },
+    {
+     "t": "？"
+    }
+   ],
+   "start": 6.753,
+   "end": 8.523,
+   "en_audio": false
+  },
+  {
+   "i": 2,
+   "s": "安守仁",
+   "zh": "……不打断。",
+   "py": "…Bù dǎduàn.",
+   "en": "…No. Not breaking it.",
+   "tokens": [
+    {
+     "t": "……"
+    },
+    {
+     "t": "不",
+     "p": "bù",
+     "e": "not"
+    },
+    {
+     "t": "打断",
+     "p": "dǎduàn",
+     "e": "to break"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 9.795,
+   "end": 11.246,
+   "en_audio": false
+  },
+  {
+   "i": 3,
+   "s": "刘丝雨",
+   "zh": "上面不算！站着才算！站！",
+   "py": "Shàngmian bú suàn! Zhànzhe cái suàn! Zhàn!",
+   "en": "On top doesn't COUNT! Standing counts! STAND!",
+   "tokens": [
+    {
+     "t": "上面",
+     "p": "shàngmian",
+     "e": "on top",
+     "target": true
+    },
+    {
+     "t": "不",
+     "p": "bú",
+     "e": "does not"
+    },
+    {
+     "t": "算",
+     "p": "suàn",
+     "e": "to count",
+     "target": true
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "站",
+     "p": "zhàn",
+     "e": "to stand",
+     "target": true
+    },
+    {
+     "t": "着",
+     "p": "zhe",
+     "e": "(being)"
+    },
+    {
+     "t": "才",
+     "p": "cái",
+     "e": "only then",
+     "target": true
+    },
+    {
+     "t": "算",
+     "p": "suàn",
+     "e": "to count",
+     "target": true
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "站",
+     "p": "zhàn",
+     "e": "stand",
+     "target": true
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 11.6,
+   "end": 14.442,
+   "en_audio": false
+  },
+  {
+   "i": 4,
+   "s": "白师父",
+   "zh": "站。",
+   "py": "Zhàn.",
+   "en": "Stand.",
+   "tokens": [
+    {
+     "t": "站",
+     "p": "zhàn",
+     "e": "stand",
+     "target": true
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 23.583,
+   "end": 24.736,
+   "en_audio": false
+  },
+  {
+   "i": 5,
+   "s": "刘丝雨",
+   "zh": "守仁！！",
+   "py": "Shǒurén!!",
+   "en": "SHOUREN!!",
+   "tokens": [
+    {
+     "t": "守仁",
+     "p": "Shǒurén",
+     "e": "Shouren (his name)"
+    },
+    {
+     "t": "！！"
+    }
+   ],
+   "start": 29.518,
+   "end": 31.075,
+   "en_audio": false
+  },
+  {
+   "i": 6,
+   "s": "陆野",
+   "zh": "……你又没躲。",
+   "py": "…Nǐ yòu méi duǒ.",
+   "en": "…You didn't flinch. Again.",
+   "tokens": [
+    {
+     "t": "……"
+    },
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "you"
+    },
+    {
+     "t": "又",
+     "p": "yòu",
+     "e": "again",
+     "target": true
+    },
+    {
+     "t": "没",
+     "p": "méi",
+     "e": "did not"
+    },
+    {
+     "t": "躲",
+     "p": "duǒ",
+     "e": "to dodge",
+     "target": true
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 49.533,
+   "end": 50.902,
+   "en_audio": false
+  },
+  {
+   "i": 7,
+   "s": "安守仁",
+   "zh": "你也没踢。",
+   "py": "Nǐ yě méi tī.",
+   "en": "You didn't kick.",
+   "tokens": [
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "you"
+    },
+    {
+     "t": "也",
+     "p": "yě",
+     "e": "too, either",
+     "target": true
+    },
+    {
+     "t": "没",
+     "p": "méi",
+     "e": "did not"
+    },
+    {
+     "t": "踢",
+     "p": "tī",
+     "e": "to kick"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 51.483,
+   "end": 52.968,
+   "en_audio": false
+  },
+  {
+   "i": 8,
+   "s": "安守仁",
+   "zh": "我……硬了！！",
+   "py": "Wǒ… yìng le!!",
+   "en": "I… got HARD!!",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "……"
+    },
+    {
+     "t": "硬",
+     "p": "yìng",
+     "e": "hard"
+    },
+    {
+     "t": "了",
+     "p": "le",
+     "e": "(now)"
+    },
+    {
+     "t": "！！"
+    }
+   ],
+   "start": 54.45,
+   "end": 56.513,
+   "en_audio": false
+  },
+  {
+   "i": 9,
+   "s": "陆野",
+   "zh": "……离我远一点。",
+   "py": "…Lí wǒ yuǎn yìdiǎn.",
+   "en": "…Get away from me.",
+   "tokens": [
+    {
+     "t": "……"
+    },
+    {
+     "t": "离",
+     "p": "lí",
+     "e": "away from"
+    },
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "me"
+    },
+    {
+     "t": "远",
+     "p": "yuǎn",
+     "e": "far"
+    },
+    {
+     "t": "一点",
+     "p": "yìdiǎn",
+     "e": "a bit"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 61.15,
+   "end": 62.698,
+   "en_audio": false
+  }
+ ]
+}

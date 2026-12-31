@@ -1,0 +1,13 @@
+[
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene6/gen/pov9_gh.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene6/prompts/pov9_gh.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene6/gen/pov9.png"
+  ],
+  "fidelity": "high",
+  "mask": "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene6/gen/crops/pov9_gh_mask.png"
+ }
+]

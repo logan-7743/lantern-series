@@ -1,0 +1,35 @@
+[
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene6/gen/wrist3.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene6/prompts/wrist3.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene6/gen/pov_arm3.png"
+  ],
+  "fidelity": "high",
+  "mask": "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene6/gen/crops/wrist3_mask.png"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene6/gen/fold2.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene6/prompts/fold2.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene6/gen/pov_arm2.png"
+  ],
+  "fidelity": "high",
+  "mask": "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene6/gen/crops/fold2_mask.png"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene6/gen/freeze2.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene6/prompts/freeze2.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene6/gen/freeze.png"
+  ],
+  "fidelity": "high",
+  "mask": "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene6/gen/crops/freeze2_mask.png"
+ }
+]

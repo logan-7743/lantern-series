@@ -1,0 +1,905 @@
+{
+ "10": {
+  "file": "10.mp3",
+  "speaker": "丝雨",
+  "voice": "zh-CN-XiaochenNeural",
+  "text": "守仁！",
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"zh-CN\"><voice name=\"zh-CN-XiaochenNeural\"><mstts:silence type=\"Sentenceboundary-exact\" value=\"0ms\"/><mstts:silence type=\"Tailing-exact\" value=\"80ms\"/><prosody rate=\"-16%\" pitch=\"+14%\" volume=\"+20%\">守仁！</prosody></voice></speak>",
+  "dur": 0.973,
+  "visemes": [
+   [
+    0.05,
+    0
+   ],
+   [
+    0.11,
+    15
+   ],
+   [
+    0.363,
+    8
+   ],
+   [
+    0.452,
+    7
+   ],
+   [
+    0.556,
+    15
+   ],
+   [
+    0.645,
+    1
+   ],
+   [
+    0.839,
+    19
+   ],
+   [
+    0.942,
+    0
+   ]
+  ],
+  "words": [
+   [
+    0.06,
+    0.833,
+    "守仁"
+   ]
+  ]
+ },
+ "15": {
+  "file": "15.mp3",
+  "speaker": "陆野",
+  "voice": "zh-CN-YunxiaoMultilingualNeural",
+  "text": "你又没躲。",
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"zh-CN\"><voice name=\"zh-CN-YunxiaoMultilingualNeural\"><mstts:silence type=\"Sentenceboundary-exact\" value=\"0ms\"/><mstts:silence type=\"Tailing-exact\" value=\"80ms\"/><prosody rate=\"-8%\">你又没躲。</prosody></voice></speak>",
+  "dur": 1.272,
+  "visemes": [
+   [
+    0.05,
+    0
+   ],
+   [
+    0.102,
+    19
+   ],
+   [
+    0.173,
+    6
+   ],
+   [
+    0.244,
+    6
+   ],
+   [
+    0.283,
+    6
+   ],
+   [
+    0.322,
+    6
+   ],
+   [
+    0.399,
+    8
+   ],
+   [
+    0.464,
+    7
+   ],
+   [
+    0.516,
+    21
+   ],
+   [
+    0.568,
+    4
+   ],
+   [
+    0.619,
+    6
+   ],
+   [
+    0.71,
+    19
+   ],
+   [
+    0.736,
+    7
+   ],
+   [
+    0.762,
+    8
+   ],
+   [
+    0.891,
+    8
+   ],
+   [
+    1.059,
+    0
+   ]
+  ],
+  "words": [
+   [
+    0.05,
+    0.259,
+    "你"
+   ],
+   [
+    0.322,
+    0.181,
+    "又"
+   ],
+   [
+    0.516,
+    0.194,
+    "没"
+   ],
+   [
+    0.71,
+    0.349,
+    "躲"
+   ]
+  ]
+ },
+ "16": {
+  "file": "16.mp3",
+  "speaker": "安守仁",
+  "voice": "en-US-BrianMultilingualNeural",
+  "text": "你也没踢。",
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"en-US\"><voice name=\"en-US-BrianMultilingualNeural\"><lang xml:lang=\"zh-CN\"><prosody rate=\"-14%\">你也没踢。</prosody></lang></voice></speak>",
+  "dur": 1.526,
+  "visemes": [
+   [
+    0.05,
+    0
+   ],
+   [
+    0.108,
+    19
+   ],
+   [
+    0.152,
+    6
+   ],
+   [
+    0.195,
+    6
+   ],
+   [
+    0.253,
+    6
+   ],
+   [
+    0.297,
+    6
+   ],
+   [
+    0.341,
+    4
+   ],
+   [
+    0.399,
+    4
+   ],
+   [
+    0.457,
+    21
+   ],
+   [
+    0.53,
+    4
+   ],
+   [
+    0.617,
+    6
+   ],
+   [
+    0.704,
+    19
+   ],
+   [
+    0.784,
+    6
+   ],
+   [
+    0.864,
+    6
+   ],
+   [
+    0.922,
+    6
+   ],
+   [
+    1.154,
+    0
+   ]
+  ],
+  "words": [
+   [
+    0.05,
+    0.247,
+    "你"
+   ],
+   [
+    0.297,
+    0.145,
+    "也"
+   ],
+   [
+    0.457,
+    0.247,
+    "没"
+   ],
+   [
+    0.704,
+    0.451,
+    "踢"
+   ]
+  ]
+ },
+ "17": {
+  "file": "17.mp3",
+  "speaker": "安守仁",
+  "voice": "en-US-BrianMultilingualNeural",
+  "text": "我，硬了。",
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"en-US\"><voice name=\"en-US-BrianMultilingualNeural\"><lang xml:lang=\"zh-CN\"><prosody rate=\"-20%\">我，</prosody></lang><break time=\"400ms\"/><lang xml:lang=\"zh-CN\"><prosody rate=\"-20%\"><phoneme alphabet=\"sapi\" ph=\"ying 4\">硬</phoneme>了。</prosody></lang></voice></speak>",
+  "dur": 1.857,
+  "visemes": [
+   [
+    0,
+    0
+   ],
+   [
+    0.063,
+    7
+   ],
+   [
+    0.141,
+    8
+   ],
+   [
+    0.234,
+    8
+   ],
+   [
+    0.338,
+    0
+   ],
+   [
+    0.822,
+    0
+   ],
+   [
+    0.822,
+    6
+   ],
+   [
+    0.963,
+    1
+   ],
+   [
+    1.041,
+    20
+   ],
+   [
+    1.166,
+    14
+   ],
+   [
+    1.228,
+    1
+   ],
+   [
+    1.322,
+    1
+   ],
+   [
+    1.462,
+    0
+   ]
+  ],
+  "words": [
+   [
+    0.078,
+    0.26,
+    "我"
+   ],
+   [
+    0.869,
+    0.297,
+    "硬"
+   ],
+   [
+    1.166,
+    0.297,
+    "了"
+   ]
+  ]
+ },
+ "19": {
+  "file": "19.mp3",
+  "speaker": "陆野",
+  "voice": "zh-CN-YunxiaoMultilingualNeural",
+  "text": "离我远一点。",
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"zh-CN\"><voice name=\"zh-CN-YunxiaoMultilingualNeural\"><mstts:silence type=\"Sentenceboundary-exact\" value=\"0ms\"/><mstts:silence type=\"Tailing-exact\" value=\"80ms\"/><prosody rate=\"-6%\">离我远一点。</prosody></voice></speak>",
+  "dur": 1.295,
+  "visemes": [
+   [
+    0.05,
+    0
+   ],
+   [
+    0.101,
+    14
+   ],
+   [
+    0.145,
+    6
+   ],
+   [
+    0.189,
+    6
+   ],
+   [
+    0.227,
+    6
+   ],
+   [
+    0.278,
+    7
+   ],
+   [
+    0.329,
+    8
+   ],
+   [
+    0.367,
+    8
+   ],
+   [
+    0.417,
+    7
+   ],
+   [
+    0.544,
+    2
+   ],
+   [
+    0.607,
+    19
+   ],
+   [
+    0.683,
+    6
+   ],
+   [
+    0.734,
+    6
+   ],
+   [
+    0.772,
+    6
+   ],
+   [
+    0.81,
+    19
+   ],
+   [
+    0.842,
+    6
+   ],
+   [
+    0.873,
+    2
+   ],
+   [
+    0.962,
+    19
+   ],
+   [
+    1.088,
+    0
+   ]
+  ],
+  "words": [
+   [
+    0.05,
+    0.228,
+    "离"
+   ],
+   [
+    0.278,
+    0.127,
+    "我"
+   ],
+   [
+    0.417,
+    0.253,
+    "远"
+   ],
+   [
+    0.683,
+    0.405,
+    "一点"
+   ]
+  ]
+ },
+ "01": {
+  "file": "01.mp3",
+  "speaker": "安守仁",
+  "voice": "en-US-BrianMultilingualNeural",
+  "text": "我在上面！",
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"en-US\"><voice name=\"en-US-BrianMultilingualNeural\"><lang xml:lang=\"zh-CN\"><prosody rate=\"+2%\">我在上面！</prosody></lang></voice></speak>",
+  "dur": 1.238,
+  "visemes": [
+   [
+    0,
+    0
+   ],
+   [
+    0.049,
+    7
+   ],
+   [
+    0.135,
+    8
+   ],
+   [
+    0.184,
+    8
+   ],
+   [
+    0.245,
+    15
+   ],
+   [
+    0.319,
+    2
+   ],
+   [
+    0.355,
+    4
+   ],
+   [
+    0.404,
+    15
+   ],
+   [
+    0.502,
+    2
+   ],
+   [
+    0.576,
+    20
+   ],
+   [
+    0.662,
+    21
+   ],
+   [
+    0.692,
+    6
+   ],
+   [
+    0.723,
+    2
+   ],
+   [
+    0.821,
+    19
+   ],
+   [
+    0.931,
+    0
+   ]
+  ],
+  "words": [
+   [
+    0.086,
+    0.159,
+    "我"
+   ],
+   [
+    0.245,
+    0.159,
+    "在"
+   ],
+   [
+    0.404,
+    0.527,
+    "上面"
+   ]
+  ]
+ },
+ "03": {
+  "file": "03.mp3",
+  "speaker": "安守仁",
+  "voice": "en-US-BrianMultilingualNeural",
+  "text": "打断？",
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"en-US\"><voice name=\"en-US-BrianMultilingualNeural\"><lang xml:lang=\"zh-CN\"><prosody rate=\"-16%\">打断？</prosody></lang></voice></speak>",
+  "dur": 1.146,
+  "visemes": [
+   [
+    0,
+    0
+   ],
+   [
+    0.06,
+    19
+   ],
+   [
+    0.134,
+    2
+   ],
+   [
+    0.253,
+    2
+   ],
+   [
+    0.342,
+    19
+   ],
+   [
+    0.387,
+    7
+   ],
+   [
+    0.432,
+    2
+   ],
+   [
+    0.595,
+    19
+   ],
+   [
+    0.773,
+    0
+   ]
+  ],
+  "words": [
+   [
+    0.104,
+    0.67,
+    "打断"
+   ]
+  ]
+ },
+ "04": {
+  "file": "04.mp3",
+  "speaker": "安守仁",
+  "voice": "en-US-BrianMultilingualNeural",
+  "text": "不打断。",
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"en-US\"><voice name=\"en-US-BrianMultilingualNeural\"><lang xml:lang=\"zh-CN\"><prosody rate=\"-18%\">不打断。</prosody></lang></voice></speak>",
+  "dur": 1.433,
+  "visemes": [
+   [
+    0.05,
+    0
+   ],
+   [
+    0.111,
+    21
+   ],
+   [
+    0.149,
+    7
+   ],
+   [
+    0.187,
+    7
+   ],
+   [
+    0.248,
+    7
+   ],
+   [
+    0.309,
+    19
+   ],
+   [
+    0.37,
+    2
+   ],
+   [
+    0.477,
+    2
+   ],
+   [
+    0.568,
+    19
+   ],
+   [
+    0.614,
+    7
+   ],
+   [
+    0.66,
+    2
+   ],
+   [
+    0.827,
+    19
+   ],
+   [
+    1.04,
+    0
+   ]
+  ],
+  "words": [
+   [
+    0.05,
+    0.259,
+    "不"
+   ],
+   [
+    0.309,
+    0.732,
+    "打断"
+   ]
+  ]
+ },
+ "05": {
+  "file": "05.mp3",
+  "speaker": "丝雨",
+  "voice": "zh-CN-XiaochenNeural",
+  "text": "上面不算！站着才算！站！",
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"zh-CN\"><voice name=\"zh-CN-XiaochenNeural\"><mstts:silence type=\"Sentenceboundary-exact\" value=\"0ms\"/><mstts:silence type=\"Tailing-exact\" value=\"80ms\"/><prosody rate=\"+8%\" pitch=\"+8%\">上面不算！<break time=\"120ms\"/>站着才算！<break time=\"160ms\"/>站！</prosody></voice></speak>",
+  "dur": 2.501,
+  "visemes": [
+   [
+    0.05,
+    0
+   ],
+   [
+    0.096,
+    15
+   ],
+   [
+    0.247,
+    2
+   ],
+   [
+    0.305,
+    20
+   ],
+   [
+    0.351,
+    21
+   ],
+   [
+    0.374,
+    6
+   ],
+   [
+    0.397,
+    2
+   ],
+   [
+    0.432,
+    19
+   ],
+   [
+    0.501,
+    21
+   ],
+   [
+    0.525,
+    7
+   ],
+   [
+    0.548,
+    7
+   ],
+   [
+    0.571,
+    7
+   ],
+   [
+    0.617,
+    15
+   ],
+   [
+    0.681,
+    7
+   ],
+   [
+    0.744,
+    2
+   ],
+   [
+    0.872,
+    19
+   ],
+   [
+    0.941,
+    0
+   ],
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    0
+   ],
+   [
+    1.126,
+    19
+   ],
+   [
+    1.166,
+    15
+   ],
+   [
+    1.207,
+    2
+   ],
+   [
+    1.288,
+    19
+   ],
+   [
+    1.357,
+    19
+   ],
+   [
+    1.375,
+    15
+   ],
+   [
+    1.392,
+    1
+   ],
+   [
+    1.415,
+    1
+   ],
+   [
+    1.45,
+    15
+   ],
+   [
+    1.543,
+    2
+   ],
+   [
+    1.6,
+    4
+   ],
+   [
+    1.658,
+    15
+   ],
+   [
+    1.716,
+    7
+   ],
+   [
+    1.774,
+    2
+   ],
+   [
+    1.878,
+    19
+   ],
+   [
+    1.959,
+    0
+   ],
+   [
+    2.038,
+    0
+   ],
+   [
+    2.038,
+    0
+   ],
+   [
+    2.085,
+    19
+   ],
+   [
+    2.137,
+    15
+   ],
+   [
+    2.189,
+    2
+   ],
+   [
+    2.432,
+    19
+   ],
+   [
+    2.581,
+    0
+   ]
+  ],
+  "words": [
+   [
+    0.046,
+    0.394,
+    "上面"
+   ],
+   [
+    0.451,
+    0.116,
+    "不"
+   ],
+   [
+    0.567,
+    0.313,
+    "算"
+   ],
+   [
+    1.069,
+    0.139,
+    "站"
+   ],
+   [
+    1.208,
+    0.081,
+    "着"
+   ],
+   [
+    1.301,
+    0.208,
+    "才"
+   ],
+   [
+    1.509,
+    0.289,
+    "算"
+   ],
+   [
+    2.028,
+    0.394,
+    "站"
+   ]
+  ]
+ },
+ "08": {
+  "file": "08.mp3",
+  "speaker": "白师父",
+  "voice": "zh-CN-YunyangNeural",
+  "text": "站！",
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"zh-CN\"><voice name=\"zh-CN-YunyangNeural\"><mstts:silence type=\"Sentenceboundary-exact\" value=\"0ms\"/><mstts:silence type=\"Tailing-exact\" value=\"80ms\"/><prosody rate=\"-24%\" pitch=\"-16%\">站！</prosody></voice></speak>",
+  "dur": 0.562,
+  "visemes": [
+   [
+    0.05,
+    0
+   ],
+   [
+    0.116,
+    19
+   ],
+   [
+    0.19,
+    15
+   ],
+   [
+    0.264,
+    2
+   ],
+   [
+    0.412,
+    19
+   ],
+   [
+    0.592,
+    0
+   ]
+  ],
+  "words": [
+   [
+    0.066,
+    0.411,
+    "站"
+   ]
+  ]
+ }
+}

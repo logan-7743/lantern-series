@@ -1,0 +1,13 @@
+[
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene6/gen/crops/half_out.png",
+  "prompt": "Attached is one close-up crop of an anime face on an empty grey sheet: a young man shouting for joy. Edit ONLY the transparent ellipse; everything outside stays pixel-identical. The same mouth, a moment later in the same shout: only about HALF as far open. Upper teeth and both mouth corners exactly where they were, same width; the lower jaw has come up, so the dark opening is a flat wide oval about half as high, with the upper teeth, a little tongue, a natural lower lip and clean skin below it. Same thin clean dark outline, same colours. Exactly one mouth. No text.",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene6/gen/crops/half_base.png"
+  ],
+  "mask": "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene6/gen/crops/half_mask.png",
+  "fidelity": "high"
+ }
+]
