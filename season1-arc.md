@@ -119,3 +119,7 @@ These belong on the gym ladder (Episode 7 on) and at the GFC tryout, with one or
 ### The mid-season cliffhanger: back to the US
 
 Before the first long break in the series, Logan comes close to having to go back to the United States. Seed it from Episode 4 (money running out, a visa date on the calendar, a parent asking when he is coming home) and land it as the last beat before the break: a one-way ticket on his phone, booked or about to be.
+
+## Episode 8 (Logan, Dec 31)
+
+Logan's direction: by now they should be getting well known, from the social media and from Rex, and because the tech is really good. Things start looking up, but it can't be all rainbows. Script draft: `ep08-script.md`, 《天台》. It ends with money for 99 days and a visa for 10, and 铁兰 offering a bed and an address in exchange for a sparring partner, which makes the 铁兰 episode (season plan no. 9) Episode 9, 《陪练》. The "nearly has to go back to the US" beat is still to come.
