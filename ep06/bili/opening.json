@@ -1,0 +1,4 @@
+{"name": "ep06-bili", "video_start": 131.42, "audio_start": 131.4, "frames": 51, "fps": 24, "speech_end": 2.05,
+ "crop": "1300:732:200:190", "font": "/System/Library/Fonts/STHeiti Medium.ttc", "size": 140, "y": 832, "nudge": 30,
+ "caption": [["救命！", "white"], ["猴子有枪", "#FFC83C"], ["！", "white"]],
+ "cue": {"s": "安守仁", "zh": "救命！猴子有枪！", "py": "Jiùmìng! Hóuzi yǒu qiāng!", "en": "HELP! The monkey has a GUN!"}}

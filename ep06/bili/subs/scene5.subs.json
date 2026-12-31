@@ -1,0 +1,817 @@
+{
+ "id": "ep06-scene5-bili",
+ "kind": "theater-video",
+ "title": "玉米地来的老外 · 第6集 · 第五场 (scene 5)",
+ "duration": 91.77,
+ "targets": [
+  "冠军",
+  "台阶",
+  "按",
+  "牙套",
+  "级",
+  "训练",
+  "趟",
+  "高原反应"
+ ],
+ "cues": [
+  {
+   "i": 0,
+   "s": "铁兰",
+   "zh": "让一下。第六趟。",
+   "py": "Ràng yíxià. Dì liù tàng.",
+   "en": "Coming through. Lap six.",
+   "tokens": [
+    {
+     "t": "让一下",
+     "p": "ràng yíxià",
+     "e": "make way, excuse me"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "第六",
+     "p": "dì liù",
+     "e": "sixth"
+    },
+    {
+     "t": "趟",
+     "p": "tàng",
+     "e": "(measure word for trips)",
+     "target": true
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 9.25,
+   "end": 11.383,
+   "en_audio": false
+  },
+  {
+   "i": 1,
+   "s": "安守仁",
+   "zh": "你好……我……Ummm……",
+   "py": "Nǐ hǎo… wǒ… ummm…",
+   "en": "Hi… I… ummm…",
+   "tokens": [
+    {
+     "t": "你好",
+     "p": "nǐ hǎo",
+     "e": "hello"
+    },
+    {
+     "t": "……"
+    },
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "……"
+    },
+    {
+     "t": "Ummm"
+    },
+    {
+     "t": "……"
+    }
+   ],
+   "start": 20.44,
+   "end": 22.676000000000002,
+   "en_audio": false
+  },
+  {
+   "i": 2,
+   "s": "安守仁",
+   "zh": "我过敏了。",
+   "py": "Wǒ guòmǐn le.",
+   "en": "I'm ALLERGIC.",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "过敏",
+     "p": "guòmǐn",
+     "e": "be allergic"
+    },
+    {
+     "t": "了",
+     "p": "le",
+     "e": "(change of state)"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 22.696,
+   "end": 25.262,
+   "en_audio": false
+  },
+  {
+   "i": 3,
+   "s": "铁兰",
+   "zh": "……离我远一点。",
+   "py": "…Lí wǒ yuǎn yìdiǎn.",
+   "en": "…Get away from me.",
+   "tokens": [
+    {
+     "t": "……"
+    },
+    {
+     "t": "离",
+     "p": "lí",
+     "e": "away from"
+    },
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "me"
+    },
+    {
+     "t": "远",
+     "p": "yuǎn",
+     "e": "far"
+    },
+    {
+     "t": "一点",
+     "p": "yìdiǎn",
+     "e": "a bit"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 27.66,
+   "end": 29.291,
+   "en_audio": false
+  },
+  {
+   "i": 4,
+   "s": "刘丝雨",
+   "zh": "是“高原反应”！不是“过敏”！",
+   "py": "Shì \"gāoyuán fǎnyìng\"! Bú shì \"guòmǐn\"!",
+   "en": "It's \"gāoyuán fǎnyìng\", ALTITUDE sickness! Not \"allergic\"!",
+   "tokens": [
+    {
+     "t": "是",
+     "p": "shì",
+     "e": "it is"
+    },
+    {
+     "t": "“"
+    },
+    {
+     "t": "高原反应",
+     "p": "gāoyuán fǎnyìng",
+     "e": "altitude sickness",
+     "target": true
+    },
+    {
+     "t": "”"
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "不是",
+     "p": "bú shì",
+     "e": "not"
+    },
+    {
+     "t": "“"
+    },
+    {
+     "t": "过敏",
+     "p": "guòmǐn",
+     "e": "allergic"
+    },
+    {
+     "t": "”"
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 31.2,
+   "end": 33.636,
+   "en_audio": false
+  },
+  {
+   "i": 5,
+   "s": "安守仁",
+   "zh": "高原反应！高原！",
+   "py": "Gāoyuán fǎnyìng! Gāoyuán!",
+   "en": "ALTITUDE sickness! Altitude!",
+   "tokens": [
+    {
+     "t": "高原反应",
+     "p": "gāoyuán fǎnyìng",
+     "e": "altitude sickness",
+     "target": true
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "高原",
+     "p": "gāoyuán",
+     "e": "high plateau, altitude"
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 34.1,
+   "end": 36.01499999999999,
+   "en_audio": false
+  },
+  {
+   "i": 6,
+   "s": "安守仁",
+   "zh": "我对你不过敏！",
+   "py": "Wǒ duì nǐ bú guòmǐn!",
+   "en": "I'm NOT allergic to you!",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "对",
+     "p": "duì",
+     "e": "toward"
+    },
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "you"
+    },
+    {
+     "t": "不",
+     "p": "bú",
+     "e": "not"
+    },
+    {
+     "t": "过敏",
+     "p": "guòmǐn",
+     "e": "allergic"
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 36.035,
+   "end": 38.07,
+   "en_audio": false
+  },
+  {
+   "i": 7,
+   "s": "铁兰",
+   "zh": "……这个也不用说。",
+   "py": "…Zhège yě búyòng shuō.",
+   "en": "…You didn't have to say that either.",
+   "tokens": [
+    {
+     "t": "……"
+    },
+    {
+     "t": "这个",
+     "p": "zhège",
+     "e": "this"
+    },
+    {
+     "t": "也",
+     "p": "yě",
+     "e": "also"
+    },
+    {
+     "t": "不用",
+     "p": "búyòng",
+     "e": "no need to"
+    },
+    {
+     "t": "说",
+     "p": "shuō",
+     "e": "to say"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 38.94,
+   "end": 40.893,
+   "en_audio": false
+  },
+  {
+   "i": 8,
+   "s": "刘丝雨",
+   "zh": "铁兰？！GFC的冠军？！家人们——",
+   "py": "Tiě Lán?! GFC de guànjūn?! Jiārenmen——",
+   "en": "Tie Lan?! The GFC CHAMPION?! Fam—",
+   "tokens": [
+    {
+     "t": "铁兰",
+     "p": "Tiě Lán",
+     "e": "Tie Lan"
+    },
+    {
+     "t": "？！"
+    },
+    {
+     "t": "GFC"
+    },
+    {
+     "t": "的",
+     "p": "de",
+     "e": "(of)"
+    },
+    {
+     "t": "冠军",
+     "p": "guànjūn",
+     "e": "champion",
+     "target": true
+    },
+    {
+     "t": "？！"
+    },
+    {
+     "t": "家人们",
+     "p": "jiārenmen",
+     "e": "fam (to one's viewers)"
+    },
+    {
+     "t": "——"
+    }
+   ],
+   "start": 41.27,
+   "end": 44.13,
+   "en_audio": false
+  },
+  {
+   "i": 9,
+   "s": "铁兰",
+   "zh": "不拍。",
+   "py": "Bù pāi.",
+   "en": "No filming.",
+   "tokens": [
+    {
+     "t": "不",
+     "p": "bù",
+     "e": "not"
+    },
+    {
+     "t": "拍",
+     "p": "pāi",
+     "e": "to film"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 44.43,
+   "end": 45.181999999999995,
+   "en_audio": false
+  },
+  {
+   "i": 10,
+   "s": "铁兰",
+   "zh": "我在训练。",
+   "py": "Wǒ zài xùnliàn.",
+   "en": "I'm training.",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "在",
+     "p": "zài",
+     "e": "(in the middle of)"
+    },
+    {
+     "t": "训练",
+     "p": "xùnliàn",
+     "e": "to train",
+     "target": true
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 45.202,
+   "end": 46.882,
+   "en_audio": false
+  },
+  {
+   "i": 11,
+   "s": "安守仁",
+   "zh": "我的眼镜在上面！",
+   "py": "Wǒ de yǎnjìng zài shàngmian!",
+   "en": "My glasses are up there!",
+   "tokens": [
+    {
+     "t": "我的",
+     "p": "wǒ de",
+     "e": "my"
+    },
+    {
+     "t": "眼镜",
+     "p": "yǎnjìng",
+     "e": "glasses"
+    },
+    {
+     "t": "在",
+     "p": "zài",
+     "e": "to be at"
+    },
+    {
+     "t": "上面",
+     "p": "shàngmian",
+     "e": "up there"
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 48.502,
+   "end": 50.202,
+   "en_audio": false
+  },
+  {
+   "i": 12,
+   "s": "安守仁",
+   "zh": "那是我的公司！",
+   "py": "Nà shì wǒ de gōngsī!",
+   "en": "That's my COMPANY!",
+   "tokens": [
+    {
+     "t": "那",
+     "p": "nà",
+     "e": "that"
+    },
+    {
+     "t": "是",
+     "p": "shì",
+     "e": "is"
+    },
+    {
+     "t": "我的",
+     "p": "wǒ de",
+     "e": "my"
+    },
+    {
+     "t": "公司",
+     "p": "gōngsī",
+     "e": "company"
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 50.222,
+   "end": 51.924,
+   "en_audio": false
+  },
+  {
+   "i": 13,
+   "s": "铁兰",
+   "zh": "老六。",
+   "py": "Lǎo Liù.",
+   "en": "Number Six.",
+   "tokens": [
+    {
+     "t": "老六",
+     "p": "Lǎo Liù",
+     "e": "Number Six (a nickname)"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 52.582,
+   "end": 53.482,
+   "en_audio": false
+  },
+  {
+   "i": 14,
+   "s": "铁兰",
+   "zh": "上个星期，它抢了我的牙套。",
+   "py": "Shàng ge xīngqī, tā qiǎng le wǒ de yátào.",
+   "en": "Last week he took my mouthguard.",
+   "tokens": [
+    {
+     "t": "上个",
+     "p": "shàng ge",
+     "e": "last"
+    },
+    {
+     "t": "星期",
+     "p": "xīngqī",
+     "e": "week"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "它",
+     "p": "tā",
+     "e": "it"
+    },
+    {
+     "t": "抢",
+     "p": "qiǎng",
+     "e": "to snatch"
+    },
+    {
+     "t": "了",
+     "p": "le",
+     "e": "(done)"
+    },
+    {
+     "t": "我的",
+     "p": "wǒ de",
+     "e": "my"
+    },
+    {
+     "t": "牙套",
+     "p": "yátào",
+     "e": "mouthguard",
+     "target": true
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 53.502,
+   "end": 56.297999999999995,
+   "en_audio": false
+  },
+  {
+   "i": 15,
+   "s": "铁兰",
+   "zh": "追不上。",
+   "py": "Zhuī bu shàng.",
+   "en": "You can't catch him.",
+   "tokens": [
+    {
+     "t": "追不上",
+     "p": "zhuī bu shàng",
+     "e": "cannot catch up"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 56.318,
+   "end": 57.232,
+   "en_audio": false
+  },
+  {
+   "i": 16,
+   "s": "刘丝雨",
+   "zh": "拿吃的换！",
+   "py": "Ná chī de huàn!",
+   "en": "Trade him FOOD!",
+   "tokens": [
+    {
+     "t": "拿",
+     "p": "ná",
+     "e": "with, to take"
+    },
+    {
+     "t": "吃的",
+     "p": "chī de",
+     "e": "food"
+    },
+    {
+     "t": "换",
+     "p": "huàn",
+     "e": "to trade"
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 57.432,
+   "end": 58.482,
+   "en_audio": false
+  },
+  {
+   "i": 17,
+   "s": "刘丝雨",
+   "zh": "管猴的说了，拿吃的换！",
+   "py": "Guǎn hóu de shuō le, ná chī de huàn!",
+   "en": "The warden said, trade him food!",
+   "tokens": [
+    {
+     "t": "管猴的",
+     "p": "guǎn hóu de",
+     "e": "the monkey warden"
+    },
+    {
+     "t": "说",
+     "p": "shuō",
+     "e": "to say"
+    },
+    {
+     "t": "了",
+     "p": "le",
+     "e": "(done)"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "拿",
+     "p": "ná",
+     "e": "with, to take"
+    },
+    {
+     "t": "吃的",
+     "p": "chī de",
+     "e": "food"
+    },
+    {
+     "t": "换",
+     "p": "huàn",
+     "e": "to trade"
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 58.502,
+   "end": 60.963,
+   "en_audio": false
+  },
+  {
+   "i": 18,
+   "s": "安守仁",
+   "zh": "换这个！",
+   "py": "Huàn zhège!",
+   "en": "Trade for THIS!",
+   "tokens": [
+    {
+     "t": "换",
+     "p": "huàn",
+     "e": "to trade"
+    },
+    {
+     "t": "这个",
+     "p": "zhège",
+     "e": "this"
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 65.352,
+   "end": 66.663,
+   "en_audio": false
+  },
+  {
+   "i": 19,
+   "s": "安守仁",
+   "zh": "别按！",
+   "py": "Bié àn!",
+   "en": "Don't PRESS it!",
+   "tokens": [
+    {
+     "t": "别",
+     "p": "bié",
+     "e": "don't"
+    },
+    {
+     "t": "按",
+     "p": "àn",
+     "e": "to press",
+     "target": true
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 68.872,
+   "end": 69.752,
+   "en_audio": false
+  },
+  {
+   "i": 20,
+   "s": "安守仁",
+   "zh": "在哪儿？",
+   "py": "Zài nǎr?",
+   "en": "Where?!",
+   "tokens": [
+    {
+     "t": "在",
+     "p": "zài",
+     "e": "to be at"
+    },
+    {
+     "t": "哪儿",
+     "p": "nǎr",
+     "e": "where"
+    },
+    {
+     "t": "？"
+    }
+   ],
+   "start": 76.102,
+   "end": 76.712,
+   "en_audio": false
+  },
+  {
+   "i": 21,
+   "s": "安守仁",
+   "zh": "我看不见！",
+   "py": "Wǒ kàn bu jiàn!",
+   "en": "I can't SEE!",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "看不见",
+     "p": "kàn bu jiàn",
+     "e": "cannot see"
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 76.732,
+   "end": 78.067,
+   "en_audio": false
+  },
+  {
+   "i": 22,
+   "s": "白师父",
+   "zh": "……谁的手机，掉在我的面里了？",
+   "py": "…Shéi de shǒujī, diào zài wǒ de miàn li le?",
+   "en": "…Whose phone has just landed in my noodles?",
+   "tokens": [
+    {
+     "t": "……"
+    },
+    {
+     "t": "谁的",
+     "p": "shéi de",
+     "e": "whose"
+    },
+    {
+     "t": "手机",
+     "p": "shǒujī",
+     "e": "mobile phone"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "掉",
+     "p": "diào",
+     "e": "to fall"
+    },
+    {
+     "t": "在",
+     "p": "zài",
+     "e": "at"
+    },
+    {
+     "t": "我的",
+     "p": "wǒ de",
+     "e": "my"
+    },
+    {
+     "t": "面",
+     "p": "miàn",
+     "e": "noodles"
+    },
+    {
+     "t": "里",
+     "p": "li",
+     "e": "in"
+    },
+    {
+     "t": "了",
+     "p": "le",
+     "e": "(done)"
+    },
+    {
+     "t": "？"
+    }
+   ],
+   "start": 88.012,
+   "end": 91.311,
+   "en_audio": false
+  }
+ ]
+}
