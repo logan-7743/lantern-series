@@ -1,0 +1,12 @@
+[
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene3/gen/hand_sh2.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene3/prompts/hand_sh2.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene3/gen/hand_sh.png"
+  ],
+  "fidelity": "high"
+ }
+]

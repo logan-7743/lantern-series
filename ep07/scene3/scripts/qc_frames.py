@@ -1,0 +1,25 @@
+# Final QC: extract frames from an mp4 (in / mid / out of every shot + mouth-open frames per spoken line + card/HUD/prop frames) -> contact sheets under qc/.
+# usage: qc_frames.py scene3.mp4 [prefix]
+import sys, os, subprocess
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from times import *  # noqa
+from lib3 import flap
+mp4 = sys.argv[1]; pre = sys.argv[2] if len(sys.argv) > 2 else 'fin'
+Q = '/private/tmp/claude-501/s/727487045136/scratchpad/e7s3/qc_' + pre + '/'; os.makedirs(Q, exist_ok=True)
+for f in os.listdir(Q): os.remove(Q + f)
+ts = []
+for n, t0 in SHOTS:
+    t1 = shot_end(n); ts += [(t0 + 0.08, n + '_in'), ((t0 + t1) / 2, n + '_mid'), (t1 - 0.06, n + '_out')]
+for lid in L:
+    t = L[lid]; k = 0
+    while t < end(lid) and k < 2:
+        if flap(lid, t): ts.append((t + 0.01, f'L{lid}_flap{k}')); k += 1; t += 0.5
+        t += 1 / 24
+ts += [(WALLON + 0.1, 'wallon'), (CARD3 + 0.5, 'card3'), (PING + 0.3, 'ping'), (BRK + 0.6, 'brk'), (TR[0] + 0.3, 'tr1'), (TR[1] + 0.3, 'tr2'), (TR[2] + 0.6, 'tr3'), (DRAIN[0], 'drain0'), (DRAIN[1], 'drain1'), (CARD10 + 0.5, 'card10'), (KICK + 0.6, 'spark'), (CHIME + 0.2, 'chime'), (WEL + 1, 'wel'), (PREV0 + 1, 'prev'), (BELL + 0.3, 'bell')]
+ts = [(min(t, T_END - 0.13), n) for t, n in ts]; ts.sort()
+fs = []
+for i, (t, nm) in enumerate(ts):
+    p = f'{Q}{i:03d}_{t:05.2f}_{nm}.jpg'; fs.append(p)
+    subprocess.run(['ffmpeg', '-y', '-v', 'error', '-ss', f'{t:.3f}', '-i', mp4, '-frames:v', '1', '-q:v', '3', p], check=True)
+subprocess.run([sys.executable, S3 + 'scripts/sheet.py', S3 + 'qc/' + pre, '4', '4'] + fs, check=True)
+print(len(fs), 'frames')

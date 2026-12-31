@@ -1,0 +1,867 @@
+{
+ "id": "ep07-scene3",
+ "kind": "theater-video",
+ "title": "玉米地来的老外 · 第7集 · 第三场 (scene 3)",
+ "duration": 96.4,
+ "targets": [
+  "一半",
+  "打断",
+  "扛",
+  "朋友",
+  "站",
+  "站着",
+  "算",
+  "躺",
+  "输"
+ ],
+ "cues": [
+  {
+   "i": 0,
+   "s": "陆野",
+   "zh": "家人们！今晚，有人来踢馆！",
+   "py": "Jiārenmen! Jīnwǎn, yǒu rén lái tīguǎn!",
+   "en": "Fam! Tonight somebody's come to kick my gym!",
+   "tokens": [
+    {
+     "t": "家人们",
+     "p": "jiārenmen",
+     "e": "family (what streamers call their viewers)"
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "今晚",
+     "p": "jīnwǎn",
+     "e": "tonight"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "有人",
+     "p": "yǒu rén",
+     "e": "somebody"
+    },
+    {
+     "t": "来",
+     "p": "lái",
+     "e": "to come"
+    },
+    {
+     "t": "踢馆",
+     "p": "tīguǎn",
+     "e": "to challenge a gym"
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 0.5,
+   "end": 3.49,
+   "en_audio": false
+  },
+  {
+   "i": 1,
+   "s": "刘丝雨",
+   "zh": "一个回合。",
+   "py": "Yí ge huíhé.",
+   "en": "One round.",
+   "tokens": [
+    {
+     "t": "一个",
+     "p": "yí ge",
+     "e": "one"
+    },
+    {
+     "t": "回合",
+     "p": "huíhé",
+     "e": "round"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 5.72,
+   "end": 6.881,
+   "en_audio": false
+  },
+  {
+   "i": 2,
+   "s": "刘丝雨",
+   "zh": "他站着，你试用我们的灯，一个月。",
+   "py": "Tā zhànzhe, nǐ shìyòng wǒmen de Dēng, yí ge yuè.",
+   "en": "If he's standing, you try our Lantern. One month.",
+   "tokens": [
+    {
+     "t": "他",
+     "p": "tā",
+     "e": "he"
+    },
+    {
+     "t": "站着",
+     "p": "zhànzhe",
+     "e": "is standing",
+     "target": true
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "you"
+    },
+    {
+     "t": "试用",
+     "p": "shìyòng",
+     "e": "to try out"
+    },
+    {
+     "t": "我们的",
+     "p": "wǒmen de",
+     "e": "our"
+    },
+    {
+     "t": "灯",
+     "p": "Dēng",
+     "e": "Lantern (the glasses)"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "一个月",
+     "p": "yí ge yuè",
+     "e": "one month"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 6.901,
+   "end": 10.086,
+   "en_audio": false
+  },
+  {
+   "i": 3,
+   "s": "陆野",
+   "zh": "躺十秒，算输。",
+   "py": "Tǎng shí miǎo, suàn shū.",
+   "en": "Ten seconds down is a loss.",
+   "tokens": [
+    {
+     "t": "躺",
+     "p": "tǎng",
+     "e": "to lie down",
+     "target": true
+    },
+    {
+     "t": "十秒",
+     "p": "shí miǎo",
+     "e": "ten seconds"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "算",
+     "p": "suàn",
+     "e": "to count as",
+     "target": true
+    },
+    {
+     "t": "输",
+     "p": "shū",
+     "e": "to lose",
+     "target": true
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 10.535,
+   "end": 12.476,
+   "en_audio": false
+  },
+  {
+   "i": 4,
+   "s": "陆野",
+   "zh": "输了，一万三千六，今晚还。",
+   "py": "Shū le, yí wàn sānqiān liù, jīnwǎn huán.",
+   "en": "Lose, and it's thirteen thousand six, tonight.",
+   "tokens": [
+    {
+     "t": "输",
+     "p": "shū",
+     "e": "to lose",
+     "target": true
+    },
+    {
+     "t": "了",
+     "p": "le",
+     "e": "(done)"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "一万三千六",
+     "p": "yí wàn sānqiān liù",
+     "e": "13,600"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "今晚",
+     "p": "jīnwǎn",
+     "e": "tonight"
+    },
+    {
+     "t": "还",
+     "p": "huán",
+     "e": "to pay back"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 12.496,
+   "end": 16.395,
+   "en_audio": false
+  },
+  {
+   "i": 5,
+   "s": "刘丝雨",
+   "zh": "打赏，一人一半。",
+   "py": "Dǎshǎng, yì rén yíbàn.",
+   "en": "And we split the tips.",
+   "tokens": [
+    {
+     "t": "打赏",
+     "p": "dǎshǎng",
+     "e": "tips from viewers"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "一人",
+     "p": "yì rén",
+     "e": "each person"
+    },
+    {
+     "t": "一半",
+     "p": "yíbàn",
+     "e": "half",
+     "target": true
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 16.695,
+   "end": 18.513,
+   "en_audio": false
+  },
+  {
+   "i": 6,
+   "s": "安守仁",
+   "zh": "……Rex要他……打断什么？",
+   "py": "…Rex yào tā… dǎduàn shénme?",
+   "en": "…Rex wants him to INTERRUPT something?",
+   "tokens": [
+    {
+     "t": "……"
+    },
+    {
+     "t": "Rex",
+     "p": "Rex",
+     "e": "the owner of the GFC"
+    },
+    {
+     "t": "要",
+     "p": "yào",
+     "e": "to want"
+    },
+    {
+     "t": "他",
+     "p": "tā",
+     "e": "him"
+    },
+    {
+     "t": "……"
+    },
+    {
+     "t": "打断",
+     "p": "dǎduàn",
+     "e": "to interrupt",
+     "target": true
+    },
+    {
+     "t": "什么",
+     "p": "shénme",
+     "e": "something"
+    },
+    {
+     "t": "？"
+    }
+   ],
+   "start": 32.618,
+   "end": 35.773,
+   "en_audio": true
+  },
+  {
+   "i": 7,
+   "s": "安守仁",
+   "zh": "陆野。",
+   "py": "Lù Yě.",
+   "en": "Lu Ye.",
+   "tokens": [
+    {
+     "t": "陆野",
+     "p": "Lù Yě",
+     "e": "(his name)"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 37.838,
+   "end": 38.805,
+   "en_audio": false
+  },
+  {
+   "i": 8,
+   "s": "安守仁",
+   "zh": "我看到了。没关系。",
+   "py": "Wǒ kàndào le. Méi guānxi.",
+   "en": "I saw it. It's okay.",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "看到",
+     "p": "kàndào",
+     "e": "to see"
+    },
+    {
+     "t": "了",
+     "p": "le",
+     "e": "(done)"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "没关系",
+     "p": "méi guānxi",
+     "e": "it does not matter"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 38.825,
+   "end": 41.3,
+   "en_audio": false
+  },
+  {
+   "i": 9,
+   "s": "安守仁",
+   "zh": "你可以打断我。",
+   "py": "Nǐ kěyǐ dǎduàn wǒ.",
+   "en": "You can interrupt me.",
+   "tokens": [
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "you"
+    },
+    {
+     "t": "可以",
+     "p": "kěyǐ",
+     "e": "may"
+    },
+    {
+     "t": "打断",
+     "p": "dǎduàn",
+     "e": "to interrupt; to break",
+     "target": true
+    },
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "me"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 41.32,
+   "end": 43.008,
+   "en_audio": false
+  },
+  {
+   "i": 10,
+   "s": "陆野",
+   "zh": "……你说什么？",
+   "py": "…Nǐ shuō shénme?",
+   "en": "…What did you say?",
+   "tokens": [
+    {
+     "t": "……"
+    },
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "you"
+    },
+    {
+     "t": "说",
+     "p": "shuō",
+     "e": "to say"
+    },
+    {
+     "t": "什么",
+     "p": "shénme",
+     "e": "what"
+    },
+    {
+     "t": "？"
+    }
+   ],
+   "start": 44.868,
+   "end": 46.45,
+   "en_audio": false
+  },
+  {
+   "i": 11,
+   "s": "安守仁",
+   "zh": "打断！",
+   "py": "Dǎduàn!",
+   "en": "Dǎduàn!",
+   "tokens": [
+    {
+     "t": "打断",
+     "p": "dǎduàn",
+     "e": "to interrupt; to break",
+     "target": true
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 46.928,
+   "end": 47.674,
+   "en_audio": false
+  },
+  {
+   "i": 12,
+   "s": "安守仁",
+   "zh": "我不生气。朋友嘛。",
+   "py": "Wǒ bù shēngqì. Péngyou ma.",
+   "en": "I won't be angry. We're friends.",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "不",
+     "p": "bù",
+     "e": "not"
+    },
+    {
+     "t": "生气",
+     "p": "shēngqì",
+     "e": "to get angry"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "朋友",
+     "p": "péngyou",
+     "e": "friend",
+     "target": true
+    },
+    {
+     "t": "嘛",
+     "p": "ma",
+     "e": "(it is obvious)"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 47.694,
+   "end": 50.212,
+   "en_audio": false
+  },
+  {
+   "i": 13,
+   "s": "陆野",
+   "zh": "……你真的很能扛。",
+   "py": "…Nǐ zhēn de hěn néng káng.",
+   "en": "…You really can take it.",
+   "tokens": [
+    {
+     "t": "……"
+    },
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "you"
+    },
+    {
+     "t": "真的",
+     "p": "zhēn de",
+     "e": "really"
+    },
+    {
+     "t": "很",
+     "p": "hěn",
+     "e": "very"
+    },
+    {
+     "t": "能",
+     "p": "néng",
+     "e": "able to"
+    },
+    {
+     "t": "扛",
+     "p": "káng",
+     "e": "to carry; to take punishment",
+     "target": true
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 53.048,
+   "end": 55.595,
+   "en_audio": false
+  },
+  {
+   "i": 14,
+   "s": "安守仁",
+   "zh": "我叫安守仁。",
+   "py": "Wǒ jiào Ān Shǒurén.",
+   "en": "I am An Shouren.",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "叫",
+     "p": "jiào",
+     "e": "to be called"
+    },
+    {
+     "t": "安守仁",
+     "p": "Ān Shǒurén",
+     "e": "(his Chinese name)"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 61.144,
+   "end": 62.766,
+   "en_audio": false
+  },
+  {
+   "i": 15,
+   "s": "安守仁",
+   "zh": "我师父是白师父。",
+   "py": "Wǒ shīfu shì Bái shīfu.",
+   "en": "My master is Master Bai.",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "my"
+    },
+    {
+     "t": "师父",
+     "p": "shīfu",
+     "e": "master, teacher"
+    },
+    {
+     "t": "是",
+     "p": "shì",
+     "e": "is"
+    },
+    {
+     "t": "白师父",
+     "p": "Bái shīfu",
+     "e": "Master Bai"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 62.786,
+   "end": 65.36500000000001,
+   "en_audio": false
+  },
+  {
+   "i": 16,
+   "s": "安守仁",
+   "zh": "我来踢馆。",
+   "py": "Wǒ lái tīguǎn.",
+   "en": "I'm here to kick your gym.",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "来",
+     "p": "lái",
+     "e": "to come"
+    },
+    {
+     "t": "踢馆",
+     "p": "tīguǎn",
+     "e": "to challenge a gym"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 65.385,
+   "end": 67.453,
+   "en_audio": false
+  },
+  {
+   "i": 17,
+   "s": "陆野",
+   "zh": "白师父。我爷爷看了您二十遍。",
+   "py": "Bái shīfu. Wǒ yéye kàn le nín èrshí biàn.",
+   "en": "Master Bai. My grandpa watched you twenty times.",
+   "tokens": [
+    {
+     "t": "白师父",
+     "p": "Bái shīfu",
+     "e": "Master Bai"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "my"
+    },
+    {
+     "t": "爷爷",
+     "p": "yéye",
+     "e": "grandfather (dad's side)"
+    },
+    {
+     "t": "看",
+     "p": "kàn",
+     "e": "to watch"
+    },
+    {
+     "t": "了",
+     "p": "le",
+     "e": "(done)"
+    },
+    {
+     "t": "您",
+     "p": "nín",
+     "e": "you (respectful)"
+    },
+    {
+     "t": "二十遍",
+     "p": "èrshí biàn",
+     "e": "twenty times"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 67.914,
+   "end": 71.27900000000001,
+   "en_audio": false
+  },
+  {
+   "i": 18,
+   "s": "陆野",
+   "zh": "对不起。",
+   "py": "Duìbuqǐ.",
+   "en": "I'm sorry.",
+   "tokens": [
+    {
+     "t": "对不起",
+     "p": "duìbuqǐ",
+     "e": "sorry"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 71.299,
+   "end": 72.673,
+   "en_audio": false
+  },
+  {
+   "i": 19,
+   "s": "刘丝雨",
+   "zh": "上一位用户，听建议……",
+   "py": "Shàng yí wèi yònghù, tīng jiànyì…",
+   "en": "Previous user, advice taken…",
+   "tokens": [
+    {
+     "t": "上一位",
+     "p": "shàng yí wèi",
+     "e": "the previous (person)"
+    },
+    {
+     "t": "用户",
+     "p": "yònghù",
+     "e": "user"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "听",
+     "p": "tīng",
+     "e": "to listen to"
+    },
+    {
+     "t": "建议",
+     "p": "jiànyì",
+     "e": "advice"
+    },
+    {
+     "t": "……"
+    }
+   ],
+   "start": 81.984,
+   "end": 84.044,
+   "en_audio": false
+  },
+  {
+   "i": 20,
+   "s": "刘丝雨",
+   "zh": "百分之十二？！",
+   "py": "Bǎi fēn zhī shí'èr?!",
+   "en": "Twelve PERCENT?!",
+   "tokens": [
+    {
+     "t": "百分之",
+     "p": "bǎi fēn zhī",
+     "e": "percent"
+    },
+    {
+     "t": "十二",
+     "p": "shí'èr",
+     "e": "twelve"
+    },
+    {
+     "t": "？！"
+    }
+   ],
+   "start": 84.064,
+   "end": 85.44,
+   "en_audio": false
+  },
+  {
+   "i": 21,
+   "s": "安守仁",
+   "zh": "猴子九十六。",
+   "py": "Hóuzi jiǔshíliù.",
+   "en": "Monkey got ninety-six.",
+   "tokens": [
+    {
+     "t": "猴子",
+     "p": "hóuzi",
+     "e": "monkey"
+    },
+    {
+     "t": "九十六",
+     "p": "jiǔshíliù",
+     "e": "ninety-six"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 87.274,
+   "end": 89.197,
+   "en_audio": true
+  },
+  {
+   "i": 22,
+   "s": "白师父",
+   "zh": "他打。你？",
+   "py": "Tā dǎ. Nǐ?",
+   "en": "He hits. And you?",
+   "tokens": [
+    {
+     "t": "他",
+     "p": "tā",
+     "e": "he"
+    },
+    {
+     "t": "打",
+     "p": "dǎ",
+     "e": "to hit"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "you"
+    },
+    {
+     "t": "？"
+    }
+   ],
+   "start": 89.664,
+   "end": 91.143,
+   "en_audio": false
+  },
+  {
+   "i": 23,
+   "s": "安守仁",
+   "zh": "我站。",
+   "py": "Wǒ zhàn.",
+   "en": "I stand.",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "站",
+     "p": "zhàn",
+     "e": "to stand",
+     "target": true
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 92.024,
+   "end": 93.1,
+   "en_audio": false
+  }
+ ]
+}

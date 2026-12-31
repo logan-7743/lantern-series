@@ -1,0 +1,13 @@
+[
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene3/gen/crops/sheet3.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene3/prompts/sheet3.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene3/gen/crops/sheet3_base.png"
+  ],
+  "mask": "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene3/gen/crops/sheet3_mask.png",
+  "fidelity": "high"
+ }
+]
