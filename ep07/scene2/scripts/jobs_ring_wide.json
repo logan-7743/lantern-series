@@ -1,0 +1,50 @@
+[
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene2/gen/ring_wide.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene2/prompts/ring_wide.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep07/ref/luye.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene2/gen/logan_hero.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep07/ref/set_gym.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene2/gen/logan_sign.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene2/prompts/logan_sign.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene2/gen/logan_hero.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep07/ref/logan_hoodie.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep07/ref/set_gym.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene2/gen/logan_excuse.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene2/prompts/logan_excuse.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene2/gen/logan_hero.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep07/ref/logan_hoodie.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep07/ref/set_gym.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene2/gen/bai_slump.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene2/prompts/bai_slump.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene2/gen/bai_pose.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep07/ref/baishifu.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep07/ref/set_gym.png"
+  ],
+  "fidelity": "high"
+ }
+]

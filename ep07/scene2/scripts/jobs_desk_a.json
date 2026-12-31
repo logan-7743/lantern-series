@@ -1,0 +1,24 @@
+[
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene2/gen/desk_a.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene2/prompts/desk_a.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep07/ref/frontdesk.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep07/ref/set_gym.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene2/gen/si_nod.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene2/prompts/si_nod.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep07/ref/siyu_ring.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep07/ref/set_gym.png"
+  ],
+  "fidelity": "high"
+ }
+]

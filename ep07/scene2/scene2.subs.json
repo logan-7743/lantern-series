@@ -1,0 +1,902 @@
+{
+ "id": "ep07-scene2",
+ "kind": "theater-video",
+ "title": "玉米地来的老外 · 第7集 · 第二场 (scene 2)",
+ "duration": 80.07,
+ "targets": [
+  "取号",
+  "打断",
+  "提款",
+  "白干",
+  "胳膊",
+  "表情",
+  "负责",
+  "踢馆",
+  "银行"
+ ],
+ "cues": [
+  {
+   "i": 0,
+   "s": "刘丝雨",
+   "zh": "今天不站着，明天没饭吃。",
+   "py": "Jīntiān bú zhànzhe, míngtiān méi fàn chī.",
+   "en": "If you're not standing tonight, we're not eating tomorrow.",
+   "tokens": [
+    {
+     "t": "今天",
+     "p": "jīntiān",
+     "e": "today"
+    },
+    {
+     "t": "不",
+     "p": "bù",
+     "e": "not"
+    },
+    {
+     "t": "站着",
+     "p": "zhànzhe",
+     "e": "standing"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "明天",
+     "p": "míngtiān",
+     "e": "tomorrow"
+    },
+    {
+     "t": "没",
+     "p": "méi",
+     "e": "not have"
+    },
+    {
+     "t": "饭",
+     "p": "fàn",
+     "e": "food, a meal"
+    },
+    {
+     "t": "吃",
+     "p": "chī",
+     "e": "to eat"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 0.7,
+   "end": 3.393,
+   "en_audio": false
+  },
+  {
+   "i": 1,
+   "s": "前台",
+   "zh": "游泳健身，了解一下？",
+   "py": "Yóuyǒng jiànshēn, liǎojiě yíxià?",
+   "en": "Swimming, fitness, interested in a membership?",
+   "tokens": [
+    {
+     "t": "游泳",
+     "p": "yóuyǒng",
+     "e": "to swim"
+    },
+    {
+     "t": "健身",
+     "p": "jiànshēn",
+     "e": "to work out"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "了解",
+     "p": "liǎojiě",
+     "e": "to find out about"
+    },
+    {
+     "t": "一下",
+     "p": "yíxià",
+     "e": "a little"
+    },
+    {
+     "t": "？"
+    }
+   ],
+   "start": 6.679,
+   "end": 8.649,
+   "en_audio": false
+  },
+  {
+   "i": 2,
+   "s": "安守仁",
+   "zh": "你好！我叫安守仁！",
+   "py": "Nǐ hǎo! Wǒ jiào Ān Shǒurén!",
+   "en": "Hello! I am An Shouren!",
+   "tokens": [
+    {
+     "t": "你好",
+     "p": "nǐ hǎo",
+     "e": "hello"
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "叫",
+     "p": "jiào",
+     "e": "to be called"
+    },
+    {
+     "t": "安守仁",
+     "p": "Ān Shǒurén",
+     "e": "Logan's Chinese name"
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 9.183,
+   "end": 11.619,
+   "en_audio": false
+  },
+  {
+   "i": 3,
+   "s": "安守仁",
+   "zh": "我来提款！",
+   "py": "Wǒ lái tíkuǎn!",
+   "en": "I am here to make a WITHDRAWAL!",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "来",
+     "p": "lái",
+     "e": "to come (to do)"
+    },
+    {
+     "t": "提款",
+     "p": "tíkuǎn",
+     "e": "to withdraw cash",
+     "target": true
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 11.639,
+   "end": 14.021,
+   "en_audio": false
+  },
+  {
+   "i": 4,
+   "s": "前台",
+   "zh": "提款？",
+   "py": "Tíkuǎn?",
+   "en": "A withdrawal?",
+   "tokens": [
+    {
+     "t": "提款",
+     "p": "tíkuǎn",
+     "e": "to withdraw cash",
+     "target": true
+    },
+    {
+     "t": "？"
+    }
+   ],
+   "start": 14.793,
+   "end": 15.653,
+   "en_audio": false
+  },
+  {
+   "i": 5,
+   "s": "前台",
+   "zh": "先生，我们是拳馆，",
+   "py": "Xiānsheng, wǒmen shì quánguǎn,",
+   "en": "Sir, this is a boxing gym.",
+   "tokens": [
+    {
+     "t": "先生",
+     "p": "xiānsheng",
+     "e": "sir"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "我们",
+     "p": "wǒmen",
+     "e": "we"
+    },
+    {
+     "t": "是",
+     "p": "shì",
+     "e": "are"
+    },
+    {
+     "t": "拳馆",
+     "p": "quánguǎn",
+     "e": "a boxing gym"
+    },
+    {
+     "t": "，"
+    }
+   ],
+   "start": 15.673,
+   "end": 18.023,
+   "en_audio": false
+  },
+  {
+   "i": 6,
+   "s": "前台",
+   "zh": "不是银行。",
+   "py": "bú shì yínháng.",
+   "en": "Not a bank.",
+   "tokens": [
+    {
+     "t": "不是",
+     "p": "bú shì",
+     "e": "is not"
+    },
+    {
+     "t": "银行",
+     "p": "yínháng",
+     "e": "bank",
+     "target": true
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 18.043,
+   "end": 19.298,
+   "en_audio": false
+  },
+  {
+   "i": 7,
+   "s": "刘丝雨",
+   "zh": "踢馆。",
+   "py": "Tīguǎn.",
+   "en": "Tīguǎn: to challenge a gym.",
+   "tokens": [
+    {
+     "t": "踢馆",
+     "p": "tīguǎn",
+     "e": "to challenge a gym",
+     "target": true
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 19.788,
+   "end": 20.737000000000002,
+   "en_audio": false
+  },
+  {
+   "i": 8,
+   "s": "刘丝雨",
+   "zh": "他是来挨打的，不是来拿钱的。",
+   "py": "Tā shì lái ái dǎ de, bú shì lái ná qián de.",
+   "en": "He's here to get beaten up, not to get paid.",
+   "tokens": [
+    {
+     "t": "他",
+     "p": "tā",
+     "e": "he"
+    },
+    {
+     "t": "是",
+     "p": "shì",
+     "e": "is"
+    },
+    {
+     "t": "来",
+     "p": "lái",
+     "e": "to come (to do)"
+    },
+    {
+     "t": "挨打",
+     "p": "ái dǎ",
+     "e": "to take a beating"
+    },
+    {
+     "t": "的",
+     "p": "de",
+     "e": "(emphasis)"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "不是",
+     "p": "bú shì",
+     "e": "is not"
+    },
+    {
+     "t": "来",
+     "p": "lái",
+     "e": "to come (to do)"
+    },
+    {
+     "t": "拿",
+     "p": "ná",
+     "e": "to take"
+    },
+    {
+     "t": "钱",
+     "p": "qián",
+     "e": "money"
+    },
+    {
+     "t": "的",
+     "p": "de",
+     "e": "(emphasis)"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 20.757,
+   "end": 23.836,
+   "en_audio": false
+  },
+  {
+   "i": 9,
+   "s": "前台",
+   "zh": "哦，踢馆！",
+   "py": "Ò, tīguǎn!",
+   "en": "Oh, a CHALLENGE!",
+   "tokens": [
+    {
+     "t": "哦",
+     "p": "ò",
+     "e": "oh"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "踢馆",
+     "p": "tīguǎn",
+     "e": "to challenge a gym",
+     "target": true
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 24.261,
+   "end": 25.649,
+   "en_audio": false
+  },
+  {
+   "i": 10,
+   "s": "前台",
+   "zh": "踢馆请取号。",
+   "py": "Tīguǎn qǐng qǔ hào.",
+   "en": "For challenges, please take a number.",
+   "tokens": [
+    {
+     "t": "踢馆",
+     "p": "tīguǎn",
+     "e": "to challenge a gym",
+     "target": true
+    },
+    {
+     "t": "请",
+     "p": "qǐng",
+     "e": "please"
+    },
+    {
+     "t": "取号",
+     "p": "qǔ hào",
+     "e": "to take a number",
+     "target": true
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 25.669,
+   "end": 28.568,
+   "en_audio": false
+  },
+  {
+   "i": 11,
+   "s": "前台",
+   "zh": "师父姓名？",
+   "py": "Shīfu xìngmíng?",
+   "en": "Name of your master?",
+   "tokens": [
+    {
+     "t": "师父",
+     "p": "shīfu",
+     "e": "master, teacher"
+    },
+    {
+     "t": "姓名",
+     "p": "xìngmíng",
+     "e": "full name"
+    },
+    {
+     "t": "？"
+    }
+   ],
+   "start": 30.039,
+   "end": 31.228,
+   "en_audio": false
+  },
+  {
+   "i": 12,
+   "s": "白师父",
+   "zh": "白、师、父。",
+   "py": "Bái, shī, fu.",
+   "en": "Bai. Shi. Fu.",
+   "tokens": [
+    {
+     "t": "白",
+     "p": "bái",
+     "e": "Bai (a surname)"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "师",
+     "p": "shī",
+     "e": "master"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "父",
+     "p": "fu",
+     "e": "father"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 31.799,
+   "end": 33.943,
+   "en_audio": false
+  },
+  {
+   "i": 13,
+   "s": "前台",
+   "zh": "哪个白？",
+   "py": "Nǎge bái?",
+   "en": "Which Bai?",
+   "tokens": [
+    {
+     "t": "哪个",
+     "p": "nǎge",
+     "e": "which"
+    },
+    {
+     "t": "白",
+     "p": "bái",
+     "e": "Bai; white"
+    },
+    {
+     "t": "？"
+    }
+   ],
+   "start": 34.862,
+   "end": 35.856,
+   "en_audio": false
+  },
+  {
+   "i": 14,
+   "s": "白师父",
+   "zh": "……白干了四十年的白。",
+   "py": "…Bái gàn le sìshí nián de bái.",
+   "en": "…Bai as in \"forty years for nothing\".",
+   "tokens": [
+    {
+     "t": "……"
+    },
+    {
+     "t": "白干",
+     "p": "bái gàn",
+     "e": "to work for nothing",
+     "target": true
+    },
+    {
+     "t": "了",
+     "p": "le",
+     "e": "(done)"
+    },
+    {
+     "t": "四十年",
+     "p": "sìshí nián",
+     "e": "forty years"
+    },
+    {
+     "t": "的",
+     "p": "de",
+     "e": "(as in)"
+    },
+    {
+     "t": "白",
+     "p": "bái",
+     "e": "\"for nothing\"; white; Bai"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 36.472,
+   "end": 38.726,
+   "en_audio": false
+  },
+  {
+   "i": 15,
+   "s": "前台",
+   "zh": "您是我太奶奶的偶像！",
+   "py": "Nín shì wǒ tàinǎinai de ǒuxiàng!",
+   "en": "You're my GREAT-GRANDMOTHER'S idol!",
+   "tokens": [
+    {
+     "t": "您",
+     "p": "nín",
+     "e": "you (polite)"
+    },
+    {
+     "t": "是",
+     "p": "shì",
+     "e": "are"
+    },
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "my"
+    },
+    {
+     "t": "太奶奶",
+     "p": "tàinǎinai",
+     "e": "great-grandmother"
+    },
+    {
+     "t": "的",
+     "p": "de",
+     "e": "(possessive)"
+    },
+    {
+     "t": "偶像",
+     "p": "ǒuxiàng",
+     "e": "idol"
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 39.4,
+   "end": 41.397,
+   "en_audio": false
+  },
+  {
+   "i": 16,
+   "s": "前台",
+   "zh": "断胳膊断腿，本馆不负责，不退款，不删视频。",
+   "py": "Duàn gēbo duàn tuǐ, běn guǎn bú fùzé, bú tuìkuǎn, bù shān shìpín.",
+   "en": "Broken arms, broken legs: not our problem, no refunds, and the video stays up.",
+   "tokens": [
+    {
+     "t": "断",
+     "p": "duàn",
+     "e": "to break"
+    },
+    {
+     "t": "胳膊",
+     "p": "gēbo",
+     "e": "arm",
+     "target": true
+    },
+    {
+     "t": "断",
+     "p": "duàn",
+     "e": "to break"
+    },
+    {
+     "t": "腿",
+     "p": "tuǐ",
+     "e": "leg"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "本馆",
+     "p": "běn guǎn",
+     "e": "this gym"
+    },
+    {
+     "t": "不",
+     "p": "bù",
+     "e": "not"
+    },
+    {
+     "t": "负责",
+     "p": "fùzé",
+     "e": "to be responsible",
+     "target": true
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "不",
+     "p": "bù",
+     "e": "not"
+    },
+    {
+     "t": "退款",
+     "p": "tuìkuǎn",
+     "e": "to refund"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "不",
+     "p": "bù",
+     "e": "not"
+    },
+    {
+     "t": "删",
+     "p": "shān",
+     "e": "to delete"
+    },
+    {
+     "t": "视频",
+     "p": "shìpín",
+     "e": "video"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 42.749,
+   "end": 46.212999999999994,
+   "en_audio": false
+  },
+  {
+   "i": 17,
+   "s": "前台",
+   "zh": "听懂了吗？",
+   "py": "Tīng dǒng le ma?",
+   "en": "Understood?",
+   "tokens": [
+    {
+     "t": "听懂",
+     "p": "tīng dǒng",
+     "e": "to hear and understand"
+    },
+    {
+     "t": "了",
+     "p": "le",
+     "e": "(done)"
+    },
+    {
+     "t": "吗",
+     "p": "ma",
+     "e": "(question)"
+    },
+    {
+     "t": "？"
+    }
+   ],
+   "start": 46.233,
+   "end": 47.126,
+   "en_audio": false
+  },
+  {
+   "i": 18,
+   "s": "安守仁",
+   "zh": "听懂了！",
+   "py": "Tīng dǒng le!",
+   "en": "Totally got it!",
+   "tokens": [
+    {
+     "t": "听懂",
+     "p": "tīng dǒng",
+     "e": "to hear and understand"
+    },
+    {
+     "t": "了",
+     "p": "le",
+     "e": "(done)"
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 47.647,
+   "end": 48.788,
+   "en_audio": false
+  },
+  {
+   "i": 19,
+   "s": "安守仁",
+   "zh": "他们什么时候训练？",
+   "py": "Tāmen shénme shíhou xùnliàn?",
+   "en": "When do they train?",
+   "tokens": [
+    {
+     "t": "他们",
+     "p": "tāmen",
+     "e": "they"
+    },
+    {
+     "t": "什么时候",
+     "p": "shénme shíhou",
+     "e": "when"
+    },
+    {
+     "t": "训练",
+     "p": "xùnliàn",
+     "e": "to train"
+    },
+    {
+     "t": "？"
+    }
+   ],
+   "start": 55.497,
+   "end": 58.057,
+   "en_audio": false
+  },
+  {
+   "i": 20,
+   "s": "刘丝雨",
+   "zh": "他们在练。",
+   "py": "Tāmen zài liàn.",
+   "en": "They ARE training.",
+   "tokens": [
+    {
+     "t": "他们",
+     "p": "tāmen",
+     "e": "they"
+    },
+    {
+     "t": "在",
+     "p": "zài",
+     "e": "(right now)"
+    },
+    {
+     "t": "练",
+     "p": "liàn",
+     "e": "to train, to practise"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 58.935,
+   "end": 59.948,
+   "en_audio": false
+  },
+  {
+   "i": 21,
+   "s": "刘丝雨",
+   "zh": "练表情。",
+   "py": "Liàn biǎoqíng.",
+   "en": "They're training their faces.",
+   "tokens": [
+    {
+     "t": "练",
+     "p": "liàn",
+     "e": "to train, to practise"
+    },
+    {
+     "t": "表情",
+     "p": "biǎoqíng",
+     "e": "facial expression",
+     "target": true
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 59.968,
+   "end": 61.6,
+   "en_audio": false
+  },
+  {
+   "i": 22,
+   "s": "安守仁",
+   "zh": "不好意思，打断一下！",
+   "py": "Bù hǎoyìsi, dǎduàn yíxià!",
+   "en": "Sorry to interrupt!",
+   "tokens": [
+    {
+     "t": "不好意思",
+     "p": "bù hǎoyìsi",
+     "e": "excuse me, sorry"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "打断",
+     "p": "dǎduàn",
+     "e": "to interrupt",
+     "target": true
+    },
+    {
+     "t": "一下",
+     "p": "yíxià",
+     "e": "a little, for a moment"
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 65.358,
+   "end": 68.168,
+   "en_audio": false
+  },
+  {
+   "i": 23,
+   "s": "Rex（短信）",
+   "zh": "下周不是切磋。打断点什么。直播。",
+   "py": "Xià zhōu bú shì qiēcuō. Dǎduàn diǎn shénme. Zhíbō.",
+   "en": "Next week isn't sparring. BREAK something. Live.",
+   "tokens": [
+    {
+     "t": "下周",
+     "p": "xià zhōu",
+     "e": "next week"
+    },
+    {
+     "t": "不是",
+     "p": "bú shì",
+     "e": "is not"
+    },
+    {
+     "t": "切磋",
+     "p": "qiēcuō",
+     "e": "a friendly sparring match"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "打断",
+     "p": "dǎduàn",
+     "e": "to BREAK (also: to interrupt)",
+     "target": true
+    },
+    {
+     "t": "点什么",
+     "p": "diǎn shénme",
+     "e": "something"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "直播",
+     "p": "zhíbō",
+     "e": "to stream live"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 72.574,
+   "end": 80.024,
+   "en_audio": false
+  }
+ ]
+}

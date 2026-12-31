@@ -1,0 +1,71 @@
+{
+ "lufs_target": -16,
+ "gain_db": 6.65,
+ "margin_db_per_line": [
+  [
+   "01",
+   20.2
+  ],
+  [
+   "03",
+   19.1
+  ],
+  [
+   "04",
+   18.4
+  ],
+  [
+   "05",
+   19.2
+  ],
+  [
+   "06",
+   18.4
+  ],
+  [
+   "07",
+   18.7
+  ],
+  [
+   "08",
+   17.7
+  ],
+  [
+   "09",
+   96.9
+  ],
+  [
+   "10",
+   99.4
+  ],
+  [
+   "11",
+   98.1
+  ],
+  [
+   "12",
+   21.3
+  ],
+  [
+   "13",
+   17.7
+  ],
+  [
+   "14",
+   18.4
+  ],
+  [
+   "15",
+   17.1
+  ],
+  [
+   "16",
+   16.9
+  ],
+  [
+   "17",
+   17.3
+  ]
+ ],
+ "summary": "Summary:\n\n  Integrated loudness:\n    I:         -16.0 LUFS\n    Threshold: -27.9 LUFS\n\n  Loudness range:\n    LRA:        14.7 LU\n    Threshold: -37.8 LUFS\n    LRA low:   -29.9 LUFS\n    LRA high:  -15.2 LUFS\n\n  True peak:\n    Peak:       -3.4 dBFS\n[out#0/null @ 0xae902c180] video:0KiB audio:15014KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown\nsize=N/A time=00:01:20.07 bitrate=N/A speed= 293x elapsed=0:00:00.27    \n"
+}

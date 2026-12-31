@@ -1,0 +1,59 @@
+[
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene2/gen/desk_b.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene2/prompts/desk_b.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene2/gen/desk_a.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep07/ref/frontdesk.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene2/gen/desk_c.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene2/prompts/desk_c.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene2/gen/desk_a.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep07/ref/frontdesk.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene2/gen/desk_e.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene2/prompts/desk_e.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene2/gen/desk_a.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep07/ref/frontdesk.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene2/gen/desk_d.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene2/prompts/desk_d.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene2/gen/desk_a.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep07/ref/frontdesk.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene2/gen/trio.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene2/prompts/trio.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene2/gen/logan_hero.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep07/ref/siyu_ring.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene2/gen/desk_a.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep07/ref/set_gym.png"
+  ],
+  "fidelity": "high"
+ }
+]
