@@ -1,0 +1,681 @@
+{
+ "id": "ep07-scene1",
+ "kind": "theater-video",
+ "title": "玉米地来的老外 · 第7集 · 第一场 (scene 1)",
+ "duration": 54.7,
+ "targets": [
+  "战",
+  "摘",
+  "收",
+  "硬",
+  "站",
+  "赢",
+  "起床",
+  "醒",
+  "鹰"
+ ],
+ "cues": [
+  {
+   "i": 0,
+   "s": "白师父",
+   "zh": "我醒了。",
+   "py": "Wǒ xǐng le.",
+   "en": "I'm awake.",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "醒",
+     "p": "xǐng",
+     "e": "to wake up",
+     "target": true
+    },
+    {
+     "t": "了",
+     "p": "le",
+     "e": "(done)"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 0.0,
+   "end": 0.9209999999999999,
+   "en_audio": false,
+   "big": 1
+  },
+  {
+   "i": 1,
+   "s": "白师父",
+   "zh": "腿没醒。",
+   "py": "Tuǐ méi xǐng.",
+   "en": "My legs aren't.",
+   "tokens": [
+    {
+     "t": "腿",
+     "p": "tuǐ",
+     "e": "leg"
+    },
+    {
+     "t": "没",
+     "p": "méi",
+     "e": "have not"
+    },
+    {
+     "t": "醒",
+     "p": "xǐng",
+     "e": "to wake up",
+     "target": true
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 0.941,
+   "end": 1.99,
+   "en_audio": false,
+   "big": 2
+  },
+  {
+   "i": 2,
+   "s": "刘丝雨",
+   "zh": "家人们，八十年代的功夫明星，",
+   "py": "Jiārenmen, bāshí niándài de gōngfu míngxīng,",
+   "en": "Fam: an eighties kung fu star,",
+   "tokens": [
+    {
+     "t": "家人们",
+     "p": "jiārenmen",
+     "e": "fam (viewers)"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "八十年代",
+     "p": "bāshí niándài",
+     "e": "the eighties"
+    },
+    {
+     "t": "的",
+     "p": "de",
+     "e": "(of)"
+    },
+    {
+     "t": "功夫",
+     "p": "gōngfu",
+     "e": "kung fu"
+    },
+    {
+     "t": "明星",
+     "p": "míngxīng",
+     "e": "star"
+    },
+    {
+     "t": "，"
+    }
+   ],
+   "start": 2.28,
+   "end": 4.73,
+   "en_audio": false
+  },
+  {
+   "i": 3,
+   "s": "刘丝雨",
+   "zh": "起床了。",
+   "py": "qǐchuáng le.",
+   "en": "getting out of bed.",
+   "tokens": [
+    {
+     "t": "起床",
+     "p": "qǐchuáng",
+     "e": "to get out of bed",
+     "target": true
+    },
+    {
+     "t": "了",
+     "p": "le",
+     "e": "(now)"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 4.75,
+   "end": 6.017,
+   "en_audio": false
+  },
+  {
+   "i": 4,
+   "s": "乘务员",
+   "zh": "腿收一下。",
+   "py": "Tuǐ shōu yíxià.",
+   "en": "Mind your legs.",
+   "tokens": [
+    {
+     "t": "腿",
+     "p": "tuǐ",
+     "e": "leg"
+    },
+    {
+     "t": "收",
+     "p": "shōu",
+     "e": "to pull in",
+     "target": true
+    },
+    {
+     "t": "一下",
+     "p": "yíxià",
+     "e": "a moment"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 6.807,
+   "end": 7.874,
+   "en_audio": false
+  },
+  {
+   "i": 5,
+   "s": "白师父",
+   "zh": "收不了。",
+   "py": "Shōu bu liǎo.",
+   "en": "I can't.",
+   "tokens": [
+    {
+     "t": "收",
+     "p": "shōu",
+     "e": "to pull in",
+     "target": true
+    },
+    {
+     "t": "不了",
+     "p": "bu liǎo",
+     "e": "cannot"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 8.717,
+   "end": 10.579,
+   "en_audio": false
+  },
+  {
+   "i": 6,
+   "s": "乘务员",
+   "zh": "啤酒饮料矿泉水，花生瓜子……",
+   "py": "Píjiǔ yǐnliào kuàngquánshuǐ, huāshēng guāzǐ…",
+   "en": "Beer, soft drinks, mineral water! Peanuts, melon seeds…",
+   "tokens": [
+    {
+     "t": "啤酒",
+     "p": "píjiǔ",
+     "e": "beer"
+    },
+    {
+     "t": "饮料",
+     "p": "yǐnliào",
+     "e": "soft drinks"
+    },
+    {
+     "t": "矿泉水",
+     "p": "kuàngquánshuǐ",
+     "e": "mineral water"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "花生",
+     "p": "huāshēng",
+     "e": "peanuts"
+    },
+    {
+     "t": "瓜子",
+     "p": "guāzǐ",
+     "e": "melon seeds"
+    },
+    {
+     "t": "……"
+    }
+   ],
+   "start": 11.857,
+   "end": 14.672,
+   "en_audio": false
+  },
+  {
+   "i": 7,
+   "s": "乘务员",
+   "zh": "老师父！",
+   "py": "Lǎo shīfu!",
+   "en": "…one old master!",
+   "tokens": [
+    {
+     "t": "老",
+     "p": "lǎo",
+     "e": "old"
+    },
+    {
+     "t": "师父",
+     "p": "shīfu",
+     "e": "master"
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 14.692,
+   "end": 16.466,
+   "en_audio": false
+  },
+  {
+   "i": 8,
+   "s": "刘丝雨",
+   "zh": "这个会火。",
+   "py": "Zhège huì huǒ.",
+   "en": "This one's going viral.",
+   "tokens": [
+    {
+     "t": "这个",
+     "p": "zhège",
+     "e": "this one"
+    },
+    {
+     "t": "会",
+     "p": "huì",
+     "e": "will"
+    },
+    {
+     "t": "火",
+     "p": "huǒ",
+     "e": "to go viral"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 18.042,
+   "end": 19.492,
+   "en_audio": false
+  },
+  {
+   "i": 9,
+   "s": "白师父",
+   "zh": "第二课。眼镜摘了。",
+   "py": "Dì èr kè. Yǎnjìng zhāi le.",
+   "en": "Lesson two. Glasses off.",
+   "tokens": [
+    {
+     "t": "第二",
+     "p": "dì èr",
+     "e": "second"
+    },
+    {
+     "t": "课",
+     "p": "kè",
+     "e": "lesson"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "眼镜",
+     "p": "yǎnjìng",
+     "e": "glasses"
+    },
+    {
+     "t": "摘",
+     "p": "zhāi",
+     "e": "to take off",
+     "target": true
+    },
+    {
+     "t": "了",
+     "p": "le",
+     "e": "(done)"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 19.882,
+   "end": 21.914,
+   "en_audio": false
+  },
+  {
+   "i": 10,
+   "s": "白师父",
+   "zh": "低头！",
+   "py": "Dī tóu!",
+   "en": "Duck!",
+   "tokens": [
+    {
+     "t": "低头",
+     "p": "dī tóu",
+     "e": "duck! (lower your head)"
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 25.554,
+   "end": 26.549,
+   "en_audio": false
+  },
+  {
+   "i": 11,
+   "s": "安守仁",
+   "zh": "我先想到“地图”，再想到“低头”。",
+   "py": "Wǒ xiān xiǎngdào \"dìtú\", zài xiǎngdào \"dī tóu\".",
+   "en": "First I think \"map\". THEN I think \"duck\".",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "先",
+     "p": "xiān",
+     "e": "first"
+    },
+    {
+     "t": "想到",
+     "p": "xiǎngdào",
+     "e": "to think of"
+    },
+    {
+     "t": "“"
+    },
+    {
+     "t": "地图",
+     "p": "dìtú",
+     "e": "map"
+    },
+    {
+     "t": "”，"
+    },
+    {
+     "t": "再",
+     "p": "zài",
+     "e": "then"
+    },
+    {
+     "t": "想到",
+     "p": "xiǎngdào",
+     "e": "to think of"
+    },
+    {
+     "t": "“"
+    },
+    {
+     "t": "低头",
+     "p": "dī tóu",
+     "e": "to lower your head"
+    },
+    {
+     "t": "”。"
+    }
+   ],
+   "start": 27.999,
+   "end": 31.989,
+   "en_audio": false
+  },
+  {
+   "i": 12,
+   "s": "刘丝雨",
+   "zh": "错的，你记得比对的快。",
+   "py": "Cuò de, nǐ jìde bǐ duì de kuài.",
+   "en": "You remember the wrong ones faster than the right ones.",
+   "tokens": [
+    {
+     "t": "错的",
+     "p": "cuò de",
+     "e": "the wrong ones"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "you"
+    },
+    {
+     "t": "记得",
+     "p": "jìde",
+     "e": "to remember"
+    },
+    {
+     "t": "比",
+     "p": "bǐ",
+     "e": "compared with"
+    },
+    {
+     "t": "对的",
+     "p": "duì de",
+     "e": "the right ones"
+    },
+    {
+     "t": "快",
+     "p": "kuài",
+     "e": "fast"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 32.379,
+   "end": 34.924,
+   "en_audio": false
+  },
+  {
+   "i": 13,
+   "s": "安守仁",
+   "zh": "师父，教我打吧。我想硬！",
+   "py": "Shīfu, jiāo wǒ dǎ ba. Wǒ xiǎng yìng!",
+   "en": "Master, teach me to fight. I want to get HARD!",
+   "tokens": [
+    {
+     "t": "师父",
+     "p": "shīfu",
+     "e": "master"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "教",
+     "p": "jiāo",
+     "e": "to teach"
+    },
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "me"
+    },
+    {
+     "t": "打",
+     "p": "dǎ",
+     "e": "to fight"
+    },
+    {
+     "t": "吧",
+     "p": "ba",
+     "e": "(please)"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "想",
+     "p": "xiǎng",
+     "e": "to want"
+    },
+    {
+     "t": "硬",
+     "p": "yìng",
+     "e": "hard",
+     "target": true
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 35.359,
+   "end": 39.919,
+   "en_audio": false
+  },
+  {
+   "i": 14,
+   "s": "白师父",
+   "zh": "……这个，我教不了。",
+   "py": "…Zhège, wǒ jiāo bu liǎo.",
+   "en": "…That, I can't teach.",
+   "tokens": [
+    {
+     "t": "……"
+    },
+    {
+     "t": "这个",
+     "p": "zhège",
+     "e": "this"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "教不了",
+     "p": "jiāo bu liǎo",
+     "e": "cannot teach"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 41.519,
+   "end": 44.091,
+   "en_audio": false
+  },
+  {
+   "i": 15,
+   "s": "白师父",
+   "zh": "也不用赢。",
+   "py": "Yě búyòng yíng.",
+   "en": "You don't need to win, either.",
+   "tokens": [
+    {
+     "t": "也",
+     "p": "yě",
+     "e": "also"
+    },
+    {
+     "t": "不用",
+     "p": "búyòng",
+     "e": "no need to"
+    },
+    {
+     "t": "赢",
+     "p": "yíng",
+     "e": "to win",
+     "target": true
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 44.739,
+   "end": 45.885,
+   "en_audio": false
+  },
+  {
+   "i": 16,
+   "s": "白师父",
+   "zh": "站，就是战。",
+   "py": "Zhàn, jiù shì zhàn.",
+   "en": "To stand is to fight.",
+   "tokens": [
+    {
+     "t": "站",
+     "p": "zhàn",
+     "e": "to stand",
+     "target": true
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "就是",
+     "p": "jiù shì",
+     "e": "is exactly"
+    },
+    {
+     "t": "战",
+     "p": "zhàn",
+     "e": "to fight",
+     "target": true
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 45.905,
+   "end": 48.398999999999994,
+   "en_audio": false
+  },
+  {
+   "i": 17,
+   "s": "白师父",
+   "zh": "他打。你站。",
+   "py": "Tā dǎ. Nǐ zhàn.",
+   "en": "He hits. You stand.",
+   "tokens": [
+    {
+     "t": "他",
+     "p": "tā",
+     "e": "he"
+    },
+    {
+     "t": "打",
+     "p": "dǎ",
+     "e": "to hit"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "you"
+    },
+    {
+     "t": "站",
+     "p": "zhàn",
+     "e": "to stand",
+     "target": true
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 48.419,
+   "end": 50.235,
+   "en_audio": false
+  }
+ ]
+}

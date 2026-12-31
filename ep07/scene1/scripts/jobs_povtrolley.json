@@ -1,0 +1,34 @@
+[
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene1/gen/povtrolley.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene1/prompts/povtrolley.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene1/gen/ontrolley.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep07/ref/baishifu.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene1/gen/duck.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene1/prompts/duck.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene1/gen/whack.png",
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep07/ref/logan_ep06_noglasses.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene1/gen/feetr.png",
+  "prompt": "@/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene1/prompts/feetr.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "/Users/loganbishop/Documents/Personal/lantern-series/ep07/scene1/gen/feetl.png"
+  ],
+  "fidelity": "high"
+ }
+]
