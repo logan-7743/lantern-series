@@ -1,0 +1,430 @@
+{
+ "id": "ep07-scene4",
+ "kind": "theater-video",
+ "title": "玉米地来的老外 · 第7集 · 第四场 听得懂 (scene 4)",
+ "duration": 57.38,
+ "targets": [
+  "上面",
+  "右边",
+  "听懂",
+  "左腿",
+  "左边",
+  "扔",
+  "毛巾",
+  "肋骨"
+ ],
+ "cues": [
+  {
+   "i": 0,
+   "s": "刘丝雨",
+   "zh": "左腿！他踢左腿！",
+   "py": "Zuǒ tuǐ! Tā tī zuǒ tuǐ!",
+   "en": "Left leg! He's kicking your LEFT LEG!",
+   "tokens": [
+    {
+     "t": "左腿",
+     "p": "zuǒ tuǐ",
+     "e": "left leg",
+     "target": true
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "他",
+     "p": "tā",
+     "e": "he"
+    },
+    {
+     "t": "踢",
+     "p": "tī",
+     "e": "to kick"
+    },
+    {
+     "t": "左腿",
+     "p": "zuǒ tuǐ",
+     "e": "left leg",
+     "target": true
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 7.425,
+   "end": 9.375,
+   "en_audio": false
+  },
+  {
+   "i": 1,
+   "s": "安守仁",
+   "zh": "听懂了！",
+   "py": "Tīng dǒng le!",
+   "en": "GOT it!",
+   "tokens": [
+    {
+     "t": "听懂",
+     "p": "tīng dǒng",
+     "e": "to hear and understand",
+     "target": true
+    },
+    {
+     "t": "了",
+     "p": "le",
+     "e": "(now)"
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 11.37,
+   "end": 13.022,
+   "en_audio": false
+  },
+  {
+   "i": 2,
+   "s": "陆野",
+   "zh": "她说中文。我也说中文。",
+   "py": "Tā shuō Zhōngwén. Wǒ yě shuō Zhōngwén.",
+   "en": "She speaks Chinese. So do I.",
+   "tokens": [
+    {
+     "t": "她",
+     "p": "tā",
+     "e": "she"
+    },
+    {
+     "t": "说",
+     "p": "shuō",
+     "e": "to speak"
+    },
+    {
+     "t": "中文",
+     "p": "Zhōngwén",
+     "e": "Chinese"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "也",
+     "p": "yě",
+     "e": "also"
+    },
+    {
+     "t": "说",
+     "p": "shuō",
+     "e": "to speak"
+    },
+    {
+     "t": "中文",
+     "p": "Zhōngwén",
+     "e": "Chinese"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 14.4,
+   "end": 16.531,
+   "en_audio": false
+  },
+  {
+   "i": 3,
+   "s": "刘丝雨",
+   "zh": "左边！左边！",
+   "py": "Zuǒbian! Zuǒbian!",
+   "en": "Your left! LEFT!",
+   "tokens": [
+    {
+     "t": "左边",
+     "p": "zuǒbian",
+     "e": "the left side",
+     "target": true
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "左边",
+     "p": "zuǒbian",
+     "e": "the left side",
+     "target": true
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 16.935,
+   "end": 18.375,
+   "en_audio": false
+  },
+  {
+   "i": 4,
+   "s": "刘丝雨",
+   "zh": "右边！不对，左……不对！",
+   "py": "Yòubian! Bú duì, zuǒ… bú duì!",
+   "en": "Right! No, le— NO!",
+   "tokens": [
+    {
+     "t": "右边",
+     "p": "yòubian",
+     "e": "the right side",
+     "target": true
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "不对",
+     "p": "bú duì",
+     "e": "no, wrong"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "左",
+     "p": "zuǒ",
+     "e": "left"
+    },
+    {
+     "t": "……"
+    },
+    {
+     "t": "不对",
+     "p": "bú duì",
+     "e": "no, wrong"
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 20.745,
+   "end": 22.959,
+   "en_audio": false
+  },
+  {
+   "i": 5,
+   "s": "白师父",
+   "zh": "你喊什么，他就不打什么。",
+   "py": "Nǐ hǎn shénme, tā jiù bù dǎ shénme.",
+   "en": "Whatever you call, he throws something else.",
+   "tokens": [
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "you"
+    },
+    {
+     "t": "喊",
+     "p": "hǎn",
+     "e": "to shout"
+    },
+    {
+     "t": "什么",
+     "p": "shénme",
+     "e": "whatever"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "他",
+     "p": "tā",
+     "e": "he"
+    },
+    {
+     "t": "就",
+     "p": "jiù",
+     "e": "then"
+    },
+    {
+     "t": "不打",
+     "p": "bù dǎ",
+     "e": "does not throw"
+    },
+    {
+     "t": "什么",
+     "p": "shénme",
+     "e": "that"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 23.5,
+   "end": 26.2,
+   "en_audio": false
+  },
+  {
+   "i": 6,
+   "s": "刘丝雨",
+   "zh": "上面！手抬高！上面！",
+   "py": "Shàngmian! Shǒu tái gāo! Shàngmian!",
+   "en": "ABOVE! Hands UP! Above!",
+   "tokens": [
+    {
+     "t": "上面",
+     "p": "shàngmian",
+     "e": "above, up top",
+     "target": true
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "手",
+     "p": "shǒu",
+     "e": "hands"
+    },
+    {
+     "t": "抬高",
+     "p": "tái gāo",
+     "e": "to raise high"
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "上面",
+     "p": "shàngmian",
+     "e": "above, up top",
+     "target": true
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 36.787,
+   "end": 39.046,
+   "en_audio": false
+  },
+  {
+   "i": 7,
+   "s": "刘丝雨",
+   "zh": "……毛巾。我扔了？",
+   "py": "…Máojīn. Wǒ rēng le?",
+   "en": "…The towel. Do I throw it?",
+   "tokens": [
+    {
+     "t": "……"
+    },
+    {
+     "t": "毛巾",
+     "p": "máojīn",
+     "e": "towel",
+     "target": true
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "扔",
+     "p": "rēng",
+     "e": "to throw",
+     "target": true
+    },
+    {
+     "t": "了",
+     "p": "le",
+     "e": "(now)"
+    },
+    {
+     "t": "？"
+    }
+   ],
+   "start": 49.808,
+   "end": 51.927,
+   "en_audio": false
+  },
+  {
+   "i": 8,
+   "s": "白师父",
+   "zh": "问他。",
+   "py": "Wèn tā.",
+   "en": "Ask him.",
+   "tokens": [
+    {
+     "t": "问",
+     "p": "wèn",
+     "e": "to ask"
+    },
+    {
+     "t": "他",
+     "p": "tā",
+     "e": "him"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 52.22,
+   "end": 52.917,
+   "en_audio": false
+  },
+  {
+   "i": 9,
+   "s": "安守仁",
+   "zh": "别扔。",
+   "py": "Bié rēng.",
+   "en": "Don't throw it.",
+   "tokens": [
+    {
+     "t": "别",
+     "p": "bié",
+     "e": "don't"
+    },
+    {
+     "t": "扔",
+     "p": "rēng",
+     "e": "to throw",
+     "target": true
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 53.117,
+   "end": 54.233,
+   "en_audio": false
+  },
+  {
+   "i": 10,
+   "s": "安守仁",
+   "zh": "……我站。",
+   "py": "…Wǒ zhàn.",
+   "en": "…I'm standing.",
+   "tokens": [
+    {
+     "t": "……"
+    },
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "站",
+     "p": "zhàn",
+     "e": "to stand"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 54.62,
+   "end": 55.993,
+   "en_audio": false
+  }
+ ]
+}
