@@ -1,0 +1,37 @@
+[
+ {
+  "out": "ep08/scene2/gen/master_two.png",
+  "prompt": "@ep08/scene2/prompts/master_two.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep08/scene2/gen/logan_tube.png",
+   "ep08/ref/baishifu.png",
+   "ep08/ref/set_roof_day.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "ep08/scene2/gen/face_pair.png",
+  "prompt": "@ep08/scene2/prompts/face_pair.txt",
+  "size": "1024x1536",
+  "quality": "medium",
+  "refs": [
+   "ep08/scene2/gen/logan_tube.png",
+   "ep08/ref/logan_ep06_noglasses.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "ep08/scene2/gen/whisper.png",
+  "prompt": "@ep08/scene2/prompts/whisper.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep08/scene2/gen/si_arms.png",
+   "ep08/scene2/gen/logan_tube.png",
+   "ep08/ref/siyu_phone.png"
+  ],
+  "fidelity": "high"
+ }
+]

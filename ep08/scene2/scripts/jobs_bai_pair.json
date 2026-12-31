@@ -1,0 +1,13 @@
+[
+ {
+  "out": "ep08/scene2/gen/bai_pair.png",
+  "prompt": "@ep08/scene2/prompts/bai_pair.txt",
+  "size": "1024x1536",
+  "quality": "medium",
+  "refs": [
+   "ep08/ref/baishifu.png",
+   "ep08/ref/set_roof_day.png"
+  ],
+  "fidelity": "high"
+ }
+]

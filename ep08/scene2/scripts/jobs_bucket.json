@@ -1,0 +1,58 @@
+[
+ {
+  "out": "ep08/scene2/gen/bucket.png",
+  "prompt": "@ep08/scene2/prompts/bucket.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep08/ref/logan_ep06_noglasses.png",
+   "ep08/ref/set_roof_day.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "ep08/scene2/gen/mgr_leave.png",
+  "prompt": "@ep08/scene2/prompts/mgr_leave.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep08/scene2/gen/mgr_door.png",
+   "ep08/ref/manager.png",
+   "ep08/ref/set_roof_day.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "ep08/scene2/gen/si_edge.png",
+  "prompt": "@ep08/scene2/prompts/si_edge.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep08/scene2/gen/si_arms.png",
+   "ep08/ref/set_roof_day.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "ep08/scene2/gen/si_pair.png",
+  "prompt": "@ep08/scene2/prompts/si_pair.txt",
+  "size": "1024x1536",
+  "quality": "medium",
+  "refs": [
+   "ep08/scene2/gen/si_arms.png",
+   "ep08/ref/siyu_phone.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "ep08/scene2/gen/logan_mirror.png",
+  "prompt": "@ep08/scene2/prompts/logan_mirror.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep08/scene2/gen/logan_thermos.png",
+   "ep08/ref/baishifu.png"
+  ],
+  "fidelity": "high"
+ }
+]

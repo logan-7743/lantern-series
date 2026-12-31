@@ -1,0 +1,24 @@
+[
+ {
+  "out": "ep08/scene2/gen/logan_cream.png",
+  "prompt": "@ep08/scene2/prompts/logan_cream.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep08/scene2/gen/logan_tube.png",
+   "ep08/ref/logan_ep06_noglasses.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "ep08/scene2/gen/bai_pair.png",
+  "prompt": "@ep08/scene2/prompts/bai_pair.txt",
+  "size": "1024x1536",
+  "quality": "medium",
+  "refs": [
+   "ep08/ref/baishifu.png",
+   "ep08/ref/set_roof_day.png"
+  ],
+  "fidelity": "high"
+ }
+]

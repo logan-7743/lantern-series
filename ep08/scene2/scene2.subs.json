@@ -1,0 +1,937 @@
+{
+ "id": "ep08-scene2",
+ "kind": "theater-video",
+ "title": "玉米地来的老外 · 第8集 · 第二场 (scene 2)",
+ "duration": 77.72,
+ "targets": [
+  "代言",
+  "会员",
+  "后天",
+  "太阳",
+  "涂",
+  "红",
+  "重新",
+  "防晒",
+  "防晒霜"
+ ],
+ "cues": [
+  {
+   "i": 0,
+   "s": "雷总",
+   "zh": "兄弟！！我爱你！！",
+   "py": "Xiōngdi!! Wǒ ài nǐ!!",
+   "en": "BROTHER!! I LOVE YOU!!",
+   "tokens": [
+    {
+     "t": "兄弟",
+     "p": "xiōngdi",
+     "e": "brother"
+    },
+    {
+     "t": "！！"
+    },
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "爱",
+     "p": "ài",
+     "e": "to love"
+    },
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "you"
+    },
+    {
+     "t": "！！"
+    }
+   ],
+   "start": 0.3,
+   "end": 2.055,
+   "en_audio": false
+  },
+  {
+   "i": 1,
+   "s": "刘丝雨",
+   "zh": "上次你说“先暂停”。",
+   "py": "Shàng cì nǐ shuō \"xiān zàntíng\".",
+   "en": "Last time you said \"on hold\".",
+   "tokens": [
+    {
+     "t": "上次",
+     "p": "shàng cì",
+     "e": "last time"
+    },
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "you"
+    },
+    {
+     "t": "说",
+     "p": "shuō",
+     "e": "to say"
+    },
+    {
+     "t": "“"
+    },
+    {
+     "t": "先",
+     "p": "xiān",
+     "e": "first, for now"
+    },
+    {
+     "t": "暂停",
+     "p": "zàntíng",
+     "e": "to pause"
+    },
+    {
+     "t": "”"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 2.51,
+   "end": 4.668,
+   "en_audio": false
+  },
+  {
+   "i": 2,
+   "s": "雷总",
+   "zh": "会员天天问我：灯呢？",
+   "py": "Huìyuán tiāntiān wèn wǒ: Dēng ne?",
+   "en": "My members ask me every day: where's Lantern?",
+   "tokens": [
+    {
+     "t": "会员",
+     "p": "huìyuán",
+     "e": "member (of a gym)",
+     "target": true
+    },
+    {
+     "t": "天天",
+     "p": "tiāntiān",
+     "e": "every day"
+    },
+    {
+     "t": "问",
+     "p": "wèn",
+     "e": "to ask"
+    },
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "me"
+    },
+    {
+     "t": "："
+    },
+    {
+     "t": "灯",
+     "p": "dēng",
+     "e": "Lantern (the lamp)"
+    },
+    {
+     "t": "呢",
+     "p": "ne",
+     "e": "and … ?"
+    },
+    {
+     "t": "？"
+    }
+   ],
+   "start": 5.067,
+   "end": 7.07,
+   "en_audio": false
+  },
+  {
+   "i": 3,
+   "s": "雷总",
+   "zh": "十家店，重新签！",
+   "py": "Shí jiā diàn, chóngxīn qiān!",
+   "en": "Ten gyms, we sign again!",
+   "tokens": [
+    {
+     "t": "十",
+     "p": "shí",
+     "e": "ten"
+    },
+    {
+     "t": "家",
+     "p": "jiā",
+     "e": "(for shops)"
+    },
+    {
+     "t": "店",
+     "p": "diàn",
+     "e": "shop, branch"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "重新",
+     "p": "chóngxīn",
+     "e": "again, from the start",
+     "target": true
+    },
+    {
+     "t": "签",
+     "p": "qiān",
+     "e": "to sign"
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 7.09,
+   "end": 9.03,
+   "en_audio": false
+  },
+  {
+   "i": 4,
+   "s": "刘丝雨",
+   "zh": "钱呢？",
+   "py": "Qián ne?",
+   "en": "And the money?",
+   "tokens": [
+    {
+     "t": "钱",
+     "p": "qián",
+     "e": "money"
+    },
+    {
+     "t": "呢",
+     "p": "ne",
+     "e": "and … ?"
+    },
+    {
+     "t": "？"
+    }
+   ],
+   "start": 9.451,
+   "end": 10.445,
+   "en_audio": false
+  },
+  {
+   "i": 5,
+   "s": "雷总",
+   "zh": "……后天。",
+   "py": "…Hòutiān.",
+   "en": "…The day after tomorrow.",
+   "tokens": [
+    {
+     "t": "……"
+    },
+    {
+     "t": "后天",
+     "p": "hòutiān",
+     "e": "the day after tomorrow",
+     "target": true
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 11.411,
+   "end": 13.277,
+   "en_audio": false
+  },
+  {
+   "i": 6,
+   "s": "刘丝雨",
+   "zh": "十二个客户！",
+   "py": "Shí'èr ge kèhù!",
+   "en": "Twelve clients!",
+   "tokens": [
+    {
+     "t": "十二",
+     "p": "shí'èr",
+     "e": "twelve"
+    },
+    {
+     "t": "个",
+     "p": "ge",
+     "e": "(measure word)"
+    },
+    {
+     "t": "客户",
+     "p": "kèhù",
+     "e": "client"
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 18.781,
+   "end": 19.952,
+   "en_audio": false
+  },
+  {
+   "i": 7,
+   "s": "刘丝雨",
+   "zh": "守仁，你红了！",
+   "py": "Shǒurén, nǐ hóng le!",
+   "en": "Shouren, you've gone RED!",
+   "tokens": [
+    {
+     "t": "守仁",
+     "p": "Shǒurén",
+     "e": "Logan's Chinese name"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "you"
+    },
+    {
+     "t": "红",
+     "p": "hóng",
+     "e": "red; famous",
+     "target": true
+    },
+    {
+     "t": "了",
+     "p": "le",
+     "e": "(a change)"
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 19.972,
+   "end": 21.839,
+   "en_audio": false
+  },
+  {
+   "i": 8,
+   "s": "安守仁",
+   "zh": "我红了？",
+   "py": "Wǒ hóng le?",
+   "en": "I'm red?",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "红",
+     "p": "hóng",
+     "e": "red; famous",
+     "target": true
+    },
+    {
+     "t": "了",
+     "p": "le",
+     "e": "(a change)"
+    },
+    {
+     "t": "？"
+    }
+   ],
+   "start": 22.427,
+   "end": 23.73,
+   "en_audio": false
+  },
+  {
+   "i": 9,
+   "s": "安守仁",
+   "zh": "……对。太阳。",
+   "py": "…Duì. Tàiyáng.",
+   "en": "…Yeah. The sun.",
+   "tokens": [
+    {
+     "t": "……"
+    },
+    {
+     "t": "对",
+     "p": "duì",
+     "e": "right"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "太阳",
+     "p": "tàiyáng",
+     "e": "the sun",
+     "target": true
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 23.75,
+   "end": 25.791,
+   "en_audio": false
+  },
+  {
+   "i": 10,
+   "s": "品牌经理",
+   "zh": "硬哥！！我们想请您代言！",
+   "py": "Yìng gē!! Wǒmen xiǎng qǐng nín dàiyán!",
+   "en": "HARD BRO!! We want you as our spokesman!",
+   "tokens": [
+    {
+     "t": "硬哥",
+     "p": "yìng gē",
+     "e": "\"Hard Bro\""
+    },
+    {
+     "t": "！！"
+    },
+    {
+     "t": "我们",
+     "p": "wǒmen",
+     "e": "we"
+    },
+    {
+     "t": "想",
+     "p": "xiǎng",
+     "e": "would like to"
+    },
+    {
+     "t": "请",
+     "p": "qǐng",
+     "e": "to invite"
+    },
+    {
+     "t": "您",
+     "p": "nín",
+     "e": "you (polite)"
+    },
+    {
+     "t": "代言",
+     "p": "dàiyán",
+     "e": "to endorse, to be the face of",
+     "target": true
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 26.707,
+   "end": 29.396,
+   "en_audio": false
+  },
+  {
+   "i": 11,
+   "s": "安守仁",
+   "zh": "“壮……阳……霜。”",
+   "py": "\"Zhuàng… yáng… shuāng.\"",
+   "en": "\"Zhuàng… yáng… cream.\"",
+   "tokens": [
+    {
+     "t": "“"
+    },
+    {
+     "t": "壮",
+     "p": "zhuàng",
+     "e": "strong"
+    },
+    {
+     "t": "……"
+    },
+    {
+     "t": "阳",
+     "p": "yáng",
+     "e": "sun; male"
+    },
+    {
+     "t": "……"
+    },
+    {
+     "t": "霜",
+     "p": "shuāng",
+     "e": "cream"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "”"
+    }
+   ],
+   "start": 31.28,
+   "end": 33.627,
+   "en_audio": false
+  },
+  {
+   "i": 12,
+   "s": "安守仁",
+   "zh": "“阳”是太阳。",
+   "py": "\"Yáng\" shì tàiyáng.",
+   "en": "Yáng is the SUN.",
+   "tokens": [
+    {
+     "t": "“"
+    },
+    {
+     "t": "阳",
+     "p": "yáng",
+     "e": "sun"
+    },
+    {
+     "t": "”"
+    },
+    {
+     "t": "是",
+     "p": "shì",
+     "e": "is"
+    },
+    {
+     "t": "太阳",
+     "p": "tàiyáng",
+     "e": "the sun",
+     "target": true
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 33.96,
+   "end": 35.626999999999995,
+   "en_audio": false
+  },
+  {
+   "i": 13,
+   "s": "安守仁",
+   "zh": "防晒霜！！",
+   "py": "Fángshàishuāng!!",
+   "en": "It's SUNSCREEN!!",
+   "tokens": [
+    {
+     "t": "防晒霜",
+     "p": "fángshàishuāng",
+     "e": "sunscreen",
+     "target": true
+    },
+    {
+     "t": "！！"
+    }
+   ],
+   "start": 35.647,
+   "end": 37.151,
+   "en_audio": false
+  },
+  {
+   "i": 14,
+   "s": "安守仁",
+   "zh": "很好！我每天都用！",
+   "py": "Hěn hǎo! Wǒ měi tiān dōu yòng!",
+   "en": "Great! I use it every day!",
+   "tokens": [
+    {
+     "t": "很好",
+     "p": "hěn hǎo",
+     "e": "very good"
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "每天",
+     "p": "měi tiān",
+     "e": "every day"
+    },
+    {
+     "t": "都",
+     "p": "dōu",
+     "e": "(all, always)"
+    },
+    {
+     "t": "用",
+     "p": "yòng",
+     "e": "to use"
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 43.04,
+   "end": 45.364,
+   "en_audio": false
+  },
+  {
+   "i": 15,
+   "s": "品牌经理",
+   "zh": "每……每天？！",
+   "py": "Měi… měi tiān?!",
+   "en": "Every… every DAY?!",
+   "tokens": [
+    {
+     "t": "每",
+     "p": "měi",
+     "e": "every"
+    },
+    {
+     "t": "……"
+    },
+    {
+     "t": "每天",
+     "p": "měi tiān",
+     "e": "every day"
+    },
+    {
+     "t": "？！"
+    }
+   ],
+   "start": 45.88,
+   "end": 47.73,
+   "en_audio": false
+  },
+  {
+   "i": 16,
+   "s": "安守仁",
+   "zh": "我师父也要！",
+   "py": "Wǒ shīfu yě yào!",
+   "en": "My master needs some too!",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "my"
+    },
+    {
+     "t": "师父",
+     "p": "shīfu",
+     "e": "master"
+    },
+    {
+     "t": "也",
+     "p": "yě",
+     "e": "too"
+    },
+    {
+     "t": "要",
+     "p": "yào",
+     "e": "to want, to need"
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 48.23,
+   "end": 49.504999999999995,
+   "en_audio": false
+  },
+  {
+   "i": 17,
+   "s": "安守仁",
+   "zh": "他老了，要多涂一点！",
+   "py": "Tā lǎo le, yào duō tú yìdiǎn!",
+   "en": "He's old, he needs EXTRA!",
+   "tokens": [
+    {
+     "t": "他",
+     "p": "tā",
+     "e": "he"
+    },
+    {
+     "t": "老",
+     "p": "lǎo",
+     "e": "old"
+    },
+    {
+     "t": "了",
+     "p": "le",
+     "e": "(a change)"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "要",
+     "p": "yào",
+     "e": "to need"
+    },
+    {
+     "t": "多",
+     "p": "duō",
+     "e": "more"
+    },
+    {
+     "t": "涂",
+     "p": "tú",
+     "e": "to put on (cream)",
+     "target": true
+    },
+    {
+     "t": "一点",
+     "p": "yìdiǎn",
+     "e": "a bit"
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 49.525,
+   "end": 52.048,
+   "en_audio": false
+  },
+  {
+   "i": 18,
+   "s": "安守仁",
+   "zh": "……有点热。",
+   "py": "…Yǒudiǎn rè.",
+   "en": "…It's a bit warm.",
+   "tokens": [
+    {
+     "t": "……"
+    },
+    {
+     "t": "有点",
+     "p": "yǒudiǎn",
+     "e": "a bit"
+    },
+    {
+     "t": "热",
+     "p": "rè",
+     "e": "hot, warm"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 54.19,
+   "end": 55.702,
+   "en_audio": false
+  },
+  {
+   "i": 19,
+   "s": "刘丝雨",
+   "zh": "守仁。",
+   "py": "Shǒurén.",
+   "en": "Shouren.",
+   "tokens": [
+    {
+     "t": "守仁",
+     "p": "Shǒurén",
+     "e": "Logan's Chinese name"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 56.38,
+   "end": 57.477999999999994,
+   "en_audio": false
+  },
+  {
+   "i": 20,
+   "s": "刘丝雨",
+   "zh": "那不是防晒的。",
+   "py": "Nà bú shì fángshài de.",
+   "en": "It's not for the sun.",
+   "tokens": [
+    {
+     "t": "那",
+     "p": "nà",
+     "e": "that"
+    },
+    {
+     "t": "不是",
+     "p": "bú shì",
+     "e": "is not"
+    },
+    {
+     "t": "防晒",
+     "p": "fángshài",
+     "e": "sun protection",
+     "target": true
+    },
+    {
+     "t": "的",
+     "p": "de",
+     "e": "(the kind that)"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 57.498,
+   "end": 59.135999999999996,
+   "en_audio": false
+  },
+  {
+   "i": 21,
+   "s": "刘丝雨",
+   "zh": "是……让你“硬”的。",
+   "py": "Shì… ràng nǐ \"yìng\" de.",
+   "en": "It's… for making you HARD.",
+   "tokens": [
+    {
+     "t": "是",
+     "p": "shì",
+     "e": "is"
+    },
+    {
+     "t": "……"
+    },
+    {
+     "t": "让",
+     "p": "ràng",
+     "e": "to make, to let"
+    },
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "you"
+    },
+    {
+     "t": "“"
+    },
+    {
+     "t": "硬",
+     "p": "yìng",
+     "e": "hard"
+    },
+    {
+     "t": "”"
+    },
+    {
+     "t": "的",
+     "p": "de",
+     "e": "(the kind that)"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 59.156,
+   "end": 62.285,
+   "en_audio": false
+  },
+  {
+   "i": 22,
+   "s": "星光传媒（短信）",
+   "zh": "刘小姐，我们想签您。",
+   "py": "Liú xiǎojie, wǒmen xiǎng qiān nín.",
+   "en": "Miss Liu, we would like to sign you.",
+   "tokens": [
+    {
+     "t": "刘",
+     "p": "Liú",
+     "e": "Liu (her surname)"
+    },
+    {
+     "t": "小姐",
+     "p": "xiǎojie",
+     "e": "Miss"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "我们",
+     "p": "wǒmen",
+     "e": "we"
+    },
+    {
+     "t": "想",
+     "p": "xiǎng",
+     "e": "would like to"
+    },
+    {
+     "t": "签",
+     "p": "qiān",
+     "e": "to sign"
+    },
+    {
+     "t": "您",
+     "p": "nín",
+     "e": "you (polite)"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 69.717,
+   "end": 71.217,
+   "en_audio": false
+  },
+  {
+   "i": 23,
+   "s": "星光传媒（短信）",
+   "zh": "只签您一个人。",
+   "py": "Zhǐ qiān nín yí ge rén.",
+   "en": "Only you. Nobody else.",
+   "tokens": [
+    {
+     "t": "只",
+     "p": "zhǐ",
+     "e": "only"
+    },
+    {
+     "t": "签",
+     "p": "qiān",
+     "e": "to sign"
+    },
+    {
+     "t": "您",
+     "p": "nín",
+     "e": "you (polite)"
+    },
+    {
+     "t": "一个人",
+     "p": "yí ge rén",
+     "e": "one person, alone"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 71.267,
+   "end": 72.597,
+   "en_audio": false
+  },
+  {
+   "i": 24,
+   "s": "星光传媒（短信）",
+   "zh": "只签您一个人。",
+   "py": "Zhǐ qiān nín yí ge rén.",
+   "en": "Only you. Nobody else.",
+   "tokens": [
+    {
+     "t": "只",
+     "p": "zhǐ",
+     "e": "only"
+    },
+    {
+     "t": "签",
+     "p": "qiān",
+     "e": "to sign"
+    },
+    {
+     "t": "您",
+     "p": "nín",
+     "e": "you (polite)"
+    },
+    {
+     "t": "一个人",
+     "p": "yí ge rén",
+     "e": "one person, alone"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 74.317,
+   "end": 75.947,
+   "en_audio": false
+  }
+ ]
+}
