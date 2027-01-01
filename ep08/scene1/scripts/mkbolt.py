@@ -1,0 +1,12 @@
+# The panic redraw of row 2 (review note).  Writes prompts/bolt_panic.txt and jobs_bolt.json.   usage: mkbolt.py   (from the project root)
+import json
+P = """Redraw the FIRST attached picture (the same young blond man, the same rooftop, the same camera, framing, morning light from the left, clear cloudless sky, parapet and city, the same black hoodie, black sweatpants, white socks, white sneakers, the same line art and flat cel shading), changing only his acting and the jacket. The second picture is his character sheet: same face, but he wears NO glasses here.
+He has been jolted awake by someone shouting that he is ON FIRE and he believes it: pure comic PANIC, as big as anime acting gets while staying the same person.
+FACE: both eyes stretched WIDE open, the whites showing all the way around small grey-blue irises; eyebrows shot UP high and arched, forehead creased; mouth stretched WIDE open in a yell, a tall open oval with upper teeth and tongue, jaw dropped. Not angry, no frown.
+HAIR: his short honey-blond hair stands straight UP on end in messy sleep spikes, sides still faded short.
+BODY: sitting BOLT UPRIGHT, back straight, shoulders hunched up to his ears, neck stretched, leaning slightly back.
+HANDS: he beats at his own chest with BOTH flat open hands, caught mid-slap: his right hand (viewer's left) lies flat on his chest, fingers spread; his left hand (viewer's right) is swung back about a hand's width clear of his chest at the same height, open palm facing his chest, fingers spread, about to land. Both elbows out. Exactly two hands, five fingers each, clearly joined to the sleeves.
+JACKET: the brown corduroy jacket with the cream fleece collar that was his blanket has just been THROWN BACK off him: it is flung open low across his shins, one sleeve and a flap of the collar still flying up in the air. It does not cover his hands, chest or face.
+Keep his head, hands and chest clear of the picture edges, with sky above the hair. He is dry. No smoke, no fire, no motion lines, no glasses. Exactly one man. Absolutely no text, no letters, no numbers, no watermark."""
+open('ep08/scene1/prompts/bolt_panic.txt', 'w').write(P)
+json.dump([{'out': 'bolt_panic.png', 'prompt': '@ep08/scene1/prompts/bolt_panic.txt', 'size': '1536x1024', 'quality': 'medium', 'refs': ['ep08/scene1/gen/bolt.png', 'ep08/ref/logan_hoodie.png'], 'fidelity': 'high'}], open('ep08/scene1/scripts/jobs_bolt.json', 'w'), indent=1)

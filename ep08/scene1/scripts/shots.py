@@ -3,7 +3,7 @@ C = {'open': ((768, 512, 1.0), (768, 520, 1.06)), 'buck': ((560, 325, 1.36), (56
      'phone': ((768, 470, 1.02), (775, 460, 1.09)), 'clip1': ((700, 470, 1.02), (690, 470, 1.07)), 'clip2': ((640, 340, 1.18), (630, 340, 1.24)), 'clip3': ((565, 480, 1.12), (560, 480, 1.18)), 'comm': ((768, 470, 1.0), (740, 470, 1.05)),
      'who': ((768, 470, 1.02), (760, 455, 1.10)), 'glas': ((768, 470, 1.02), (760, 455, 1.09)), 'rice': ((768, 512, 1.04), (768, 520, 1.12)), 'wide': ((800, 540, 1.0), (1090, 500, 1.36)), 'tabl': ((768, 440, 1.03), (775, 430, 1.09)),
      'door': ((1085, 530, 1.72), (1095, 535, 1.79)), 'post': ((650, 484, 1.15), (768, 455, 1.03)), 'walk': ((768, 500, 1.02), (505, 485, 1.66)), 'smile': ((768, 470, 1.02), (780, 455, 1.12))}
-PH0, PH1, PHW = (205, 678), (790, 505), 186
+PH0, PH1, PHW = (215, 640), (775, 505), 162
 DR_DRIP = [(484, 238, .95, .30), (1100, 410, 1.1, .62), (1062, 574, .9, .15)]; DR_RAIN = [(958, 690, 1.05, .2)]; DR_WHO = [(581, 604, 1.0, .25)]; DR_GLAS = [(713, 345, .9, .1), (671, 331, .8, .55)]
 IM['open'] = IM['open'][::-1, ::-1].copy()                                          # drawn the right way up with her hair falling "up", then turned round (a rotation, not a mirror)
 # ------------------------------------------------------------------ printing on the drawings (ui8): the 1986 poster, the marker on the door, the clip on her phone
@@ -24,7 +24,7 @@ def _screen():
 _screen()
 MOUTHS = {'si_smile': 'smile_big', 'bai_wet': 'rain_open', 'si_phone': 'phone_open', 'an_wet': 'who_open', 'si_glasses': 'glas_open', 'bai_table': 'tabl_open', 'poster': 'post_open'}
 for _k, _b in MOUTHS.items(): IM[_k + '_o'] = patch_on(IM[_k], _b)
-IM['bolt_o'] = IM['bolt']; IM['bolt'] = patch_on(IM['bolt'], 'bolt_shut')           # these two were drawn with the mouth open: the patch closes it
+           # these two were drawn with the mouth open: the patch closes it
 IM['open_o'] = IM['open']; IM['open'] = patch_on(IM['open'][::-1, ::-1].copy(), 'open_shut')[::-1, ::-1].copy()
 def talk(k, t, *ids): return IM[k + '_o'] if any(flap(i, t) for i in ids) else IM[k]
 def cam(src, name, t, sh=(0, 0), rot=0.0, e=None):
@@ -37,13 +37,14 @@ def soft_edges(img, m, s=9): return img * (1 - m) + cv2.GaussianBlur(img, (0, 0)
 def S_open(t, t0):
     op = t < 0.20 or flap('01', t); img, _ = cam(IM['open_o' if op else 'open'], 'open', t, sh=shake(t, L['01'] + 0.18, 13, 0.4, 3)); return soft_edges(img, SOFT)
 def S_bolt(t, t0):
-    k = ease_out((t - t0) / 0.20); u = U('bolt', t); y = 60 * (1 - k); s = shake(t, t0 + 0.05, 12, 0.35, 2)
-    for th in (0.42, 0.62, 0.82, 1.02, 1.20): j = shake(t, t0 + th, 7, 0.12, int(th * 100)); s = (s[0] + j[0], s[1] + j[1])       # slapping himself: small jolts of the whole frame
-    img, M = view(talk('bolt', t, '02'), 790, lerp(420, 385, u), 1.45 - 0.12 * (1 - k) + 0.12 * u, sh=(s[0], s[1] + y)); f = fr(twos(t)) // 2
-    if t > L['02'] + 0.1 and f % 3 != 2:
-        m = np.zeros((H, W), np.float32)
-        for sx, sy, a in ((652, 470, 205), (640, 520, 178), (655, 572, 150), (942, 470, -25), (956, 520, 2), (944, 572, 30)):           # slap marks: they start on the edge of his hands
-            x, y_ = pt(M, sx, sy); c, q = math.cos(math.radians(a)), math.sin(math.radians(a)); r = 14 + 6 * (f % 2); cv2.line(m, (int(x + c * r), int(y_ + q * r)), (int(x + c * (r + 44)), int(y_ + q * (r + 44))), 1.0, 9, cv2.LINE_AA)
+    """panic: he beats out the fire.  Two drawings swap on each slap, the whole frame jolts with it."""
+    k = ease_out((t - t0) / 0.16); u = U('bolt', t); s = shake(t, t0 + 0.02, 14, 0.25, 2); n = sum(t >= h for h in SLAPS); op = n == 0 and t < L['02'] + .05 or flap('02', t)
+    key = ('bolt_a', 'bolt_b', 'bolt_a2', 'bolt_b')[n]; key = key if not op or key == 'bolt_a2' else key + '_o'
+    for i, h in enumerate(SLAPS): j = shake(t, h, 20, 0.17, 31 + 7 * i); s = (s[0] + j[0], s[1] + j[1])
+    img, M = view(IM[key], 762, lerp(356, 350, u), 1.30 - .05 * (1 - k) + .03 * u, sh=(s[0], s[1] * .8 + 16 * (1 - k)))
+    if n and t - SLAPS[n - 1] < .15:                                                         # impact marks round the hand that has just landed
+        q0 = 1 + (t - SLAPS[n - 1]) * 2; m = np.zeros((H, W), np.float32); cx, cy, rx, ry, an = ((800, 412, 98, 86, (145, 180, 212)), (775, 420, 100, 82, (140, 175, 210)), (800, 412, 98, 86, (145, 180, 212)))[n - 1]
+        for a in an: c, q = math.cos(math.radians(a)), math.sin(math.radians(a)); p0, p1 = pt(M, cx + c * rx * q0, cy + q * ry * q0), pt(M, cx + c * (rx + 26) * q0, cy + q * (ry + 26) * q0); cv2.line(m, tuple(map(int, p0)), tuple(map(int, p1)), 1.0, 9, cv2.LINE_AA)
         img = over(over(img, np.array([.12, .06, .04], np.float32), cv2.dilate(m, np.ones((7, 7), np.uint8))), np.array([1, .93, .7], np.float32), m)
     return img
 def S_see(t, t0):
@@ -117,24 +118,37 @@ def S_rice(t, t0): k = ease_out((t - t0) / .3); return cam(IM['rice'], 'rice', t
 def S_wide(t, t0): return cam(IM['wide'], 'wide', t, e=ease_io((t - t0 - .35) / 2.4))[0]
 def S_tabl(t, t0): return cam(talk('bai_table', t, '11'), 'tabl', t)[0]
 def S_door(t, t0): return cam(IM['door_top'], 'door', t, sh=shake(t, t0, 8, .25, 6))[0]
-def S_post(t, t0): return cam(talk('poster', t, '12'), 'post', t, e=.9 * ease_io((t - t0 - .55) / 1.5) + .1 * clamp01((t - t0) / (WALK0 - POST0)))[0]
+TILT0 = L['12'] + wt('12', '没') - 0.16
+def S_post(t, t0):
+    """the year on the poster stays above the caption while he says it; then the camera goes up to him."""
+    u = clamp01((t - t0) / (TILT0 - t0)); k = ease_io((t - TILT0) / .75); v = clamp01((t - TILT0) / (WALK0 - TILT0)); return view(talk('poster', t, '12'), 768, lerp(506 - 2 * u, 455, k), lerp(1.0 + .015 * u, 1.035, k) + .02 * v)[0]
 # ------------------------------------------------------------------ row 13: her phone walks across the door (a rigid, opaque code-drawn phone in the space of the door)
 def _phone_sprite():
-    p = ui8.missed_layer(); s = 0.5; p = cv2.resize(p, None, fx=s, fy=s, interpolation=cv2.INTER_AREA); h, w = p.shape[:2]; b = 26; im = Image.new('RGBA', (w + 2 * b, h + 2 * b), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
-    d.rounded_rectangle([0, 0, w + 2 * b - 1, h + 2 * b - 1], 74, fill=(22, 23, 28, 255), outline=(112, 116, 128, 255), width=6); m = Image.new('L', (w, h), 0); ImageDraw.Draw(m).rounded_rectangle([0, 0, w - 1, h - 1], 50, fill=255); im.paste(Image.fromarray((p * 255).astype(np.uint8)), (b, b), m); return np.array(im).astype(np.float32) / 255
-PH = _phone_sprite()
+    """scene 4's drawn phone (gen/phone_door.png, the same door and light) cut out at 4x, with the missed calls lit on its glass and a little warm morning light across it."""
+    Z = 4; x0, y0 = 688, 350; im = np.array(Image.open(_R + '/ep08/scene4/gen/phone_door.png').convert('RGB').crop((x0, y0, 884, 702)).resize((196 * Z, 352 * Z), Image.LANCZOS)).astype(np.float32) / 255; h, w = im.shape[:2]
+    def rq(q, r):      # a quad with round corners
+        q = ((np.float32(q) - (x0, y0)) * Z).astype(np.float32); c = q.mean(0); m = np.zeros((h, w), np.uint8); S = np.float32([(0, 0), (1000, 0), (1000, 2000), (0, 2000)]); f = Image.new('L', (1000, 2000), 0); ImageDraw.Draw(f).rounded_rectangle([0, 0, 999, 1999], r, fill=255); return cv2.warpPerspective(np.array(f), cv2.getPerspectiveTransform(S, q), (w, h), flags=cv2.INTER_AREA).astype(np.float32)[..., None] / 255
+    body = rq(((703.8, 357.8), (874.3, 357.8), (875.3, 693.6), (694.3, 693.6)), 120); Q = ((709, 365.5), (867, 365.5), (867, 678), (705, 678)); glass = rq(Q, 95)
+    c = np.zeros((1925, 1000, 3), np.float32); p = ui8.missed_layer(); p = p[..., :3] if p.max() <= 1.01 else p[..., :3] / 255.; c[:] = p[4, 4]; c[170:170 + p.shape[0]] = p
+    lit = cv2.warpPerspective(c, cv2.getPerspectiveTransform(np.float32([(0, 0), (1000, 0), (1000, 1925), (0, 1925)]), ((np.float32(Q) - (x0, y0)) * Z).astype(np.float32)), (w, h), flags=cv2.INTER_AREA); im = im * (1 - glass) + np.maximum(im, lit) * glass
+    yy, xx = np.mgrid[0:h, 0:w].astype(np.float32); d = (xx / w + yy / h * .9); sheen = .16 * np.clip(1 - d / .75, 0, 1) + .07 * np.exp(-((d - 1.18) / .045) ** 2) + .05 * np.exp(-((d - 1.32) / .02) ** 2); im = im + sheen[..., None] * np.float32([1.0, .74, .42]) * glass
+    im = np.clip(im * (1 + .25 * (1 - glass)), 0, 1); return np.dstack([im, body[..., 0]]).astype(np.float32)
+PH = _phone_sprite(); PH_W = 181 * 4
 def phone_on(src, x, y, rot, wpx):
-    """src = the door drawing; the phone lies flat on it, seen from straight above, with a hard edge and a small contact shadow away from the sun."""
-    ph, pw = PH.shape[:2]; k = wpx / pw; M = cv2.getRotationMatrix2D((pw / 2, ph / 2), rot, k); M[0, 2] += x - pw / 2; M[1, 2] += y - ph / 2; h, w = src.shape[:2]
-    lay = cv2.warpAffine(cv2.GaussianBlur(np.dstack([PH[..., :3] * PH[..., 3:], PH[..., 3]]), (0, 0), .38 / k), M, (w, h), flags=cv2.INTER_LINEAR); a = lay[..., 3:4]
-    sd = cv2.GaussianBlur(np.roll(np.roll(a[..., 0], 5, 0), 9, 1), (0, 0), 4)[..., None] * .6; return src * (1 - sd) * (1 - a) + lay[..., :3]
+    """src = the door drawing; the phone lies on it.  Its shadow falls to the lower right like the bowls' shadows, whatever way the phone turns: a dark contact line, then a soft edge."""
+    ph, pw = PH.shape[:2]; k = wpx / PH_W; M = cv2.getRotationMatrix2D((pw / 2, ph / 2), rot, k); M[0, 2] += x - pw / 2; M[1, 2] += y - ph / 2; h, w = src.shape[:2]
+    lay = cv2.warpAffine(cv2.GaussianBlur(np.dstack([PH[..., :3] * PH[..., 3:], PH[..., 3]]), (0, 0), max(.3, .30 / k)), M, (w, h), flags=cv2.INTER_LINEAR); a = lay[..., 3:4]; A = a[..., 0]
+    r0, r1, c0, c1 = max(0, int(y) - 420), min(h, int(y) + 480), max(0, int(x) - 420), min(w, int(x) + 480); q = A[r0:r1, c0:c1]; cast = np.zeros_like(q)
+    for i in range(0, 15): cast = np.maximum(cast, cv2.warpAffine(q, np.float32([[1, 0, i * 2.1], [0, 1, i * 1.45]]), (q.shape[1], q.shape[0])))
+    sd = np.zeros_like(A); near = cv2.GaussianBlur(cv2.warpAffine(q, np.float32([[1, 0, 5], [0, 1, 4]]), (q.shape[1], q.shape[0])), (0, 0), 3); sd[r0:r1, c0:c1] = np.maximum(.55 * cv2.GaussianBlur(cast, (0, 0), 3.2), .68 * near)
+    return src * (1 - sd[..., None] * np.float32([1.0, .93, .86])) * (1 - a) + lay[..., :3]
 Z2 = 2
 DOOR2 = cv2.resize(IM['door_top'], None, fx=Z2, fy=Z2, interpolation=cv2.INTER_CUBIC).clip(0, 1)
 def walk_at(t):
     """where the phone is: it moves only while it buzzes."""
     k = 0.0
     for b in BUZZ: k += clamp01((t - b) / .45) / 3
-    on = any(b <= t < b + .45 for b in BUZZ); f = fr(t); return lerp(PH0[0], PH1[0], k), lerp(PH0[1], PH1[1], k), lerp(-16, 5, k) + (1.6 if f % 2 else -1.6) * on, on
+    on = any(b <= t < b + .45 for b in BUZZ); f = fr(t); return lerp(PH0[0], PH1[0], k), lerp(PH0[1], PH1[1], clamp01((k - .5) / .5)), lerp(-16, 5, k) + (1.6 if f % 2 else -1.6) * on, on
 def S_walk(t, t0):
     x, y, r, on = walk_at(t); src = phone_on(DOOR2, x * Z2, y * Z2, r, PHW * Z2); a, b = C['walk']; u = ease_io((t - t0 - .3) / 2.0); return view(src, lerp(a[0], b[0], u) * Z2, lerp(a[1], b[1], u) * Z2, lerp(a[2], b[2], u) + .03 * (t - t0), sh=(3 * on * (1 if fr(t) % 2 else -1), 0))[0]
 def _title(im, d):

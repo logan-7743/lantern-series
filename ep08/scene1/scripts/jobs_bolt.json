@@ -1,0 +1,13 @@
+[
+ {
+  "out": "bolt_panic.png",
+  "prompt": "@ep08/scene1/prompts/bolt_panic.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep08/scene1/gen/bolt.png",
+   "ep08/ref/logan_hoodie.png"
+  ],
+  "fidelity": "high"
+ }
+]

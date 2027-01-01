@@ -36,8 +36,17 @@ def glas_barrel(im):
     cv2.fillPoly(c, q(-4.9, 4.9, -4.7, 4.7), (28, 52, 84), cv2.LINE_AA); cv2.fillPoly(c, q(-4.0, 4.0, -3.8, 3.8), (62, 160, 214), cv2.LINE_AA); cv2.fillPoly(c, q(-4.0, 4.0, -2.6, -.6), (150, 222, 250), cv2.LINE_AA)
     for a in (-2.0, 0, 2.0): cv2.line(c, tuple(map(int, P(a, -3.8))), tuple(map(int, P(a, 3.8))), (36, 92, 140), 5, cv2.LINE_AA)
     im[y0:y0 + h, x0:x0 + w] = cv2.resize(c, (w, h), interpolation=cv2.INTER_AREA)
+def bolt_poses(_):
+    """row 2 from the two panic drawings: pose a (his right hand lands) and pose b (his left hand lands), each with the wide and the half mouth.
+    The jacket flap that flies up at the left in pose a is gone in pose b, so the later pose a (a2) gets the plain wall there."""
+    a = cv2.imread(G + 'bolt_panic.png').astype(np.float32); b = cv2.imread(G + 'bolt_b.png').astype(np.float32)
+    e = np.zeros(a.shape[:2], np.float32); cv2.ellipse(e, (811, 252), (40, 43), 0, 0, 360, 1.0, -1, cv2.LINE_AA); e = cv2.GaussianBlur(e, (0, 0), 2)[..., None]
+    a2 = a.copy(); wall = np.roll(a, 150, 1); m = np.zeros(a.shape[:2], np.float32); cv2.fillPoly(m, [np.int32([(392, 430), (505, 430), (522, 520), (556, 566), (500, 566), (455, 530), (392, 515)])], 1.0); m = cv2.GaussianBlur(m, (0, 0), 1.5)[..., None]
+    low = np.clip((np.arange(a.shape[0]) - 524) / 10, 0, 1)[:, None, None]; a2 = a2 * (1 - m) + (wall * (1 - low) + b * low) * m
+    for n, base, mouth in (('bolt_a_o', a, a), ('bolt_a', a, b), ('bolt_a2', a2, b), ('bolt_b_o', b, a), ('bolt_b', b, b)): cv2.imwrite(G + n + '.png', np.clip(base * (1 - e) + mouth * e, 0, 255).astype(np.uint8))
 FIX = {'si_glasses': glas_barrel, 'open': clear_sky, 'rice': rice_barrel, 'wide': wide_knob}
 if __name__ == '__main__':
-    for k in sys.argv[1:] or list(FIX):
+    if not sys.argv[1:] or 'bolt' in sys.argv[1:]: bolt_poses(None); print('fixed bolt poses')
+    for k in [x for x in (sys.argv[1:] or list(FIX)) if x in FIX]:
         if not os.path.exists(G + f'raw/{k}.png'): shutil.copy(G + f'{k}.png', G + f'raw/{k}.png')
         im = cv2.imread(G + f'raw/{k}.png'); FIX[k](im); cv2.imwrite(G + f'{k}.png', im); print('fixed', k)

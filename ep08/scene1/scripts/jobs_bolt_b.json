@@ -1,0 +1,13 @@
+[
+ {
+  "out": "bolt_b.png",
+  "prompt": "@ep08/scene1/prompts/bolt_b.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep08/scene1/gen/bolt_panic.png"
+  ],
+  "mask": "ep08/scene1/gen/crops/bolt_b_mask.png",
+  "fidelity": "high"
+ }
+]

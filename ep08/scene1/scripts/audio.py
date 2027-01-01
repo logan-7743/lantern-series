@@ -454,7 +454,7 @@ add((AMB * room).astype(np.float32), 0, 1, 0)
 # ---------------------------------------------------------------- cue sheet
 pop(OPEN0 + 0.0, 0.02, -0.3)                                                                             # 1
 whoosh(BOLT0 - 0.06, 0.20, 0.10, 400, 3000)                                                              # 2: up like a spring, then slapping himself between the words
-for th in (0.62, 0.82, 1.20): whap(BOLT0 + th, 0.055 if th < 1 else 0.06, 0.0)
+for i_, th in enumerate(SLAPS): slap(th, (0.13, 0.16, 0.17)[i_])
 blip(SEE0 + 0.04, 700, 1500, 0.14, 0.05); whoosh(SEE0 + 0.22, 0.28, 0.10, 400, 2600)
 splash(BUCK0 + 0.03, 0.34); tok(BUCK0 + 0.02, 0.10, 300)                                                  # 3
 for i_, dt in enumerate((0.10, 0.38, 0.62, 0.95, 1.22, 1.5)): plip(DRIP0 + dt, (1500, 1150, 1700, 1250, 1600, 1100)[i_], 0.05, (-0.3, 0.4)[i_ % 2])

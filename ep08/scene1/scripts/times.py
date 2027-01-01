@@ -22,7 +22,8 @@ def end(lid): return L[lid] + dur(lid)
 L = {}
 OPEN0 = 0.0; L['01'] = 0.05                     # 1: her face, full brightness on frame 0, voice at once
 BOLT0 = end('01') + 0.36; L['02'] = BOLT0 + 0.14       # 2
-SEE0 = end('02') + 0.06                         #    he sees the bucket (his own eyes: soft edges)
+SLAPS = [L['02'] + 0.515, end('02') + 0.03, end('02') + 0.22]      #    never on a word: between the two words, then twice after them
+SEE0 = SLAPS[2] + 0.24                         #    he sees the bucket (his own eyes: soft edges)
 BUCK0 = SEE0 + 0.50                             # 3: over his own head
 DRIP0 = BUCK0 + 0.92                            #    and the old man behind him got it too
 RAIN0 = DRIP0 + 1.75; L['04'] = RAIN0 + 0.75    # 4

@@ -25,7 +25,7 @@ BILI = False        # True = the milder Bilibili pictures: only the last comment
 if os.environ.get('BILI'): BILI = True
 sys.path.insert(0, _R + '/ep08/ref/scripts')
 import ui8          # noqa  shared graphics of the episode
-KEYS = ['open', 'bolt', 'bucket1', 'bucket2', 'bai_wet', 'si_phone', 'an_wet', 'si_glasses', 'rice', 'wide', 'bai_table', 'door_top', 'poster', 'si_smile']
+KEYS = ['open', 'bolt_a', 'bolt_a_o', 'bolt_a2', 'bolt_b', 'bolt_b_o', 'bucket1', 'bucket2', 'bai_wet', 'si_phone', 'an_wet', 'si_glasses', 'rice', 'wide', 'bai_table', 'door_top', 'poster', 'si_smile']
 IM = {k: rd(G + k + '.png') if os.path.exists(G + k + '.png') else np.full((1024, 1536, 3), .5, np.float32) for k in KEYS}
 IM['set'] = rd(_R + '/ep08/ref/set_roof_day.png')
 for _k in ('pov_m', 'gh_low', 'gh_high'): IM[_k] = rd(_R + f'/ep07/scene4/gen/{_k}.png')      # 陆野's kicks, Episode 7 (read only)
