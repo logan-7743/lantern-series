@@ -1,0 +1,12 @@
+[
+ {
+  "out": "ep08/scene8/gen/sweep2.png",
+  "prompt": "@ep08/scene8/prompts/sweep2.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep08/scene8/gen/sweep.png"
+  ],
+  "fidelity": "high"
+ }
+]

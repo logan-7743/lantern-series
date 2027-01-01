@@ -1,0 +1,683 @@
+{
+ "id": "ep08-scene8",
+ "kind": "theater-video",
+ "title": "玉米地来的老外 · 第8集 · 第八场 (scene 8)",
+ "duration": 64.96,
+ "targets": [
+  "只",
+  "怕",
+  "折",
+  "票",
+  "签",
+  "走",
+  "飞",
+  "飞机"
+ ],
+ "cues": [
+  {
+   "i": 0,
+   "s": "音效",
+   "zh": "（扫地的声音）",
+   "py": "(Sǎodì de shēngyīn)",
+   "en": "(sweeping)",
+   "tokens": [
+    {
+     "t": "（"
+    },
+    {
+     "t": "扫地",
+     "p": "sǎodì",
+     "e": "to sweep the floor"
+    },
+    {
+     "t": "的",
+     "p": "de",
+     "e": "(of)"
+    },
+    {
+     "t": "声音",
+     "p": "shēngyīn",
+     "e": "sound"
+    },
+    {
+     "t": "）"
+    }
+   ],
+   "start": 0.25,
+   "end": 2.71,
+   "en_audio": false
+  },
+  {
+   "i": 1,
+   "s": "合同",
+   "zh": "五年，每月五万，只签一人：刘丝雨。",
+   "py": "Wǔ nián, měi yuè wǔ wàn, zhǐ qiān yì rén: Liú Sīyǔ.",
+   "en": "(printed) Five years, 50,000 a month, signing one person only: Liu Siyu.",
+   "tokens": [
+    {
+     "t": "五年",
+     "p": "wǔ nián",
+     "e": "five years"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "每月",
+     "p": "měi yuè",
+     "e": "every month"
+    },
+    {
+     "t": "五万",
+     "p": "wǔ wàn",
+     "e": "fifty thousand"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "只",
+     "p": "zhǐ",
+     "e": "only",
+     "target": true
+    },
+    {
+     "t": "签",
+     "p": "qiān",
+     "e": "to sign",
+     "target": true
+    },
+    {
+     "t": "一人",
+     "p": "yì rén",
+     "e": "one person"
+    },
+    {
+     "t": "：刘丝雨。"
+    }
+   ],
+   "start": 5.0,
+   "end": 7.71,
+   "en_audio": false
+  },
+  {
+   "i": 2,
+   "s": "安守仁",
+   "zh": "“只……签……一人。”",
+   "py": "\"Zhǐ… qiān… yì rén.\"",
+   "en": "\"Signing… one person… only.\"",
+   "tokens": [
+    {
+     "t": "“"
+    },
+    {
+     "t": "只",
+     "p": "zhǐ",
+     "e": "only",
+     "target": true
+    },
+    {
+     "t": "……"
+    },
+    {
+     "t": "签",
+     "p": "qiān",
+     "e": "to sign",
+     "target": true
+    },
+    {
+     "t": "……"
+    },
+    {
+     "t": "一人",
+     "p": "yì rén",
+     "e": "one person"
+    },
+    {
+     "t": "。”"
+    }
+   ],
+   "start": 8.3,
+   "end": 10.941,
+   "en_audio": false
+  },
+  {
+   "i": 3,
+   "s": "安守仁",
+   "zh": "……这个，我看懂了。",
+   "py": "…Zhège, wǒ kàndǒng le.",
+   "en": "…This one, I understood.",
+   "tokens": [
+    {
+     "t": "……"
+    },
+    {
+     "t": "这个",
+     "p": "zhège",
+     "e": "this one"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "看懂",
+     "p": "kàndǒng",
+     "e": "to read and understand"
+    },
+    {
+     "t": "了",
+     "p": "le",
+     "e": "(done)"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 11.56,
+   "end": 14.191,
+   "en_audio": false
+  },
+  {
+   "i": 4,
+   "s": "刘丝雨",
+   "zh": "你的票，我也看见了。",
+   "py": "Nǐ de piào, wǒ yě kànjian le.",
+   "en": "And I saw your ticket.",
+   "tokens": [
+    {
+     "t": "你的",
+     "p": "nǐ de",
+     "e": "your"
+    },
+    {
+     "t": "票",
+     "p": "piào",
+     "e": "ticket",
+     "target": true
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "也",
+     "p": "yě",
+     "e": "also"
+    },
+    {
+     "t": "看见",
+     "p": "kànjian",
+     "e": "to see"
+    },
+    {
+     "t": "了",
+     "p": "le",
+     "e": "(done)"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 15.417,
+   "end": 17.676000000000002,
+   "en_audio": false
+  },
+  {
+   "i": 5,
+   "s": "刘丝雨",
+   "zh": "星期五。……今天。",
+   "py": "Xīngqīwǔ. …Jīntiān.",
+   "en": "Friday. …That's today.",
+   "tokens": [
+    {
+     "t": "星期五",
+     "p": "xīngqīwǔ",
+     "e": "Friday"
+    },
+    {
+     "t": "。……"
+    },
+    {
+     "t": "今天",
+     "p": "jīntiān",
+     "e": "today"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 17.696,
+   "end": 20.44,
+   "en_audio": false
+  },
+  {
+   "i": 6,
+   "s": "安守仁",
+   "zh": "我怕。",
+   "py": "Wǒ pà.",
+   "en": "I'm scared.",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "怕",
+     "p": "pà",
+     "e": "to be afraid",
+     "target": true
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 21.431,
+   "end": 22.763,
+   "en_audio": false
+  },
+  {
+   "i": 7,
+   "s": "刘丝雨",
+   "zh": "我也怕。",
+   "py": "Wǒ yě pà.",
+   "en": "Me too.",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "也",
+     "p": "yě",
+     "e": "also"
+    },
+    {
+     "t": "怕",
+     "p": "pà",
+     "e": "to be afraid",
+     "target": true
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 23.381,
+   "end": 24.903,
+   "en_audio": false
+  },
+  {
+   "i": 8,
+   "s": "刘丝雨",
+   "zh": "……我家六个人，两张床。",
+   "py": "…Wǒ jiā liù ge rén, liǎng zhāng chuáng.",
+   "en": "…Six people, two beds.",
+   "tokens": [
+    {
+     "t": "……"
+    },
+    {
+     "t": "我家",
+     "p": "wǒ jiā",
+     "e": "my home"
+    },
+    {
+     "t": "六个",
+     "p": "liù ge",
+     "e": "six"
+    },
+    {
+     "t": "人",
+     "p": "rén",
+     "e": "person"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "两张",
+     "p": "liǎng zhāng",
+     "e": "two (flat things)"
+    },
+    {
+     "t": "床",
+     "p": "chuáng",
+     "e": "bed"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 24.953,
+   "end": 27.486,
+   "en_audio": false
+  },
+  {
+   "i": 9,
+   "s": "安守仁",
+   "zh": "五万。你签吧。",
+   "py": "Wǔ wàn. Nǐ qiān ba.",
+   "en": "Fifty thousand. Sign it.",
+   "tokens": [
+    {
+     "t": "五万",
+     "p": "wǔ wàn",
+     "e": "fifty thousand"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "you"
+    },
+    {
+     "t": "签",
+     "p": "qiān",
+     "e": "to sign",
+     "target": true
+    },
+    {
+     "t": "吧",
+     "p": "ba",
+     "e": "(go on)"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 28.202,
+   "end": 30.523,
+   "en_audio": false
+  },
+  {
+   "i": 10,
+   "s": "刘丝雨",
+   "zh": "头等舱。你飞吧。",
+   "py": "Tóuděngcāng. Nǐ fēi ba.",
+   "en": "First class. Go fly.",
+   "tokens": [
+    {
+     "t": "头等舱",
+     "p": "tóuděngcāng",
+     "e": "first class"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "you"
+    },
+    {
+     "t": "飞",
+     "p": "fēi",
+     "e": "to fly",
+     "target": true
+    },
+    {
+     "t": "吧",
+     "p": "ba",
+     "e": "(go on)"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 31.072,
+   "end": 33.611,
+   "en_audio": false
+  },
+  {
+   "i": 11,
+   "s": "刘丝雨",
+   "zh": "……你会折飞机吗？",
+   "py": "…Nǐ huì zhé fēijī ma?",
+   "en": "…Can you fold a plane?",
+   "tokens": [
+    {
+     "t": "……"
+    },
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "you"
+    },
+    {
+     "t": "会",
+     "p": "huì",
+     "e": "can, know how to"
+    },
+    {
+     "t": "折",
+     "p": "zhé",
+     "e": "to fold",
+     "target": true
+    },
+    {
+     "t": "飞机",
+     "p": "fēijī",
+     "e": "airplane",
+     "target": true
+    },
+    {
+     "t": "吗",
+     "p": "ma",
+     "e": "(question)"
+    },
+    {
+     "t": "？"
+    }
+   ],
+   "start": 38.442,
+   "end": 40.383,
+   "en_audio": false
+  },
+  {
+   "i": 12,
+   "s": "安守仁",
+   "zh": "我是工程师。",
+   "py": "Wǒ shì gōngchéngshī.",
+   "en": "\"I'm an ENGINEER.\"",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "是",
+     "p": "shì",
+     "e": "am"
+    },
+    {
+     "t": "工程师",
+     "p": "gōngchéngshī",
+     "e": "engineer"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 42.342,
+   "end": 43.936,
+   "en_audio": true
+  },
+  {
+   "i": 13,
+   "s": "安守仁",
+   "zh": "我不走。",
+   "py": "Wǒ bù zǒu.",
+   "en": "I'm not leaving.",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "不",
+     "p": "bù",
+     "e": "not"
+    },
+    {
+     "t": "走",
+     "p": "zǒu",
+     "e": "to leave",
+     "target": true
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 45.122,
+   "end": 46.808,
+   "en_audio": false
+  },
+  {
+   "i": 14,
+   "s": "刘丝雨",
+   "zh": "……我也不走。",
+   "py": "…Wǒ yě bù zǒu.",
+   "en": "…Me neither.",
+   "tokens": [
+    {
+     "t": "……"
+    },
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "也",
+     "p": "yě",
+     "e": "also"
+    },
+    {
+     "t": "不",
+     "p": "bù",
+     "e": "not"
+    },
+    {
+     "t": "走",
+     "p": "zǒu",
+     "e": "to leave",
+     "target": true
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 47.822,
+   "end": 49.571,
+   "en_audio": false
+  },
+  {
+   "i": 15,
+   "s": "音效",
+   "zh": "（呼——）",
+   "py": "(Hū—)",
+   "en": "(two paper planes)",
+   "tokens": [
+    {
+     "t": "（"
+    },
+    {
+     "t": "呼",
+     "p": "hū",
+     "e": "whoosh"
+    },
+    {
+     "t": "——）"
+    }
+   ],
+   "start": 49.982,
+   "end": 52.462,
+   "en_audio": false
+  },
+  {
+   "i": 16,
+   "s": "安守仁",
+   "zh": "……我的飞机，走了。",
+   "py": "…Wǒ de fēijī, zǒu le.",
+   "en": "…Well. My plane's left.",
+   "tokens": [
+    {
+     "t": "……"
+    },
+    {
+     "t": "我的",
+     "p": "wǒ de",
+     "e": "my"
+    },
+    {
+     "t": "飞机",
+     "p": "fēijī",
+     "e": "airplane",
+     "target": true
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "走",
+     "p": "zǒu",
+     "e": "to leave",
+     "target": true
+    },
+    {
+     "t": "了",
+     "p": "le",
+     "e": "(done)"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 56.812,
+   "end": 59.254,
+   "en_audio": false
+  },
+  {
+   "i": 17,
+   "s": "音效",
+   "zh": "（丝雨笑了。）",
+   "py": "(Sīyǔ xiào le.)",
+   "en": "(She laughs. First time all season.)",
+   "tokens": [
+    {
+     "t": "（丝雨"
+    },
+    {
+     "t": "笑",
+     "p": "xiào",
+     "e": "to laugh"
+    },
+    {
+     "t": "了",
+     "p": "le",
+     "e": "(started)"
+    },
+    {
+     "t": "。）"
+    }
+   ],
+   "start": 59.462,
+   "end": 61.612,
+   "en_audio": false
+  }
+ ]
+}

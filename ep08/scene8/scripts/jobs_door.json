@@ -1,0 +1,22 @@
+[
+ {
+  "out": "ep08/scene8/gen/door.png",
+  "prompt": "@ep08/scene8/prompts/door.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep08/scene8/gen/raw/board_two.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "ep08/scene8/gen/hold.png",
+  "prompt": "@ep08/scene8/prompts/hold.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep08/scene8/gen/raw/board_two.png"
+  ],
+  "fidelity": "high"
+ }
+]

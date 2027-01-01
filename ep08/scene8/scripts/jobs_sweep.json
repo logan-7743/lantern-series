@@ -1,0 +1,84 @@
+[
+ {
+  "out": "ep08/scene8/gen/sweep.png",
+  "prompt": "@ep08/scene8/prompts/sweep.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep08/ref/set_roof_night.png",
+   "ep08/scene8/gen/raw/board_two.png",
+   "ep08/ref/baishifu.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "ep08/scene8/gen/finger.png",
+  "prompt": "@ep08/scene8/prompts/finger.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep08/scene8/gen/raw/board_two.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "ep08/scene8/gen/read.png",
+  "prompt": "@ep08/scene8/prompts/read.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep08/scene8/gen/raw/board_two.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "ep08/scene8/gen/door.png",
+  "prompt": "@ep08/scene8/prompts/door.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep08/scene8/gen/raw/board_two.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "ep08/scene8/gen/pocket.png",
+  "prompt": "@ep08/scene8/prompts/pocket.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep08/scene8/gen/raw/board_two.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "ep08/scene8/gen/lafraid.png",
+  "prompt": "@ep08/scene8/prompts/lafraid.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep08/scene8/gen/raw/board_two.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "ep08/scene8/gen/safraid.png",
+  "prompt": "@ep08/scene8/prompts/safraid.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep08/scene8/gen/raw/board_two.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "ep08/scene8/gen/hold.png",
+  "prompt": "@ep08/scene8/prompts/hold.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep08/scene8/gen/raw/board_two.png"
+  ],
+  "fidelity": "high"
+ }
+]

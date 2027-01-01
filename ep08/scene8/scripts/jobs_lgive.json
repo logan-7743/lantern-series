@@ -1,0 +1,128 @@
+[
+ {
+  "out": "ep08/scene8/gen/sweep2.png",
+  "prompt": "@ep08/scene8/prompts/sweep2.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep08/scene8/gen/sweep.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "ep08/scene8/gen/lgive.png",
+  "prompt": "@ep08/scene8/prompts/lgive.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep08/scene8/gen/raw/board_two.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "ep08/scene8/gen/sgive.png",
+  "prompt": "@ep08/scene8/prompts/sgive.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep08/scene8/gen/raw/board_two.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "ep08/scene8/gen/city.png",
+  "prompt": "@ep08/scene8/prompts/city.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep08/ref/set_roof_night.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "ep08/scene8/gen/foldh.png",
+  "prompt": "@ep08/scene8/prompts/foldh.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep08/scene8/gen/raw/board_two.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "ep08/scene8/gen/bag.png",
+  "prompt": "@ep08/scene8/prompts/bag.txt",
+  "size": "1536x1024",
+  "quality": "medium"
+ },
+ {
+  "out": "ep08/scene8/gen/engin.png",
+  "prompt": "@ep08/scene8/prompts/engin.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep08/scene8/gen/raw/board_two.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "ep08/scene8/gen/lstay.png",
+  "prompt": "@ep08/scene8/prompts/lstay.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep08/scene8/gen/raw/board_two.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "ep08/scene8/gen/sstay.png",
+  "prompt": "@ep08/scene8/prompts/sstay.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep08/scene8/gen/raw/board_two.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "ep08/scene8/gen/throw.png",
+  "prompt": "@ep08/scene8/prompts/throw.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep08/scene8/gen/raw/board_two.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "ep08/scene8/gen/edge.png",
+  "prompt": "@ep08/scene8/prompts/edge.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep08/scene8/gen/raw/board_two.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "ep08/scene8/gen/laugh.png",
+  "prompt": "@ep08/scene8/prompts/laugh.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep08/scene8/gen/raw/board_two.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "ep08/scene8/gen/van.png",
+  "prompt": "@ep08/scene8/prompts/van.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep08/scene8/gen/raw/board_van.png"
+  ],
+  "fidelity": "high"
+ }
+]
