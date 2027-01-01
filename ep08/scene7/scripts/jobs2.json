@@ -1,0 +1,112 @@
+[
+ {
+  "out": "scream.png",
+  "prompt": "@ep08/scene7/prompts/scream.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep08/scene7/gen/refs/all.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "lei_up.png",
+  "prompt": "@ep08/scene7/prompts/lei_up.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep08/scene7/gen/refs/lei.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "lei_out.png",
+  "prompt": "@ep08/scene7/prompts/lei_out.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep08/scene7/gen/refs/lei.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "bai_two.png",
+  "prompt": "@ep08/scene7/prompts/bai_two.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep08/scene7/gen/refs/bai.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "logan_get.png",
+  "prompt": "@ep08/scene7/prompts/logan_get.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep08/scene7/gen/refs/logan.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "si_hit.png",
+  "prompt": "@ep08/scene7/prompts/si_hit.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep08/scene7/gen/refs/siyu.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "bai_hit.png",
+  "prompt": "@ep08/scene7/prompts/bai_hit.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep08/scene7/gen/refs/bai.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "si_sit.png",
+  "prompt": "@ep08/scene7/prompts/si_sit.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep08/scene7/gen/refs/siyu.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "bai_quiet.png",
+  "prompt": "@ep08/scene7/prompts/bai_quiet.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep08/scene7/gen/refs/trio.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "bai_hands.png",
+  "prompt": "@ep08/scene7/prompts/bai_hands.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep08/scene7/gen/refs/bai.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "pull.png",
+  "prompt": "@ep08/scene7/prompts/pull.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep08/scene7/gen/refs/trio.png"
+  ],
+  "fidelity": "high"
+ }
+]

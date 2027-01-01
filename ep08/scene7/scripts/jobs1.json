@@ -1,0 +1,122 @@
+[
+ {
+  "out": "sheet_air.png",
+  "prompt": "@ep08/scene7/prompts/sheet_air.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep08/scene7/gen/refs/roof.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "sheet_arm.png",
+  "prompt": "@ep08/scene7/prompts/sheet_arm.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep08/scene7/gen/refs/bai.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "hand_limp.png",
+  "prompt": "@ep08/scene7/prompts/hand_limp.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep08/scene7/gen/refs/bai.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "phone.png",
+  "prompt": "@ep08/scene7/prompts/phone.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep08/scene7/gen/refs/roof.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "dama.png",
+  "prompt": "@ep08/scene7/prompts/dama.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep08/scene7/gen/refs/dama.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "stone_look.png",
+  "prompt": "@ep08/scene7/prompts/stone_look.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep08/scene7/gen/refs/stone.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "stone_horror.png",
+  "prompt": "@ep08/scene7/prompts/stone_horror.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep08/scene7/gen/refs/stone.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "shou.png",
+  "prompt": "@ep08/scene7/prompts/shou.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep08/scene7/gen/refs/shou.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "doorway.png",
+  "prompt": "@ep08/scene7/prompts/doorway.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep08/scene7/gen/refs/roof.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "si_knee.png",
+  "prompt": "@ep08/scene7/prompts/si_knee.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep08/scene7/gen/refs/siyu.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "crawl.png",
+  "prompt": "@ep08/scene7/prompts/crawl.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep08/scene7/gen/refs/logan.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "bai_eye.png",
+  "prompt": "@ep08/scene7/prompts/bai_eye.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep08/scene7/gen/refs/bai.png"
+  ],
+  "fidelity": "high"
+ }
+]

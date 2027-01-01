@@ -1,0 +1,486 @@
+{
+ "id": "ep08-scene7",
+ "kind": "theater-video",
+ "title": "玉米地来的老外 · 第8集 · 第七场 假戏真做 (scene 7)",
+ "duration": 61.29,
+ "targets": [
+  "假戏真做",
+  "吓",
+  "哭",
+  "因为",
+  "差",
+  "扶",
+  "碰",
+  "走"
+ ],
+ "cues": [
+  {
+   "i": 0,
+   "s": "大妈",
+   "zh": "白师父！！！",
+   "py": "Bái shīfu!!!",
+   "en": "MASTER BAI!!!",
+   "tokens": [
+    {
+     "t": "白",
+     "p": "Bái",
+     "e": "Bai (surname)"
+    },
+    {
+     "t": "师父",
+     "p": "shīfu",
+     "e": "master"
+    },
+    {
+     "t": "！！！"
+    }
+   ],
+   "start": 10.997,
+   "end": 12.295,
+   "en_audio": false
+  },
+  {
+   "i": 1,
+   "s": "瘦哥",
+   "zh": "……你打死了白师父。",
+   "py": "…Nǐ dǎ sǐ le Bái shīfu.",
+   "en": "…You killed Master Bai.",
+   "tokens": [
+    {
+     "t": "……"
+    },
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "you"
+    },
+    {
+     "t": "打死",
+     "p": "dǎsǐ",
+     "e": "to beat to death"
+    },
+    {
+     "t": "了",
+     "p": "le",
+     "e": "(done)"
+    },
+    {
+     "t": "白",
+     "p": "Bái",
+     "e": "Bai (surname)"
+    },
+    {
+     "t": "师父",
+     "p": "shīfu",
+     "e": "master"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 17.45,
+   "end": 19.486,
+   "en_audio": false
+  },
+  {
+   "i": 2,
+   "s": "瘦哥",
+   "zh": "我妈最喜欢他。",
+   "py": "Wǒ mā zuì xǐhuan tā.",
+   "en": "He's my mum's favourite.",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "my"
+    },
+    {
+     "t": "妈",
+     "p": "mā",
+     "e": "mum"
+    },
+    {
+     "t": "最",
+     "p": "zuì",
+     "e": "most"
+    },
+    {
+     "t": "喜欢",
+     "p": "xǐhuan",
+     "e": "to like"
+    },
+    {
+     "t": "他",
+     "p": "tā",
+     "e": "him"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 19.526,
+   "end": 21.299,
+   "en_audio": false
+  },
+  {
+   "i": 3,
+   "s": "刘丝雨",
+   "zh": "师父？……师父！",
+   "py": "Shīfu? …Shīfu!",
+   "en": "Master? …MASTER!",
+   "tokens": [
+    {
+     "t": "师父",
+     "p": "shīfu",
+     "e": "master"
+    },
+    {
+     "t": "？……"
+    },
+    {
+     "t": "师父",
+     "p": "shīfu",
+     "e": "master"
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 25.825,
+   "end": 28.594,
+   "en_audio": false
+  },
+  {
+   "i": 4,
+   "s": "白师父",
+   "zh": "……他走了吗？",
+   "py": "…Tā zǒu le ma?",
+   "en": "…Has he gone?",
+   "tokens": [
+    {
+     "t": "……"
+    },
+    {
+     "t": "他",
+     "p": "tā",
+     "e": "he"
+    },
+    {
+     "t": "走",
+     "p": "zǒu",
+     "e": "to leave",
+     "target": true
+    },
+    {
+     "t": "了",
+     "p": "le",
+     "e": "(done)"
+    },
+    {
+     "t": "吗",
+     "p": "ma",
+     "e": "(question)"
+    },
+    {
+     "t": "？"
+    }
+   ],
+   "start": 31.242,
+   "end": 32.564,
+   "en_audio": false
+  },
+  {
+   "i": 5,
+   "s": "白师父",
+   "zh": "没碰到。差一厘米。",
+   "py": "Méi pèngdào. Chà yì límǐ.",
+   "en": "Never touched me. One centimetre short.",
+   "tokens": [
+    {
+     "t": "没",
+     "p": "méi",
+     "e": "did not"
+    },
+    {
+     "t": "碰",
+     "p": "pèng",
+     "e": "to touch",
+     "target": true
+    },
+    {
+     "t": "到",
+     "p": "dào",
+     "e": "(reach)"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "差",
+     "p": "chà",
+     "e": "to be short by",
+     "target": true
+    },
+    {
+     "t": "一",
+     "p": "yì",
+     "e": "one"
+    },
+    {
+     "t": "厘米",
+     "p": "límǐ",
+     "e": "centimetre"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 37.5,
+   "end": 40.08,
+   "en_audio": false
+  },
+  {
+   "i": 6,
+   "s": "安守仁",
+   "zh": "……假戏真做。",
+   "py": "…Jiǎ xì zhēn zuò.",
+   "en": "…Play it fake, do it real.",
+   "tokens": [
+    {
+     "t": "……"
+    },
+    {
+     "t": "假戏真做",
+     "p": "jiǎ xì zhēn zuò",
+     "e": "act out a pretence as if it were real",
+     "target": true
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 41.25,
+   "end": 43.379,
+   "en_audio": false
+  },
+  {
+   "i": 7,
+   "s": "刘丝雨",
+   "zh": "你吓死我了！！",
+   "py": "Nǐ xià sǐ wǒ le!!",
+   "en": "You scared me to DEATH!!",
+   "tokens": [
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "you"
+    },
+    {
+     "t": "吓",
+     "p": "xià",
+     "e": "to scare",
+     "target": true
+    },
+    {
+     "t": "死",
+     "p": "sǐ",
+     "e": "to death"
+    },
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "me"
+    },
+    {
+     "t": "了",
+     "p": "le",
+     "e": "(done)"
+    },
+    {
+     "t": "！！"
+    }
+   ],
+   "start": 43.762,
+   "end": 45.395,
+   "en_audio": false
+  },
+  {
+   "i": 8,
+   "s": "刘丝雨",
+   "zh": "真的，他们说是假的。",
+   "py": "Zhēn de, tāmen shuō shì jiǎ de.",
+   "en": "The real one, they called fake.",
+   "tokens": [
+    {
+     "t": "真的",
+     "p": "zhēn de",
+     "e": "the real one"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "他们",
+     "p": "tāmen",
+     "e": "they"
+    },
+    {
+     "t": "说",
+     "p": "shuō",
+     "e": "to say"
+    },
+    {
+     "t": "是",
+     "p": "shì",
+     "e": "is"
+    },
+    {
+     "t": "假的",
+     "p": "jiǎ de",
+     "e": "fake"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 47.025,
+   "end": 49.55,
+   "en_audio": false
+  },
+  {
+   "i": 9,
+   "s": "刘丝雨",
+   "zh": "假的，他们都哭了。",
+   "py": "Jiǎ de, tāmen dōu kū le.",
+   "en": "The fake one, they all cried.",
+   "tokens": [
+    {
+     "t": "假的",
+     "p": "jiǎ de",
+     "e": "the fake one"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "他们",
+     "p": "tāmen",
+     "e": "they"
+    },
+    {
+     "t": "都",
+     "p": "dōu",
+     "e": "all"
+    },
+    {
+     "t": "哭",
+     "p": "kū",
+     "e": "to cry",
+     "target": true
+    },
+    {
+     "t": "了",
+     "p": "le",
+     "e": "(done)"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 49.61,
+   "end": 52.175,
+   "en_audio": false
+  },
+  {
+   "i": 10,
+   "s": "白师父",
+   "zh": "因为，摔是真的。",
+   "py": "Yīnwèi, shuāi shì zhēn de.",
+   "en": "That's because the fall was real.",
+   "tokens": [
+    {
+     "t": "因为",
+     "p": "yīnwèi",
+     "e": "because",
+     "target": true
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "摔",
+     "p": "shuāi",
+     "e": "the fall"
+    },
+    {
+     "t": "是",
+     "p": "shì",
+     "e": "is"
+    },
+    {
+     "t": "真的",
+     "p": "zhēn de",
+     "e": "real"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 53.292,
+   "end": 55.711,
+   "en_audio": false
+  },
+  {
+   "i": 11,
+   "s": "白师父",
+   "zh": "……扶我一下。腿没醒。",
+   "py": "…Fú wǒ yíxià. Tuǐ méi xǐng.",
+   "en": "…Give me a hand. My legs aren't awake.",
+   "tokens": [
+    {
+     "t": "……"
+    },
+    {
+     "t": "扶",
+     "p": "fú",
+     "e": "to help up",
+     "target": true
+    },
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "me"
+    },
+    {
+     "t": "一下",
+     "p": "yíxià",
+     "e": "for a moment"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "腿",
+     "p": "tuǐ",
+     "e": "legs"
+    },
+    {
+     "t": "没",
+     "p": "méi",
+     "e": "not"
+    },
+    {
+     "t": "醒",
+     "p": "xǐng",
+     "e": "awake"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 56.808,
+   "end": 59.251,
+   "en_audio": false
+  }
+ ]
+}

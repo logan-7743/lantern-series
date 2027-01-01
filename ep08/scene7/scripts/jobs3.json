@@ -1,0 +1,22 @@
+[
+ {
+  "out": "scream2.png",
+  "prompt": "@ep08/scene7/prompts/scream2.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep08/scene7/gen/refs/all.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "si_knee2.png",
+  "prompt": "@ep08/scene7/prompts/si_knee2.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep08/scene7/gen/refs/siyu.png"
+  ],
+  "fidelity": "high"
+ }
+]

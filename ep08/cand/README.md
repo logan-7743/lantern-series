@@ -1,6 +1,6 @@
 # Episode 8: fight candidates
 
-Four positions. The owner picks from the four sheets: `hook_body.jpg`, `counter.jpg`, `hook_rib.jpg`, `fall.jpg`. Yellow letter = my pick. Nobody has chosen yet. 21 image calls, US$1.64.
+Four positions. The owner picks from the four sheets: `hook_body.jpg`, `counter.jpg`, `hook_rib.jpg`, `fall.jpg`. Yellow letter = my pick. **Chosen by the owner on January 1, 2027: hook_body A, counter A, hook_rib A, and fall B, C, D for rows 1, 2, 3.** 21 image calls, US$1.64.
 
 **What the image model does wrong, every time:** it turns chests to the camera, and then the wrong arm punches; and it draws a hook as a straight arm. Two rounds went into finding a camera that prevents the first: 石脸 on the viewer's LEFT. The second is only partly cured.
 
