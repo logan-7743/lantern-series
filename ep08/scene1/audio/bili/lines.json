@@ -1,0 +1,102 @@
+{
+ "08": {
+  "file": "08.mp3",
+  "speaker": "安守仁",
+  "voice": "en-US-BrianMultilingualNeural",
+  "text": "鹰哥，是谁？",
+  "ssml": "<speak version=\"1.0\" xmlns=\"http://www.w3.org/2001/10/synthesis\" xmlns:mstts=\"https://www.w3.org/2001/mstts\" xml:lang=\"en-US\"><voice name=\"en-US-BrianMultilingualNeural\"><lang xml:lang=\"zh-CN\"><prosody rate=\"-8%\"><phoneme alphabet=\"sapi\" ph=\"ying 1\">鹰</phoneme><phoneme alphabet=\"sapi\" ph=\"ge 1\">哥</phoneme>，</prosody></lang><break time=\"120ms\"/><lang xml:lang=\"zh-CN\"><prosody rate=\"-8%\">是谁？</prosody></lang></voice></speak>",
+  "dur": 1.74,
+  "visemes": [
+   [
+    0.013,
+    0
+   ],
+   [
+    0.067,
+    6
+   ],
+   [
+    0.121,
+    1
+   ],
+   [
+    0.176,
+    20
+   ],
+   [
+    0.257,
+    20
+   ],
+   [
+    0.325,
+    1
+   ],
+   [
+    0.42,
+    1
+   ],
+   [
+    0.513,
+    0
+   ],
+   [
+    0.69,
+    0
+   ],
+   [
+    0.677,
+    15
+   ],
+   [
+    0.84,
+    6
+   ],
+   [
+    0.894,
+    6
+   ],
+   [
+    0.962,
+    15
+   ],
+   [
+    1.024,
+    7
+   ],
+   [
+    1.085,
+    4
+   ],
+   [
+    1.207,
+    6
+   ],
+   [
+    1.397,
+    0
+   ]
+  ],
+  "words": [
+   [
+    0.053,
+    0.204,
+    "鹰"
+   ],
+   [
+    0.257,
+    0.255,
+    "哥"
+   ],
+   [
+    0.718,
+    0.245,
+    "是"
+   ],
+   [
+    0.962,
+    0.435,
+    "谁"
+   ]
+  ]
+ }
+}

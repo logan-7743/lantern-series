@@ -1,0 +1,158 @@
+[
+ {
+  "out": "open.png",
+  "prompt": "@ep08/scene1/prompts/open.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep08/ref/siyu_phone.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "bolt.png",
+  "prompt": "@ep08/scene1/prompts/bolt.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep08/ref/logan_hoodie.png",
+   "ep08/ref/set_roof_day.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "bucket1.png",
+  "prompt": "@ep08/scene1/prompts/bucket1.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep08/ref/logan_hoodie.png",
+   "ep08/ref/set_roof_day.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "bucket2.png",
+  "prompt": "@ep08/scene1/prompts/bucket2.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep08/ref/logan_hoodie.png",
+   "ep08/ref/baishifu.png",
+   "ep08/ref/set_roof_day.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "bai_wet.png",
+  "prompt": "@ep08/scene1/prompts/bai_wet.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep08/ref/baishifu.png",
+   "ep08/ref/set_roof_day.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "si_phone.png",
+  "prompt": "@ep08/scene1/prompts/si_phone.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep08/ref/siyu_phone.png",
+   "ep08/ref/set_roof_day.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "an_wet.png",
+  "prompt": "@ep08/scene1/prompts/an_wet.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep08/ref/logan_ep06_noglasses.png",
+   "ep08/ref/logan_hoodie.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "si_glasses.png",
+  "prompt": "@ep08/scene1/prompts/si_glasses.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep08/ref/siyu_phone.png",
+   "ep08/ref/lantern_glasses.png",
+   "ep08/ref/set_roof_day.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "rice.png",
+  "prompt": "@ep08/scene1/prompts/rice.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep08/ref/lantern_glasses.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "wide.png",
+  "prompt": "@ep08/scene1/prompts/wide.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep08/ref/set_roof_day.png",
+   "ep08/ref/logan_hoodie.png",
+   "ep08/ref/baishifu.png",
+   "ep08/ref/siyu_phone.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "bai_table.png",
+  "prompt": "@ep08/scene1/prompts/bai_table.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep08/ref/baishifu.png",
+   "ep08/ref/set_roof_day.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "door_top.png",
+  "prompt": "@ep08/scene1/prompts/door_top.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep08/ref/set_roof_day.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "poster.png",
+  "prompt": "@ep08/scene1/prompts/poster.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep08/ref/baishifu.png",
+   "ep08/ref/set_roof_day.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "si_smile.png",
+  "prompt": "@ep08/scene1/prompts/si_smile.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep08/ref/siyu_ring.png",
+   "ep08/ref/logan_hoodie.png",
+   "ep08/ref/set_roof_day.png"
+  ],
+  "fidelity": "high"
+ }
+]

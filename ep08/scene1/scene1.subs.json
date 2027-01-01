@@ -1,0 +1,485 @@
+{
+ "id": "ep08-scene1",
+ "kind": "theater-video",
+ "title": "玉米地来的老外 · 第8集 · 第一场 (scene 1)",
+ "duration": 44.47,
+ "targets": [
+  "发",
+  "录",
+  "手机",
+  "收",
+  "火",
+  "租",
+  "进水",
+  "门"
+ ],
+ "cues": [
+  {
+   "i": 0,
+   "s": "刘丝雨",
+   "zh": "你火了！！",
+   "py": "Nǐ huǒ le!!",
+   "en": "You're on FIRE!!",
+   "tokens": [
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "you"
+    },
+    {
+     "t": "火",
+     "p": "huǒ",
+     "e": "fire; to blow up online",
+     "target": true
+    },
+    {
+     "t": "了",
+     "p": "le",
+     "e": "(now)"
+    },
+    {
+     "t": "！！"
+    }
+   ],
+   "start": 0.0,
+   "end": 1.29,
+   "en_audio": false,
+   "big": 1
+  },
+  {
+   "i": 1,
+   "s": "安守仁",
+   "zh": "火？！哪儿？！",
+   "py": "Huǒ?! Nǎr?!",
+   "en": "Fire?! WHERE?!",
+   "tokens": [
+    {
+     "t": "火",
+     "p": "huǒ",
+     "e": "fire",
+     "target": true
+    },
+    {
+     "t": "？！"
+    },
+    {
+     "t": "哪儿",
+     "p": "nǎr",
+     "e": "where"
+    },
+    {
+     "t": "？！"
+    }
+   ],
+   "start": 1.43,
+   "end": 3.16,
+   "en_audio": false
+  },
+  {
+   "i": 2,
+   "s": "白师父",
+   "zh": "……下雨了？",
+   "py": "…Xià yǔ le?",
+   "en": "…Is it raining?",
+   "tokens": [
+    {
+     "t": "……"
+    },
+    {
+     "t": "下雨",
+     "p": "xià yǔ",
+     "e": "to rain"
+    },
+    {
+     "t": "了",
+     "p": "le",
+     "e": "(now)"
+    },
+    {
+     "t": "？"
+    }
+   ],
+   "start": 6.58,
+   "end": 8.065,
+   "en_audio": false
+  },
+  {
+   "i": 3,
+   "s": "刘丝雨",
+   "zh": "……我说的是手机。",
+   "py": "…Wǒ shuō de shì shǒujī.",
+   "en": "…I meant on the PHONE.",
+   "tokens": [
+    {
+     "t": "……"
+    },
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "说",
+     "p": "shuō",
+     "e": "to say"
+    },
+    {
+     "t": "的",
+     "p": "de",
+     "e": "(what)"
+    },
+    {
+     "t": "是",
+     "p": "shì",
+     "e": "is"
+    },
+    {
+     "t": "手机",
+     "p": "shǒujī",
+     "e": "phone",
+     "target": true
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 8.505,
+   "end": 11.441,
+   "en_audio": false
+  },
+  {
+   "i": 4,
+   "s": "刘丝雨",
+   "zh": "昨天，眼镜录了我看见的。",
+   "py": "Zuótiān, yǎnjìng lù le wǒ kànjian de.",
+   "en": "Yesterday the glasses recorded what I saw.",
+   "tokens": [
+    {
+     "t": "昨天",
+     "p": "zuótiān",
+     "e": "yesterday"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "眼镜",
+     "p": "yǎnjìng",
+     "e": "glasses"
+    },
+    {
+     "t": "录",
+     "p": "lù",
+     "e": "to record",
+     "target": true
+    },
+    {
+     "t": "了",
+     "p": "le",
+     "e": "(done)"
+    },
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "看见",
+     "p": "kànjian",
+     "e": "to see"
+    },
+    {
+     "t": "的",
+     "p": "de",
+     "e": "(what)"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 12.24,
+   "end": 14.485000000000001,
+   "en_audio": false
+  },
+  {
+   "i": 5,
+   "s": "刘丝雨",
+   "zh": "我发了。",
+   "py": "Wǒ fā le.",
+   "en": "I posted it.",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "发",
+     "p": "fā",
+     "e": "to post",
+     "target": true
+    },
+    {
+     "t": "了",
+     "p": "le",
+     "e": "(done)"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 14.505,
+   "end": 15.89,
+   "en_audio": false
+  },
+  {
+   "i": 6,
+   "s": "安守仁",
+   "zh": "……硬哥是谁？",
+   "py": "…Yìng gē shì shéi?",
+   "en": "…Who's Hard Bro?",
+   "tokens": [
+    {
+     "t": "……"
+    },
+    {
+     "t": "硬哥",
+     "p": "yìng gē",
+     "e": "\"Hard Bro\""
+    },
+    {
+     "t": "是",
+     "p": "shì",
+     "e": "is"
+    },
+    {
+     "t": "谁",
+     "p": "shéi",
+     "e": "who"
+    },
+    {
+     "t": "？"
+    }
+   ],
+   "start": 19.85,
+   "end": 21.552,
+   "en_audio": false
+  },
+  {
+   "i": 7,
+   "s": "刘丝雨",
+   "zh": "……眼镜进水了。",
+   "py": "…Yǎnjìng jìn shuǐ le.",
+   "en": "…The glasses got wet.",
+   "tokens": [
+    {
+     "t": "……"
+    },
+    {
+     "t": "眼镜",
+     "p": "yǎnjìng",
+     "e": "glasses"
+    },
+    {
+     "t": "进水",
+     "p": "jìn shuǐ",
+     "e": "to get water inside",
+     "target": true
+    },
+    {
+     "t": "了",
+     "p": "le",
+     "e": "(now)"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 22.66,
+   "end": 24.013,
+   "en_audio": false
+  },
+  {
+   "i": 8,
+   "s": "刘丝雨",
+   "zh": "放米里。",
+   "py": "Fàng mǐ lǐ.",
+   "en": "Put them in rice.",
+   "tokens": [
+    {
+     "t": "放",
+     "p": "fàng",
+     "e": "to put"
+    },
+    {
+     "t": "米",
+     "p": "mǐ",
+     "e": "rice"
+    },
+    {
+     "t": "里",
+     "p": "lǐ",
+     "e": "in"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 24.033,
+   "end": 25.543,
+   "en_audio": false
+  },
+  {
+   "i": 9,
+   "s": "安守仁",
+   "zh": "师父，门呢？",
+   "py": "Shīfu, mén ne?",
+   "en": "Master, where's the door?",
+   "tokens": [
+    {
+     "t": "师父",
+     "p": "shīfu",
+     "e": "master"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "门",
+     "p": "mén",
+     "e": "door",
+     "target": true
+    },
+    {
+     "t": "呢",
+     "p": "ne",
+     "e": "where is …?"
+    },
+    {
+     "t": "？"
+    }
+   ],
+   "start": 26.264,
+   "end": 28.304,
+   "en_audio": false
+  },
+  {
+   "i": 10,
+   "s": "白师父",
+   "zh": "你在上面吃饭。",
+   "py": "Nǐ zài shàngmian chī fàn.",
+   "en": "You're eating on it.",
+   "tokens": [
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "you"
+    },
+    {
+     "t": "在",
+     "p": "zài",
+     "e": "at"
+    },
+    {
+     "t": "上面",
+     "p": "shàngmian",
+     "e": "on top"
+    },
+    {
+     "t": "吃饭",
+     "p": "chī fàn",
+     "e": "to eat"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 29.194,
+   "end": 31.944,
+   "en_audio": false
+  },
+  {
+   "i": 11,
+   "s": "白师父",
+   "zh": "八六年，拍电影，租了三天。",
+   "py": "Bā liù nián, pāi diànyǐng, zū le sān tiān.",
+   "en": "Eighty-six. Rented it three days for a film.",
+   "tokens": [
+    {
+     "t": "八六年",
+     "p": "bā liù nián",
+     "e": "1986"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "拍",
+     "p": "pāi",
+     "e": "to shoot"
+    },
+    {
+     "t": "电影",
+     "p": "diànyǐng",
+     "e": "film"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "租",
+     "p": "zū",
+     "e": "to rent",
+     "target": true
+    },
+    {
+     "t": "了",
+     "p": "le",
+     "e": "(done)"
+    },
+    {
+     "t": "三天",
+     "p": "sān tiān",
+     "e": "three days"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 32.764,
+   "end": 35.448,
+   "en_audio": false
+  },
+  {
+   "i": 12,
+   "s": "白师父",
+   "zh": "没人来收。",
+   "py": "Méi rén lái shōu.",
+   "en": "Nobody came to take it back.",
+   "tokens": [
+    {
+     "t": "没人",
+     "p": "méi rén",
+     "e": "nobody"
+    },
+    {
+     "t": "来",
+     "p": "lái",
+     "e": "to come"
+    },
+    {
+     "t": "收",
+     "p": "shōu",
+     "e": "to collect",
+     "target": true
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 35.468,
+   "end": 36.653,
+   "en_audio": false
+  }
+ ]
+}
