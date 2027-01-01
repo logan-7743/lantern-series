@@ -1,0 +1,12 @@
+[
+ {
+  "out": "set_yard_night.png",
+  "prompt": "@ep09/ref/prompts/set_yard_night.prompt.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep09/ref/set_yard_day.png"
+  ],
+  "fidelity": "high"
+ }
+]

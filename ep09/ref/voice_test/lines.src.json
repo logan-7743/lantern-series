@@ -1,0 +1,150 @@
+[
+ [
+  "si_en_8",
+  "siEN",
+  "Rex. |250|Here's what I'm gonna do for you.",
+  {
+   "en": true
+  }
+ ],
+ [
+  "si_en_9",
+  "siEN",
+  "She wins: |200|no three million, and the GFC signs Lantern. |250|Live on air.",
+  {
+   "en": true
+  }
+ ],
+ [
+  "si_zh",
+  "si",
+  "是“赔”。赔钱。",
+  {}
+ ],
+ [
+  "mom9",
+  "mom",
+  "Honey, we saw the roof video. |250|Your dad hasn't talked since.",
+  {
+   "en": true
+  }
+ ],
+ [
+  "mom11",
+  "mom",
+  "You don't have to be anybody. |300|Just come home.",
+  {
+   "en": true
+  }
+ ],
+ [
+  "tl_zka",
+  "tielan",
+  "真……可……怜。",
+  {}
+ ],
+ [
+  "tl_teng",
+  "tielan",
+  "疼，还是停？",
+  {}
+ ],
+ [
+  "tl_xiexie",
+  "tielan",
+  "谢谢。",
+  {}
+ ],
+ [
+  "an_zka",
+  "an",
+  "她的拳头在说……|200|“真可爱”！",
+  {}
+ ],
+ [
+  "an_shuijiao",
+  "an",
+  "我想……|300|{睡觉:shui 4 jiao 4}！",
+  {}
+ ],
+ [
+  "an_beizi",
+  "an",
+  "水！|200|给我一个{被子:bei 4 zi 5}！",
+  {}
+ ],
+ [
+  "an_shangchuang",
+  "an",
+  "我准备好了！我要跟你{上床:shang 4 chuang 2}！",
+  {}
+ ],
+ [
+  "an_shangchuan",
+  "an",
+  "我准备好了！我要跟你{上船:shang 4 chuan 2}！",
+  {}
+ ],
+ [
+  "an_doufu",
+  "an",
+  "太好了！我最爱吃铁兰的豆腐！",
+  {}
+ ],
+ [
+  "an_tengting",
+  "an",
+  "疼！|250|停！|250|疼！",
+  {}
+ ],
+ [
+  "an_peini",
+  "an",
+  "星期天，我{陪:pei 2}你。",
+  {}
+ ],
+ [
+  "an_hui",
+  "an",
+  "会。",
+  {}
+ ],
+ [
+  "si_zhe",
+  "si",
+  "……这张，|200|{折:zhe 2}不了|150|飞机。",
+  {
+   "rate": "-10%"
+  }
+ ],
+ [
+  "tiema_1",
+  "tiema",
+  "……吃了吗？",
+  {}
+ ],
+ [
+  "tiema_2",
+  "tiema",
+  "这个，留下。",
+  {}
+ ],
+ [
+  "tiema_3",
+  "tiema",
+  "冠军也要三点起床，{磨:mo 4}豆子。",
+  {}
+ ],
+ [
+  "tiema_4",
+  "tiema",
+  "陪练的“陪”，是“陪着你”的“陪”。",
+  {}
+ ],
+ [
+  "tiema_5",
+  "tiema",
+  "他很直接。",
+  {}
+ ]
+]

@@ -1,0 +1,22 @@
+[
+ {
+  "out": "single_leg_r3.png",
+  "prompt": "@ep09/cand/prompts/single_leg_r3.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep09/cand/refs/board_day.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "inside_overhand_r3.png",
+  "prompt": "@ep09/cand/prompts/inside_overhand_r3.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep09/cand/refs/board_night.png"
+  ],
+  "fidelity": "high"
+ }
+]

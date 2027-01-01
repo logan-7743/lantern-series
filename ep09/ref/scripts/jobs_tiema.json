@@ -1,0 +1,46 @@
+[
+ {
+  "out": "tiema.png",
+  "prompt": "@ep09/ref/prompts/tiema.prompt.txt",
+  "size": "1536x1024",
+  "quality": "medium"
+ },
+ {
+  "out": "set_shop.png",
+  "prompt": "@ep09/ref/prompts/set_shop.prompt.txt",
+  "size": "1536x1024",
+  "quality": "medium"
+ },
+ {
+  "out": "set_yard_day.png",
+  "prompt": "@ep09/ref/prompts/set_yard_day.prompt.txt",
+  "size": "1536x1024",
+  "quality": "medium"
+ },
+ {
+  "out": "tielan_kit.png",
+  "prompt": "@ep09/ref/prompts/tielan_kit.prompt.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep09/ref/tielan.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "tielan_apron.png",
+  "prompt": "@ep09/ref/prompts/tielan_apron.prompt.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep09/ref/tielan.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "casey.png",
+  "prompt": "@ep09/ref/prompts/casey.prompt.txt",
+  "size": "1024x1536",
+  "quality": "medium"
+ }
+]

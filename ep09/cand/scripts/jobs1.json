@@ -1,0 +1,42 @@
+[
+ {
+  "out": "single_leg_r1.png",
+  "prompt": "@ep09/cand/prompts/single_leg_r1.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep09/cand/refs/board_day.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "inside_overhand_r1.png",
+  "prompt": "@ep09/cand/prompts/inside_overhand_r1.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep09/cand/refs/board_night.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "knee_tap_r1.png",
+  "prompt": "@ep09/cand/prompts/knee_tap_r1.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep09/cand/refs/board_night.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "knee_tap_r2.png",
+  "prompt": "@ep09/cand/prompts/knee_tap_r2.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep09/cand/refs/board_night.png"
+  ],
+  "fidelity": "high"
+ }
+]
