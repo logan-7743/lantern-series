@@ -85,3 +85,33 @@ if 'hold' in IM:
 if 'lstay_o' in IM:          # the old corners of his closed mouth, just outside the open one
     u_ = (np.clip(IM['lstay_o'], 0, 1) * 255).astype(np.uint8).copy(); m_ = np.zeros(u_.shape[:2], np.uint8); cv2.circle(m_, (636, 566), 6, 255, -1); cv2.circle(m_, (770, 547), 7, 255, -1)
     IM['lstay_o'] = np.where(cv2.GaussianBlur(m_, (0, 0), 1)[..., None] > 20, cv2.inpaint(u_, m_, 4, cv2.INPAINT_TELEA).astype(np.float32) / 255, IM['lstay_o']).astype(np.float32)
+# ------------------------------------------------------------------ the two planes keep the print of the papers they were folded from: his the ticket, hers the contract
+TK = ui8.ticket_paper(); PAP = np.float32([.98, .957, .894]); STAMP = TK[312:596, 968:1460]; CLASS = TK[56:226, 1002:1450]; GOLD_ = np.float32([176, 122, 20]) / 255; BLUE_ = np.float32([66, 74, 150]) / 255
+def dye(src, poly, col, k=1.0):
+    """a flat printed colour on a drawn facet: multiplied, so its light, creases and ink lines stay."""
+    m = np.zeros(src.shape[:2], np.uint8); cv2.fillPoly(m, [np.int32(np.round(np.float32(poly) * 16))], 255, cv2.LINE_AA, 4); a = m.astype(np.float32)[..., None] / 255 * k; return src * (1 - a + a * np.float32(col) / PAP)
+def dye_pic(src, pic, quad):
+    h, w = src.shape[:2]; ph, pw = pic.shape[:2]; k = max(1, pw / math.dist(quad[0], quad[1])); p = cv2.GaussianBlur(np.clip(pic / PAP, 0, 1), (0, 0), max(.01, k * .3)); M = cv2.getPerspectiveTransform(np.float32([[0, 0], [pw, 0], [pw, ph], [0, ph]]), np.float32(quad))
+    return src * cv2.warpPerspective(p, M, (w, h), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_CONSTANT, borderValue=(1, 1, 1))
+def wing(nose, A, B):
+    """a place on a wing: f from the nose (0) to the back edge (1), s across it from edge A (0) to edge B (1)."""
+    n, A, B = (np.float32(v) for v in (nose, A, B)); return lambda f, s: n + f * ((1 - s) * A + s * B - n)
+def on_wing(P, f0, f1, s0, s1): return [P(f0, s0), P(f1, s0), P(f1, s1), P(f0, s1)]
+if 'van' in IM:                              # twice the size, for the push-in
+    v_ = np.clip(cv2.resize(IM['van'], None, fx=2, fy=2, interpolation=cv2.INTER_CUBIC), 0, 1); q2 = lambda *p: [(2 * x, 2 * y) for x, y in p]
+    R = wing(*q2((468, 541), (528, 437.5), (553, 441))); L_ = wing(*q2((468.5, 540), (470.5, 447.5), (493.5, 440)))
+    v_ = dye_pic(v_, STAMP, on_wing(R, .55, .965, .05, .77)); v_ = dye_pic(v_, CLASS, on_wing(L_, .44, .95, .24, .94))
+    v_ = dye(v_, [R(.04, .81), R(1, .81), R(1, 1), R(.04, 1)], GOLD_); v_ = dye(v_, [L_(.04, 0), L_(1, 0), L_(1, .18), L_(.04, .18)], GOLD_); IM['van'] = v_
+def _his(s):
+    P = wing((1440, 316), (1031, 267), (955, 310)); s = dye_pic(s, STAMP, on_wing(P, .985, .70, .10, .84)); s = dye_pic(s, CLASS, on_wing(P, .66, .42, .10, .84))
+    return dye(s, [(900, 310.5), (1440, 317), (1440, 315.5), (962, 303), (907, 303)], GOLD_)
+both('engin', _his)
+def _hers(s):
+    s = dye_pic(s, CONTR[8:142, 318:682], [(520, 408), (549, 407.5), (543, 433), (509, 436)][1:] + [(520, 408)]); return dye(s, [(558, 434.5), (613, 467.3), (590, 467), (545, 436)], BLUE_)
+both('sstay', _hers)
+def _eyes(s):
+    """his eyes are grey-blue, as in every other shot; the pupil, the lid and the highlight stay."""
+    m = np.zeros(s.shape[:2], np.uint8)
+    for p in ([(473.5, 352), (474.5, 357), (477, 359), (483, 358.6), (486, 356.8), (486.3, 352)], [(560, 341), (560.5, 345), (562.5, 347.2), (568, 347.8), (573, 346.6), (574.5, 343), (574.3, 340.5)]): cv2.fillPoly(m, [np.int32(np.round(np.float32(p) * 16))], 255, cv2.LINE_AA, 4)
+    a = m.astype(np.float32)[..., None] / 255; l = s.mean(2, keepdims=True); e = np.clip((l - .10) / .22, 0, 1); new = l * (1 - e) + np.float32([.285, .35, .40]) * e; hi = np.clip((l - .42) / .12, 0, 1); new = new * (1 - hi) + s * hi; return s * (1 - a) + new * a
+both('edge', _eyes)

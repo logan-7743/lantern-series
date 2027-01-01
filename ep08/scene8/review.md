@@ -30,7 +30,9 @@
 
 - The sweep is one still drawing. The broom does not move; the picture nudges on each stroke.
 - The planes in the air (49.9-55.9 s) are flat shapes folded in code. They look simpler than the drawn planes in the hands, and his falls stiffly.
-- The two drawn planes show blank paper. No contract or ticket print can be seen on them, nor on the page he reads at 11 s.
+- The page he reads at 11 s is blank paper from our side.
+- In the air his plane's stamp is only a red frame with three strokes, too small for characters.
+- The van picture is enlarged about 2.3 times at the end of its push-in, so it is a little soft.
 - The model drew Logan's RIGHT arm raised in two pictures. In the throw his figure alone is mirrored onto a repainted sky and city; the 41.3 s drawing is mirrored whole.
 - His finger covers part of 刘丝雨 while it moves under 只签一人. In the wide shot at 33.8 s his thumb covers 只.
 - Open mouths are one patch per face, so speech is open or closed only.
@@ -40,12 +42,18 @@
 - At 33.8 s the hut wall shows above her but no poster: it would hang behind her.
 - Captions cross Logan's chin in the three close-ups (20.6, 26.1, 44.3 s), clear of his mouth.
 
+## Fixed after the coordinator's review
+
+- Van (61.7 s): the ticket is printed on the plane (gold edges, red 已付款, gold 头等舱). The camera goes in, with 瘦哥 still in frame looking up.
+- His plane has the gold edge and red stamp at the bulb (41.3 s) and in the throw (49.9 s). Hers has the blue header strip in her hand (47.1 s) and in the air (to 55.9 s).
+- His eyes at 55.9 s are grey-blue.
+
 ## Sound
 
 - Background check passes: voices -13, gaps -37, floor -50. No wind; half a second of low air at the start, then only the piano and a very faint low rumble (about 42 dB under the voices).
 - Music at least 16.6 dB under every line.
 - -15.8 LUFS, peak -3.2 dBFS in the encoded file. Both files decode with 0 errors. freezedetect finds nothing still for 1.5 s.
-- All twelve lines transcribed correctly from the finished file (its picture was rendered once more afterwards; the sound is the same).
+- All twelve lines transcribed correctly from the finished file (the picture was rendered again afterwards; the sound is the same).
 - Loudest effect (broom stopping at the paper, 4.5 s) 15.7 dB under the voices.
 
 Nobody has listened to this. Listen to:

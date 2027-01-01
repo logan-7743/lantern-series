@@ -97,8 +97,11 @@ def plane(img, x, y, s, yaw, pitch, roll, kind, light=1.0, bent=0.0):
     for ks, c in F3:
         a, b, e = (Q[k] for k in ks[:3]); nn = np.cross(b - a, e - a); nn = nn / (np.linalg.norm(nn) + 1e-9); sh = .74 + .26 * abs(float(nn @ lt)); col = tuple(int(255 * v) for v in np.clip(c * sh * light * np.array([1, .97, .93]), 0, 1)) + (255,)
         pts = [T_(pr(Q[k])) for k in ks]; d.polygon(pts, fill=col); d.line(pts + [pts[0]], fill=ink, width=lw, joint='curve')
-        if kind == 'star' and ks == ('n', 'l', 'cl'): q = [T_(pr(Q['l'] * u + Q[v] * (1 - u))) for v, u in (('n', 1), ('n', .72), ('cl', .72), ('cl', 1))]; d.polygon([q[0], q[1], T_(pr(Q['cl'] * .8 + Q['l'] * .2)), T_(pr(Q['cl'] * .5 + Q['l'] * .5))], fill=tuple(int(v * light) for v in (74, 82, 160)) + (255,))
-        if kind == 'tick' and ks in (('n', 'l', 'cl'), ('n', 'r', 'cr')): d.line([T_(pr(Q['n'] * .97 + Q[ks[1]] * .03)), T_(pr(Q[ks[1]]))], fill=tuple(int(v * light) for v in (190, 134, 28)) + (255,), width=int(lw * 1.8))
+        if kind == 'star' and ks in (('n', 'l', 'cl'), ('n', 'r', 'cr')): wg = lambda f, v: T_(pr(Q['n'] * (1 - f) + f * (Q[ks[1]] * (1 - v) + Q[ks[2]] * v))); d.polygon([wg(.80, 0), wg(1, 0), wg(1, 1), wg(.80, 1)], fill=tuple(int(v * light) for v in (74, 82, 160)) + (255,))
+        if kind == 'tick' and ks in (('n', 'l', 'cl'), ('n', 'r', 'cr')):        # the red stamp of the ticket, as a frame with three strokes
+            wg = lambda f, v: T_(pr(Q['n'] * (1 - f) + f * (Q[ks[1]] * (1 - v) + Q[ks[2]] * v))); red = tuple(int(v * light) for v in (196, 34, 30)) + (255,); b4 = [wg(.64, .2), wg(.94, .2), wg(.94, .8), wg(.64, .8)]; d.line(b4 + [b4[0]], fill=red, width=lw, joint='curve')
+            for f_ in (.72, .79, .86): d.line([wg(f_, .34), wg(f_, .66)], fill=red, width=int(lw * 1.5))
+        if kind == 'tick' and ks in (('n', 'l', 'cl'), ('n', 'r', 'cr')): d.line([T_(pr(Q['n'] * .97 + Q[ks[1]] * .03)), T_(pr(Q[ks[1]]))], fill=tuple(int(v * light) for v in (190, 134, 28)) + (255,), width=int(lw * 3))
     A = np.array(im.resize((2 * bx, 2 * bx), Image.LANCZOS)).astype(np.float32) / 255; x0, y0 = max(0, ox), max(0, oy); x1, y1 = min(W, ox + 2 * bx), min(H, oy + 2 * bx)
     if x1 <= x0 or y1 <= y0: return img
     A = A[y0 - oy:y1 - oy, x0 - ox:x1 - ox]; out = img.copy(); out[y0:y1, x0:x1] = out[y0:y1, x0:x1] * (1 - A[..., 3:]) + A[..., :3] * A[..., 3:]; return out
@@ -119,4 +122,4 @@ def S_fly(t, t0):
     return plane(img, q[0], q[1] + 16 * math.sin(v * 5.2), 205 * (1 - 0.42 * u), math.radians(-6 + 14 * math.sin(v * 1.7)), 0.12 * math.cos(v * 2.4) - 0.05, 0.42 * math.sin(v * 3.3) - 0.12, 'star', 0.98, 1.0)
 def S_edge(t, t0): return shot('edge', 'edge', t, '16')[0]
 def S_laugh(t, t0): j = 3.2 * abs(math.sin((t - t0) * 2 * math.pi * 2.1)) * math.exp(-(t - t0) * 0.5); return shot('laugh', 'laugh', t, sh=(0, -j))[0]
-def S_van(t, t0): return shot('van', 'van', t)[0]
+def S_van(t, t0): v = t - t0; return shot('van', 'van', t, u=0.93 * ease_io((v - 0.45) / 1.45) + 0.07 * v / 3.3)[0]        # he looks up, then the camera goes in to what is under his wiper
