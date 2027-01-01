@@ -1,0 +1,8 @@
+Hand-drawn 2D anime illustration, clean line art, flat cel shading. This image is a contact sheet: a 3 by 2 grid of SEPARATE square panels, each one a close-up crop of a different drawing. Keep the grid, every panel border and every panel exactly where it is. In each panel change ONLY the small area described (the mouth); everything else in every panel stays exactly as it is: same face position, same size, same colours, same line weight, same lighting. Each panel keeps exactly ONE mouth; nothing of the old closed mouth line remains where a mouth is opened. The open mouth spans the FULL width of the old closed line, both corners stay where they are, and the whole mouth with its lower lip sits well inside the editable area with clear skin below it.
+Panel 1 (top-left): the old woman is speaking grimly: her mouth open mid-word, a dark opening with the upper teeth visible.
+Panel 2 (top-middle): the old woman is speaking drily: her mouth open mid-word, a dark opening with the upper teeth visible.
+Panel 3 (top-right): the blond young man is shouting one word: his mouth wide open, a dark opening with the upper teeth visible, the same clean skin and line weight, no stubble, his glasses untouched.
+Panel 4 (bottom-left): the big man is gasping out a word in disbelief: his mouth open, a dark opening with the upper teeth visible, inside the outline of his black goatee, the goatee stays as it is.
+Panel 5 (bottom-middle): the big man is shouting proudly: his mouth wide open, a big dark opening with the upper teeth visible, inside the outline of his black goatee, the goatee stays as it is.
+The remaining dark empty panels stay dark and empty.
+No text, no letters, no captions, no numbers.

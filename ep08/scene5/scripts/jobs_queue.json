@@ -1,0 +1,42 @@
+[
+ {
+  "out": "queue.png",
+  "prompt": "@ep08/scene5/prompts/queue.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep08/scene5/gen/refs/queue.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "screen.png",
+  "prompt": "@ep08/scene5/prompts/screen.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep08/scene5/gen/refs/screen.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "lg_pair.png",
+  "prompt": "@ep08/scene5/prompts/lg_pair.txt",
+  "size": "1024x1536",
+  "quality": "medium",
+  "refs": [
+   "ep08/scene5/gen/refs/lg_pair.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "si_fam.png",
+  "prompt": "@ep08/scene5/prompts/si_fam.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep08/scene5/gen/refs/si_fam.png"
+  ],
+  "fidelity": "high"
+ }
+]

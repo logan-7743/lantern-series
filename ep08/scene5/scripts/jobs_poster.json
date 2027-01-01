@@ -1,0 +1,82 @@
+[
+ {
+  "out": "poster.png",
+  "prompt": "@ep08/scene5/prompts/poster.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep08/scene5/gen/refs/poster.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "stairs.png",
+  "prompt": "@ep08/scene5/prompts/stairs.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep08/scene5/gen/refs/stairs.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "rider_pair.png",
+  "prompt": "@ep08/scene5/prompts/rider_pair.txt",
+  "size": "1024x1536",
+  "quality": "medium",
+  "refs": [
+   "ep08/scene5/gen/refs/rider_pair.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "punch.png",
+  "prompt": "@ep08/scene5/prompts/punch.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep08/scene5/gen/refs/punch.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "crowd_oh.png",
+  "prompt": "@ep08/scene5/prompts/crowd_oh.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep08/scene5/gen/refs/crowd_oh.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "dama_pair.png",
+  "prompt": "@ep08/scene5/prompts/dama_pair.txt",
+  "size": "1024x1536",
+  "quality": "medium",
+  "refs": [
+   "ep08/scene5/gen/refs/dama_pair.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "duck.png",
+  "prompt": "@ep08/scene5/prompts/duck.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep08/scene5/gen/refs/duck.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "slap.png",
+  "prompt": "@ep08/scene5/prompts/slap.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep08/scene5/gen/refs/slap.png"
+  ],
+  "fidelity": "high"
+ }
+]

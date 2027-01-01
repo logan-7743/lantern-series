@@ -1,0 +1,477 @@
+{
+ "id": "ep08-scene5",
+ "kind": "theater-video",
+ "title": "玉米地来的老外 · 第8集 · 第五场 (scene 5)",
+ "duration": 65.61,
+ "targets": [
+  "付钱",
+  "低头",
+  "先",
+  "再",
+  "只有",
+  "地址",
+  "年轻人",
+  "电梯"
+ ],
+ "cues": [
+  {
+   "i": 0,
+   "s": "刘丝雨",
+   "zh": "家人们！",
+   "py": "Jiārenmen!",
+   "en": "Fam!",
+   "tokens": [
+    {
+     "t": "家人们",
+     "p": "jiārenmen",
+     "e": "family (what streamers call their viewers)"
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 5.45,
+   "end": 6.239000000000001,
+   "en_audio": false
+  },
+  {
+   "i": 1,
+   "s": "刘丝雨",
+   "zh": "灯先说，你再打！",
+   "py": "Dēng xiān shuō, nǐ zài dǎ!",
+   "en": "Lantern says it FIRST. Then you hit!",
+   "tokens": [
+    {
+     "t": "灯",
+     "p": "dēng",
+     "e": "Lantern (the glasses)"
+    },
+    {
+     "t": "先",
+     "p": "xiān",
+     "e": "first",
+     "target": true
+    },
+    {
+     "t": "说",
+     "p": "shuō",
+     "e": "to say"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "you"
+    },
+    {
+     "t": "再",
+     "p": "zài",
+     "e": "then, only after that",
+     "target": true
+    },
+    {
+     "t": "打",
+     "p": "dǎ",
+     "e": "to hit"
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 6.259,
+   "end": 8.376,
+   "en_audio": false
+  },
+  {
+   "i": 2,
+   "s": "外卖小哥",
+   "zh": "快点。我只有两分钟。",
+   "py": "Kuài diǎn. Wǒ zhǐ yǒu liǎng fēnzhōng.",
+   "en": "Hurry up. I've got two minutes.",
+   "tokens": [
+    {
+     "t": "快点",
+     "p": "kuài diǎn",
+     "e": "hurry up"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "只有",
+     "p": "zhǐ yǒu",
+     "e": "to have only",
+     "target": true
+    },
+    {
+     "t": "两分钟",
+     "p": "liǎng fēnzhōng",
+     "e": "two minutes"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 9.318,
+   "end": 11.18,
+   "en_audio": false
+  },
+  {
+   "i": 3,
+   "s": "大妈",
+   "zh": "我早就想打他了。",
+   "py": "Wǒ zǎo jiù xiǎng dǎ tā le.",
+   "en": "I've been wanting to hit him for weeks.",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "早就",
+     "p": "zǎo jiù",
+     "e": "for a long time already"
+    },
+    {
+     "t": "想",
+     "p": "xiǎng",
+     "e": "to want to"
+    },
+    {
+     "t": "打",
+     "p": "dǎ",
+     "e": "to hit"
+    },
+    {
+     "t": "他",
+     "p": "tā",
+     "e": "him"
+    },
+    {
+     "t": "了",
+     "p": "le",
+     "e": "(by now)"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 17.31,
+   "end": 18.918,
+   "en_audio": false
+  },
+  {
+   "i": 4,
+   "s": "安守仁",
+   "zh": "低头！",
+   "py": "Dītóu!",
+   "en": "DUCK!",
+   "tokens": [
+    {
+     "t": "低头",
+     "p": "dītóu",
+     "e": "to lower your head: duck!",
+     "target": true
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 20.85,
+   "end": 22.324,
+   "en_audio": false
+  },
+  {
+   "i": 5,
+   "s": "大妈",
+   "zh": "两下。",
+   "py": "Liǎng xià.",
+   "en": "Two.",
+   "tokens": [
+    {
+     "t": "两下",
+     "p": "liǎng xià",
+     "e": "two times (two blows)"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 25.94,
+   "end": 26.94,
+   "en_audio": false
+  },
+  {
+   "i": 6,
+   "s": "大妈",
+   "zh": "年轻人只会算一下。",
+   "py": "Niánqīng rén zhǐ huì suàn yí xià.",
+   "en": "Young people only ever count one.",
+   "tokens": [
+    {
+     "t": "年轻人",
+     "p": "niánqīng rén",
+     "e": "young people",
+     "target": true
+    },
+    {
+     "t": "只",
+     "p": "zhǐ",
+     "e": "only"
+    },
+    {
+     "t": "会",
+     "p": "huì",
+     "e": "to know how to"
+    },
+    {
+     "t": "算",
+     "p": "suàn",
+     "e": "to count"
+    },
+    {
+     "t": "一下",
+     "p": "yí xià",
+     "e": "one time (one blow)"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 26.96,
+   "end": 29.273,
+   "en_audio": false
+  },
+  {
+   "i": 7,
+   "s": "雷总",
+   "zh": "九楼……没电梯？！",
+   "py": "Jiǔ lóu… méi diàntī?!",
+   "en": "Nine floors… no LIFT?!",
+   "tokens": [
+    {
+     "t": "九楼",
+     "p": "jiǔ lóu",
+     "e": "the ninth floor"
+    },
+    {
+     "t": "……"
+    },
+    {
+     "t": "没",
+     "p": "méi",
+     "e": "there is no"
+    },
+    {
+     "t": "电梯",
+     "p": "diàntī",
+     "e": "a lift",
+     "target": true
+    },
+    {
+     "t": "？！"
+    }
+   ],
+   "start": 34.025,
+   "end": 36.221,
+   "en_audio": false
+  },
+  {
+   "i": 8,
+   "s": "雷总",
+   "zh": "……我自己来！",
+   "py": "…Wǒ zìjǐ lái!",
+   "en": "…I'll do it myself!",
+   "tokens": [
+    {
+     "t": "……"
+    },
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "自己",
+     "p": "zìjǐ",
+     "e": "myself"
+    },
+    {
+     "t": "来",
+     "p": "lái",
+     "e": "to do it"
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 36.241,
+   "end": 37.275,
+   "en_audio": false
+  },
+  {
+   "i": 9,
+   "s": "雷总",
+   "zh": "……灯，是真的。",
+   "py": "…Dēng, shì zhēn de.",
+   "en": "…Lantern is real.",
+   "tokens": [
+    {
+     "t": "……"
+    },
+    {
+     "t": "灯",
+     "p": "dēng",
+     "e": "Lantern (the glasses)"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "是",
+     "p": "shì",
+     "e": "is"
+    },
+    {
+     "t": "真的",
+     "p": "zhēn de",
+     "e": "real"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 42.305,
+   "end": 44.104,
+   "en_audio": false
+  },
+  {
+   "i": 10,
+   "s": "雷总",
+   "zh": "我付钱。",
+   "py": "Wǒ fù qián.",
+   "en": "I'm paying.",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "付钱",
+     "p": "fù qián",
+     "e": "to pay",
+     "target": true
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 44.124,
+   "end": 45.416999999999994,
+   "en_audio": false
+  },
+  {
+   "i": 11,
+   "s": "雷总",
+   "zh": "……今天。",
+   "py": "…Jīntiān.",
+   "en": "…TODAY.",
+   "tokens": [
+    {
+     "t": "……"
+    },
+    {
+     "t": "今天",
+     "p": "jīntiān",
+     "e": "today"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 45.437,
+   "end": 46.959,
+   "en_audio": false
+  },
+  {
+   "i": 12,
+   "s": "刘丝雨",
+   "zh": "一百天！！",
+   "py": "Yìbǎi tiān!!",
+   "en": "A HUNDRED DAYS!!",
+   "tokens": [
+    {
+     "t": "一百",
+     "p": "yìbǎi",
+     "e": "a hundred"
+    },
+    {
+     "t": "天",
+     "p": "tiān",
+     "e": "days"
+    },
+    {
+     "t": "！！"
+    }
+   ],
+   "start": 47.797,
+   "end": 49.052,
+   "en_audio": false
+  },
+  {
+   "i": 13,
+   "s": "刘丝雨",
+   "zh": "公司地址……",
+   "py": "Gōngsī dìzhǐ…",
+   "en": "Company address…",
+   "tokens": [
+    {
+     "t": "公司",
+     "p": "gōngsī",
+     "e": "company"
+    },
+    {
+     "t": "地址",
+     "p": "dìzhǐ",
+     "e": "address",
+     "target": true
+    },
+    {
+     "t": "……"
+    }
+   ],
+   "start": 51.917,
+   "end": 53.297,
+   "en_audio": false
+  },
+  {
+   "i": 14,
+   "s": "刘丝雨",
+   "zh": "天台。",
+   "py": "Tiāntái.",
+   "en": "The roof.",
+   "tokens": [
+    {
+     "t": "天台",
+     "p": "tiāntái",
+     "e": "a rooftop"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 53.317,
+   "end": 54.795,
+   "en_audio": false
+  }
+ ]
+}

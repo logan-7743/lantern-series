@@ -1,0 +1,122 @@
+[
+ {
+  "out": "si_tripod.png",
+  "prompt": "@ep08/scene5/prompts/si_tripod.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep08/scene5/gen/refs/si_tripod.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "lei_pair.png",
+  "prompt": "@ep08/scene5/prompts/lei_pair.txt",
+  "size": "1024x1536",
+  "quality": "medium",
+  "refs": [
+   "ep08/scene5/gen/refs/lei_pair.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "lei_back.png",
+  "prompt": "@ep08/scene5/prompts/lei_back.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep08/scene5/gen/refs/lei_back.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "lei_floor.png",
+  "prompt": "@ep08/scene5/prompts/lei_floor.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep08/scene5/gen/refs/lei_floor.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "env_up.png",
+  "prompt": "@ep08/scene5/prompts/env_up.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep08/scene5/gen/refs/env_up.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "si_hundred.png",
+  "prompt": "@ep08/scene5/prompts/si_hundred.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep08/scene5/gen/refs/si_hundred.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "si_env.png",
+  "prompt": "@ep08/scene5/prompts/si_env.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep08/scene5/gen/refs/si_env.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "si_sign.png",
+  "prompt": "@ep08/scene5/prompts/si_sign.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep08/scene5/gen/refs/si_sign.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "ins_paper.png",
+  "prompt": "@ep08/scene5/prompts/ins_paper.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep08/scene5/gen/refs/ins_paper.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "quiet.png",
+  "prompt": "@ep08/scene5/prompts/quiet.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep08/scene5/gen/refs/quiet.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "hand.png",
+  "prompt": "@ep08/scene5/prompts/hand.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep08/scene5/gen/refs/hand.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "stone.png",
+  "prompt": "@ep08/scene5/prompts/stone.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep08/scene5/gen/refs/stone.png"
+  ],
+  "fidelity": "high"
+ }
+]
