@@ -1,6 +1,8 @@
 # Episode 9: fight candidates
 
-**Nobody has chosen yet.** The owner picks from the three sheets: `single_leg.jpg`, `inside_overhand.jpg`, `knee_tap.jpg`. Yellow letter = my pick, a recommendation only. When he has chosen, write the three letters here, in this line, with the date. Until then no builder spends an image call on these moments.
+**Chosen by the owner on January 1, 2027: single_leg A, inside_overhand A, knee_tap A plus one close insert of his right hand on her left knee.**
+
+**** The owner picks from the three sheets: `single_leg.jpg`, `inside_overhand.jpg`, `knee_tap.jpg`. Yellow letter = my pick, a recommendation only. When he has chosen, write the three letters here, in this line, with the date. Until then no builder spends an image call on these moments.
 
 Three drawings per position, 16 image calls, US$1.31. Every drawing was made by the image model from drawn sheets; no photo was used.
 
