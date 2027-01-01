@@ -33,6 +33,7 @@
 ## Repairs in code after the drawings
 - `rib_down`: the first drawing held the middle of the belly; redrawn by masked edit with the palm on his right lower ribs.
 - Gold barrel painted at his right temple in `lg_firm`, `lg_dignity`, `lg_hair`, `lg_glasses`; a second gold hinge at his left ear in `lg_glasses` painted out.
+- `rex_mic`: redrawn, because his skin came out dark brown. `ep02/scene3/gen/rex_thumb.png` was attached as the reference; skin, thick neck and round crest ring now match it (`qc/rex_compare.jpg`). The drawing cuts his neck off flat at the top, so the shot is framed below that line and below the chin.
 - `ly_bun`: hoop drawn in the wrong ear, removed. `lg_sad`: cheek sunburn softened so that it does not look like a slap mark.
 - The film poster is printed on the hut wall in every picture that shows that wall.
 
@@ -63,4 +64,4 @@ Nobody has listened to this. By ear, please: 02 (does 硬哥……假 sound like
 `BILI = False` at the top of `scripts/render.py` (or `--bili`); `subs.py --bili`, `audio.py --bili`. Stills in `qc/bili/`: 4.2, 4.3, 4.4, 4.15.
 
 ## Drawings
-21 calls, US$1.56 of the 1.90 cap (`gen/spend.log`): 16 key drawings, 1 repair, 1 Bilibili arm, 3 mouth sheets. One request timed out and one lost its connection; if the service billed those, the log does not show it.
+23 calls, US$1.72 of the 1.90 cap (`gen/spend.log`): 16 key drawings, 2 redraws of Rex's hand (the second is used), 1 repair, 1 Bilibili arm, 3 mouth sheets. One request timed out and one lost its connection; if the service billed those, the log does not show it.

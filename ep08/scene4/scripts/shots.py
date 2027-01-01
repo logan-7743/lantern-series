@@ -124,7 +124,7 @@ def S_edit(t, t0):
     return view(np.ascontiguousarray(img), 960, 512, z, sh=shake(t, STAMP, 14, .25, 3) if t >= STAMP else (0, 0))[0]
 # ------------------------------------------------------------------ Rex, in the next video
 def S_rex(t, t0):
-    u = (t - t0) / (shot_end('rex') - t0); p = view(IM['rex_mic'], lerp(768, 780, u), lerp(546, 532, u), lerp(1.0, 1.045, u), rot=.25 * math.sin(t * 1.3), sh=(0, 5 * math.sin(t * 2.2)))[0]; p = cv2.resize(p, (CW, CH), interpolation=cv2.INTER_AREA)
+    u = (t - t0) / (shot_end('rex') - t0); p = view(IM['rex_mic'], lerp(790, 800, u), lerp(605, 601, u), lerp(1.225, 1.25, u), rot=.25 * math.sin(t * 1.3), sh=(0, 5 * math.sin(t * 2.2)))[0]; p = cv2.resize(p, (CW, CH), interpolation=cv2.INTER_AREA)
     return phone_land(BG(t), lay_on(p, REXBAR), t, 0.945)
 def _rexbar():
     im = Image.new('RGBA', (CW, CH), (0, 0, 0, 0)); d = ImageDraw.Draw(im); d.rounded_rectangle([34, 30, 330, 118], 44, fill=(14, 14, 18, 215)); d.ellipse([46, 38, 118, 110], fill=(150, 112, 40, 255)); d.text((82, 74), 'R', font=font('hira', 50), fill=(255, 240, 205, 255), anchor='mm'); d.text((142, 74), 'Rex', font=font('hira', 60), fill=(255, 255, 255, 255), anchor='lm')

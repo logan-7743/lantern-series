@@ -1,0 +1,12 @@
+[
+ {
+  "out": "rex_mic_v3.png",
+  "prompt": "@ep08/scene4/prompts/rex_mic_v3.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep02/scene3/gen/rex_thumb.png",
+   "ep08/scene4/gen/rex_mic_v2.png"
+  ]
+ }
+]
