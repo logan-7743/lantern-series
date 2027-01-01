@@ -1,0 +1,420 @@
+{
+ "id": "ep08-scene6",
+ "kind": "theater-video",
+ "title": "玉米地来的老外 · 第8集 · 第六场 (scene 6)",
+ "duration": 55.75,
+ "targets": [
+  "停",
+  "够",
+  "左手",
+  "戴",
+  "招",
+  "结束",
+  "输",
+  "退休"
+ ],
+ "cues": [
+  {
+   "i": 0,
+   "s": "陆野",
+   "zh": "他没输过。",
+   "py": "Tā méi shūguo.",
+   "en": "He's never lost.",
+   "tokens": [
+    {
+     "t": "他",
+     "p": "tā",
+     "e": "he"
+    },
+    {
+     "t": "没",
+     "p": "méi",
+     "e": "never"
+    },
+    {
+     "t": "输",
+     "p": "shū",
+     "e": "to lose",
+     "target": true
+    },
+    {
+     "t": "过",
+     "p": "guo",
+     "e": "(ever)"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 4.267,
+   "end": 5.481,
+   "en_audio": false
+  },
+  {
+   "i": 1,
+   "s": "陆野",
+   "zh": "他的左手……让三个人退休了。",
+   "py": "Tā de zuǒshǒu… ràng sān ge rén tuìxiū le.",
+   "en": "That left hand… has retired three people.",
+   "tokens": [
+    {
+     "t": "他的",
+     "p": "tā de",
+     "e": "his"
+    },
+    {
+     "t": "左手",
+     "p": "zuǒshǒu",
+     "e": "left hand",
+     "target": true
+    },
+    {
+     "t": "……"
+    },
+    {
+     "t": "让",
+     "p": "ràng",
+     "e": "made"
+    },
+    {
+     "t": "三个",
+     "p": "sān ge",
+     "e": "three"
+    },
+    {
+     "t": "人",
+     "p": "rén",
+     "e": "people"
+    },
+    {
+     "t": "退休",
+     "p": "tuìxiū",
+     "e": "retire",
+     "target": true
+    },
+    {
+     "t": "了",
+     "p": "le",
+     "e": "(done)"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 5.521,
+   "end": 9.325,
+   "en_audio": false
+  },
+  {
+   "i": 2,
+   "s": "陆野",
+   "zh": "我先来。",
+   "py": "Wǒ xiān lái.",
+   "en": "I'll go first.",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "先",
+     "p": "xiān",
+     "e": "first"
+    },
+    {
+     "t": "来",
+     "p": "lái",
+     "e": "come, go"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 9.825,
+   "end": 10.819,
+   "en_audio": false
+  },
+  {
+   "i": 3,
+   "s": "刘丝雨",
+   "zh": "这次，戴着。",
+   "py": "Zhè cì, dàizhe.",
+   "en": "This time, keep them on.",
+   "tokens": [
+    {
+     "t": "这次",
+     "p": "zhè cì",
+     "e": "this time"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "戴",
+     "p": "dài",
+     "e": "to wear (glasses)",
+     "target": true
+    },
+    {
+     "t": "着",
+     "p": "zhe",
+     "e": "(keep on)"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 18.633,
+   "end": 20.386,
+   "en_audio": false
+  },
+  {
+   "i": 4,
+   "s": "安守仁",
+   "zh": "我站。",
+   "py": "Wǒ zhàn.",
+   "en": "I stand.",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "站",
+     "p": "zhàn",
+     "e": "to stand"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 21.292,
+   "end": 22.605,
+   "en_audio": false
+  },
+  {
+   "i": 5,
+   "s": "白师父",
+   "zh": "打草惊蛇！",
+   "py": "Dǎ cǎo jīng shé!",
+   "en": "Hit the grass!",
+   "tokens": [
+    {
+     "t": "打草惊蛇",
+     "p": "dǎ cǎo jīng shé",
+     "e": "hit the grass, startle the snake: a feint"
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 27.373,
+   "end": 28.98,
+   "en_audio": false
+  },
+  {
+   "i": 6,
+   "s": "安守仁",
+   "zh": "守猪……",
+   "py": "Shǒu zhū…",
+   "en": "Guard the PIG…",
+   "tokens": [
+    {
+     "t": "守",
+     "p": "shǒu",
+     "e": "to guard"
+    },
+    {
+     "t": "猪",
+     "p": "zhū",
+     "e": "pig (he means 株, a tree stump)"
+    },
+    {
+     "t": "……"
+    }
+   ],
+   "start": 30.558,
+   "end": 32.146,
+   "en_audio": false
+  },
+  {
+   "i": 7,
+   "s": "安守仁",
+   "zh": "待兔！！",
+   "py": "dài tù!!",
+   "en": "wait for the RABBIT!!",
+   "tokens": [
+    {
+     "t": "待",
+     "p": "dài",
+     "e": "to wait for"
+    },
+    {
+     "t": "兔",
+     "p": "tù",
+     "e": "rabbit"
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 32.186,
+   "end": 33.383,
+   "en_audio": false
+  },
+  {
+   "i": 8,
+   "s": "安守仁",
+   "zh": "……哦。他喜欢。",
+   "py": "…Ò. Tā xǐhuan.",
+   "en": "\"…Oh. He LIKED that.\"",
+   "tokens": [
+    {
+     "t": "……"
+    },
+    {
+     "t": "哦",
+     "p": "ò",
+     "e": "oh"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "他",
+     "p": "tā",
+     "e": "he"
+    },
+    {
+     "t": "喜欢",
+     "p": "xǐhuan",
+     "e": "likes (it)"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 37.425,
+   "end": 38.978,
+   "en_audio": true
+  },
+  {
+   "i": 9,
+   "s": "刘丝雨",
+   "zh": "够了！他输了！",
+   "py": "Gòu le! Tā shū le!",
+   "en": "ENOUGH! He LOSES!",
+   "tokens": [
+    {
+     "t": "够",
+     "p": "gòu",
+     "e": "enough",
+     "target": true
+    },
+    {
+     "t": "了",
+     "p": "le",
+     "e": "(now)"
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "他",
+     "p": "tā",
+     "e": "he"
+    },
+    {
+     "t": "输",
+     "p": "shū",
+     "e": "to lose",
+     "target": true
+    },
+    {
+     "t": "了",
+     "p": "le",
+     "e": "(now)"
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 42.8,
+   "end": 44.722,
+   "en_audio": false
+  },
+  {
+   "i": 10,
+   "s": "瘦哥",
+   "zh": "……老板说，不能停。",
+   "py": "…Lǎobǎn shuō, bù néng tíng.",
+   "en": "…The boss says he can't stop.",
+   "tokens": [
+    {
+     "t": "……"
+    },
+    {
+     "t": "老板",
+     "p": "lǎobǎn",
+     "e": "the boss"
+    },
+    {
+     "t": "说",
+     "p": "shuō",
+     "e": "says"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "不能",
+     "p": "bù néng",
+     "e": "cannot"
+    },
+    {
+     "t": "停",
+     "p": "tíng",
+     "e": "to stop",
+     "target": true
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 46.742,
+   "end": 49.076,
+   "en_audio": false
+  },
+  {
+   "i": 11,
+   "s": "白师父",
+   "zh": "第三招。",
+   "py": "Dì sān zhāo.",
+   "en": "Technique three.",
+   "tokens": [
+    {
+     "t": "第三",
+     "p": "dì sān",
+     "e": "third"
+    },
+    {
+     "t": "招",
+     "p": "zhāo",
+     "e": "move, technique",
+     "target": true
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 53.95,
+   "end": 55.026,
+   "en_audio": false
+  }
+ ]
+}
