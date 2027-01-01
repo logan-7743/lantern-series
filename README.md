@@ -8,7 +8,7 @@ This repo is the source for the series: scripts, story notes, and the code that 
 
 ## What's here
 
-- `ep01-script.md` to `ep08-script.md`: episode scripts (Chinese, pinyin, English, picture notes).
+- `ep01-script.md` to `ep09-script.md`: episode scripts (Chinese, pinyin, English, picture notes).
 - `season1-arc.md`, `series-pitch.md`: the season plan and the original pitch.
 - `ep01/` to `ep08/`: one folder per scene, each with
   - `scripts/`: Python and Node code that generates keyframes, voices, sound effects and the final render,
