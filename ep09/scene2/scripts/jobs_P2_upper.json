@@ -1,0 +1,26 @@
+[
+ {
+  "out": "shared/P2_upper.png",
+  "prompt": "@ep09/scene2/prompts/P2_upper.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep09/scene2/gen/shared/P3_dip.png",
+   "ep09/scene2/gen/raw/g_upper.png",
+   "ep09/ref/tielan_apron.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "shared/P4_overhand.png",
+  "prompt": "@ep09/scene2/prompts/P4_overhand.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep09/scene2/gen/shared/P3_dip.png",
+   "ep09/scene2/gen/raw/g_over.png",
+   "ep09/ref/tielan_apron.png"
+  ],
+  "fidelity": "high"
+ }
+]

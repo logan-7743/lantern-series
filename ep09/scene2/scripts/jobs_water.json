@@ -1,0 +1,13 @@
+[
+ {
+  "out": "water.png",
+  "prompt": "@ep09/scene2/prompts/water.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep09/ref/logan_hoodie.png",
+   "ep09/ref/set_yard_night.png"
+  ],
+  "fidelity": "high"
+ }
+]

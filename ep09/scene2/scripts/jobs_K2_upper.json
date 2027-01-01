@@ -1,0 +1,13 @@
+[
+ {
+  "out": "shared/K2_upper.png",
+  "prompt": "@ep09/scene2/prompts/K2_upper.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep09/scene2/gen/shared/K1_jab.png",
+   "ep09/ref/tielan_kit.png"
+  ],
+  "fidelity": "high"
+ }
+]

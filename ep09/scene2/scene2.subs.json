@@ -1,0 +1,592 @@
+{
+ "id": "ep09-scene2",
+ "kind": "theater-video",
+ "title": "玉米地来的老外 · 第9集 · 第二场 (scene 2)",
+ "duration": 56.62,
+ "targets": [
+  "上场",
+  "准备",
+  "平的",
+  "往上",
+  "往下",
+  "拳",
+  "水",
+  "直接",
+  "睡觉",
+  "被子"
+ ],
+ "cues": [
+  {
+   "i": 0,
+   "s": "音效",
+   "zh": "（石磨声）",
+   "py": "(shímò shēng)",
+   "en": "(a stone mill, turning)",
+   "tokens": [
+    {
+     "t": "（"
+    },
+    {
+     "t": "石磨",
+     "p": "shímò",
+     "e": "stone mill"
+    },
+    {
+     "t": "声",
+     "p": "shēng",
+     "e": "sound"
+    },
+    {
+     "t": "）"
+    }
+   ],
+   "start": 0.3,
+   "end": 2.9,
+   "en_audio": false
+  },
+  {
+   "i": 1,
+   "s": "铁兰",
+   "zh": "四个声调，四个拳。",
+   "py": "Sì ge shēngdiào, sì ge quán.",
+   "en": "Four tones. Four punches.",
+   "tokens": [
+    {
+     "t": "四个",
+     "p": "sì ge",
+     "e": "four"
+    },
+    {
+     "t": "声调",
+     "p": "shēngdiào",
+     "e": "a tone"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "四个",
+     "p": "sì ge",
+     "e": "four"
+    },
+    {
+     "t": "拳",
+     "p": "quán",
+     "e": "a punch",
+     "target": true
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 3.4,
+   "end": 5.705,
+   "en_audio": false
+  },
+  {
+   "i": 2,
+   "s": "铁兰",
+   "zh": "一声，平的。",
+   "py": "Yī shēng, píng de.",
+   "en": "First tone: flat.",
+   "tokens": [
+    {
+     "t": "一声",
+     "p": "yī shēng",
+     "e": "first tone"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "平的",
+     "p": "píng de",
+     "e": "flat",
+     "target": true
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 6.25,
+   "end": 7.98,
+   "en_audio": false
+  },
+  {
+   "i": 3,
+   "s": "铁兰",
+   "zh": "二声，往上。",
+   "py": "Èr shēng, wǎng shàng.",
+   "en": "Second tone: up.",
+   "tokens": [
+    {
+     "t": "二声",
+     "p": "èr shēng",
+     "e": "second tone"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "往上",
+     "p": "wǎng shàng",
+     "e": "upward",
+     "target": true
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 9.28,
+   "end": 10.855,
+   "en_audio": false
+  },
+  {
+   "i": 4,
+   "s": "铁兰",
+   "zh": "三声，下去，再上来。",
+   "py": "Sān shēng, xiàqu, zài shànglai.",
+   "en": "Third tone: down, and back up.",
+   "tokens": [
+    {
+     "t": "三声",
+     "p": "sān shēng",
+     "e": "third tone"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "下去",
+     "p": "xiàqu",
+     "e": "to go down"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "再",
+     "p": "zài",
+     "e": "then"
+    },
+    {
+     "t": "上来",
+     "p": "shànglai",
+     "e": "to come up"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 12.155,
+   "end": 14.48,
+   "en_audio": false
+  },
+  {
+   "i": 5,
+   "s": "铁兰",
+   "zh": "四声，往下。",
+   "py": "Sì shēng, wǎng xià.",
+   "en": "Fourth tone: DOWN.",
+   "tokens": [
+    {
+     "t": "四声",
+     "p": "sì shēng",
+     "e": "fourth tone"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "往下",
+     "p": "wǎng xià",
+     "e": "downward",
+     "target": true
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 15.933,
+   "end": 17.647,
+   "en_audio": false
+  },
+  {
+   "i": 6,
+   "s": "铁兰",
+   "zh": "右边，我不打。你说话。",
+   "py": "Yòubian, wǒ bù dǎ. Nǐ shuō huà.",
+   "en": "I don't hit your right side. Now talk.",
+   "tokens": [
+    {
+     "t": "右边",
+     "p": "yòubian",
+     "e": "the right side"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "不",
+     "p": "bù",
+     "e": "not"
+    },
+    {
+     "t": "打",
+     "p": "dǎ",
+     "e": "to hit"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "you"
+    },
+    {
+     "t": "说话",
+     "p": "shuō huà",
+     "e": "to speak"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 20.367,
+   "end": 22.886,
+   "en_audio": false
+  },
+  {
+   "i": 7,
+   "s": "铁兰",
+   "zh": "早饭，想吃什么？",
+   "py": "Zǎofàn, xiǎng chī shénme?",
+   "en": "What do you want for breakfast?",
+   "tokens": [
+    {
+     "t": "早饭",
+     "p": "zǎofàn",
+     "e": "breakfast"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "想",
+     "p": "xiǎng",
+     "e": "to want"
+    },
+    {
+     "t": "吃",
+     "p": "chī",
+     "e": "to eat"
+    },
+    {
+     "t": "什么",
+     "p": "shénme",
+     "e": "what"
+    },
+    {
+     "t": "？"
+    }
+   ],
+   "start": 23.173,
+   "end": 25.061,
+   "en_audio": false
+  },
+  {
+   "i": 8,
+   "s": "安守仁",
+   "zh": "我想……睡觉！",
+   "py": "Wǒ xiǎng… shuìjiào!",
+   "en": "I want… to SLEEP!",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "想",
+     "p": "xiǎng",
+     "e": "to want"
+    },
+    {
+     "t": "……"
+    },
+    {
+     "t": "睡觉",
+     "p": "shuìjiào",
+     "e": "to sleep",
+     "target": true
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 25.683,
+   "end": 27.938,
+   "en_audio": false
+  },
+  {
+   "i": 9,
+   "s": "安守仁",
+   "zh": "水！给我一个被子！",
+   "py": "Shuǐ! Gěi wǒ yí ge bèizi!",
+   "en": "Water! Bring me a QUILT!",
+   "tokens": [
+    {
+     "t": "水",
+     "p": "shuǐ",
+     "e": "water",
+     "target": true
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "给",
+     "p": "gěi",
+     "e": "to give"
+    },
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "me"
+    },
+    {
+     "t": "一个",
+     "p": "yí ge",
+     "e": "one"
+    },
+    {
+     "t": "被子",
+     "p": "bèizi",
+     "e": "a quilt",
+     "target": true
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 31.708,
+   "end": 33.813,
+   "en_audio": false
+  },
+  {
+   "i": 10,
+   "s": "铁妈",
+   "zh": "他很直接。",
+   "py": "Tā hěn zhíjiē.",
+   "en": "He's very direct.",
+   "tokens": [
+    {
+     "t": "他",
+     "p": "tā",
+     "e": "he"
+    },
+    {
+     "t": "很",
+     "p": "hěn",
+     "e": "very"
+    },
+    {
+     "t": "直接",
+     "p": "zhíjiē",
+     "e": "direct",
+     "target": true
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 38.9,
+   "end": 40.7,
+   "en_audio": false
+  },
+  {
+   "i": 11,
+   "s": "安守仁",
+   "zh": "我准备好了！",
+   "py": "Wǒ zhǔnbèi hǎo le!",
+   "en": "I'm READY!",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "准备",
+     "p": "zhǔnbèi",
+     "e": "to get ready",
+     "target": true
+    },
+    {
+     "t": "好",
+     "p": "hǎo",
+     "e": "(done)"
+    },
+    {
+     "t": "了",
+     "p": "le",
+     "e": "(now)"
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 42.308,
+   "end": 43.544999999999995,
+   "en_audio": false
+  },
+  {
+   "i": 12,
+   "s": "安守仁",
+   "zh": "我要跟你上床！",
+   "py": "Wǒ yào gēn nǐ shàngchuáng!",
+   "en": "I want to go to BED with you!",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "要",
+     "p": "yào",
+     "e": "to want"
+    },
+    {
+     "t": "跟",
+     "p": "gēn",
+     "e": "with"
+    },
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "you"
+    },
+    {
+     "t": "上床",
+     "p": "shàngchuáng",
+     "e": "to go to bed"
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 43.565,
+   "end": 45.477,
+   "en_audio": false
+  },
+  {
+   "i": 13,
+   "s": "刘丝雨",
+   "zh": "上场！是上场！！",
+   "py": "Shàngchǎng! Shì shàngchǎng!!",
+   "en": "The RING! Get in the RING!!",
+   "tokens": [
+    {
+     "t": "上场",
+     "p": "shàngchǎng",
+     "e": "to step into the ring",
+     "target": true
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "是",
+     "p": "shì",
+     "e": "it is"
+    },
+    {
+     "t": "上场",
+     "p": "shàngchǎng",
+     "e": "to step into the ring",
+     "target": true
+    },
+    {
+     "t": "！！"
+    }
+   ],
+   "start": 45.778,
+   "end": 48.157,
+   "en_audio": false
+  },
+  {
+   "i": 14,
+   "s": "音效",
+   "zh": "（一、三、四）",
+   "py": "(yī, sān, sì)",
+   "en": "(one, three, four)",
+   "tokens": [
+    {
+     "t": "（"
+    },
+    {
+     "t": "一",
+     "p": "yī",
+     "e": "one"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "三",
+     "p": "sān",
+     "e": "three"
+    },
+    {
+     "t": "、"
+    },
+    {
+     "t": "四",
+     "p": "sì",
+     "e": "four"
+    },
+    {
+     "t": "）"
+    }
+   ],
+   "start": 50.355,
+   "end": 52.955,
+   "en_audio": false
+  },
+  {
+   "i": 15,
+   "s": "铁妈",
+   "zh": "这个，留下。",
+   "py": "Zhège, liúxia.",
+   "en": "We're keeping this one.",
+   "tokens": [
+    {
+     "t": "这个",
+     "p": "zhège",
+     "e": "this one"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "留下",
+     "p": "liúxia",
+     "e": "to keep, to stay"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 53.605,
+   "end": 55.317,
+   "en_audio": false
+  }
+ ]
+}

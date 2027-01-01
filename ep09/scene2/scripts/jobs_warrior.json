@@ -1,0 +1,36 @@
+[
+ {
+  "out": "warrior.png",
+  "prompt": "@ep09/scene2/prompts/warrior.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep09/ref/logan_hoodie.png",
+   "ep09/scene2/gen/quilt.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "down.png",
+  "prompt": "@ep09/scene2/prompts/down.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep09/ref/logan_hoodie.png",
+   "ep09/scene2/gen/quilt.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "two.png",
+  "prompt": "@ep09/scene2/prompts/two.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep09/ref/tiema.png",
+   "ep09/ref/tielan_apron.png",
+   "ep09/ref/set_yard_night.png"
+  ],
+  "fidelity": "high"
+ }
+]

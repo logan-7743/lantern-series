@@ -1,0 +1,68 @@
+[
+ {
+  "out": "try.png",
+  "prompt": "@ep09/scene2/prompts/try.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep09/ref/logan_hoodie.png",
+   "ep09/ref/set_yard_night.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "bop.png",
+  "prompt": "@ep09/scene2/prompts/bop.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep09/ref/logan_hoodie.png",
+   "ep09/ref/tielan_apron.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "slap.png",
+  "prompt": "@ep09/scene2/prompts/slap.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep09/ref/logan_hoodie.png",
+   "ep09/ref/tielan_apron.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "quilt.png",
+  "prompt": "@ep09/scene2/prompts/quilt.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep09/ref/logan_hoodie.png",
+   "ep09/ref/tiema.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "mama.png",
+  "prompt": "@ep09/scene2/prompts/mama.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep09/ref/tiema.png",
+   "ep09/ref/set_yard_night.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "window.png",
+  "prompt": "@ep09/scene2/prompts/window.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep09/ref/siyu_phone.png",
+   "ep09/ref/set_yard_night.png"
+  ],
+  "fidelity": "high"
+ }
+]

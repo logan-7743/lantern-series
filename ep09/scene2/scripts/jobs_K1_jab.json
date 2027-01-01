@@ -1,0 +1,12 @@
+[
+ {
+  "out": "shared/K1_jab.png",
+  "prompt": "@ep09/scene2/prompts/K1_jab.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep09/ref/tielan_kit.png"
+  ],
+  "fidelity": "high"
+ }
+]
