@@ -497,8 +497,8 @@ for i_ in range(4): keytick(SIGN0 + 0.05 + 0.09 * i_, 0.02, 0.2)                
 pop(CARD13, 0.045, 0.3); paper_slide(PAPER0 + 1.55, 0.35, 0.012, 0.2); tok(PAPER0 + 1.9, 0.04, 320, 0.2)
 for i_ in range(4): thud(QUIET0 + 0.35 + 0.62 * i_, 0.35 + 0.12 * i_, 0.2)                                                                 # 14: heavy steps on the stairs, coming up
 tok(PLACE, 0.16, 190, 0.0); thud(PLACE + 0.01, 0.4, 0.0)
-heartbeat(STONE0 + 0.35, 2, 0.12); alarm_low(RED0 + 0.02, 0.16, 2.6)
-for i_, s_ in enumerate((0.50, 1.05)): blip(RED0 + s_, 420, 300, 0.16, 0.06, 0)
+heartbeat(STONE0 + 0.35, 2, 0.12); alarm_low(RED0 + 0.02, 0.16, 3.1)
+for i_, s_ in enumerate(RED_STEPS[1:]): blip(RED0 + s_, 420, 300, 0.16, 0.06, 0)
 
 # ---------------------------------------------------------------- premix: limit FX vs speech
 def rms_win(x, w=0.4):

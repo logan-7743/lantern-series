@@ -70,17 +70,23 @@ def sheet_pic(row, n, viewers):
     k = ui8.SHEET[row]; pic = ui8.sheet_screen(**k, viewers=viewers, size=wquad(Q['screen'])).copy(); rows = k.get('rows') or []; y0 = 134
     if rows and n < len(rows): h, w = pic.shape[:2]; g = (h - y0) / len(rows); pic[int(y0 + g * n):h - 20, 22:w - 22] = pic[int(y0 + 4), 40]
     return pic
-def dusk(img, k=1.0): return np.clip(img * (1 - k) + k * (img * np.float32([0.46, 0.50, 0.78]) + np.float32([0.0, 0.005, 0.03])), 0, 1)
+def night(img, tint=(0.20, 0.30, 0.60), keep=0.30, lamp=0.0):
+    """grade a sunset drawing to the blue night of the 088 and stone shots: most of its own colour goes, the rest turns blue.  lamp: how much of a small warm light survives"""
+    l = (img @ np.float32([0.30, 0.59, 0.11]))[..., None]; o = (img * keep + l * (1 - keep)) * np.float32(tint) + np.float32([0.004, 0.008, 0.022])
+    return np.clip(o, 0, 1)
 def screen(row, n, viewers):
     key = ('sheet', row, n, viewers)
     if key not in _SRC:
-        red = ui8.SHEET[row].get('red'); bright = src('screen2'); base = dusk(bright) if red else bright
+        red = ui8.SHEET[row].get('red'); bright = src('screen2'); base = night(bright, (0.095, 0.19, 0.37), 0.25) if red else bright
         a = ui8.on_cloth(bright, sheet_pic(row, n, viewers), q2(Q['screen'])); m = np.zeros(a.shape[:2], np.float32); cv2.fillPoly(m, [np.int32(q2(Q['screen']))], 1.0)
-        if red: m3 = cv2.GaussianBlur(m, (0, 0), 0.8)[..., None]; glow = cv2.GaussianBlur(m, (0, 0), 130)[..., None]; a = np.clip(base * (1 - m3) + base * glow * np.float32([1.5, 0.1, 0.05]) * (1 - m3) + a * m3 * 1.12, 0, 1)
+        if red: m3 = cv2.GaussianBlur(m, (0, 0), 0.8)[..., None]; glow = cv2.GaussianBlur(m, (0, 0), 130)[..., None]; a = np.clip(base * (1 - m3) + base * glow * np.float32([0.8, 0.05, 0.03]) * (1 - m3) + a * m3 * 1.12, 0, 1)
         _SRC[key] = a
     return _SRC[key]
 def mk_oh(): return wall_poster(IM['crowd_oh'], Q['crowd_poster'], 'crowd_poster', 'crowd_oh')
-def mk_quiet(): return wall_poster(IM['quiet'], Q['quiet_poster'], None, 'quiet')
+def mk_quiet():
+    """deeper dusk than the drawing (the next shots are night); the bulb over the door keeps its light"""
+    a = wall_poster(IM['quiet'], Q['quiet_poster'], None, 'quiet'); h, w = a.shape[:2]; yy, xx = np.mgrid[0:h, 0:w].astype(np.float32); k = (0.85 * np.exp(-(((xx - BULB[0]) ** 2 + (yy - BULB[1]) ** 2) / (2 * 75 ** 2))) * np.clip((yy - ROOF) / 14, 0, 1))[..., None]
+    return night(a, (0.50, 0.50, 0.80), 0.55) * (1 - k) + a * k
 def mk_stone(): return wall_poster(IM['stone'], Q['stone_poster'], None, 'stone')
 MK = {'stone': mk_stone, 'oh': mk_oh, 'quiet': mk_quiet, 'screen2': lambda: up2(IM['screen']), 'poster': mk_poster, 'paper': mk_paper, 'hand': mk_hand, 'queue': mk_queue}
 # ------------------------------------------------------------------ shots, in order
@@ -93,7 +99,7 @@ def sheet_shot(name, row, t, t0, steps, viewers, en, v=V, sh=(0, 0)):
     n = sum(t >= t0 + s for s in steps); img = cam(screen(row, n, viewers), name, v(name, t), t, sh)[0]
     for s in steps:
         if 0 <= t - t0 - s < 0.10: img = np.clip(img * 1.10, 0, 1)
-    return note(img, en)
+    return note(img, en) if en else img
 def S_sh3(t, t0): return sheet_shot('sh3', '5.3', t, t0, (0.0, 0.42, 0.84), '300万', 'Prediction: right hand, then checks his phone. 100%')
 def S_punch(t, t0):
     img = N('punch', 'punch', t, None, shake(t, t0 + 0.04, 16, 0.25, 3), VF); u = (t - t0) / 0.30
@@ -145,4 +151,15 @@ def S_paper(t, t0): return card(cam(src('paper'), 'paper', V('paper', t), t)[0],
 def S_quiet(t, t0): return live(cam(src('quiet'), 'quiet', V('quiet', t), t)[0], t)
 def S_hand(t, t0): return vig(cam(src('hand'), 'hand', V('hand', t), t, shake(t, PLACE, 9, 0.22, 4))[0], 0.4)
 def S_stone(t, t0): return live(vig(cam(src('stone'), 'stone', V('stone', t), t)[0], 0.35), t)
-def S_red(t, t0): return sheet_shot('red', '5.14', t, t0, (0.0, 0.50, 1.05), '410万', 'Name: ???   Prediction: left hook. 100%   Advice: LEAVE.') if t - t0 >= 0.08 else flash(sheet_shot('red', '5.14', t, t0, (0.0, 0.50, 1.05), '410万', ' '), 0.5, (1.0, 0.15, 0.1))
+RED_EN = ('Name: ???', 'Prediction: left hook. 100%', 'Advice: LEAVE.')
+def red_note(img, n):
+    """the English comes on with the Chinese, one line at a time; every part has its final place from the start, so nothing jumps"""
+    def mk():
+        def dr(im, d):
+            f = font('song', 38); ws = [d.textlength(s, font=f) for s in RED_EN]; x = W / 2 - (sum(ws) + 2 * 44) / 2
+            for s, w in list(zip(RED_EN, ws))[:n]: d.text((x, H - 66), s, font=f, fill=(255, 252, 245, 255), anchor='lm', stroke_width=4, stroke_fill=(0, 0, 0, 215)); x += w + 44
+        return rgba_layer(dr)
+    return comp(img, lay(('red_en', n), mk)) if n else img
+def S_red(t, t0):
+    img = sheet_shot('red', '5.14', t, t0, RED_STEPS, '410万', None); n = sum(t >= t0 + s for s in RED_STEPS)
+    return red_note(img, n) if t - t0 >= 0.08 else flash(img, 0.5, (1.0, 0.15, 0.1))

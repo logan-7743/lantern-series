@@ -72,7 +72,8 @@ HAND0 = QUIET0 + 2.20
 PLACE = HAND0 + 0.12
 STONE0 = HAND0 + 1.90
 RED0 = STONE0 + 2.40
-T_END = RED0 + 3.10                             # hard cut on the red sheet
+RED_STEPS = (0.0, 0.50, 1.05)                   #     its three lines, Chinese and English together
+T_END = RED0 + 3.60                             # hard cut on the red sheet
 
 SHOTS = [('poster', POSTER0), ('queue', QUEUE0), ('fam', FAM0), ('stairs', STAIRS0), ('rider', RIDER0), ('sh3', SHEET3), ('punch', PUNCH0), ('rph', RPH0), ('oh', OH0), ('dama', DAMA0), ('sh5', SHEET5), ('face', FACE0), ('duck', DUCK0), ('sh7', SHEET7), ('slap', SLAP0),
          ('dtwo', DTWO0), ('cheek', CHEEK0), ('comm', COMM0), ('leid', LEID0), ('fists', FISTS0), ('sh10', SHEET10), ('back', BACK0), ('floor', FLOOR0), ('envup', ENVUP0), ('hund', HUND0), ('env', ENV0), ('sign', SIGN0), ('paper', PAPER0),

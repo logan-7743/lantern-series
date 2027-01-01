@@ -1,6 +1,6 @@
 # Episode 8, scene 5 (上来): review
 
-`scene5.mp4` (captions) and `scene5.clean.mp4` (no captions). 65.6 s, 32 shots, 28 pictures from 24 drawings, hard cut at both ends.
+`scene5.mp4` (captions) and `scene5.clean.mp4` (no captions). 66.1 s, 32 shots, 28 pictures from 24 drawings, hard cut at both ends.
 
 ## Shots
 
@@ -23,11 +23,12 @@
 
 ## Departures from the script
 
-- 65.6 s against the 53 s estimate: the printed predictions, cards and comments need reading time.
+- 66.1 s against the 53 s estimate: the printed predictions, cards and comments need reading time.
 - A plain English line stands under the notice, the sheet and the comments when nobody speaks.
 - Added pictures: the stairwell, Logan counting one finger, 刘丝雨 at the tripod, the two of them staring at the envelope, and a wide of 石脸 between his hand and the red sheet.
 - Before the first prediction the sheet shows the counter and a lantern mark.
 - The counter 直播中 is left out of the shots where a head or hand fills that corner.
+- On the red sheet the English comes on line by line with the Chinese; the full text then stays 2.5 s (the scene is 0.5 s longer for it). The strip is part of the picture, so the clean version has it too.
 - The dummies are framed out: the sheet drawing shows all three whole, and the left one has had an arm off since scene 3.
 - The contract is ui8's own print with its blocks moved closer (in `scripts/shots.py`), because the drawn sheet is nearly square; its grey filler lines are left out so that the caption has room.
 
@@ -35,11 +36,12 @@
 
 - The gold barrel on Logan's right temple in four drawings; 刘丝雨's red band in the wide queue shot.
 - The door leaf behind 石脸 is painted out; the empty hinges stay.
+- Graded by code: the quiet queue to deep dusk (the bulb over the door keeps its light), the red sheet's surroundings to the blue night of 088 and 石脸.
 - 雷总's moustache: the model's open mouths wiped it out, so only the mouth itself is used.
 
 ## Weak spots
 
-- The light jumps: 56.0 s is pink dusk, 58.2 and 60.1 s are blue night, 62.5 s is pink again.
+- The light drops quickly: 53.3 s is still orange sunset, 56.0 s deep violet dusk, 58.2 s night.
 - 088 is already lying on the door when the shot starts; the hand does not move.
 - Logan's face at 20.4 s is tense rather than startled, and 雷总 looks angry rather than exhausted.
 - The right wall of the stairwell is the drawing's own mirror image in shadow, to make room for the card.
@@ -50,7 +52,7 @@
 ## Sound
 
 - `check_scene.sh`: voices -11, gaps -27, floor -39 dB (floor 28 dB under the voices), exit 0. Loudness -15.9 LUFS, peak -1.7 dBFS.
-- Music is at least 18.1 dB under every line. No wind or hiss bed.
+- Music is at least 18.2 dB under every line. No wind or hiss bed.
 - Decode of both files: 0 errors. freezedetect: none.
 - `scripts/overlap_check.py`: 557 captioned frames, no card, counter, comment or English strip touches a caption; smallest gap 20 px.
 - Lines were checked by transcription and pitch only, not by ear. Listen to 低头 (20.9 s: must not sound like 地图), 灯先说 (6.3 s) and 灯，是真的 (42.3 s): the transcriber wrote homophones for 灯先, 再 and 灯.
