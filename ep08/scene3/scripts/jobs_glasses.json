@@ -1,0 +1,24 @@
+[
+ {
+  "out": "glasses.png",
+  "prompt": "@ep08/scene3/prompts/glasses.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep08/scene3/gen/raw/board_logan.png",
+   "ep08/ref/set_roof_day.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "nstop.png",
+  "prompt": "@ep08/scene3/prompts/nstop.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep08/ref/baishifu.png",
+   "ep08/scene3/gen/nbai.png"
+  ],
+  "fidelity": "high"
+ }
+]

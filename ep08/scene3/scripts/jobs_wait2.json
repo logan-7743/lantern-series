@@ -1,0 +1,22 @@
+[
+ {
+  "out": "wait2.png",
+  "prompt": "@ep08/scene3/prompts/wait2.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep08/scene3/gen/wait1.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "wait3.png",
+  "prompt": "@ep08/scene3/prompts/wait3.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep08/scene3/gen/wait1.png"
+  ],
+  "fidelity": "high"
+ }
+]

@@ -1,0 +1,66 @@
+[
+ {
+  "out": "armdown.png",
+  "prompt": "@ep08/scene3/prompts/armdown.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep08/scene3/gen/three.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "flick.png",
+  "prompt": "@ep08/scene3/prompts/flick.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep08/scene3/gen/three.png",
+   "ep08/ref/baishifu.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "belly.png",
+  "prompt": "@ep08/scene3/prompts/belly.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep08/scene3/gen/raw/board_duo.png",
+   "ep08/ref/set_roof_day.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "pig.png",
+  "prompt": "@ep08/scene3/prompts/pig.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep08/scene3/gen/raw/board_logan.png",
+   "ep08/ref/set_roof_day.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "fist.png",
+  "prompt": "@ep08/scene3/prompts/fist.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep08/scene3/gen/raw/board_dama.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "amazed.png",
+  "prompt": "@ep08/scene3/prompts/amazed.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep08/scene3/gen/raw/board_logan.png",
+   "ep08/ref/set_roof_day.png"
+  ],
+  "fidelity": "high"
+ }
+]

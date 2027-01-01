@@ -1,0 +1,13 @@
+[
+ {
+  "out": "kick.png",
+  "prompt": "@ep08/scene3/prompts/kick.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep08/scene3/gen/raw/board_armless.png",
+   "ep08/scene3/gen/raw/board_logan.png"
+  ],
+  "fidelity": "high"
+ }
+]

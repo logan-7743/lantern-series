@@ -1,0 +1,156 @@
+[
+ {
+  "out": "towel.png",
+  "prompt": "@ep08/scene3/prompts/towel.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep08/ref/baishifu.png",
+   "ep08/ref/set_roof_day.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "three.png",
+  "prompt": "@ep08/scene3/prompts/three.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep08/ref/set_roof_day.png",
+   "ep08/ref/baishifu.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "glasses.png",
+  "prompt": "@ep08/scene3/prompts/glasses.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep08/scene3/gen/raw/board_logan.png",
+   "ep08/ref/set_roof_day.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "teach1.png",
+  "prompt": "@ep08/scene3/prompts/teach1.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep08/ref/baishifu.png",
+   "ep08/ref/set_roof_day.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "feint.png",
+  "prompt": "@ep08/scene3/prompts/feint.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep08/scene3/gen/raw/board_duo.png",
+   "ep08/ref/set_roof_day.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "teach2.png",
+  "prompt": "@ep08/scene3/prompts/teach2.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep08/ref/baishifu.png",
+   "ep08/ref/set_roof_day.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "tree.png",
+  "prompt": "@ep08/scene3/prompts/tree.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep08/ref/baishifu.png",
+   "ep08/ref/set_roof_day.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "wait1.png",
+  "prompt": "@ep08/scene3/prompts/wait1.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep08/scene3/gen/raw/board_logan.png",
+   "ep08/ref/set_roof_day.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "swing.png",
+  "prompt": "@ep08/scene3/prompts/swing.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep08/scene3/gen/raw/board_dama.png",
+   "ep08/ref/set_roof_day.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "slip.png",
+  "prompt": "@ep08/scene3/prompts/slip.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep08/scene3/gen/raw/board_dama.png",
+   "ep08/ref/set_roof_day.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "rabbit.png",
+  "prompt": "@ep08/scene3/prompts/rabbit.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep08/ref/baishifu.png",
+   "ep08/ref/set_roof_day.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "nwide.png",
+  "prompt": "@ep08/scene3/prompts/nwide.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep08/ref/set_roof_night.png",
+   "ep08/scene3/gen/raw/board_duo.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "nlogan.png",
+  "prompt": "@ep08/scene3/prompts/nlogan.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep08/scene3/gen/raw/board_logan.png",
+   "ep08/ref/set_roof_night.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "nbai.png",
+  "prompt": "@ep08/scene3/prompts/nbai.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep08/ref/baishifu.png",
+   "ep08/ref/set_roof_night.png"
+  ],
+  "fidelity": "high"
+ }
+]

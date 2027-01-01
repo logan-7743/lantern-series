@@ -1,0 +1,950 @@
+{
+ "id": "ep08-scene3",
+ "kind": "theater-video",
+ "title": "玉米地来的老外 · 第8集 · 第三场 (scene 3)",
+ "duration": 74.79,
+ "targets": [
+  "兔",
+  "兔子",
+  "年轻",
+  "招",
+  "摔",
+  "真",
+  "真的",
+  "等",
+  "蛇",
+  "道具"
+ ],
+ "cues": [
+  {
+   "i": 0,
+   "s": "白师父",
+   "zh": "红，是别人给的。",
+   "py": "Hóng, shì biérén gěi de.",
+   "en": "Famous is something others give you.",
+   "tokens": [
+    {
+     "t": "红",
+     "p": "hóng",
+     "e": "famous (red)"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "是",
+     "p": "shì",
+     "e": "is"
+    },
+    {
+     "t": "别人",
+     "p": "biérén",
+     "e": "other people"
+    },
+    {
+     "t": "给",
+     "p": "gěi",
+     "e": "to give"
+    },
+    {
+     "t": "的",
+     "p": "de",
+     "e": "(thing given)"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 0.45,
+   "end": 2.353,
+   "en_audio": false
+  },
+  {
+   "i": 1,
+   "s": "白师父",
+   "zh": "站，是自己的。",
+   "py": "Zhàn, shì zìjǐ de.",
+   "en": "Standing is yours.",
+   "tokens": [
+    {
+     "t": "站",
+     "p": "zhàn",
+     "e": "to stand"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "是",
+     "p": "shì",
+     "e": "is"
+    },
+    {
+     "t": "自己的",
+     "p": "zìjǐ de",
+     "e": "one's own"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 2.373,
+   "end": 3.995,
+   "en_audio": false
+  },
+  {
+   "i": 2,
+   "s": "白师父",
+   "zh": "三个木人。",
+   "py": "Sān ge mùrén.",
+   "en": "Three wooden men.",
+   "tokens": [
+    {
+     "t": "三个",
+     "p": "sān ge",
+     "e": "three"
+    },
+    {
+     "t": "木人",
+     "p": "mùrén",
+     "e": "wooden man, training dummy"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 4.571,
+   "end": 5.681,
+   "en_audio": false
+  },
+  {
+   "i": 3,
+   "s": "白师父",
+   "zh": "一个是真的，两个是道具。",
+   "py": "Yí ge shì zhēn de, liǎng ge shì dàojù.",
+   "en": "One is real, two are props.",
+   "tokens": [
+    {
+     "t": "一个",
+     "p": "yí ge",
+     "e": "one"
+    },
+    {
+     "t": "是",
+     "p": "shì",
+     "e": "is"
+    },
+    {
+     "t": "真的",
+     "p": "zhēn de",
+     "e": "real",
+     "target": true
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "两个",
+     "p": "liǎng ge",
+     "e": "two"
+    },
+    {
+     "t": "是",
+     "p": "shì",
+     "e": "are"
+    },
+    {
+     "t": "道具",
+     "p": "dàojù",
+     "e": "a prop",
+     "target": true
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 5.701,
+   "end": 8.117,
+   "en_audio": false
+  },
+  {
+   "i": 4,
+   "s": "白师父",
+   "zh": "哪个是真的？",
+   "py": "Nǎge shì zhēn de?",
+   "en": "Which one's real?",
+   "tokens": [
+    {
+     "t": "哪个",
+     "p": "nǎge",
+     "e": "which one"
+    },
+    {
+     "t": "是",
+     "p": "shì",
+     "e": "is"
+    },
+    {
+     "t": "真的",
+     "p": "zhēn de",
+     "e": "real",
+     "target": true
+    },
+    {
+     "t": "？"
+    }
+   ],
+   "start": 8.137,
+   "end": 9.261,
+   "en_audio": false
+  },
+  {
+   "i": 5,
+   "s": "音效",
+   "zh": "（轻轻一碰，手臂掉了）",
+   "py": "(Qīngqīng yí pèng, shǒubì diào le)",
+   "en": "(One light tap. The arm falls off.)",
+   "tokens": [
+    {
+     "t": "（"
+    },
+    {
+     "t": "轻轻",
+     "p": "qīngqīng",
+     "e": "lightly"
+    },
+    {
+     "t": "一碰",
+     "p": "yí pèng",
+     "e": "one touch"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "手臂",
+     "p": "shǒubì",
+     "e": "arm"
+    },
+    {
+     "t": "掉",
+     "p": "diào",
+     "e": "to fall off"
+    },
+    {
+     "t": "了",
+     "p": "le",
+     "e": "(done)"
+    },
+    {
+     "t": "）"
+    }
+   ],
+   "start": 9.659,
+   "end": 12.409,
+   "en_audio": false
+  },
+  {
+   "i": 6,
+   "s": "安守仁",
+   "zh": "……中间那个是真的。",
+   "py": "…Zhōngjiān nàge shì zhēn de.",
+   "en": "\"…Middle one's REAL.\"",
+   "tokens": [
+    {
+     "t": "……"
+    },
+    {
+     "t": "中间",
+     "p": "zhōngjiān",
+     "e": "middle"
+    },
+    {
+     "t": "那个",
+     "p": "nàge",
+     "e": "that one"
+    },
+    {
+     "t": "是",
+     "p": "shì",
+     "e": "is"
+    },
+    {
+     "t": "真的",
+     "p": "zhēn de",
+     "e": "real",
+     "target": true
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 14.659,
+   "end": 16.443,
+   "en_audio": true
+  },
+  {
+   "i": 7,
+   "s": "Lantern",
+   "zh": "木人，预测：不动，100%。",
+   "py": "Mùrén, yùcè: bú dòng, bǎi fēn zhī bǎi.",
+   "en": "(on the glasses) Wooden man. Prediction: will not move. 100%.",
+   "tokens": [
+    {
+     "t": "木人",
+     "p": "mùrén",
+     "e": "wooden man"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "预测",
+     "p": "yùcè",
+     "e": "prediction"
+    },
+    {
+     "t": "："
+    },
+    {
+     "t": "不动",
+     "p": "bú dòng",
+     "e": "does not move"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "100%",
+     "p": "bǎi fēn zhī bǎi",
+     "e": "100%"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 19.259,
+   "end": 22.009,
+   "en_audio": false
+  },
+  {
+   "i": 8,
+   "s": "白师父",
+   "zh": "第一招：打草惊蛇。",
+   "py": "Dì yī zhāo: dǎ cǎo jīng shé.",
+   "en": "Technique one: hit the grass, scare the snake.",
+   "tokens": [
+    {
+     "t": "第一",
+     "p": "dì yī",
+     "e": "first"
+    },
+    {
+     "t": "招",
+     "p": "zhāo",
+     "e": "move, technique",
+     "target": true
+    },
+    {
+     "t": "："
+    },
+    {
+     "t": "打草",
+     "p": "dǎ cǎo",
+     "e": "hit the grass"
+    },
+    {
+     "t": "惊",
+     "p": "jīng",
+     "e": "to startle"
+    },
+    {
+     "t": "蛇",
+     "p": "shé",
+     "e": "snake",
+     "target": true
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 22.509,
+   "end": 25.628,
+   "en_audio": false
+  },
+  {
+   "i": 9,
+   "s": "白师父",
+   "zh": "第二招：守株待兔。",
+   "py": "Dì èr zhāo: shǒu zhū dài tù.",
+   "en": "Technique two: guard the zhū, wait for the rabbit.",
+   "tokens": [
+    {
+     "t": "第二",
+     "p": "dì èr",
+     "e": "second"
+    },
+    {
+     "t": "招",
+     "p": "zhāo",
+     "e": "move, technique",
+     "target": true
+    },
+    {
+     "t": "："
+    },
+    {
+     "t": "守",
+     "p": "shǒu",
+     "e": "to guard"
+    },
+    {
+     "t": "株",
+     "p": "zhū",
+     "e": "(tree) stump"
+    },
+    {
+     "t": "待",
+     "p": "dài",
+     "e": "to wait for"
+    },
+    {
+     "t": "兔",
+     "p": "tù",
+     "e": "rabbit",
+     "target": true
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 28.768,
+   "end": 30.622,
+   "en_audio": false
+  },
+  {
+   "i": 10,
+   "s": "安守仁",
+   "zh": "守猪？我会！",
+   "py": "Shǒu zhū? Wǒ huì!",
+   "en": "Guard the PIG? I can do that!",
+   "tokens": [
+    {
+     "t": "守",
+     "p": "shǒu",
+     "e": "to guard"
+    },
+    {
+     "t": "猪",
+     "p": "zhū",
+     "e": "pig"
+    },
+    {
+     "t": "？"
+    },
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "会",
+     "p": "huì",
+     "e": "can, know how"
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 31.175,
+   "end": 32.839,
+   "en_audio": false
+  },
+  {
+   "i": 11,
+   "s": "安守仁",
+   "zh": "我叔叔有农场！",
+   "py": "Wǒ shūshu yǒu nóngchǎng!",
+   "en": "My uncle has a farm!",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "my"
+    },
+    {
+     "t": "叔叔",
+     "p": "shūshu",
+     "e": "uncle"
+    },
+    {
+     "t": "有",
+     "p": "yǒu",
+     "e": "to have"
+    },
+    {
+     "t": "农场",
+     "p": "nóngchǎng",
+     "e": "farm"
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 32.859,
+   "end": 35.049,
+   "en_audio": false
+  },
+  {
+   "i": 12,
+   "s": "白师父",
+   "zh": "……是树。没有猪。",
+   "py": "…Shì shù. Méiyǒu zhū.",
+   "en": "…It's a tree stump. There is no pig.",
+   "tokens": [
+    {
+     "t": "……"
+    },
+    {
+     "t": "是",
+     "p": "shì",
+     "e": "it is"
+    },
+    {
+     "t": "树",
+     "p": "shù",
+     "e": "tree"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "没有",
+     "p": "méiyǒu",
+     "e": "there is no"
+    },
+    {
+     "t": "猪",
+     "p": "zhū",
+     "e": "pig"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 35.895,
+   "end": 38.187,
+   "en_audio": false
+  },
+  {
+   "i": 13,
+   "s": "白师父",
+   "zh": "你等。",
+   "py": "Nǐ děng.",
+   "en": "You wait.",
+   "tokens": [
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "you"
+    },
+    {
+     "t": "等",
+     "p": "děng",
+     "e": "to wait",
+     "target": true
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 39.706,
+   "end": 41.249,
+   "en_audio": false
+  },
+  {
+   "i": 14,
+   "s": "白师父",
+   "zh": "他来。",
+   "py": "Tā lái.",
+   "en": "He comes.",
+   "tokens": [
+    {
+     "t": "他",
+     "p": "tā",
+     "e": "he"
+    },
+    {
+     "t": "来",
+     "p": "lái",
+     "e": "to come"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 41.659,
+   "end": 43.204,
+   "en_audio": false
+  },
+  {
+   "i": 15,
+   "s": "白师父",
+   "zh": "你打。",
+   "py": "Nǐ dǎ.",
+   "en": "You hit.",
+   "tokens": [
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "you"
+    },
+    {
+     "t": "打",
+     "p": "dǎ",
+     "e": "to hit"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 43.614,
+   "end": 44.767,
+   "en_audio": false
+  },
+  {
+   "i": 16,
+   "s": "大妈",
+   "zh": "让开！收衣服！",
+   "py": "Ràngkāi! Shōu yīfu!",
+   "en": "MOVE! Laundry!",
+   "tokens": [
+    {
+     "t": "让开",
+     "p": "ràngkāi",
+     "e": "get out of the way"
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "收",
+     "p": "shōu",
+     "e": "to take in"
+    },
+    {
+     "t": "衣服",
+     "p": "yīfu",
+     "e": "clothes"
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 44.927,
+   "end": 46.956,
+   "en_audio": false
+  },
+  {
+   "i": 17,
+   "s": "音效",
+   "zh": "（呼——）",
+   "py": "(Hū—)",
+   "en": "(A miss.)",
+   "tokens": [
+    {
+     "t": "（"
+    },
+    {
+     "t": "呼",
+     "p": "hū",
+     "e": "whoosh"
+    },
+    {
+     "t": "——"
+    },
+    {
+     "t": "）"
+    }
+   ],
+   "start": 47.214,
+   "end": 48.214,
+   "en_audio": false
+  },
+  {
+   "i": 18,
+   "s": "白师父",
+   "zh": "嗯。兔子。",
+   "py": "Ǹg. Tùzi.",
+   "en": "Mm. Rabbit.",
+   "tokens": [
+    {
+     "t": "嗯",
+     "p": "ǹg",
+     "e": "mm"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "兔子",
+     "p": "tùzi",
+     "e": "rabbit",
+     "target": true
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 52.114,
+   "end": 53.846,
+   "en_audio": false
+  },
+  {
+   "i": 19,
+   "s": "安守仁",
+   "zh": "第三招呢？",
+   "py": "Dì sān zhāo ne?",
+   "en": "What's technique three?",
+   "tokens": [
+    {
+     "t": "第三",
+     "p": "dì sān",
+     "e": "third"
+    },
+    {
+     "t": "招",
+     "p": "zhāo",
+     "e": "move, technique",
+     "target": true
+    },
+    {
+     "t": "呢",
+     "p": "ne",
+     "e": "and what about…?"
+    },
+    {
+     "t": "？"
+    }
+   ],
+   "start": 57.084,
+   "end": 58.475,
+   "en_audio": false
+  },
+  {
+   "i": 20,
+   "s": "白师父",
+   "zh": "假戏真做。",
+   "py": "Jiǎ xì zhēn zuò.",
+   "en": "Play it fake, do it real.",
+   "tokens": [
+    {
+     "t": "假",
+     "p": "jiǎ",
+     "e": "fake"
+    },
+    {
+     "t": "戏",
+     "p": "xì",
+     "e": "play, acting"
+    },
+    {
+     "t": "真",
+     "p": "zhēn",
+     "e": "real",
+     "target": true
+    },
+    {
+     "t": "做",
+     "p": "zuò",
+     "e": "to do"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 59.164,
+   "end": 60.458999999999996,
+   "en_audio": false
+  },
+  {
+   "i": 21,
+   "s": "白师父",
+   "zh": "你太年轻。要先摔四十年。",
+   "py": "Nǐ tài niánqīng. Yào xiān shuāi sìshí nián.",
+   "en": "You're too young. You have to fall for forty years first.",
+   "tokens": [
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "you"
+    },
+    {
+     "t": "太",
+     "p": "tài",
+     "e": "too"
+    },
+    {
+     "t": "年轻",
+     "p": "niánqīng",
+     "e": "young",
+     "target": true
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "要",
+     "p": "yào",
+     "e": "must"
+    },
+    {
+     "t": "先",
+     "p": "xiān",
+     "e": "first"
+    },
+    {
+     "t": "摔",
+     "p": "shuāi",
+     "e": "to fall",
+     "target": true
+    },
+    {
+     "t": "四十年",
+     "p": "sìshí nián",
+     "e": "forty years"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 60.479,
+   "end": 63.508,
+   "en_audio": false
+  },
+  {
+   "i": 22,
+   "s": "白师父",
+   "zh": "我打了四十年。",
+   "py": "Wǒ dǎ le sìshí nián.",
+   "en": "I fought for forty years.",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "打",
+     "p": "dǎ",
+     "e": "to fight"
+    },
+    {
+     "t": "了",
+     "p": "le",
+     "e": "(done)"
+    },
+    {
+     "t": "四十年",
+     "p": "sìshí nián",
+     "e": "forty years"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 64.102,
+   "end": 65.941,
+   "en_audio": false
+  },
+  {
+   "i": 23,
+   "s": "白师父",
+   "zh": "……没真的打过一次。",
+   "py": "…Méi zhēn de dǎguo yí cì.",
+   "en": "…I never had one real fight.",
+   "tokens": [
+    {
+     "t": "……"
+    },
+    {
+     "t": "没",
+     "p": "méi",
+     "e": "did not"
+    },
+    {
+     "t": "真的",
+     "p": "zhēn de",
+     "e": "really",
+     "target": true
+    },
+    {
+     "t": "打",
+     "p": "dǎ",
+     "e": "to fight"
+    },
+    {
+     "t": "过",
+     "p": "guo",
+     "e": "(ever)"
+    },
+    {
+     "t": "一次",
+     "p": "yí cì",
+     "e": "once"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 65.961,
+   "end": 67.802,
+   "en_audio": false
+  },
+  {
+   "i": 24,
+   "s": "安守仁",
+   "zh": "可是，你真的摔了。",
+   "py": "Kěshì, nǐ zhēn de shuāi le.",
+   "en": "But you really fell.",
+   "tokens": [
+    {
+     "t": "可是",
+     "p": "kěshì",
+     "e": "but"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "you"
+    },
+    {
+     "t": "真的",
+     "p": "zhēn de",
+     "e": "really",
+     "target": true
+    },
+    {
+     "t": "摔",
+     "p": "shuāi",
+     "e": "to fall",
+     "target": true
+    },
+    {
+     "t": "了",
+     "p": "le",
+     "e": "(done)"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 68.417,
+   "end": 71.868,
+   "en_audio": false
+  }
+ ]
+}
