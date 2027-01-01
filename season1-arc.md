@@ -123,3 +123,5 @@ Before the first long break in the series, Logan comes close to having to go bac
 ## Episode 8 (Logan, Dec 31)
 
 Logan's direction: by now they should be getting well known, from the social media and from Rex, and because the tech is really good. Things start looking up, but it can't be all rainbows. Script draft: `ep08-script.md`, 《天台》. It ends with money for 99 days and a visa for 10, and 铁兰 offering a bed and an address in exchange for a sparring partner, which makes the 铁兰 episode (season plan no. 9) Episode 9, 《陪练》. The "nearly has to go back to the US" beat is still to come.
+
+**Built January 1, 2027,** as written, in nine scenes. Fight positions chosen by Logan: body hook A, counter A, rib hook A, fake knockout B, C, D (`ep08/cand/README.md`).
