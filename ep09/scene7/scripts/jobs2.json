@@ -1,0 +1,24 @@
+[
+ {
+  "out": "crops/sheet_out.png",
+  "prompt": "@ep09/scene7/prompts/mouths.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep09/scene7/gen/crops/sheet_base.png"
+  ],
+  "mask": "ep09/scene7/gen/crops/sheet_mask.png",
+  "fidelity": "high"
+ },
+ {
+  "out": "cross2.png",
+  "prompt": "@ep09/scene7/prompts/cross2.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep09/scene7/gen/cross.png",
+   "ep09/scene7/gen/refs/two.png"
+  ],
+  "fidelity": "high"
+ }
+]

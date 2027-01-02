@@ -1,0 +1,484 @@
+{
+ "id": "ep09-scene7",
+ "kind": "theater-video",
+ "title": "玉米地来的老外 · 第9集 · 第七场 真可爱 (scene 7)",
+ "duration": 60.08,
+ "targets": [
+  "可",
+  "可怜",
+  "可爱",
+  "怜",
+  "拳头",
+  "换",
+  "爱",
+  "看得见",
+  "真",
+  "耳朵",
+  "谢谢"
+ ],
+ "cues": [
+  {
+   "i": 0,
+   "s": "铁兰",
+   "zh": "起来。用耳朵。",
+   "py": "Qǐlai. Yòng ěrduo.",
+   "en": "Get up. Use your ears.",
+   "tokens": [
+    {
+     "t": "起来",
+     "p": "qǐlai",
+     "e": "get up"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "用",
+     "p": "yòng",
+     "e": "to use"
+    },
+    {
+     "t": "耳朵",
+     "p": "ěrduo",
+     "e": "ears",
+     "target": true
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 3.8,
+   "end": 5.799,
+   "en_audio": false
+  },
+  {
+   "i": 1,
+   "s": "安守仁",
+   "zh": "平……下去……往下……",
+   "py": "Píng… xiàqu… wǎng xià…",
+   "en": "Flat… down-and-up… falling…",
+   "tokens": [
+    {
+     "t": "平",
+     "p": "píng",
+     "e": "flat"
+    },
+    {
+     "t": "……"
+    },
+    {
+     "t": "下去",
+     "p": "xiàqu",
+     "e": "to go down"
+    },
+    {
+     "t": "……"
+    },
+    {
+     "t": "往",
+     "p": "wǎng",
+     "e": "toward"
+    },
+    {
+     "t": "下",
+     "p": "xià",
+     "e": "down"
+    },
+    {
+     "t": "……"
+    }
+   ],
+   "start": 11.625,
+   "end": 14.609,
+   "en_audio": false
+  },
+  {
+   "i": 2,
+   "s": "安守仁",
+   "zh": "她的拳头在说……\"真可爱\"！",
+   "py": "Tā de quántou zài shuō… \"zhēn kě'ài\"!",
+   "en": "Her fists are saying… \"So CUTE\"!",
+   "tokens": [
+    {
+     "t": "她",
+     "p": "tā",
+     "e": "she"
+    },
+    {
+     "t": "的",
+     "p": "de",
+     "e": "'s"
+    },
+    {
+     "t": "拳头",
+     "p": "quántou",
+     "e": "a fist",
+     "target": true
+    },
+    {
+     "t": "在",
+     "p": "zài",
+     "e": "(in progress)"
+    },
+    {
+     "t": "说",
+     "p": "shuō",
+     "e": "to say"
+    },
+    {
+     "t": "……\""
+    },
+    {
+     "t": "真",
+     "p": "zhēn",
+     "e": "so, really",
+     "target": true
+    },
+    {
+     "t": "可爱",
+     "p": "kě'ài",
+     "e": "cute",
+     "target": true
+    },
+    {
+     "t": "\"！"
+    }
+   ],
+   "start": 15.117,
+   "end": 18.639,
+   "en_audio": false
+  },
+  {
+   "i": 3,
+   "s": "刘丝雨",
+   "zh": "……什么？？",
+   "py": "…Shénme??",
+   "en": "…WHAT??",
+   "tokens": [
+    {
+     "t": "……"
+    },
+    {
+     "t": "什么",
+     "p": "shénme",
+     "e": "what"
+    },
+    {
+     "t": "？？"
+    }
+   ],
+   "start": 21.488,
+   "end": 22.601,
+   "en_audio": false
+  },
+  {
+   "i": 4,
+   "s": "安守仁",
+   "zh": "真！",
+   "py": "Zhēn!",
+   "en": "SO!",
+   "tokens": [
+    {
+     "t": "真",
+     "p": "zhēn",
+     "e": "so, really",
+     "target": true
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 25.64,
+   "end": 26.208,
+   "en_audio": false
+  },
+  {
+   "i": 5,
+   "s": "安守仁",
+   "zh": "可！",
+   "py": "Kě!",
+   "en": "CU—",
+   "tokens": [
+    {
+     "t": "可",
+     "p": "kě",
+     "e": "(first half of \"cute\")",
+     "target": true
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 26.483,
+   "end": 27.017,
+   "en_audio": false
+  },
+  {
+   "i": 6,
+   "s": "安守仁",
+   "zh": "爱！！",
+   "py": "Ài!!",
+   "en": "—TE!!",
+   "tokens": [
+    {
+     "t": "爱",
+     "p": "ài",
+     "e": "love",
+     "target": true
+    },
+    {
+     "t": "！！"
+    }
+   ],
+   "start": 27.408,
+   "end": 28.25,
+   "en_audio": false
+  },
+  {
+   "i": 7,
+   "s": "铁兰",
+   "zh": "……你说谁可爱？",
+   "py": "…Nǐ shuō shéi kě'ài?",
+   "en": "…WHO'S cute?",
+   "tokens": [
+    {
+     "t": "……"
+    },
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "you"
+    },
+    {
+     "t": "说",
+     "p": "shuō",
+     "e": "to say"
+    },
+    {
+     "t": "谁",
+     "p": "shéi",
+     "e": "who"
+    },
+    {
+     "t": "可爱",
+     "p": "kě'ài",
+     "e": "cute",
+     "target": true
+    },
+    {
+     "t": "？"
+    }
+   ],
+   "start": 35.458,
+   "end": 37.312,
+   "en_audio": false
+  },
+  {
+   "i": 8,
+   "s": "安守仁",
+   "zh": "你的拳！你的拳很可爱！",
+   "py": "Nǐ de quán! Nǐ de quán hěn kě'ài!",
+   "en": "Your fists! Your FISTS are cute!",
+   "tokens": [
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "you"
+    },
+    {
+     "t": "的",
+     "p": "de",
+     "e": "'s"
+    },
+    {
+     "t": "拳",
+     "p": "quán",
+     "e": "a fist, a punch"
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "you"
+    },
+    {
+     "t": "的",
+     "p": "de",
+     "e": "'s"
+    },
+    {
+     "t": "拳",
+     "p": "quán",
+     "e": "a fist, a punch"
+    },
+    {
+     "t": "很",
+     "p": "hěn",
+     "e": "very"
+    },
+    {
+     "t": "可爱",
+     "p": "kě'ài",
+     "e": "cute",
+     "target": true
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 37.65,
+   "end": 40.901,
+   "en_audio": false
+  },
+  {
+   "i": 9,
+   "s": "白师父",
+   "zh": "他听得见。星期天，她也看得见。",
+   "py": "Tā tīng de jiàn. Xīngqītiān, tā yě kàn de jiàn.",
+   "en": "He can hear it. On Sunday, SHE'LL be able to see it.",
+   "tokens": [
+    {
+     "t": "他",
+     "p": "tā",
+     "e": "he"
+    },
+    {
+     "t": "听得见",
+     "p": "tīng de jiàn",
+     "e": "can hear"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "星期天",
+     "p": "xīngqītiān",
+     "e": "Sunday"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "她",
+     "p": "tā",
+     "e": "she"
+    },
+    {
+     "t": "也",
+     "p": "yě",
+     "e": "too"
+    },
+    {
+     "t": "看得见",
+     "p": "kàn de jiàn",
+     "e": "can see",
+     "target": true
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 42.742,
+   "end": 46.193,
+   "en_audio": false
+  },
+  {
+   "i": 10,
+   "s": "白师父",
+   "zh": "换一个字。",
+   "py": "Huàn yí ge zì.",
+   "en": "Change one word.",
+   "tokens": [
+    {
+     "t": "换",
+     "p": "huàn",
+     "e": "to change",
+     "target": true
+    },
+    {
+     "t": "一",
+     "p": "yí",
+     "e": "one"
+    },
+    {
+     "t": "个",
+     "p": "ge",
+     "e": "(measure word)"
+    },
+    {
+     "t": "字",
+     "p": "zì",
+     "e": "a character, a word"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 48.467,
+   "end": 49.842,
+   "en_audio": false
+  },
+  {
+   "i": 11,
+   "s": "铁兰",
+   "zh": "真……可……怜。",
+   "py": "Zhēn… kě… lián.",
+   "en": "So… pi-ti-ful.",
+   "tokens": [
+    {
+     "t": "真",
+     "p": "zhēn",
+     "e": "so, really",
+     "target": true
+    },
+    {
+     "t": "……"
+    },
+    {
+     "t": "可",
+     "p": "kě",
+     "e": "(first half of \"pitiful\")",
+     "target": true
+    },
+    {
+     "t": "……"
+    },
+    {
+     "t": "怜",
+     "p": "lián",
+     "e": "pity",
+     "target": true
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 51.463,
+   "end": 54.942,
+   "en_audio": false
+  },
+  {
+   "i": 12,
+   "s": "铁兰",
+   "zh": "谢谢。",
+   "py": "Xièxie.",
+   "en": "Thank you.",
+   "tokens": [
+    {
+     "t": "谢谢",
+     "p": "xièxie",
+     "e": "thank you",
+     "target": true
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 57.342,
+   "end": 58.737,
+   "en_audio": false
+  }
+ ]
+}

@@ -1,0 +1,202 @@
+[
+ {
+  "out": "stop.png",
+  "prompt": "@ep09/scene7/prompts/stop.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep09/scene7/gen/refs/two.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "slip.png",
+  "prompt": "@ep09/scene7/prompts/slip.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep09/scene7/gen/refs/two.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "dip.png",
+  "prompt": "@ep09/scene7/prompts/dip.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep09/scene7/gen/refs/two.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "tap.png",
+  "prompt": "@ep09/scene7/prompts/tap.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep09/scene7/gen/refs/tap.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "land.png",
+  "prompt": "@ep09/scene7/prompts/land.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep09/scene7/gen/refs/tap.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "fall.png",
+  "prompt": "@ep09/scene7/prompts/fall.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep09/scene7/gen/refs/tap.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "faceoff.png",
+  "prompt": "@ep09/scene7/prompts/faceoff.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep09/scene7/gen/refs/two.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "knee.png",
+  "prompt": "@ep09/scene7/prompts/knee.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep09/scene7/gen/refs/log.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "tl_stand.png",
+  "prompt": "@ep09/scene7/prompts/tl_stand.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep09/scene7/gen/refs/tl.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "log_shut.png",
+  "prompt": "@ep09/scene7/prompts/log_shut.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep09/scene7/gen/refs/log.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "log_open.png",
+  "prompt": "@ep09/scene7/prompts/log_open.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep09/scene7/gen/refs/log.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "siyu.png",
+  "prompt": "@ep09/scene7/prompts/siyu.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep09/scene7/gen/refs/si.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "tl_sky.png",
+  "prompt": "@ep09/scene7/prompts/tl_sky.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep09/scene7/gen/refs/tl.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "log_back.png",
+  "prompt": "@ep09/scene7/prompts/log_back.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep09/scene7/gen/refs/log.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "bai.png",
+  "prompt": "@ep09/scene7/prompts/bai.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep09/scene7/gen/refs/bai.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "tl_end.png",
+  "prompt": "@ep09/scene7/prompts/tl_end.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep09/scene7/gen/refs/two.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "cross.png",
+  "prompt": "@ep09/scene7/prompts/cross.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep09/scene7/gen/refs/two.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "bai_hand.png",
+  "prompt": "@ep09/scene7/prompts/bai_hand.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep09/scene7/gen/refs/bai.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "window.png",
+  "prompt": "@ep09/scene7/prompts/window.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep09/scene7/gen/refs/ma.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "witness.png",
+  "prompt": "@ep09/scene7/prompts/witness.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep09/scene7/gen/refs/wit.png"
+  ],
+  "fidelity": "high"
+ }
+]
