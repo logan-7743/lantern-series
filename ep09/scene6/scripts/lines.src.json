@@ -1,0 +1,20 @@
+[
+ ["02", "an", "陪，|300|三百万？|400|她要陪{谁:shei 2}？", {"rate": "-8%"}],
+ ["03", "si", "是“赔”。|250|赔钱。", {"rate": "-4%"}],
+ ["04", "rex", "Evening, kid.|400| A tofu shop.|500| So small.|350| So easy to knock down.", {"en": true}],
+ ["05", "rex", "Sunday, she loses.|400| She can't pay.|450| And mom's shop is my new parking lot.", {"en": true}],
+ ["06", "an", "You said you'd do nothing.", {"en": true, "rate": "-4%"}],
+ ["07", "rex", "I didn't do a thing.|400| You wrote the address.|500| I just own a calendar.", {"en": true}],
+ ["08", "si", "Rex. |450|Here's what |70|I'm gonna do |70|for you.", {"rate": "+4%"}],
+ ["08b", "siEN", "Rex. |350|Here's what I'm gonna do for you.", {"en": true, "pitch": "+6%"}],
+ ["09", "si", "She wins: |300|no three million. |200|And the GFC signs Lantern. |350|Live, on air.", {"rate": "-6%"}],
+ ["09b", "siEN", "She wins: |250|no three million, and the GFC signs Lantern. |300|Live on air.", {"en": true, "pitch": "+6%"}],
+ ["10", "rex", "And when she loses? |300| Sweetheart?", {"en": true, "rate": "-16%"}],
+ ["11", "an", "灯，|350|给他。", {"rate": "-16%"}],
+ ["12", "rex", "Fine.|400| But the kid pitches it himself.|350| On my stage.|400| In Chinese.", {"en": true}],
+ ["13", "rex", "One wrong word,|250| and it's off.", {"en": true, "rate": "-14%"}],
+ ["14", "an", "One word?", {"en": true, "rate": "-6%"}],
+ ["15", "si", "成交。", {"rate": "-6%"}],
+ ["16", "an", "我一天，|150|错四十个。", {"rate": "-10%"}],
+ ["17", "tielan", "那，|250|再挨，四十下。", {"rate": "-8%"}]
+]

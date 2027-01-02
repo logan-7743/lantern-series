@@ -1,0 +1,963 @@
+{
+ "id": "ep09-scene6",
+ "kind": "theater-video",
+ "title": "玉米地来的老外 · 第9集 · 第六场 (scene 6)",
+ "duration": 82.59,
+ "targets": [
+  "成交",
+  "签",
+  "赔",
+  "赔钱",
+  "赢",
+  "输",
+  "通知",
+  "错",
+  "陪"
+ ],
+ "cues": [
+  {
+   "i": 0,
+   "s": "GFC",
+   "zh": "通知：铁兰合作违约，赔三百万。",
+   "py": "Tōngzhī: Tiě Lán hézuò wéiyuē, péi sānbǎi wàn.",
+   "en": "Notice: Tie Lan broke her contract by working with you. Pay 3,000,000 yuan.",
+   "tokens": [
+    {
+     "t": "通知",
+     "p": "tōngzhī",
+     "e": "a notice",
+     "target": true
+    },
+    {
+     "t": "："
+    },
+    {
+     "t": "铁兰",
+     "p": "Tiě Lán",
+     "e": "Tie Lan"
+    },
+    {
+     "t": "合作",
+     "p": "hézuò",
+     "e": "to work together"
+    },
+    {
+     "t": "违约",
+     "p": "wéiyuē",
+     "e": "to break a contract"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "赔",
+     "p": "péi",
+     "e": "to pay damages",
+     "target": true
+    },
+    {
+     "t": "三百万",
+     "p": "sānbǎi wàn",
+     "e": "three million"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 0.25,
+   "end": 2.68,
+   "en_audio": false
+  },
+  {
+   "i": 1,
+   "s": "安守仁",
+   "zh": "陪……三百万？她要陪谁？",
+   "py": "Péi… sānbǎi wàn? Tā yào péi shéi?",
+   "en": "Keep… three million COMPANY? Who does she have to keep company?",
+   "tokens": [
+    {
+     "t": "陪",
+     "p": "péi",
+     "e": "to keep someone company",
+     "target": true
+    },
+    {
+     "t": "……"
+    },
+    {
+     "t": "三百万",
+     "p": "sānbǎi wàn",
+     "e": "three million"
+    },
+    {
+     "t": "？"
+    },
+    {
+     "t": "她",
+     "p": "tā",
+     "e": "she"
+    },
+    {
+     "t": "要",
+     "p": "yào",
+     "e": "has to"
+    },
+    {
+     "t": "陪",
+     "p": "péi",
+     "e": "to keep someone company",
+     "target": true
+    },
+    {
+     "t": "谁",
+     "p": "shéi",
+     "e": "who"
+    },
+    {
+     "t": "？"
+    }
+   ],
+   "start": 4.5,
+   "end": 7.77,
+   "en_audio": false
+  },
+  {
+   "i": 2,
+   "s": "刘丝雨",
+   "zh": "是“赔”。赔钱。",
+   "py": "Shì \"péi\". Péi qián.",
+   "en": "It's the other \"péi\". PAY.",
+   "tokens": [
+    {
+     "t": "是",
+     "p": "shì",
+     "e": "is"
+    },
+    {
+     "t": "“"
+    },
+    {
+     "t": "赔",
+     "p": "péi",
+     "e": "to pay damages",
+     "target": true
+    },
+    {
+     "t": "”。"
+    },
+    {
+     "t": "赔钱",
+     "p": "péi qián",
+     "e": "to pay money",
+     "target": true
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 8.07,
+   "end": 10.678,
+   "en_audio": false
+  },
+  {
+   "i": 3,
+   "s": "Rex Calloway",
+   "zh": "晚上好，小子。豆腐店！这么小，",
+   "py": "Wǎnshang hǎo, xiǎozi. Dòufu diàn! Zhème xiǎo,",
+   "en": "\"Evening, kid. A tofu shop! So small.\"",
+   "tokens": [
+    {
+     "t": "晚上好",
+     "p": "wǎnshang hǎo",
+     "e": "good evening"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "小子",
+     "p": "xiǎozi",
+     "e": "kid"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "豆腐店",
+     "p": "dòufu diàn",
+     "e": "tofu shop"
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "这么",
+     "p": "zhème",
+     "e": "so"
+    },
+    {
+     "t": "小",
+     "p": "xiǎo",
+     "e": "small"
+    },
+    {
+     "t": "，"
+    }
+   ],
+   "start": 12.685,
+   "end": 16.503,
+   "en_audio": true
+  },
+  {
+   "i": 4,
+   "s": "Rex Calloway",
+   "zh": "这么好拆。",
+   "py": "zhème hǎo chāi.",
+   "en": "\"So easy to knock down.\"",
+   "tokens": [
+    {
+     "t": "这么",
+     "p": "zhème",
+     "e": "so"
+    },
+    {
+     "t": "好",
+     "p": "hǎo",
+     "e": "easy to"
+    },
+    {
+     "t": "拆",
+     "p": "chāi",
+     "e": "to tear down"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 16.523,
+   "end": 18.745,
+   "en_audio": true
+  },
+  {
+   "i": 5,
+   "s": "Rex Calloway",
+   "zh": "星期天她输。她没有钱。",
+   "py": "Xīngqītiān tā shū. Tā méiyǒu qián.",
+   "en": "\"Sunday she loses. She can't pay.\"",
+   "tokens": [
+    {
+     "t": "星期天",
+     "p": "xīngqītiān",
+     "e": "Sunday"
+    },
+    {
+     "t": "她",
+     "p": "tā",
+     "e": "she"
+    },
+    {
+     "t": "输",
+     "p": "shū",
+     "e": "to lose",
+     "target": true
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "她",
+     "p": "tā",
+     "e": "she"
+    },
+    {
+     "t": "没有",
+     "p": "méiyǒu",
+     "e": "not have"
+    },
+    {
+     "t": "钱",
+     "p": "qián",
+     "e": "money"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 18.895,
+   "end": 22.258,
+   "en_audio": true
+  },
+  {
+   "i": 6,
+   "s": "Rex Calloway",
+   "zh": "那家店就是我的停车场。",
+   "py": "Nà jiā diàn jiù shì wǒ de tíngchēchǎng.",
+   "en": "\"And Mom's shop is my new parking lot.\"",
+   "tokens": [
+    {
+     "t": "那家",
+     "p": "nà jiā",
+     "e": "that"
+    },
+    {
+     "t": "店",
+     "p": "diàn",
+     "e": "shop"
+    },
+    {
+     "t": "就是",
+     "p": "jiù shì",
+     "e": "will simply be"
+    },
+    {
+     "t": "我的",
+     "p": "wǒ de",
+     "e": "my"
+    },
+    {
+     "t": "停车场",
+     "p": "tíngchēchǎng",
+     "e": "parking lot"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 22.278,
+   "end": 24.955,
+   "en_audio": true
+  },
+  {
+   "i": 7,
+   "s": "安守仁",
+   "zh": "你说过你什么都不做。",
+   "py": "Nǐ shuō guo nǐ shénme dōu bú zuò.",
+   "en": "\"You said you'd do NOTHING.\"",
+   "tokens": [
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "you"
+    },
+    {
+     "t": "说过",
+     "p": "shuō guo",
+     "e": "said (before)"
+    },
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "you"
+    },
+    {
+     "t": "什么",
+     "p": "shénme",
+     "e": "anything"
+    },
+    {
+     "t": "都",
+     "p": "dōu",
+     "e": "at all"
+    },
+    {
+     "t": "不",
+     "p": "bú",
+     "e": "not"
+    },
+    {
+     "t": "做",
+     "p": "zuò",
+     "e": "to do"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 25.355,
+   "end": 27.205,
+   "en_audio": true
+  },
+  {
+   "i": 8,
+   "s": "Rex Calloway",
+   "zh": "我是什么都没做。",
+   "py": "Wǒ shì shénme dōu méi zuò.",
+   "en": "\"I didn't do a thing.\"",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "是",
+     "p": "shì",
+     "e": "(indeed)"
+    },
+    {
+     "t": "什么",
+     "p": "shénme",
+     "e": "anything"
+    },
+    {
+     "t": "都",
+     "p": "dōu",
+     "e": "at all"
+    },
+    {
+     "t": "没",
+     "p": "méi",
+     "e": "did not"
+    },
+    {
+     "t": "做",
+     "p": "zuò",
+     "e": "to do"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 27.355,
+   "end": 28.683,
+   "en_audio": true
+  },
+  {
+   "i": 9,
+   "s": "Rex Calloway",
+   "zh": "你签的地址。我只是会看日历。",
+   "py": "Nǐ qiān de dìzhǐ. Wǒ zhǐshì huì kàn rìlì.",
+   "en": "\"YOU wrote the address. I just own a calendar.\"",
+   "tokens": [
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "you"
+    },
+    {
+     "t": "签",
+     "p": "qiān",
+     "e": "to sign",
+     "target": true
+    },
+    {
+     "t": "的",
+     "p": "de",
+     "e": "(the one who)"
+    },
+    {
+     "t": "地址",
+     "p": "dìzhǐ",
+     "e": "address"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "只是",
+     "p": "zhǐshì",
+     "e": "only"
+    },
+    {
+     "t": "会",
+     "p": "huì",
+     "e": "can"
+    },
+    {
+     "t": "看",
+     "p": "kàn",
+     "e": "to read"
+    },
+    {
+     "t": "日历",
+     "p": "rìlì",
+     "e": "calendar"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 28.703,
+   "end": 32.155,
+   "en_audio": true
+  },
+  {
+   "i": 10,
+   "s": "刘丝雨",
+   "zh": "Rex。我来告诉你，我要为你做什么。",
+   "py": "Rex. Wǒ lái gàosu nǐ, wǒ yào wèi nǐ zuò shénme.",
+   "en": "\"Rex. Here's what I'M gonna do for YOU.\"",
+   "tokens": [
+    {
+     "t": "Rex"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "我来",
+     "p": "wǒ lái",
+     "e": "let me"
+    },
+    {
+     "t": "告诉",
+     "p": "gàosu",
+     "e": "to tell"
+    },
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "you"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "我要",
+     "p": "wǒ yào",
+     "e": "I am going to"
+    },
+    {
+     "t": "为你",
+     "p": "wèi nǐ",
+     "e": "for you"
+    },
+    {
+     "t": "做",
+     "p": "zuò",
+     "e": "to do"
+    },
+    {
+     "t": "什么",
+     "p": "shénme",
+     "e": "what"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 33.755,
+   "end": 38.552,
+   "en_audio": true
+  },
+  {
+   "i": 11,
+   "s": "刘丝雨",
+   "zh": "她赢了：三百万不要了，",
+   "py": "Tā yíng le: sānbǎi wàn bú yào le,",
+   "en": "\"She wins: no three million,\"",
+   "tokens": [
+    {
+     "t": "她",
+     "p": "tā",
+     "e": "she"
+    },
+    {
+     "t": "赢",
+     "p": "yíng",
+     "e": "to win",
+     "target": true
+    },
+    {
+     "t": "了",
+     "p": "le",
+     "e": "(once it happens)"
+    },
+    {
+     "t": "："
+    },
+    {
+     "t": "三百万",
+     "p": "sānbǎi wàn",
+     "e": "three million"
+    },
+    {
+     "t": "不要了",
+     "p": "bú yào le",
+     "e": "no longer wanted"
+    },
+    {
+     "t": "，"
+    }
+   ],
+   "start": 41.102,
+   "end": 43.705999999999996,
+   "en_audio": true
+  },
+  {
+   "i": 12,
+   "s": "刘丝雨",
+   "zh": "GFC签灯。直播。",
+   "py": "GFC qiān Dēng. Zhíbō.",
+   "en": "\"and the GFC signs Lantern. Live on air.\"",
+   "tokens": [
+    {
+     "t": "GFC"
+    },
+    {
+     "t": "签",
+     "p": "qiān",
+     "e": "to sign",
+     "target": true
+    },
+    {
+     "t": "灯",
+     "p": "dēng",
+     "e": "Lantern (lamp)"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "直播",
+     "p": "zhíbō",
+     "e": "live broadcast"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 43.726,
+   "end": 48.201,
+   "en_audio": true
+  },
+  {
+   "i": 13,
+   "s": "Rex Calloway",
+   "zh": "那她输了呢，宝贝？",
+   "py": "Nà tā shū le ne, bǎobèi?",
+   "en": "\"And when she loses, sweetheart?\"",
+   "tokens": [
+    {
+     "t": "那",
+     "p": "nà",
+     "e": "then"
+    },
+    {
+     "t": "她",
+     "p": "tā",
+     "e": "she"
+    },
+    {
+     "t": "输",
+     "p": "shū",
+     "e": "to lose",
+     "target": true
+    },
+    {
+     "t": "了",
+     "p": "le",
+     "e": "(once it happens)"
+    },
+    {
+     "t": "呢",
+     "p": "ne",
+     "e": "what about"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "宝贝",
+     "p": "bǎobèi",
+     "e": "sweetheart"
+    },
+    {
+     "t": "？"
+    }
+   ],
+   "start": 48.551,
+   "end": 51.221,
+   "en_audio": true
+  },
+  {
+   "i": 14,
+   "s": "安守仁",
+   "zh": "……灯，给他。",
+   "py": "…Dēng, gěi tā.",
+   "en": "…He gets Lantern.",
+   "tokens": [
+    {
+     "t": "……"
+    },
+    {
+     "t": "灯",
+     "p": "dēng",
+     "e": "Lantern (lamp)"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "给",
+     "p": "gěi",
+     "e": "to give"
+    },
+    {
+     "t": "他",
+     "p": "tā",
+     "e": "him"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 54.471,
+   "end": 56.447,
+   "en_audio": false
+  },
+  {
+   "i": 15,
+   "s": "Rex Calloway",
+   "zh": "好。可是小子自己上台讲。",
+   "py": "Hǎo. Kěshì xiǎozi zìjǐ shàng tái jiǎng.",
+   "en": "\"Fine. But the kid pitches it himself.\"",
+   "tokens": [
+    {
+     "t": "好",
+     "p": "hǎo",
+     "e": "fine"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "可是",
+     "p": "kěshì",
+     "e": "but"
+    },
+    {
+     "t": "小子",
+     "p": "xiǎozi",
+     "e": "kid"
+    },
+    {
+     "t": "自己",
+     "p": "zìjǐ",
+     "e": "himself"
+    },
+    {
+     "t": "上台",
+     "p": "shàng tái",
+     "e": "to go on stage"
+    },
+    {
+     "t": "讲",
+     "p": "jiǎng",
+     "e": "to speak"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 58.431,
+   "end": 60.955999999999996,
+   "en_audio": true
+  },
+  {
+   "i": 16,
+   "s": "Rex Calloway",
+   "zh": "用中文。",
+   "py": "Yòng Zhōngwén.",
+   "en": "\"On my stage. In CHINESE.\"",
+   "tokens": [
+    {
+     "t": "用",
+     "p": "yòng",
+     "e": "using"
+    },
+    {
+     "t": "中文",
+     "p": "Zhōngwén",
+     "e": "Chinese"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 60.976,
+   "end": 63.551,
+   "en_audio": true
+  },
+  {
+   "i": 17,
+   "s": "Rex Calloway",
+   "zh": "说错一个字，就没了。",
+   "py": "Shuō cuò yí ge zì, jiù méi le.",
+   "en": "\"One wrong word, and it's off.\"",
+   "tokens": [
+    {
+     "t": "说",
+     "p": "shuō",
+     "e": "to say"
+    },
+    {
+     "t": "错",
+     "p": "cuò",
+     "e": "wrong",
+     "target": true
+    },
+    {
+     "t": "一个",
+     "p": "yí ge",
+     "e": "one"
+    },
+    {
+     "t": "字",
+     "p": "zì",
+     "e": "word, character"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "就",
+     "p": "jiù",
+     "e": "then"
+    },
+    {
+     "t": "没了",
+     "p": "méi le",
+     "e": "gone"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 63.631,
+   "end": 66.716,
+   "en_audio": true
+  },
+  {
+   "i": 18,
+   "s": "安守仁",
+   "zh": "……一个字？",
+   "py": "…Yí ge zì?",
+   "en": "\"…One WORD?\"",
+   "tokens": [
+    {
+     "t": "……"
+    },
+    {
+     "t": "一个",
+     "p": "yí ge",
+     "e": "one"
+    },
+    {
+     "t": "字",
+     "p": "zì",
+     "e": "word, character"
+    },
+    {
+     "t": "？"
+    }
+   ],
+   "start": 67.741,
+   "end": 69.181,
+   "en_audio": true
+  },
+  {
+   "i": 19,
+   "s": "刘丝雨",
+   "zh": "成交。",
+   "py": "Chéngjiāo.",
+   "en": "Deal.",
+   "tokens": [
+    {
+     "t": "成交",
+     "p": "chéngjiāo",
+     "e": "it's a deal",
+     "target": true
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 69.751,
+   "end": 71.531,
+   "en_audio": false
+  },
+  {
+   "i": 20,
+   "s": "安守仁",
+   "zh": "……我一天错四十个。",
+   "py": "…Wǒ yì tiān cuò sìshí ge.",
+   "en": "…I get forty wrong a DAY.",
+   "tokens": [
+    {
+     "t": "……"
+    },
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "一天",
+     "p": "yì tiān",
+     "e": "one day"
+    },
+    {
+     "t": "错",
+     "p": "cuò",
+     "e": "wrong",
+     "target": true
+    },
+    {
+     "t": "四十个",
+     "p": "sìshí ge",
+     "e": "forty"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 74.831,
+   "end": 77.291,
+   "en_audio": false
+  },
+  {
+   "i": 21,
+   "s": "铁兰",
+   "zh": "那，再挨四十下。",
+   "py": "Nà, zài ái sìshí xià.",
+   "en": "Then you take forty more.",
+   "tokens": [
+    {
+     "t": "那",
+     "p": "nà",
+     "e": "then"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "再",
+     "p": "zài",
+     "e": "again, more"
+    },
+    {
+     "t": "挨",
+     "p": "ái",
+     "e": "to take (a beating)"
+    },
+    {
+     "t": "四十下",
+     "p": "sìshí xià",
+     "e": "forty hits"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 78.311,
+   "end": 80.822,
+   "en_audio": false
+  }
+ ]
+}

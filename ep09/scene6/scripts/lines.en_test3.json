@@ -1,0 +1,8 @@
+[
+ ["n8a", "si", "Rex. |450|Here's what |70|I'm gonna do |70|for you.", {"rate": "-6%"}],
+ ["n8b", "si", "Rex. |450|Here's what, I'm gonna do, for you.", {"rate": "-4%"}],
+ ["n8c", "si", "Wrex. |450|Here's what |60|I'm |30|gonna do |60|for you.", {"rate": "-6%", "pitch": "-4%"}],
+ ["n9a", "si", "She wins: |300|no three million. |200|And the GFC signs Lantern. |350|Live, on air.", {"rate": "-6%"}],
+ ["n9b", "si", "She wins: |300|no three million, |120|and the GFC signs Lantern. |350|[en]Live on air.[/en]", {"rate": "-6%"}],
+ ["n9c", "si", "She wins: |300|no 3 million, |120|and the GFC signs Lantern. |350|Live on the air.", {"rate": "-6%", "pitch": "-4%"}]
+]

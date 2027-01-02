@@ -1,0 +1,12 @@
+[
+ {
+  "out": "forty.png",
+  "prompt": "@ep09/scene6/prompts/forty.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep09/scene6/gen/refs/lg.png"
+  ],
+  "fidelity": "high"
+ }
+]

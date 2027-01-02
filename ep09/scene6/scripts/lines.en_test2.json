@@ -1,0 +1,16 @@
+[
+ ["m8b", "si", "Rex! |350|Here's what I'm going to do, for you.", {"rate": "-8%"}],
+ ["m8c", "si", "[en]Rex.[/en] |350|[en]Here's what I'm gonna do for you.[/en]", {"rate": "-6%"}],
+ ["m8d", "si", "Rex， |250|here's what I'm gonna do for you.", {"rate": "-6%"}],
+ ["m9b", "si", "She wins: |250|no 3 million, and the GFC signs Lantern. |300|Live on air.", {"rate": "-8%"}],
+ ["m9c", "si", "[en]She wins:[/en] |250|[en]no three million, and the GFC signs Lantern.[/en] |300|[en]Live on air.[/en]", {"rate": "-6%"}],
+ ["m9d", "si", "She wins, |250|no more three million. |200|And the GFC signs Lantern. |300|Live on air.", {"rate": "-6%"}],
+ ["y8b", "siEN", "Rex. |350|Here's what I'm gonna do for you.", {"en": true, "pitch": "+6%"}],
+ ["y9b", "siEN", "She wins: |250|no three million, and the GFC signs Lantern. |300|Live on air.", {"en": true, "pitch": "+6%"}],
+ ["c8b", "siXC", "Rex. |350|Here's what I'm gonna do for you.", {"en": true, "pitch": "+7%"}],
+ ["c9b", "siXC", "She wins: |250|no three million, and the GFC signs Lantern. |300|Live on air.", {"en": true, "pitch": "+7%"}],
+ ["r10b", "rex", "And when she loses? |300| Sweetheart?", {"en": true, "rate": "-16%"}],
+ ["r10c", "rex", "And when, she loses, sweetheart?", {"en": true, "rate": "-12%"}],
+ ["t17b", "tielan", "那，|250|再挨，四十下。", {"rate": "-8%"}],
+ ["t17c", "tielan", "那，|250|再{挨:ai 2}|60|四十下。", {"rate": "-10%"}]
+]

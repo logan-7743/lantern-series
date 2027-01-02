@@ -1,0 +1,15 @@
+[
+ ["01", "bai", "白师父，|180|一路走好。|650|照片选得不好。", {"rate": "-12%"}],
+ ["02", "bai", "我下去买油条。", {"rate": "-8%"}],
+ ["03", "an", "师父！|250|走好！", {"rate": "-8%"}],
+ ["05", "si", "我发了：|300|他活着。", {"rate": "-6%"}],
+ ["06", "si", "四十七个客户。|350|这次，|180|先付钱。", {"rate": "-4%"}],
+ ["08", "an", "你看。|450|那是我的飞机。", {"rate": "-10%"}],
+ ["09", "si", "头等舱，|350|{空:kong 1}着。", {"rate": "-10%"}],
+ ["10", "an", "First time all year|150| I've got more money than time.", {"en": true, "rate": "-4%"}],
+ ["12", "si", "换锁。|600|他换的，|150|不是锁。", {"rate": "-8%"}],
+ ["13", "rex", "Place with no door.|450| Cute!|500| I can't lock you out of it.|400| But nobody can mail you there, either.|600| Here's what I'm gonna do for you, kid.|600| Nothing.|650| For ten days.", {"en": true, "rate": "-6%"}],
+ ["15", "an", "陪练，|200|是什么？", {"rate": "-12%"}],
+ ["16", "bai", "挨打的。", {"rate": "-12%"}],
+ ["17", "an", "我会！", {"rate": "-4%"}]
+]
