@@ -1,0 +1,594 @@
+{
+ "id": "ep09-scene1",
+ "kind": "theater-video",
+ "title": "玉米地来的老外 · 第9集 · 第一场 (scene 1)",
+ "duration": 49.35,
+ "targets": [
+  "亏",
+  "便宜",
+  "冠军",
+  "声调",
+  "挨打",
+  "磨",
+  "规矩",
+  "豆腐"
+ ],
+ "cues": [
+  {
+   "i": 0,
+   "s": "安守仁",
+   "zh": "你好！我来挨打！",
+   "py": "Nǐ hǎo! Wǒ lái ái dǎ!",
+   "en": "Hello! I'm here to get BEATEN!",
+   "tokens": [
+    {
+     "t": "你好",
+     "p": "nǐ hǎo",
+     "e": "hello"
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "来",
+     "p": "lái",
+     "e": "to come"
+    },
+    {
+     "t": "挨打",
+     "p": "ái dǎ",
+     "e": "to get hit",
+     "target": true
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 0.0,
+   "end": 2.28,
+   "en_audio": false,
+   "big": 1
+  },
+  {
+   "i": 1,
+   "s": "铁妈",
+   "zh": "……吃了吗？",
+   "py": "…Chī le ma?",
+   "en": "…Have you eaten?",
+   "tokens": [
+    {
+     "t": "……"
+    },
+    {
+     "t": "吃",
+     "p": "chī",
+     "e": "to eat"
+    },
+    {
+     "t": "了",
+     "p": "le",
+     "e": "(done)"
+    },
+    {
+     "t": "吗",
+     "p": "ma",
+     "e": "(question)"
+    },
+    {
+     "t": "？"
+    }
+   ],
+   "start": 3.08,
+   "end": 4.513,
+   "en_audio": false
+  },
+  {
+   "i": 2,
+   "s": "安守仁",
+   "zh": "冠军……住在豆腐店？",
+   "py": "Guànjūn… zhù zài dòufu diàn?",
+   "en": "The champion… lives in a tofu shop?",
+   "tokens": [
+    {
+     "t": "冠军",
+     "p": "guànjūn",
+     "e": "a champion",
+     "target": true
+    },
+    {
+     "t": "……"
+    },
+    {
+     "t": "住",
+     "p": "zhù",
+     "e": "to live"
+    },
+    {
+     "t": "在",
+     "p": "zài",
+     "e": "at"
+    },
+    {
+     "t": "豆腐",
+     "p": "dòufu",
+     "e": "tofu",
+     "target": true
+    },
+    {
+     "t": "店",
+     "p": "diàn",
+     "e": "shop"
+    },
+    {
+     "t": "？"
+    }
+   ],
+   "start": 8.153,
+   "end": 10.623,
+   "en_audio": false
+  },
+  {
+   "i": 3,
+   "s": "铁妈",
+   "zh": "冠军也要三点起床，磨豆子。",
+   "py": "Guànjūn yě yào sān diǎn qǐchuáng, mò dòuzi.",
+   "en": "Champions get up at three and grind beans too.",
+   "tokens": [
+    {
+     "t": "冠军",
+     "p": "guànjūn",
+     "e": "a champion",
+     "target": true
+    },
+    {
+     "t": "也",
+     "p": "yě",
+     "e": "also"
+    },
+    {
+     "t": "要",
+     "p": "yào",
+     "e": "have to"
+    },
+    {
+     "t": "三点",
+     "p": "sān diǎn",
+     "e": "three o'clock"
+    },
+    {
+     "t": "起床",
+     "p": "qǐchuáng",
+     "e": "to get up"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "磨",
+     "p": "mò",
+     "e": "to grind in a mill",
+     "target": true
+    },
+    {
+     "t": "豆子",
+     "p": "dòuzi",
+     "e": "beans"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 11.093,
+   "end": 14.353,
+   "en_audio": false
+  },
+  {
+   "i": 4,
+   "s": "安守仁",
+   "zh": "太好了！我最爱吃铁兰的豆腐！",
+   "py": "Tài hǎo le! Wǒ zuì ài chī Tiě Lán de dòufu!",
+   "en": "Great! I LOVE eating Tie Lan's tofu!",
+   "tokens": [
+    {
+     "t": "太好了",
+     "p": "tài hǎo le",
+     "e": "great"
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "最",
+     "p": "zuì",
+     "e": "most"
+    },
+    {
+     "t": "爱",
+     "p": "ài",
+     "e": "to love"
+    },
+    {
+     "t": "吃",
+     "p": "chī",
+     "e": "to eat"
+    },
+    {
+     "t": "铁兰",
+     "p": "Tiě Lán",
+     "e": "Tie Lan"
+    },
+    {
+     "t": "的",
+     "p": "de",
+     "e": "'s"
+    },
+    {
+     "t": "豆腐",
+     "p": "dòufu",
+     "e": "tofu",
+     "target": true
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 14.643,
+   "end": 18.233,
+   "en_audio": false
+  },
+  {
+   "i": 5,
+   "s": "刘丝雨",
+   "zh": "“吃她的豆腐”……是占她便宜。",
+   "py": "“Chī tā de dòufu”… shì zhàn tā piányi.",
+   "en": "“Eating her tofu” means… copping a feel.",
+   "tokens": [
+    {
+     "t": "“"
+    },
+    {
+     "t": "吃",
+     "p": "chī",
+     "e": "to eat"
+    },
+    {
+     "t": "她的",
+     "p": "tā de",
+     "e": "her"
+    },
+    {
+     "t": "豆腐",
+     "p": "dòufu",
+     "e": "tofu",
+     "target": true
+    },
+    {
+     "t": "”……"
+    },
+    {
+     "t": "是",
+     "p": "shì",
+     "e": "is"
+    },
+    {
+     "t": "占",
+     "p": "zhàn",
+     "e": "to take"
+    },
+    {
+     "t": "她",
+     "p": "tā",
+     "e": "her"
+    },
+    {
+     "t": "便宜",
+     "p": "piányi",
+     "e": "an advantage",
+     "target": true
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 20.973,
+   "end": 23.857,
+   "en_audio": false
+  },
+  {
+   "i": 6,
+   "s": "刘丝雨",
+   "zh": "用手。",
+   "py": "Yòng shǒu.",
+   "en": "With your HANDS.",
+   "tokens": [
+    {
+     "t": "用",
+     "p": "yòng",
+     "e": "to use"
+    },
+    {
+     "t": "手",
+     "p": "shǒu",
+     "e": "hand"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 23.877,
+   "end": 25.43,
+   "en_audio": false
+  },
+  {
+   "i": 7,
+   "s": "安守仁",
+   "zh": "我没吃过！一口都没吃过！",
+   "py": "Wǒ méi chīguo! Yì kǒu dōu méi chīguo!",
+   "en": "I've never had any! Not ONE bite!",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "没",
+     "p": "méi",
+     "e": "not"
+    },
+    {
+     "t": "吃",
+     "p": "chī",
+     "e": "to eat"
+    },
+    {
+     "t": "过",
+     "p": "guo",
+     "e": "(ever)"
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "一口",
+     "p": "yì kǒu",
+     "e": "one bite"
+    },
+    {
+     "t": "都",
+     "p": "dōu",
+     "e": "even"
+    },
+    {
+     "t": "没",
+     "p": "méi",
+     "e": "not"
+    },
+    {
+     "t": "吃",
+     "p": "chī",
+     "e": "to eat"
+    },
+    {
+     "t": "过",
+     "p": "guo",
+     "e": "(ever)"
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 26.5,
+   "end": 29.4,
+   "en_audio": false
+  },
+  {
+   "i": 8,
+   "s": "铁妈",
+   "zh": "……那你亏了。",
+   "py": "…Nà nǐ kuī le.",
+   "en": "…Your loss.",
+   "tokens": [
+    {
+     "t": "……"
+    },
+    {
+     "t": "那",
+     "p": "nà",
+     "e": "then"
+    },
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "you"
+    },
+    {
+     "t": "亏",
+     "p": "kuī",
+     "e": "to lose out",
+     "target": true
+    },
+    {
+     "t": "了",
+     "p": "le",
+     "e": "(now)"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 29.95,
+   "end": 32.342,
+   "en_audio": false
+  },
+  {
+   "i": 9,
+   "s": "铁兰",
+   "zh": "床。",
+   "py": "Chuáng.",
+   "en": "Bed.",
+   "tokens": [
+    {
+     "t": "床",
+     "p": "chuáng",
+     "e": "bed"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 33.212,
+   "end": 34.942,
+   "en_audio": false
+  },
+  {
+   "i": 10,
+   "s": "铁兰",
+   "zh": "规矩：我打，你说。",
+   "py": "Guīju: wǒ dǎ, nǐ shuō.",
+   "en": "The rule: I hit. You talk.",
+   "tokens": [
+    {
+     "t": "规矩",
+     "p": "guīju",
+     "e": "a rule",
+     "target": true
+    },
+    {
+     "t": "："
+    },
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "打",
+     "p": "dǎ",
+     "e": "to hit"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "you"
+    },
+    {
+     "t": "说",
+     "p": "shuō",
+     "e": "to speak"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 36.092,
+   "end": 38.423,
+   "en_audio": false
+  },
+  {
+   "i": 11,
+   "s": "铁兰",
+   "zh": "说错一个声调，挨一下。",
+   "py": "Shuō cuò yí ge shēngdiào, ái yí xià.",
+   "en": "One wrong tone, one punch.",
+   "tokens": [
+    {
+     "t": "说错",
+     "p": "shuō cuò",
+     "e": "to say wrong"
+    },
+    {
+     "t": "一个",
+     "p": "yí ge",
+     "e": "one"
+    },
+    {
+     "t": "声调",
+     "p": "shēngdiào",
+     "e": "a tone",
+     "target": true
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "挨",
+     "p": "ái",
+     "e": "to get, to suffer"
+    },
+    {
+     "t": "一下",
+     "p": "yí xià",
+     "e": "one time"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 38.703,
+   "end": 41.481,
+   "en_audio": false
+  },
+  {
+   "i": 12,
+   "s": "安守仁",
+   "zh": "……我会死在豆腐店里。",
+   "py": "…Wǒ huì sǐ zài dòufu diàn li.",
+   "en": "…I'm gonna die in a tofu shop.",
+   "tokens": [
+    {
+     "t": "……"
+    },
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "会",
+     "p": "huì",
+     "e": "will"
+    },
+    {
+     "t": "死",
+     "p": "sǐ",
+     "e": "to die"
+    },
+    {
+     "t": "在",
+     "p": "zài",
+     "e": "at"
+    },
+    {
+     "t": "豆腐店",
+     "p": "dòufu diàn",
+     "e": "tofu shop"
+    },
+    {
+     "t": "里",
+     "p": "li",
+     "e": "in"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 42.491,
+   "end": 44.901,
+   "en_audio": true
+  }
+ ]
+}

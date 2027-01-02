@@ -1,0 +1,12 @@
+[
+ {
+  "out": "belt_press.png",
+  "prompt": "@ep09/scene1/prompts/belt_press.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep09/ref/set_shop.png"
+  ],
+  "fidelity": "high"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "out": "open.png",
+  "prompt": "@ep09/scene1/prompts/open.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep09/ref/logan_ep05.png",
+   "ep09/ref/lantern_glasses.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "ma.png",
+  "prompt": "@ep09/scene1/prompts/ma.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep09/ref/tiema.png",
+   "ep09/ref/set_shop.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "wide.png",
+  "prompt": "@ep09/scene1/prompts/wide.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep09/ref/set_shop.png",
+   "ep09/ref/tiema.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "trio.png",
+  "prompt": "@ep09/scene1/prompts/trio.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep09/ref/logan_ep05.png",
+   "ep09/ref/siyu_phone.png",
+   "ep09/ref/baishifu.png",
+   "ep09/ref/lantern_glasses.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "polite.png",
+  "prompt": "@ep09/scene1/prompts/polite.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep09/ref/logan_ep05.png",
+   "ep09/ref/siyu_phone.png",
+   "ep09/ref/lantern_glasses.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "stop.png",
+  "prompt": "@ep09/scene1/prompts/stop.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep09/ref/tiema.png",
+   "ep09/ref/tielan_apron.png",
+   "ep09/ref/set_shop.png"
+  ],
+  "fidelity": "high"
+ }
+]

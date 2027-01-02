@@ -1,0 +1,101 @@
+[
+ {
+  "out": "ear.png",
+  "prompt": "@ep09/scene1/prompts/ear.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep09/ref/logan_ep05.png",
+   "ep09/ref/siyu_phone.png",
+   "ep09/ref/lantern_glasses.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "horror.png",
+  "prompt": "@ep09/scene1/prompts/horror.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep09/ref/logan_ep05.png",
+   "ep09/ref/lantern_glasses.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "palms.png",
+  "prompt": "@ep09/scene1/prompts/palms.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep09/ref/logan_ep05.png",
+   "ep09/ref/lantern_glasses.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "bowl.png",
+  "prompt": "@ep09/scene1/prompts/bowl.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep09/ref/tiema.png",
+   "ep09/ref/logan_ep05.png",
+   "ep09/ref/lantern_glasses.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "sacks.png",
+  "prompt": "@ep09/scene1/prompts/sacks.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep09/ref/baishifu.png",
+   "ep09/ref/set_shop.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "wrap.png",
+  "prompt": "@ep09/scene1/prompts/wrap.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep09/ref/tielan_apron.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "fist.png",
+  "prompt": "@ep09/scene1/prompts/fist.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep09/ref/tielan_apron.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "mutter.png",
+  "prompt": "@ep09/scene1/prompts/mutter.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep09/ref/logan_ep05.png",
+   "ep09/ref/lantern_glasses.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "taste.png",
+  "prompt": "@ep09/scene1/prompts/taste.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep09/ref/logan_ep05.png",
+   "ep09/ref/lantern_glasses.png"
+  ],
+  "fidelity": "high"
+ }
+]
