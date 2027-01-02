@@ -2,7 +2,7 @@
 
 An anime-style comedy series for people learning Chinese (HSK 3–5). A Midwest engineer moves to China to sell his motion-prediction AI, 灯 (Lantern), with Chinese that is confidently wrong. Every episode teaches a handful of words through the mistakes.
 
-**Watch:** all eight episodes so far are at [lanternhsk.com/watch](https://lanternhsk.com/watch/index.html), with Chinese, pinyin and English captions.
+**Watch:** the first eight episodes are at [lanternhsk.com/watch](https://lanternhsk.com/watch/index.html), with Chinese, pinyin and English captions.
 
 This repo is the source for the series: scripts, story notes, and the code that builds each scene. Drawings, audio and finished video are not stored here.
 
@@ -10,7 +10,7 @@ This repo is the source for the series: scripts, story notes, and the code that 
 
 - `ep01-script.md` to `ep09-script.md`: episode scripts (Chinese, pinyin, English, picture notes).
 - `season1-arc.md`, `series-pitch.md`: the season plan and the original pitch.
-- `ep01/` to `ep08/`: one folder per scene, each with
+- `ep01/` to `ep09/`: one folder per scene, each with
   - `scripts/`: Python and Node code that generates keyframes, voices, sound effects and the final render,
   - `prompts/`: the wording used for each drawing,
   - `*.subs.json`: captions with gold target words,
