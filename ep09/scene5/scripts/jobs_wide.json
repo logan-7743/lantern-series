@@ -1,0 +1,132 @@
+[
+ {
+  "out": "wide.png",
+  "prompt": "@ep09/scene5/prompts/wide.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep09/scene5/gen/refs/wide.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "tl_form.png",
+  "prompt": "@ep09/scene5/prompts/tl_form.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep09/scene5/gen/refs/tl_form.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "form_pair.png",
+  "prompt": "@ep09/scene5/prompts/form_pair.txt",
+  "size": "1024x1536",
+  "quality": "medium",
+  "refs": [
+   "ep09/scene5/gen/refs/form_pair.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "si_warn.png",
+  "prompt": "@ep09/scene5/prompts/si_warn.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep09/scene5/gen/refs/si_warn.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "tl_sign.png",
+  "prompt": "@ep09/scene5/prompts/tl_sign.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep09/scene5/gen/refs/tl_sign.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "tl_cut.png",
+  "prompt": "@ep09/scene5/prompts/tl_cut.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep09/scene5/gen/refs/tl_cut.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "lg_jia.png",
+  "prompt": "@ep09/scene5/prompts/lg_jia.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep09/scene5/gen/refs/lg_jia.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "si_nine.png",
+  "prompt": "@ep09/scene5/prompts/si_nine.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep09/scene5/gen/refs/si_nine.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "lg_year.png",
+  "prompt": "@ep09/scene5/prompts/lg_year.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep09/scene5/gen/refs/lg_year.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "lg_count.png",
+  "prompt": "@ep09/scene5/prompts/lg_count.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep09/scene5/gen/refs/lg_count.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "si_time.png",
+  "prompt": "@ep09/scene5/prompts/si_time.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep09/scene5/gen/refs/si_time.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "lg_which.png",
+  "prompt": "@ep09/scene5/prompts/lg_which.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep09/scene5/gen/refs/lg_which.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "turn.png",
+  "prompt": "@ep09/scene5/prompts/turn.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep09/scene5/gen/refs/turn.png"
+  ],
+  "fidelity": "high"
+ }
+]

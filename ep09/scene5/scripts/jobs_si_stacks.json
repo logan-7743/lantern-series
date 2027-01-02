@@ -1,0 +1,32 @@
+[
+ {
+  "out": "si_stacks.png",
+  "prompt": "@ep09/scene5/prompts/si_stacks.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep09/scene5/gen/refs/si_stacks.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "all.png",
+  "prompt": "@ep09/scene5/prompts/all.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep09/scene5/gen/refs/all.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "lg_live.png",
+  "prompt": "@ep09/scene5/prompts/lg_live.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep09/scene5/gen/refs/lg_live.png"
+  ],
+  "fidelity": "high"
+ }
+]

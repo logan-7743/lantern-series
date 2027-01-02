@@ -1,0 +1,542 @@
+{
+ "id": "ep09-scene5",
+ "kind": "theater-video",
+ "title": "玉米地来的老外 · 第9集 · 第五场 (scene 5)",
+ "duration": 58.21,
+ "targets": [
+  "付钱",
+  "加急",
+  "地址",
+  "审核",
+  "家",
+  "废纸",
+  "收",
+  "朋友",
+  "罚"
+ ],
+ "cues": [
+  {
+   "i": 0,
+   "s": "刘丝雨",
+   "zh": "没有地址，",
+   "py": "Méiyǒu dìzhǐ,",
+   "en": "With no address,",
+   "tokens": [
+    {
+     "t": "没有",
+     "p": "méiyǒu",
+     "e": "to not have"
+    },
+    {
+     "t": "地址",
+     "p": "dìzhǐ",
+     "e": "an address",
+     "target": true
+    },
+    {
+     "t": "，"
+    }
+   ],
+   "start": 0.45,
+   "end": 1.299,
+   "en_audio": false
+  },
+  {
+   "i": 1,
+   "s": "刘丝雨",
+   "zh": "四十七个合同都是废纸。",
+   "py": "sìshíqī ge hétong dōu shì fèizhǐ.",
+   "en": "all forty-seven contracts are scrap paper.",
+   "tokens": [
+    {
+     "t": "四十七",
+     "p": "sìshíqī",
+     "e": "forty-seven"
+    },
+    {
+     "t": "个",
+     "p": "ge",
+     "e": "(measure word)"
+    },
+    {
+     "t": "合同",
+     "p": "hétong",
+     "e": "a contract"
+    },
+    {
+     "t": "都",
+     "p": "dōu",
+     "e": "all"
+    },
+    {
+     "t": "是",
+     "p": "shì",
+     "e": "to be"
+    },
+    {
+     "t": "废纸",
+     "p": "fèizhǐ",
+     "e": "scrap paper",
+     "target": true
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 1.319,
+   "end": 3.907,
+   "en_audio": false
+  },
+  {
+   "i": 2,
+   "s": "铁兰",
+   "zh": "写这儿。",
+   "py": "Xiě zhèr.",
+   "en": "Write this one.",
+   "tokens": [
+    {
+     "t": "写",
+     "p": "xiě",
+     "e": "to write"
+    },
+    {
+     "t": "这儿",
+     "p": "zhèr",
+     "e": "here, this place"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 5.513,
+   "end": 6.817,
+   "en_audio": false
+  },
+  {
+   "i": 3,
+   "s": "刘丝雨",
+   "zh": "这就是“合作”了。",
+   "py": "Zhè jiù shì \"hézuò\" le.",
+   "en": "That makes it \"working together\".",
+   "tokens": [
+    {
+     "t": "这",
+     "p": "zhè",
+     "e": "this"
+    },
+    {
+     "t": "就是",
+     "p": "jiù shì",
+     "e": "is exactly"
+    },
+    {
+     "t": "“"
+    },
+    {
+     "t": "合作",
+     "p": "hézuò",
+     "e": "to work together"
+    },
+    {
+     "t": "”"
+    },
+    {
+     "t": "了",
+     "p": "le",
+     "e": "(a new situation)"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 8.422,
+   "end": 10.107000000000001,
+   "en_audio": false
+  },
+  {
+   "i": 4,
+   "s": "刘丝雨",
+   "zh": "Rex会罚你。",
+   "py": "Rex huì fá nǐ.",
+   "en": "Rex will punish you.",
+   "tokens": [
+    {
+     "t": "Rex"
+    },
+    {
+     "t": "会",
+     "p": "huì",
+     "e": "will"
+    },
+    {
+     "t": "罚",
+     "p": "fá",
+     "e": "to fine, to punish",
+     "target": true
+    },
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "you"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 10.127,
+   "end": 12.195,
+   "en_audio": false
+  },
+  {
+   "i": 5,
+   "s": "铁兰",
+   "zh": "他收腰带。",
+   "py": "Tā shōu yāodài.",
+   "en": "He collects belts.",
+   "tokens": [
+    {
+     "t": "他",
+     "p": "tā",
+     "e": "he"
+    },
+    {
+     "t": "收",
+     "p": "shōu",
+     "e": "to collect",
+     "target": true
+    },
+    {
+     "t": "腰带",
+     "p": "yāodài",
+     "e": "a belt"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 13.825,
+   "end": 15.123000000000001,
+   "en_audio": false
+  },
+  {
+   "i": 6,
+   "s": "铁兰",
+   "zh": "我收朋友。",
+   "py": "Wǒ shōu péngyou.",
+   "en": "I'm collecting friends.",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "收",
+     "p": "shōu",
+     "e": "to collect",
+     "target": true
+    },
+    {
+     "t": "朋友",
+     "p": "péngyou",
+     "e": "a friend",
+     "target": true
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 15.143,
+   "end": 16.878,
+   "en_audio": false
+  },
+  {
+   "i": 7,
+   "s": "安守仁",
+   "zh": "家人们！",
+   "py": "Jiārenmen!",
+   "en": "Fam!",
+   "tokens": [
+    {
+     "t": "家人们",
+     "p": "jiārenmen",
+     "e": "family (what streamers call their viewers)"
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 21.947,
+   "end": 22.717,
+   "en_audio": false
+  },
+  {
+   "i": 8,
+   "s": "安守仁",
+   "zh": "来吃铁兰家的豆腐！",
+   "py": "Lái chī Tiě Lán jiā de dòufu!",
+   "en": "Come and eat Tie Lan's FAMILY'S tofu!",
+   "tokens": [
+    {
+     "t": "来",
+     "p": "lái",
+     "e": "come and"
+    },
+    {
+     "t": "吃",
+     "p": "chī",
+     "e": "to eat"
+    },
+    {
+     "t": "铁兰",
+     "p": "Tiě Lán",
+     "e": "Tie Lan"
+    },
+    {
+     "t": "家",
+     "p": "jiā",
+     "e": "family, home",
+     "target": true
+    },
+    {
+     "t": "的",
+     "p": "de",
+     "e": "(belonging to)"
+    },
+    {
+     "t": "豆腐",
+     "p": "dòufu",
+     "e": "tofu"
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 22.737,
+   "end": 25.847,
+   "en_audio": false
+  },
+  {
+   "i": 9,
+   "s": "刘丝雨",
+   "zh": "九个客户付钱了！！",
+   "py": "Jiǔ ge kèhù fù qián le!!",
+   "en": "NINE clients have PAID!!",
+   "tokens": [
+    {
+     "t": "九",
+     "p": "jiǔ",
+     "e": "nine"
+    },
+    {
+     "t": "个",
+     "p": "ge",
+     "e": "(measure word)"
+    },
+    {
+     "t": "客户",
+     "p": "kèhù",
+     "e": "a client"
+    },
+    {
+     "t": "付钱",
+     "p": "fù qián",
+     "e": "to pay",
+     "target": true
+    },
+    {
+     "t": "了",
+     "p": "le",
+     "e": "(done)"
+    },
+    {
+     "t": "！！"
+    }
+   ],
+   "start": 29.397,
+   "end": 31.945,
+   "en_audio": false
+  },
+  {
+   "i": 10,
+   "s": "安守仁",
+   "zh": "一年？！",
+   "py": "Yì nián?!",
+   "en": "A YEAR?!",
+   "tokens": [
+    {
+     "t": "一",
+     "p": "yì",
+     "e": "one"
+    },
+    {
+     "t": "年",
+     "p": "nián",
+     "e": "a year"
+    },
+    {
+     "t": "？！"
+    }
+   ],
+   "start": 33.485,
+   "end": 34.318999999999996,
+   "en_audio": false
+  },
+  {
+   "i": 11,
+   "s": "安守仁",
+   "zh": "我们有一年？！",
+   "py": "Wǒmen yǒu yì nián?!",
+   "en": "We've got a YEAR?!",
+   "tokens": [
+    {
+     "t": "我们",
+     "p": "wǒmen",
+     "e": "we"
+    },
+    {
+     "t": "有",
+     "p": "yǒu",
+     "e": "to have"
+    },
+    {
+     "t": "一",
+     "p": "yì",
+     "e": "one"
+    },
+    {
+     "t": "年",
+     "p": "nián",
+     "e": "a year"
+    },
+    {
+     "t": "？！"
+    }
+   ],
+   "start": 34.339,
+   "end": 36.374,
+   "en_audio": false
+  },
+  {
+   "i": 12,
+   "s": "安守仁",
+   "zh": "十五……减六……",
+   "py": "Shíwǔ… jiǎn liù…",
+   "en": "Fifteen… minus six…",
+   "tokens": [
+    {
+     "t": "十五",
+     "p": "shíwǔ",
+     "e": "fifteen"
+    },
+    {
+     "t": "……"
+    },
+    {
+     "t": "减",
+     "p": "jiǎn",
+     "e": "minus"
+    },
+    {
+     "t": "六",
+     "p": "liù",
+     "e": "six"
+    },
+    {
+     "t": "……"
+    }
+   ],
+   "start": 41.555,
+   "end": 43.96,
+   "en_audio": false
+  },
+  {
+   "i": 13,
+   "s": "刘丝雨",
+   "zh": "有钱，没时间。",
+   "py": "Yǒu qián, méi shíjiān.",
+   "en": "Money, and no time.",
+   "tokens": [
+    {
+     "t": "有",
+     "p": "yǒu",
+     "e": "to have"
+    },
+    {
+     "t": "钱",
+     "p": "qián",
+     "e": "money"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "没",
+     "p": "méi",
+     "e": "to not have"
+    },
+    {
+     "t": "时间",
+     "p": "shíjiān",
+     "e": "time"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 45.005,
+   "end": 47.381,
+   "en_audio": false
+  },
+  {
+   "i": 14,
+   "s": "安守仁",
+   "zh": "哪个公司……",
+   "py": "Nǎge gōngsī…",
+   "en": "Which company…",
+   "tokens": [
+    {
+     "t": "哪个",
+     "p": "nǎge",
+     "e": "which"
+    },
+    {
+     "t": "公司",
+     "p": "gōngsī",
+     "e": "a company"
+    },
+    {
+     "t": "……"
+    }
+   ],
+   "start": 50.981,
+   "end": 52.398999999999994,
+   "en_audio": false
+  },
+  {
+   "i": 15,
+   "s": "安守仁",
+   "zh": "很大？",
+   "py": "hěn dà?",
+   "en": "is very big?",
+   "tokens": [
+    {
+     "t": "很",
+     "p": "hěn",
+     "e": "very"
+    },
+    {
+     "t": "大",
+     "p": "dà",
+     "e": "big"
+    },
+    {
+     "t": "？"
+    }
+   ],
+   "start": 52.419,
+   "end": 53.69,
+   "en_audio": false
+  }
+ ]
+}

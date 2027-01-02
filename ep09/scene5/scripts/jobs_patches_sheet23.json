@@ -1,0 +1,24 @@
+[
+ {
+  "out": "crops/sheet2.png",
+  "prompt": "@ep09/scene5/prompts/sheet2.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep09/scene5/gen/crops/sheet2_base.png"
+  ],
+  "mask": "ep09/scene5/gen/crops/sheet2_mask.png",
+  "fidelity": "high"
+ },
+ {
+  "out": "crops/sheet3.png",
+  "prompt": "@ep09/scene5/prompts/sheet3.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep09/scene5/gen/crops/sheet3_base.png"
+  ],
+  "mask": "ep09/scene5/gen/crops/sheet3_mask.png",
+  "fidelity": "high"
+ }
+]
