@@ -1,0 +1,395 @@
+{
+ "id": "ep09-scene4",
+ "kind": "theater-video",
+ "title": "玉米地来的老外 · 第9集 · 第四场 (scene 4)",
+ "duration": 49.67,
+ "targets": [
+  "停",
+  "公斤",
+  "刚好",
+  "受伤",
+  "抱住",
+  "摔倒",
+  "松手",
+  "疼"
+ ],
+ "cues": [
+  {
+   "i": 0,
+   "s": "安守仁",
+   "zh": "我七十八公斤。你五十二。",
+   "py": "Wǒ qīshíbā gōngjīn. Nǐ wǔshí'èr.",
+   "en": "I'm seventy-eight kilos. You're fifty-two.",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "七十八",
+     "p": "qīshíbā",
+     "e": "seventy-eight"
+    },
+    {
+     "t": "公斤",
+     "p": "gōngjīn",
+     "e": "kilo",
+     "target": true
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "you"
+    },
+    {
+     "t": "五十二",
+     "p": "wǔshí'èr",
+     "e": "fifty-two"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 0.38,
+   "end": 3.252,
+   "en_audio": false
+  },
+  {
+   "i": 1,
+   "s": "铁兰",
+   "zh": "你受伤了。刚好。",
+   "py": "Nǐ shòushāng le. Gānghǎo.",
+   "en": "You're injured. So it's even.",
+   "tokens": [
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "you"
+    },
+    {
+     "t": "受伤",
+     "p": "shòushāng",
+     "e": "to be injured",
+     "target": true
+    },
+    {
+     "t": "了",
+     "p": "le",
+     "e": "(done)"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "刚好",
+     "p": "gānghǎo",
+     "e": "just right",
+     "target": true
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 3.737,
+   "end": 6.164,
+   "en_audio": false
+  },
+  {
+   "i": 2,
+   "s": "安守仁",
+   "zh": "再来！",
+   "py": "Zài lái!",
+   "en": "Again!",
+   "tokens": [
+    {
+     "t": "再",
+     "p": "zài",
+     "e": "again"
+    },
+    {
+     "t": "来",
+     "p": "lái",
+     "e": "come"
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 12.632,
+   "end": 13.478,
+   "en_audio": false
+  },
+  {
+   "i": 3,
+   "s": "刘丝雨",
+   "zh": "抱住了！他抱住冠军了！",
+   "py": "Bàozhù le! Tā bàozhù guànjūn le!",
+   "en": "He's got her! He's got the CHAMPION!",
+   "tokens": [
+    {
+     "t": "抱住",
+     "p": "bàozhù",
+     "e": "to get hold of",
+     "target": true
+    },
+    {
+     "t": "了",
+     "p": "le",
+     "e": "(done)"
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "他",
+     "p": "tā",
+     "e": "he"
+    },
+    {
+     "t": "抱住",
+     "p": "bàozhù",
+     "e": "to get hold of",
+     "target": true
+    },
+    {
+     "t": "冠军",
+     "p": "guànjūn",
+     "e": "champion"
+    },
+    {
+     "t": "了",
+     "p": "le",
+     "e": "(done)"
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 17.807,
+   "end": 20.172,
+   "en_audio": false
+  },
+  {
+   "i": 4,
+   "s": "铁兰",
+   "zh": "说话。",
+   "py": "Shuō huà.",
+   "en": "Talk.",
+   "tokens": [
+    {
+     "t": "说话",
+     "p": "shuō huà",
+     "e": "to talk"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 25.267,
+   "end": 26.168,
+   "en_audio": false
+  },
+  {
+   "i": 5,
+   "s": "安守仁",
+   "zh": "疼！……停！……疼！",
+   "py": "Téng! …Tíng! …Téng!",
+   "en": "It hurts! …Stop! …It HURTS!",
+   "tokens": [
+    {
+     "t": "疼",
+     "p": "téng",
+     "e": "it hurts",
+     "target": true
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "……"
+    },
+    {
+     "t": "停",
+     "p": "tíng",
+     "e": "stop",
+     "target": true
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "……"
+    },
+    {
+     "t": "疼",
+     "p": "téng",
+     "e": "it hurts",
+     "target": true
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 26.41,
+   "end": 28.818,
+   "en_audio": false
+  },
+  {
+   "i": 6,
+   "s": "铁兰",
+   "zh": "疼，还是停？",
+   "py": "Téng, háishi tíng?",
+   "en": "Hurts, or stop?",
+   "tokens": [
+    {
+     "t": "疼",
+     "p": "téng",
+     "e": "it hurts",
+     "target": true
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "还是",
+     "p": "háishi",
+     "e": "or"
+    },
+    {
+     "t": "停",
+     "p": "tíng",
+     "e": "stop",
+     "target": true
+    },
+    {
+     "t": "？"
+    }
+   ],
+   "start": 29.298,
+   "end": 31.408,
+   "en_audio": false
+  },
+  {
+   "i": 7,
+   "s": "安守仁",
+   "zh": "都是！！",
+   "py": "Dōu shì!!",
+   "en": "BOTH!!",
+   "tokens": [
+    {
+     "t": "都",
+     "p": "dōu",
+     "e": "both"
+    },
+    {
+     "t": "是",
+     "p": "shì",
+     "e": "are"
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 31.923,
+   "end": 33.024,
+   "en_audio": false
+  },
+  {
+   "i": 8,
+   "s": "安守仁",
+   "zh": "凯西不会松手。",
+   "py": "Kǎixī bú huì sōngshǒu.",
+   "en": "\"Casey wouldn't have let go.\"",
+   "tokens": [
+    {
+     "t": "凯西",
+     "p": "Kǎixī",
+     "e": "Casey"
+    },
+    {
+     "t": "不会",
+     "p": "bú huì",
+     "e": "would not"
+    },
+    {
+     "t": "松手",
+     "p": "sōngshǒu",
+     "e": "to let go",
+     "target": true
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 36.858,
+   "end": 39.056,
+   "en_audio": true
+  },
+  {
+   "i": 9,
+   "s": "铁兰",
+   "zh": "她会摔倒我？",
+   "py": "Tā huì shuāidǎo wǒ?",
+   "en": "She'd have put me down?",
+   "tokens": [
+    {
+     "t": "她",
+     "p": "tā",
+     "e": "she"
+    },
+    {
+     "t": "会",
+     "p": "huì",
+     "e": "would"
+    },
+    {
+     "t": "摔倒",
+     "p": "shuāidǎo",
+     "e": "to throw down",
+     "target": true
+    },
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "me"
+    },
+    {
+     "t": "？"
+    }
+   ],
+   "start": 40.475,
+   "end": 42.067,
+   "en_audio": false
+  },
+  {
+   "i": 10,
+   "s": "安守仁",
+   "zh": "……会。",
+   "py": "…Huì.",
+   "en": "…Yes.",
+   "tokens": [
+    {
+     "t": "……"
+    },
+    {
+     "t": "会",
+     "p": "huì",
+     "e": "she would: yes"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 43.892,
+   "end": 45.257,
+   "en_audio": false
+  }
+ ]
+}
