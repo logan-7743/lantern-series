@@ -1,0 +1,43 @@
+[
+ {
+  "out": "ep09/scene8/gen/wide.png",
+  "prompt": "@ep09/scene8/prompts/wide.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep09/ref/set_yard_night.png",
+   "ep09/scene8/gen/raw/board_tl.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "ep09/scene8/gen/two.png",
+  "prompt": "@ep09/scene8/prompts/two.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep09/scene8/gen/raw/board_tl.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "ep09/scene8/gen/lsay.png",
+  "prompt": "@ep09/scene8/prompts/lsay.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep09/scene8/gen/raw/board_tl.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "ep09/scene8/gen/phone.png",
+  "prompt": "@ep09/scene8/prompts/phone.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep09/scene8/gen/raw/board_sy.png"
+  ],
+  "fidelity": "high"
+ }
+]

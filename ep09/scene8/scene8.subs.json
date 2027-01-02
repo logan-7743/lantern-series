@@ -1,0 +1,762 @@
+{
+ "id": "ep09-scene8",
+ "kind": "theater-video",
+ "title": "玉米地来的老外 · 第9集 · 第八场 (scene 8)",
+ "duration": 80.48,
+ "targets": [
+  "以前",
+  "后面",
+  "回家",
+  "折",
+  "更",
+  "票",
+  "视频",
+  "陪"
+ ],
+ "cues": [
+  {
+   "i": 0,
+   "s": "铁兰",
+   "zh": "以前的陪练，给钱就来。",
+   "py": "Yǐqián de péiliàn, gěi qián jiù lái.",
+   "en": "The old ones came when they were paid.",
+   "tokens": [
+    {
+     "t": "以前",
+     "p": "yǐqián",
+     "e": "before",
+     "target": true
+    },
+    {
+     "t": "的",
+     "p": "de",
+     "e": "(of)"
+    },
+    {
+     "t": "陪练",
+     "p": "péiliàn",
+     "e": "sparring partner"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "给",
+     "p": "gěi",
+     "e": "to give"
+    },
+    {
+     "t": "钱",
+     "p": "qián",
+     "e": "money"
+    },
+    {
+     "t": "就",
+     "p": "jiù",
+     "e": "then"
+    },
+    {
+     "t": "来",
+     "p": "lái",
+     "e": "to come"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 2.75,
+   "end": 5.133,
+   "en_audio": false
+  },
+  {
+   "i": 1,
+   "s": "铁兰",
+   "zh": "给更多的钱，就走了。",
+   "py": "Gěi gèng duō de qián, jiù zǒu le.",
+   "en": "When they were paid more, they left.",
+   "tokens": [
+    {
+     "t": "给",
+     "p": "gěi",
+     "e": "to give"
+    },
+    {
+     "t": "更",
+     "p": "gèng",
+     "e": "even more",
+     "target": true
+    },
+    {
+     "t": "多的",
+     "p": "duō de",
+     "e": "much"
+    },
+    {
+     "t": "钱",
+     "p": "qián",
+     "e": "money"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "就",
+     "p": "jiù",
+     "e": "then"
+    },
+    {
+     "t": "走",
+     "p": "zǒu",
+     "e": "to leave"
+    },
+    {
+     "t": "了",
+     "p": "le",
+     "e": "(done)"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 5.689,
+   "end": 8.313,
+   "en_audio": false
+  },
+  {
+   "i": 2,
+   "s": "安守仁",
+   "zh": "我没走。",
+   "py": "Wǒ méi zǒu.",
+   "en": "I didn't leave.",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "没",
+     "p": "méi",
+     "e": "did not"
+    },
+    {
+     "t": "走",
+     "p": "zǒu",
+     "e": "to leave"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 8.988,
+   "end": 10.296,
+   "en_audio": false
+  },
+  {
+   "i": 3,
+   "s": "安守仁",
+   "zh": "……我没地方去。",
+   "py": "…Wǒ méi dìfang qù.",
+   "en": "…I've got nowhere to go.",
+   "tokens": [
+    {
+     "t": "……"
+    },
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "没",
+     "p": "méi",
+     "e": "not have"
+    },
+    {
+     "t": "地方",
+     "p": "dìfang",
+     "e": "place"
+    },
+    {
+     "t": "去",
+     "p": "qù",
+     "e": "to go"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 10.346,
+   "end": 12.36,
+   "en_audio": false
+  },
+  {
+   "i": 4,
+   "s": "铁兰",
+   "zh": "星期天，我怕没人在我后面。",
+   "py": "Xīngqītiān, wǒ pà méi rén zài wǒ hòumian.",
+   "en": "On Sunday… I'm afraid there'll be nobody behind me.",
+   "tokens": [
+    {
+     "t": "星期天",
+     "p": "xīngqītiān",
+     "e": "Sunday"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "怕",
+     "p": "pà",
+     "e": "to be afraid"
+    },
+    {
+     "t": "没人",
+     "p": "méi rén",
+     "e": "nobody"
+    },
+    {
+     "t": "在",
+     "p": "zài",
+     "e": "to be at"
+    },
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "my"
+    },
+    {
+     "t": "后面",
+     "p": "hòumian",
+     "e": "behind",
+     "target": true
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 13.258,
+   "end": 16.4,
+   "en_audio": false
+  },
+  {
+   "i": 5,
+   "s": "铁妈",
+   "zh": "陪练的“陪”，是“陪着你”的“陪”。",
+   "py": "Péiliàn de \"péi\", shì \"péizhe nǐ\" de \"péi\".",
+   "en": "The \"péi\" in péiliàn is the \"péi\" in \"I'm here with you\".",
+   "tokens": [
+    {
+     "t": "陪练",
+     "p": "péiliàn",
+     "e": "sparring partner"
+    },
+    {
+     "t": "的",
+     "p": "de",
+     "e": "(of)"
+    },
+    {
+     "t": "“"
+    },
+    {
+     "t": "陪",
+     "p": "péi",
+     "e": "to keep company",
+     "target": true
+    },
+    {
+     "t": "”，"
+    },
+    {
+     "t": "是",
+     "p": "shì",
+     "e": "is"
+    },
+    {
+     "t": "“"
+    },
+    {
+     "t": "陪",
+     "p": "péi",
+     "e": "to keep company",
+     "target": true
+    },
+    {
+     "t": "着",
+     "p": "zhe",
+     "e": "(ongoing)"
+    },
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "you"
+    },
+    {
+     "t": "”"
+    },
+    {
+     "t": "的",
+     "p": "de",
+     "e": "(of)"
+    },
+    {
+     "t": "“"
+    },
+    {
+     "t": "陪",
+     "p": "péi",
+     "e": "to keep company",
+     "target": true
+    },
+    {
+     "t": "”。"
+    }
+   ],
+   "start": 20.615,
+   "end": 23.73,
+   "en_audio": false
+  },
+  {
+   "i": 6,
+   "s": "安守仁",
+   "zh": "星期天，我陪你。",
+   "py": "Xīngqītiān, wǒ péi nǐ.",
+   "en": "Sunday, I'll be there with you.",
+   "tokens": [
+    {
+     "t": "星期天",
+     "p": "xīngqītiān",
+     "e": "Sunday"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "陪",
+     "p": "péi",
+     "e": "to keep company",
+     "target": true
+    },
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "you"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 24.683,
+   "end": 27.718,
+   "en_audio": false
+  },
+  {
+   "i": 7,
+   "s": "妈妈",
+   "zh": "宝贝，天台那个视频，我们看了。",
+   "py": "Bǎobèi, tiāntái nàge shìpín, wǒmen kàn le.",
+   "en": "\"Honey, we saw the roof video.\"",
+   "tokens": [
+    {
+     "t": "宝贝",
+     "p": "bǎobèi",
+     "e": "honey"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "天台",
+     "p": "tiāntái",
+     "e": "roof"
+    },
+    {
+     "t": "那个",
+     "p": "nàge",
+     "e": "that"
+    },
+    {
+     "t": "视频",
+     "p": "shìpín",
+     "e": "video",
+     "target": true
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "我们",
+     "p": "wǒmen",
+     "e": "we"
+    },
+    {
+     "t": "看",
+     "p": "kàn",
+     "e": "to watch"
+    },
+    {
+     "t": "了",
+     "p": "le",
+     "e": "(done)"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 38.743,
+   "end": 41.016,
+   "en_audio": true
+  },
+  {
+   "i": 8,
+   "s": "妈妈",
+   "zh": "你爸到现在没说话。",
+   "py": "Nǐ bà dào xiànzài méi shuōhuà.",
+   "en": "\"Your dad hasn't talked since.\"",
+   "tokens": [
+    {
+     "t": "你爸",
+     "p": "nǐ bà",
+     "e": "your dad"
+    },
+    {
+     "t": "到现在",
+     "p": "dào xiànzài",
+     "e": "until now"
+    },
+    {
+     "t": "没",
+     "p": "méi",
+     "e": "has not"
+    },
+    {
+     "t": "说话",
+     "p": "shuōhuà",
+     "e": "to speak"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 41.056,
+   "end": 43.185,
+   "en_audio": true
+  },
+  {
+   "i": 9,
+   "s": "妈妈",
+   "zh": "我知道你没说。",
+   "py": "Wǒ zhīdao nǐ méi shuō.",
+   "en": "\"I know you didn't say the word.\"",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "知道",
+     "p": "zhīdao",
+     "e": "to know"
+    },
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "you"
+    },
+    {
+     "t": "没",
+     "p": "méi",
+     "e": "did not"
+    },
+    {
+     "t": "说",
+     "p": "shuō",
+     "e": "to say"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 43.633,
+   "end": 45.55,
+   "en_audio": true
+  },
+  {
+   "i": 10,
+   "s": "妈妈",
+   "zh": "票，我还是买了。",
+   "py": "Piào, wǒ háishi mǎi le.",
+   "en": "\"I bought it anyway.\"",
+   "tokens": [
+    {
+     "t": "票",
+     "p": "piào",
+     "e": "ticket",
+     "target": true
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "还是",
+     "p": "háishi",
+     "e": "still, all the same"
+    },
+    {
+     "t": "买",
+     "p": "mǎi",
+     "e": "to buy"
+    },
+    {
+     "t": "了",
+     "p": "le",
+     "e": "(done)"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 45.59,
+   "end": 47.207,
+   "en_audio": true
+  },
+  {
+   "i": 11,
+   "s": "妈妈",
+   "zh": "你不用变成什么人。",
+   "py": "Nǐ bú yòng biànchéng shénme rén.",
+   "en": "\"You don't have to be anybody.\"",
+   "tokens": [
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "you"
+    },
+    {
+     "t": "不用",
+     "p": "bú yòng",
+     "e": "no need to"
+    },
+    {
+     "t": "变成",
+     "p": "biànchéng",
+     "e": "to become"
+    },
+    {
+     "t": "什么人",
+     "p": "shénme rén",
+     "e": "somebody"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 48.073,
+   "end": 49.972,
+   "en_audio": true
+  },
+  {
+   "i": 12,
+   "s": "妈妈",
+   "zh": "回家就行。",
+   "py": "Huí jiā jiù xíng.",
+   "en": "\"Just come home.\"",
+   "tokens": [
+    {
+     "t": "回家",
+     "p": "huí jiā",
+     "e": "to go home",
+     "target": true
+    },
+    {
+     "t": "就行",
+     "p": "jiù xíng",
+     "e": "is enough"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 50.012,
+   "end": 51.66,
+   "en_audio": true
+  },
+  {
+   "i": 13,
+   "s": "安守仁",
+   "zh": "……我妈，也想我陪她。",
+   "py": "…Wǒ mā, yě xiǎng wǒ péi tā.",
+   "en": "…My mom wants me there with her, too.",
+   "tokens": [
+    {
+     "t": "……"
+    },
+    {
+     "t": "我妈",
+     "p": "wǒ mā",
+     "e": "my mom"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "也",
+     "p": "yě",
+     "e": "also"
+    },
+    {
+     "t": "想",
+     "p": "xiǎng",
+     "e": "to want"
+    },
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "me"
+    },
+    {
+     "t": "陪",
+     "p": "péi",
+     "e": "to keep company",
+     "target": true
+    },
+    {
+     "t": "她",
+     "p": "tā",
+     "e": "her"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 54.003,
+   "end": 57.007,
+   "en_audio": false
+  },
+  {
+   "i": 14,
+   "s": "刘丝雨",
+   "zh": "……这张，折不了飞机。",
+   "py": "…Zhè zhāng, zhé bu liǎo fēijī.",
+   "en": "…This one you can't fold into a plane.",
+   "tokens": [
+    {
+     "t": "……"
+    },
+    {
+     "t": "这张",
+     "p": "zhè zhāng",
+     "e": "this one (flat thing)"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "折",
+     "p": "zhé",
+     "e": "to fold",
+     "target": true
+    },
+    {
+     "t": "不了",
+     "p": "bu liǎo",
+     "e": "cannot"
+    },
+    {
+     "t": "飞机",
+     "p": "fēijī",
+     "e": "airplane"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 57.873,
+   "end": 61.093,
+   "en_audio": false
+  },
+  {
+   "i": 15,
+   "s": "音效",
+   "zh": "（眼镜亮了。）",
+   "py": "(Yǎnjìng liàng le.)",
+   "en": "(The glasses light up by themselves.)",
+   "tokens": [
+    {
+     "t": "（"
+    },
+    {
+     "t": "眼镜",
+     "p": "yǎnjìng",
+     "e": "glasses"
+    },
+    {
+     "t": "亮",
+     "p": "liàng",
+     "e": "to light up"
+    },
+    {
+     "t": "了",
+     "p": "le",
+     "e": "(now)"
+    },
+    {
+     "t": "。）"
+    }
+   ],
+   "start": 61.872,
+   "end": 63.172,
+   "en_audio": false
+  },
+  {
+   "i": 16,
+   "s": "铁兰",
+   "zh": "守仁！还有两下！",
+   "py": "Shǒurén! Hái yǒu liǎng xià!",
+   "en": "Shouren! You still owe me TWO!",
+   "tokens": [
+    {
+     "t": "守仁",
+     "p": "Shǒurén",
+     "e": "(his name)"
+    },
+    {
+     "t": "！"
+    },
+    {
+     "t": "还有",
+     "p": "hái yǒu",
+     "e": "there are still"
+    },
+    {
+     "t": "两下",
+     "p": "liǎng xià",
+     "e": "two hits"
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 65.972,
+   "end": 68.265,
+   "en_audio": false
+  }
+ ]
+}

@@ -1,0 +1,63 @@
+[
+ {
+  "out": "ep09/scene8/gen/siyudoor.png",
+  "prompt": "@ep09/scene8/prompts/siyudoor.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep09/scene8/gen/raw/board_sy.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "ep09/scene8/gen/stay.png",
+  "prompt": "@ep09/scene8/prompts/stay.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep09/scene8/gen/raw/board_sy.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "ep09/scene8/gen/lface.png",
+  "prompt": "@ep09/scene8/prompts/lface.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep09/scene8/gen/raw/board_sy.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "ep09/scene8/gen/siyu.png",
+  "prompt": "@ep09/scene8/prompts/siyu.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep09/scene8/gen/raw/board_sy.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "ep09/scene8/gen/glasses.png",
+  "prompt": "@ep09/scene8/prompts/glasses.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep09/ref/lantern_glasses.png",
+   "ep09/ref/set_yard_night.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "ep09/scene8/gen/stand.png",
+  "prompt": "@ep09/scene8/prompts/stand.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep09/scene8/gen/raw/board_tl.png"
+  ],
+  "fidelity": "high"
+ }
+]

@@ -1,0 +1,13 @@
+[
+ {
+  "out": "crops/sheet1.png",
+  "prompt": "@ep09/scene8/prompts/sheet1.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep09/scene8/gen/crops/sheet1_base.png"
+  ],
+  "mask": "ep09/scene8/gen/crops/sheet1_mask.png",
+  "fidelity": "high"
+ }
+]

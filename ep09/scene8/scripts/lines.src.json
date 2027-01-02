@@ -1,0 +1,14 @@
+[
+ ["01", "tielan", "以前的陪练，|200|给钱就来。", {"rate": "-8%"}],
+ ["02", "tielan", "给更多的钱，|300|就走了。", {"rate": "-10%"}],
+ ["03", "an", "我没走。|700|我没地方去。", {"rate": "-16%"}],
+ ["04", "tielan", "星期天，|350|我怕没人在我后面。", {"rate": "-12%"}],
+ ["06", "tiema", "陪练的“陪”，|250|是“陪着你”的“陪”。", {"rate": "-4%"}],
+ ["07", "an", "星期天，|250|我{陪:pei 2}你。", {"rate": "-16%"}],
+ ["09", "mom", "Honey, we saw the roof video. |450|Your dad hasn't talked since.", {"en": true}],
+ ["10", "mom", "I know you didn't say the word. |400|I bought it anyway.", {"en": true}],
+ ["11", "mom", "You don't have to be anybody. |500|Just come home.", {"en": true}],
+ ["12", "an", "我妈，|200|也想我{陪:pei 2}她。", {"rate": "-18%"}],
+ ["13", "si", "这张，|250|{折:zhe 2}不了|150|飞机。", {"rate": "-12%"}],
+ ["15", "tielan", "守仁！|200|{还:hai 2}有两下！", {"rate": "-2%"}]
+]

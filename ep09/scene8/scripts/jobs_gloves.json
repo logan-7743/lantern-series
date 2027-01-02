@@ -1,0 +1,62 @@
+[
+ {
+  "out": "ep09/scene8/gen/gloves.png",
+  "prompt": "@ep09/scene8/prompts/gloves.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep09/ref/set_yard_night.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "ep09/scene8/gen/tlbowl.png",
+  "prompt": "@ep09/scene8/prompts/tlbowl.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep09/scene8/gen/raw/board_tl.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "ep09/scene8/gen/lhear.png",
+  "prompt": "@ep09/scene8/prompts/lhear.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep09/scene8/gen/raw/board_tl.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "ep09/scene8/gen/tiema.png",
+  "prompt": "@ep09/scene8/prompts/tiema.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep09/scene8/gen/raw/board_tm.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "ep09/scene8/gen/nod.png",
+  "prompt": "@ep09/scene8/prompts/nod.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep09/scene8/gen/raw/board_tl.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "ep09/scene8/gen/mill.png",
+  "prompt": "@ep09/scene8/prompts/mill.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep09/scene8/gen/raw/board_tl.png"
+  ],
+  "fidelity": "high"
+ }
+]
