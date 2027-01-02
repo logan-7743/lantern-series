@@ -1,0 +1,42 @@
+[
+ {
+  "out": "si_q.png",
+  "prompt": "@ep09/scene3/prompts/si_q.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep09/scene3/gen/refs/S.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "tl_sweep.png",
+  "prompt": "@ep09/scene3/prompts/tl_sweep.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep09/scene3/gen/refs/T.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "spy_hand.png",
+  "prompt": "@ep09/scene3/prompts/spy_hand.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep09/ref/set_shop.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "ly_stool.png",
+  "prompt": "@ep09/scene3/prompts/ly_stool.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep09/scene3/gen/refs/Y.png"
+  ],
+  "fidelity": "high"
+ }
+]

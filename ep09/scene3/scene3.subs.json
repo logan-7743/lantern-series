@@ -1,0 +1,872 @@
+{
+ "id": "ep09-scene3",
+ "kind": "theater-video",
+ "title": "玉米地来的老外 · 第9集 · 第三场 (scene 3)",
+ "duration": 56.89,
+ "targets": [
+  "合同",
+  "对手",
+  "左撇子",
+  "感冒",
+  "摔跤",
+  "替身",
+  "腰带",
+  "陪练"
+ ],
+ "cues": [
+  {
+   "i": 0,
+   "s": "刘丝雨",
+   "zh": "世界冠军，没有陪练？",
+   "py": "Shìjiè guànjūn, méiyǒu péiliàn?",
+   "en": "World champion, and no sparring partners?",
+   "tokens": [
+    {
+     "t": "世界",
+     "p": "shìjiè",
+     "e": "world"
+    },
+    {
+     "t": "冠军",
+     "p": "guànjūn",
+     "e": "champion"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "没有",
+     "p": "méiyǒu",
+     "e": "to not have"
+    },
+    {
+     "t": "陪练",
+     "p": "péiliàn",
+     "e": "a sparring partner",
+     "target": true
+    },
+    {
+     "t": "？"
+    }
+   ],
+   "start": 0.45,
+   "end": 2.781,
+   "en_audio": false
+  },
+  {
+   "i": 1,
+   "s": "铁兰",
+   "zh": "有十二个。",
+   "py": "Yǒu shí'èr ge.",
+   "en": "I had twelve.",
+   "tokens": [
+    {
+     "t": "有",
+     "p": "yǒu",
+     "e": "there is, to have"
+    },
+    {
+     "t": "十二",
+     "p": "shí'èr",
+     "e": "twelve"
+    },
+    {
+     "t": "个",
+     "p": "ge",
+     "e": "(counter)"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 3.319,
+   "end": 4.606000000000001,
+   "en_audio": false
+  },
+  {
+   "i": 2,
+   "s": "铁兰",
+   "zh": "星期三，都感冒了。",
+   "py": "Xīngqīsān, dōu gǎnmào le.",
+   "en": "On Wednesday they all caught a cold.",
+   "tokens": [
+    {
+     "t": "星期三",
+     "p": "xīngqīsān",
+     "e": "Wednesday"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "都",
+     "p": "dōu",
+     "e": "all"
+    },
+    {
+     "t": "感冒",
+     "p": "gǎnmào",
+     "e": "to have a cold",
+     "target": true
+    },
+    {
+     "t": "了",
+     "p": "le",
+     "e": "(now)"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 4.626,
+   "end": 7.178,
+   "en_audio": false
+  },
+  {
+   "i": 3,
+   "s": "瘦哥 · 纸条",
+   "zh": "十二个人。每人五千。还送帽子。",
+   "py": "Shí'èr ge rén. Měi rén wǔqiān. Hái sòng màozi.",
+   "en": "(pencil note) Twelve people. Five thousand each. And a free hat.",
+   "tokens": [
+    {
+     "t": "十二",
+     "p": "shí'èr",
+     "e": "twelve"
+    },
+    {
+     "t": "个",
+     "p": "ge",
+     "e": "(counter)"
+    },
+    {
+     "t": "人",
+     "p": "rén",
+     "e": "person"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "每",
+     "p": "měi",
+     "e": "each"
+    },
+    {
+     "t": "人",
+     "p": "rén",
+     "e": "person"
+    },
+    {
+     "t": "五千",
+     "p": "wǔqiān",
+     "e": "five thousand"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "还",
+     "p": "hái",
+     "e": "also"
+    },
+    {
+     "t": "送",
+     "p": "sòng",
+     "e": "to give for free"
+    },
+    {
+     "t": "帽子",
+     "p": "màozi",
+     "e": "a hat"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 8.377,
+   "end": 11.777,
+   "en_audio": false
+  },
+  {
+   "i": 4,
+   "s": "陆野",
+   "zh": "我也是左撇子。找我啊！",
+   "py": "Wǒ yě shì zuǒpiězi. Zhǎo wǒ a!",
+   "en": "I'm left-handed too. Use ME!",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "也",
+     "p": "yě",
+     "e": "also"
+    },
+    {
+     "t": "是",
+     "p": "shì",
+     "e": "am"
+    },
+    {
+     "t": "左撇子",
+     "p": "zuǒpiězi",
+     "e": "a left-hander",
+     "target": true
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "找",
+     "p": "zhǎo",
+     "e": "to look for"
+    },
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "me"
+    },
+    {
+     "t": "啊",
+     "p": "a",
+     "e": "(!)"
+    },
+    {
+     "t": "！"
+    }
+   ],
+   "start": 12.177,
+   "end": 14.616,
+   "en_audio": false
+  },
+  {
+   "i": 5,
+   "s": "铁兰",
+   "zh": "你不会摔跤。",
+   "py": "Nǐ bú huì shuāijiāo.",
+   "en": "You can't wrestle.",
+   "tokens": [
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "you"
+    },
+    {
+     "t": "不",
+     "p": "bú",
+     "e": "not"
+    },
+    {
+     "t": "会",
+     "p": "huì",
+     "e": "to know how to"
+    },
+    {
+     "t": "摔跤",
+     "p": "shuāijiāo",
+     "e": "to wrestle",
+     "target": true
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 15.685,
+   "end": 16.98,
+   "en_audio": false
+  },
+  {
+   "i": 6,
+   "s": "陆野",
+   "zh": "……那我再来一碗。",
+   "py": "…Nà wǒ zài lái yì wǎn.",
+   "en": "…I'll have another bowl, then.",
+   "tokens": [
+    {
+     "t": "……"
+    },
+    {
+     "t": "那",
+     "p": "nà",
+     "e": "in that case"
+    },
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "再",
+     "p": "zài",
+     "e": "again"
+    },
+    {
+     "t": "来",
+     "p": "lái",
+     "e": "(to order)"
+    },
+    {
+     "t": "一",
+     "p": "yì",
+     "e": "one"
+    },
+    {
+     "t": "碗",
+     "p": "wǎn",
+     "e": "bowl"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 17.895,
+   "end": 19.638,
+   "en_audio": false
+  },
+  {
+   "i": 7,
+   "s": "铁兰",
+   "zh": "我的对手，会。",
+   "py": "Wǒ de duìshǒu, huì.",
+   "en": "My opponent can.",
+   "tokens": [
+    {
+     "t": "我的",
+     "p": "wǒ de",
+     "e": "my"
+    },
+    {
+     "t": "对手",
+     "p": "duìshǒu",
+     "e": "an opponent",
+     "target": true
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "会",
+     "p": "huì",
+     "e": "can"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 20.265,
+   "end": 22.145,
+   "en_audio": false
+  },
+  {
+   "i": 8,
+   "s": "海报",
+   "zh": "收割机。23胜0负。",
+   "py": "Shōugējī. Èrshísān shèng líng fù.",
+   "en": "(poster) \"THE COMBINE.\" 23 wins, 0 losses.",
+   "tokens": [
+    {
+     "t": "收割机",
+     "p": "shōugējī",
+     "e": "a combine harvester"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "23",
+     "p": "èrshísān",
+     "e": "twenty-three"
+    },
+    {
+     "t": "胜",
+     "p": "shèng",
+     "e": "win"
+    },
+    {
+     "t": "0",
+     "p": "líng",
+     "e": "zero"
+    },
+    {
+     "t": "负",
+     "p": "fù",
+     "e": "loss"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 22.225,
+   "end": 24.025,
+   "en_audio": false
+  },
+  {
+   "i": 9,
+   "s": "安守仁",
+   "zh": "凯西·布恩？！她在州比赛赢过我。",
+   "py": "Kǎixī Bù'ēn?! Tā zài zhōu bǐsài yíng guo wǒ.",
+   "en": "\"Casey BOONE?! She beat me at State.\"",
+   "tokens": [
+    {
+     "t": "凯西",
+     "p": "Kǎixī",
+     "e": "Casey"
+    },
+    {
+     "t": "·"
+    },
+    {
+     "t": "布恩",
+     "p": "Bù'ēn",
+     "e": "Boone"
+    },
+    {
+     "t": "？！"
+    },
+    {
+     "t": "她",
+     "p": "tā",
+     "e": "she"
+    },
+    {
+     "t": "在",
+     "p": "zài",
+     "e": "at"
+    },
+    {
+     "t": "州",
+     "p": "zhōu",
+     "e": "state"
+    },
+    {
+     "t": "比赛",
+     "p": "bǐsài",
+     "e": "a competition"
+    },
+    {
+     "t": "赢",
+     "p": "yíng",
+     "e": "to beat, to win"
+    },
+    {
+     "t": "过",
+     "p": "guo",
+     "e": "(once)"
+    },
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "me"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 24.375,
+   "end": 26.985,
+   "en_audio": true
+  },
+  {
+   "i": 10,
+   "s": "安守仁",
+   "zh": "我高三。她十四岁。",
+   "py": "Wǒ gāosān. Tā shísì suì.",
+   "en": "\"I was a senior. She was FOURTEEN.\"",
+   "tokens": [
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "高三",
+     "p": "gāosān",
+     "e": "last year of high school"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "她",
+     "p": "tā",
+     "e": "she"
+    },
+    {
+     "t": "十四",
+     "p": "shísì",
+     "e": "fourteen"
+    },
+    {
+     "t": "岁",
+     "p": "suì",
+     "e": "years old"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 27.195,
+   "end": 30.102,
+   "en_audio": true
+  },
+  {
+   "i": 11,
+   "s": "铁兰",
+   "zh": "你们那儿的人，都这样摔。",
+   "py": "Nǐmen nàr de rén, dōu zhèyàng shuāi.",
+   "en": "Everyone from there wrestles like that.",
+   "tokens": [
+    {
+     "t": "你们",
+     "p": "nǐmen",
+     "e": "you (all)"
+    },
+    {
+     "t": "那儿",
+     "p": "nàr",
+     "e": "there"
+    },
+    {
+     "t": "的",
+     "p": "de",
+     "e": "(from)"
+    },
+    {
+     "t": "人",
+     "p": "rén",
+     "e": "people"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "都",
+     "p": "dōu",
+     "e": "all"
+    },
+    {
+     "t": "这样",
+     "p": "zhèyàng",
+     "e": "like this"
+    },
+    {
+     "t": "摔",
+     "p": "shuāi",
+     "e": "to wrestle, throw"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 30.895,
+   "end": 33.232,
+   "en_audio": false
+  },
+  {
+   "i": 12,
+   "s": "铁兰",
+   "zh": "所以，是你。",
+   "py": "Suǒyǐ, shì nǐ.",
+   "en": "So: you.",
+   "tokens": [
+    {
+     "t": "所以",
+     "p": "suǒyǐ",
+     "e": "so"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "是",
+     "p": "shì",
+     "e": "it is"
+    },
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "you"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 33.252,
+   "end": 35.2,
+   "en_audio": false
+  },
+  {
+   "i": 13,
+   "s": "刘丝雨",
+   "zh": "Rex想让你输？",
+   "py": "Rex xiǎng ràng nǐ shū?",
+   "en": "Rex WANTS you to lose?",
+   "tokens": [
+    {
+     "t": "Rex",
+     "p": "Rex",
+     "e": "Rex"
+    },
+    {
+     "t": "想",
+     "p": "xiǎng",
+     "e": "to want"
+    },
+    {
+     "t": "让",
+     "p": "ràng",
+     "e": "to make, let"
+    },
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "you"
+    },
+    {
+     "t": "输",
+     "p": "shū",
+     "e": "to lose"
+    },
+    {
+     "t": "？"
+    }
+   ],
+   "start": 35.979,
+   "end": 37.59,
+   "en_audio": false
+  },
+  {
+   "i": 14,
+   "s": "铁兰",
+   "zh": "合同最后一场。",
+   "py": "Hétong zuìhòu yì chǎng.",
+   "en": "Last fight on my contract.",
+   "tokens": [
+    {
+     "t": "合同",
+     "p": "hétong",
+     "e": "a contract",
+     "target": true
+    },
+    {
+     "t": "最后",
+     "p": "zuìhòu",
+     "e": "last"
+    },
+    {
+     "t": "一",
+     "p": "yì",
+     "e": "one"
+    },
+    {
+     "t": "场",
+     "p": "chǎng",
+     "e": "(a match)"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 38.089,
+   "end": 39.712999999999994,
+   "en_audio": false
+  },
+  {
+   "i": 15,
+   "s": "铁兰",
+   "zh": "赢了，我带着腰带走。",
+   "py": "Yíng le, wǒ dàizhe yāodài zǒu.",
+   "en": "If I win, I leave, and the belt leaves with me.",
+   "tokens": [
+    {
+     "t": "赢",
+     "p": "yíng",
+     "e": "to win"
+    },
+    {
+     "t": "了",
+     "p": "le",
+     "e": "(once)"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "带着",
+     "p": "dàizhe",
+     "e": "taking with me"
+    },
+    {
+     "t": "腰带",
+     "p": "yāodài",
+     "e": "a belt",
+     "target": true
+    },
+    {
+     "t": "走",
+     "p": "zǒu",
+     "e": "to leave"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 39.733,
+   "end": 42.257,
+   "en_audio": false
+  },
+  {
+   "i": 16,
+   "s": "白师父",
+   "zh": "你不是你。你是她。",
+   "py": "Nǐ bú shì nǐ. Nǐ shì tā.",
+   "en": "You aren't you. You're HER.",
+   "tokens": [
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "you"
+    },
+    {
+     "t": "不是",
+     "p": "bú shì",
+     "e": "are not"
+    },
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "you"
+    },
+    {
+     "t": "。"
+    },
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "you"
+    },
+    {
+     "t": "是",
+     "p": "shì",
+     "e": "are"
+    },
+    {
+     "t": "她",
+     "p": "tā",
+     "e": "her"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 43.063,
+   "end": 45.562,
+   "en_audio": false
+  },
+  {
+   "i": 17,
+   "s": "白师父",
+   "zh": "你是替身。",
+   "py": "Nǐ shì tìshēn.",
+   "en": "You're a stunt double.",
+   "tokens": [
+    {
+     "t": "你",
+     "p": "nǐ",
+     "e": "you"
+    },
+    {
+     "t": "是",
+     "p": "shì",
+     "e": "are"
+    },
+    {
+     "t": "替身",
+     "p": "tìshēn",
+     "e": "a stunt double",
+     "target": true
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 45.582,
+   "end": 47.029,
+   "en_audio": false
+  },
+  {
+   "i": 18,
+   "s": "安守仁",
+   "zh": "……我是女的？",
+   "py": "…Wǒ shì nǚ de?",
+   "en": "…I'm a WOMAN?",
+   "tokens": [
+    {
+     "t": "……"
+    },
+    {
+     "t": "我",
+     "p": "wǒ",
+     "e": "I"
+    },
+    {
+     "t": "是",
+     "p": "shì",
+     "e": "am"
+    },
+    {
+     "t": "女的",
+     "p": "nǚ de",
+     "e": "a woman"
+    },
+    {
+     "t": "？"
+    }
+   ],
+   "start": 48.946,
+   "end": 50.855,
+   "en_audio": false
+  },
+  {
+   "i": 19,
+   "s": "白师父",
+   "zh": "头发，对了。",
+   "py": "Tóufa, duì le.",
+   "en": "The hair's right.",
+   "tokens": [
+    {
+     "t": "头发",
+     "p": "tóufa",
+     "e": "hair"
+    },
+    {
+     "t": "，"
+    },
+    {
+     "t": "对",
+     "p": "duì",
+     "e": "right"
+    },
+    {
+     "t": "了",
+     "p": "le",
+     "e": "(now)"
+    },
+    {
+     "t": "。"
+    }
+   ],
+   "start": 51.726,
+   "end": 53.674,
+   "en_audio": false
+  }
+ ]
+}

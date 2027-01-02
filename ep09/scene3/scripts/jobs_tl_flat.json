@@ -1,0 +1,62 @@
+[
+ {
+  "out": "tl_flat.png",
+  "prompt": "@ep09/scene3/prompts/tl_flat.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep09/scene3/gen/refs/T.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "ly_droop.png",
+  "prompt": "@ep09/scene3/prompts/ly_droop.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep09/scene3/gen/refs/Y.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "tl_poster.png",
+  "prompt": "@ep09/scene3/prompts/tl_poster.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep09/scene3/gen/refs/T.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "lg_nose.png",
+  "prompt": "@ep09/scene3/prompts/lg_nose.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep09/scene3/gen/refs/L.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "lg_fourteen.png",
+  "prompt": "@ep09/scene3/prompts/lg_fourteen.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep09/scene3/gen/refs/L.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "tl_up.png",
+  "prompt": "@ep09/scene3/prompts/tl_up.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep09/scene3/gen/refs/LT.png"
+  ],
+  "fidelity": "high"
+ }
+]

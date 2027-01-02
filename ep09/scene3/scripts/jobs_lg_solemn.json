@@ -1,0 +1,62 @@
+[
+ {
+  "out": "lg_solemn.png",
+  "prompt": "@ep09/scene3/prompts/lg_solemn.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep09/scene3/gen/refs/L.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "si_rex.png",
+  "prompt": "@ep09/scene3/prompts/si_rex.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep09/scene3/gen/refs/S.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "bai_frame.png",
+  "prompt": "@ep09/scene3/prompts/bai_frame.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep09/scene3/gen/refs/LB.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "bai_round.png",
+  "prompt": "@ep09/scene3/prompts/bai_round.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep09/scene3/gen/refs/LB.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "lg_woman.png",
+  "prompt": "@ep09/scene3/prompts/lg_woman.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep09/scene3/gen/refs/L.png"
+  ],
+  "fidelity": "high"
+ },
+ {
+  "out": "bai_hair.png",
+  "prompt": "@ep09/scene3/prompts/bai_hair.txt",
+  "size": "1536x1024",
+  "quality": "medium",
+  "refs": [
+   "ep09/scene3/gen/refs/LB.png"
+  ],
+  "fidelity": "high"
+ }
+]
